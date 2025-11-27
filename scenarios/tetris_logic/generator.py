@@ -16,9 +16,13 @@ import json
 import os
 import random
 import hashlib
+import sys
 from dataclasses import dataclass
-from typing import List, Tuple, Dict, Optional, Set
+from typing import List, Tuple, Dict, Optional, Set, Any
 
+# Add parent directory to path to import utils
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils import Sampler
 
 Coord = Tuple[int, int]  # (row, col)
 
@@ -152,17 +156,46 @@ class TetrisLogicGenerator:
     
     def __init__(self, cfg: TetrisConfig = TetrisConfig()):
         self.cfg = cfg
-        self.generated_samples: Set[str] = set()  # For deduplication
-    
-    def _get_sample_hash(self, sample: Dict) -> str:
-        """Generate a hash for a sample based on its key characteristics."""
-        # Create a canonical representation for hashing
-        key_data = {k: v for k, v in sample.items() if k != 'id'}
+        self.sampler = Sampler()
+
+    def _extract_features(self, sample: Dict) -> Dict[str, Any]:
+        """Extract features for structural deduplication."""
+        features = {
+            'difficulty': sample['difficulty'],
+            'piece_type': sample.get('piece_type'),
+        }
         
-        # Convert to string and hash
-        key_str = json.dumps(key_data, sort_keys=True)
-        return hashlib.md5(key_str.encode()).hexdigest()
-    
+        q = sample['questions'][0]
+        meta = q.get('meta', {})
+        
+        # Calculate well features from ASCII
+        # Count # in well_ascii to get fill level
+        well_lines = sample.get('well_ascii', [])
+        filled_blocks = sum(line.count('#') for line in well_lines)
+        features['fill_level'] = filled_blocks // 5  # Bucketize
+        
+        if sample['difficulty'] == 1:
+            features['start_col'] = sample.get('start_col')
+            features['drop_dist'] = meta.get('final_row', 0) // 2
+            
+        elif sample['difficulty'] == 2:
+            features['max_cleared'] = meta.get('max_lines_cleared')
+            # Relative position of best col (left/center/right)
+            best_col = meta.get('best_col', 0)
+            if best_col < self.cfg.well_width // 3:
+                pos = 'left'
+            elif best_col > 2 * self.cfg.well_width // 3:
+                pos = 'right'
+            else:
+                pos = 'center'
+            features['best_pos'] = pos
+            
+        elif sample['difficulty'] == 3:
+            features['best_rot'] = meta.get('best_rotation')
+            features['score_bucket'] = meta.get('best_score', 0) // 10
+            
+        return features
+
     def _generate_random_well(self, fill_ratio: float = 0.3) -> TetrisWell:
         """Generate a well with some random blocks."""
         well = TetrisWell(self.cfg)
@@ -385,59 +418,27 @@ class TetrisLogicGenerator:
     
     def generate_dataset(self, per_difficulty: int = 100) -> List[Dict]:
         samples = []
-        sample_id = 1
-        max_attempts = per_difficulty * 10
         
-        # Difficulty 1: Basic drop
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_basic_drop(sample_id)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sample_id += 1
-            attempts += 1
+        def generate_batch(diff, gen_func):
+            print(f"Generating difficulty {diff}...")
+            return self.sampler.generate_batch(
+                generator_func=gen_func,
+                feature_extractor=self._extract_features,
+                target_count=per_difficulty
+            )
+
+        # Difficulty 1
+        samples.extend(generate_batch(1, self._generate_basic_drop))
         
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 1")
+        # Difficulty 2
+        samples.extend(generate_batch(2, self._generate_line_clear))
         
-        # Difficulty 2: Line clear
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_line_clear(sample_id)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sample_id += 1
-            attempts += 1
-        
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 2")
-        
-        # Difficulty 3: Rotation fit
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_rotation_fit(sample_id)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sample_id += 1
-            attempts += 1
-        
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 3")
+        # Difficulty 3
+        samples.extend(generate_batch(3, self._generate_rotation_fit))
+
+        # Re-assign sequential IDs
+        for i, sample in enumerate(samples):
+            sample['id'] = f"tetris_logic_{i+1:03d}"
         
         return samples
     

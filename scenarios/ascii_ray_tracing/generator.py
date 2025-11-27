@@ -15,9 +15,13 @@ import json
 import os
 import random
 import hashlib
+import sys
 from dataclasses import dataclass
-from typing import List, Tuple, Dict, Optional, Set
+from typing import List, Tuple, Dict, Optional, Set, Any
 
+# Add parent directory to path to import utils
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils import Sampler
 
 Coord = Tuple[int, int]  # (row, col)
 
@@ -179,25 +183,51 @@ class RayTracingWorld:
 class AsciiRayTracingGenerator:
     def __init__(self, cfg: GridConfig = GridConfig()) -> None:
         self.cfg = cfg
-        self.generated_samples: Set[str] = set()  # For deduplication
+        self.sampler = Sampler()
     
-    def _get_sample_hash(self, sample: Dict) -> str:
-        """Generate a hash for a sample based on its key characteristics."""
-        # Create a canonical representation for hashing
-        key_data = {
-            'grid': sample.get('grid'),
-            'questions': [
-                {
-                    'type': q.get('type'),
-                    'question': q.get('question'),
-                    'answer': q.get('answer')
-                } for q in sample.get('questions', [])
-            ]
+    def _extract_features(self, sample: Dict) -> Dict[str, Any]:
+        """Extract features for structural deduplication."""
+        # Common features
+        features = {
+            'difficulty': sample['difficulty'],
         }
         
-        # Convert to string and hash
-        key_str = json.dumps(key_data, sort_keys=True)
-        return hashlib.md5(key_str.encode()).hexdigest()
+        q = sample['questions'][0]
+        meta = q['meta']
+        
+        # Difficulty specific features
+        if sample['difficulty'] == 1:
+            # For direct visibility: visible status, path length bucket, blocking count
+            features['visible'] = (q['answer'] == 'visible')
+            features['path_len_bucket'] = len(meta.get('los_path', [])) // 3
+            features['blocking_count'] = len(meta.get('blocking_cells', []))
+            
+            # Relative position bucket (quadrant)
+            s, t = meta['S'], meta['T']
+            dr, dc = t[0] - s[0], t[1] - s[1]
+            features['rel_dir'] = (dr > 0, dc > 0, abs(dr) > abs(dc))
+            
+        elif sample['difficulty'] == 2:
+            # Safe hide: safe count, candidate distances
+            features['safe_count'] = sum(1 for v in meta.get('visibility', []) if not v)
+            
+            s = meta['S']
+            # Sort candidate properties to be order-invariant
+            cand_props = []
+            for c, v in zip(meta.get('candidates', []), meta.get('visibility', [])):
+                dist = abs(c[0]-s[0]) + abs(c[1]-s[1])
+                cand_props.append((v, dist // 4))
+            cand_props.sort()
+            features['candidate_props'] = cand_props
+            
+        elif sample['difficulty'] == 3:
+            # Mirror reflection: reflection count, path length, hit target
+            features['reflections'] = meta.get('reflections', 0)
+            features['path_len_bucket'] = len(meta.get('ray_path', [])) // 5
+            features['hit_target'] = q['answer']
+            features['start_dir'] = meta.get('direction')
+
+        return features
 
     # ---------- world sampling helpers ----------
 
@@ -395,59 +425,29 @@ class AsciiRayTracingGenerator:
 
     def generate_dataset(self, per_difficulty: int = 100) -> List[Dict]:
         samples: List[Dict] = []
-        sid = 1
-        max_attempts = per_difficulty * 10  # Allow more attempts to find unique samples
-
-        # difficulty 1
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_direct_visibility(sid)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sid += 1
-            attempts += 1
         
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 1")
+        # Helper to generate batch
+        def generate_batch(diff, gen_func):
+            print(f"Generating difficulty {diff}...")
+            batch = self.sampler.generate_batch(
+                generator_func=gen_func,
+                feature_extractor=self._extract_features,
+                target_count=per_difficulty
+            )
+            return batch
 
-        # difficulty 2
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_multi_hide(sid)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sid += 1
-            attempts += 1
+        # Difficulty 1
+        samples.extend(generate_batch(1, self._generate_direct_visibility))
         
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 2")
+        # Difficulty 2
+        samples.extend(generate_batch(2, self._generate_multi_hide))
 
-        # difficulty 3
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_mirror_reflection(sid)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sid += 1
-            attempts += 1
-        
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 3")
+        # Difficulty 3
+        samples.extend(generate_batch(3, self._generate_mirror_reflection))
+
+        # Re-assign sequential IDs across the whole dataset
+        for i, sample in enumerate(samples):
+            sample['id'] = f"ascii_ray_{i+1:03d}"
 
         return samples
 

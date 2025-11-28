@@ -157,7 +157,7 @@ class TetrisLogicGenerator:
     def __init__(self, cfg: TetrisConfig = TetrisConfig()):
         self.cfg = cfg
         self.sampler = Sampler()
-
+    
     def _extract_features(self, sample: Dict) -> Dict[str, Any]:
         """Extract features for structural deduplication."""
         features = {
@@ -195,7 +195,7 @@ class TetrisLogicGenerator:
             features['score_bucket'] = meta.get('best_score', 0) // 10
             
         return features
-
+    
     def _generate_random_well(self, fill_ratio: float = 0.3) -> TetrisWell:
         """Generate a well with some random blocks."""
         well = TetrisWell(self.cfg)
@@ -286,59 +286,59 @@ class TetrisLogicGenerator:
         
         # Retry loop to ensure we get a scenario where line clearing is possible
         for _ in range(20):
-            well = self._generate_almost_complete_lines()
-            
-            piece_type = random.choice(['I', 'T', 'L', 'J'])  # Pieces good for line clearing
-            block = TetrisBlock(piece_type)
-            piece_coords = block.get_rotation(0)
-            
-            # Test all possible positions
-            best_col = 0
-            max_lines_cleared = 0
+        well = self._generate_almost_complete_lines()
+        
+        piece_type = random.choice(['I', 'T', 'L', 'J'])  # Pieces good for line clearing
+        block = TetrisBlock(piece_type)
+        piece_coords = block.get_rotation(0)
+        
+        # Test all possible positions
+        best_col = 0
+        max_lines_cleared = 0
             possible_cols = []
-            
-            for col in range(self.cfg.well_width):
-                if well.can_place_piece(piece_coords, 0, col):
+        
+        for col in range(self.cfg.well_width):
+            if well.can_place_piece(piece_coords, 0, col):
                     possible_cols.append(col)
-                    test_well = well.copy()
-                    final_row = test_well.drop_piece(piece_coords, col)
-                    test_well.place_piece(piece_coords, final_row, col)
-                    
-                    complete_lines = test_well.find_complete_lines()
-                    if len(complete_lines) > max_lines_cleared:
-                        max_lines_cleared = len(complete_lines)
-                        best_col = col
+                test_well = well.copy()
+                final_row = test_well.drop_piece(piece_coords, col)
+                test_well.place_piece(piece_coords, final_row, col)
+                
+                complete_lines = test_well.find_complete_lines()
+                if len(complete_lines) > max_lines_cleared:
+                    max_lines_cleared = len(complete_lines)
+                    best_col = col
             
             # Requirement: Must be able to clear at least one line
             if max_lines_cleared == 0:
                 continue
-                
-            well_ascii = well.to_ascii()
-            piece_ascii = self._piece_to_ascii(piece_coords)
-            
-            question = (
-                f"You can move this {piece_type}-shaped block left or right before dropping it. "
-                f"Which column position (0-indexed from left) would allow you to clear the most lines? "
-                f"Answer with the column number."
-            )
-            
-            return {
-                "id": f"tetris_logic_{sample_id:03d}",
-                "difficulty": 2,
-                "piece_type": piece_type,
-                "piece_ascii": piece_ascii,
-                "well_ascii": well_ascii,
-                "questions": [{
-                    "type": "optimal_placement",
-                    "question": question,
-                    "answer": best_col,
-                    "meta": {
-                        "piece_coords": piece_coords,
-                        "best_col": best_col,
-                        "max_lines_cleared": max_lines_cleared
-                    }
-                }]
-            }
+        
+        well_ascii = well.to_ascii()
+        piece_ascii = self._piece_to_ascii(piece_coords)
+        
+        question = (
+            f"You can move this {piece_type}-shaped block left or right before dropping it. "
+            f"Which column position (0-indexed from left) would allow you to clear the most lines? "
+            f"Answer with the column number."
+        )
+        
+        return {
+            "id": f"tetris_logic_{sample_id:03d}",
+            "difficulty": 2,
+            "piece_type": piece_type,
+            "piece_ascii": piece_ascii,
+            "well_ascii": well_ascii,
+            "questions": [{
+                "type": "optimal_placement",
+                "question": question,
+                "answer": best_col,
+                "meta": {
+                    "piece_coords": piece_coords,
+                    "best_col": best_col,
+                    "max_lines_cleared": max_lines_cleared
+                }
+            }]
+        }
         return None
     
     # ---------- Difficulty 3: Rotation Fit ----------
@@ -348,41 +348,41 @@ class TetrisLogicGenerator:
         
         # Retry loop to ensure rotation actually matters
         for _ in range(20):
-            well = self._generate_random_well(fill_ratio=0.4)
-            
-            piece_type = random.choice(['T', 'L', 'J', 'S', 'Z'])  # Pieces that benefit from rotation
-            block = TetrisBlock(piece_type)
-            
-            # Try different rotations and positions
-            best_rotation = 0
-            best_col = 0
-            best_score = -1
+        well = self._generate_random_well(fill_ratio=0.4)
+        
+        piece_type = random.choice(['T', 'L', 'J', 'S', 'Z'])  # Pieces that benefit from rotation
+        block = TetrisBlock(piece_type)
+        
+        # Try different rotations and positions
+        best_rotation = 0
+        best_col = 0
+        best_score = -1
             scores = []
-            
-            for rotation in range(4):
-                piece_coords = block.get_rotation(rotation)
-                max_c = max(c for r, c in piece_coords) if piece_coords else 0
+        
+        for rotation in range(4):
+            piece_coords = block.get_rotation(rotation)
+            max_c = max(c for r, c in piece_coords) if piece_coords else 0
                 
                 local_best_score = -1
-                
-                for col in range(self.cfg.well_width - max_c):
-                    if well.can_place_piece(piece_coords, 0, col):
-                        test_well = well.copy()
-                        final_row = test_well.drop_piece(piece_coords, col)
-                        
-                        # Score based on how low it goes + lines cleared
-                        score = final_row
-                        test_well.place_piece(piece_coords, final_row, col)
-                        complete_lines = test_well.find_complete_lines()
-                        score += len(complete_lines) * 10
+            
+            for col in range(self.cfg.well_width - max_c):
+                if well.can_place_piece(piece_coords, 0, col):
+                    test_well = well.copy()
+                    final_row = test_well.drop_piece(piece_coords, col)
+                    
+                    # Score based on how low it goes + lines cleared
+                    score = final_row
+                    test_well.place_piece(piece_coords, final_row, col)
+                    complete_lines = test_well.find_complete_lines()
+                    score += len(complete_lines) * 10
                         
                         if score > local_best_score:
                             local_best_score = score
-                            
-                        if score > best_score:
-                            best_score = score
-                            best_rotation = rotation
-                            best_col = col
+                    
+                    if score > best_score:
+                        best_score = score
+                        best_rotation = rotation
+                        best_col = col
                             
                 scores.append(local_best_score)
             
@@ -392,35 +392,35 @@ class TetrisLogicGenerator:
                 continue
             if max(valid_scores) == min(valid_scores):
                 continue
-            
-            well_ascii = well.to_ascii()
-            original_piece = self._piece_to_ascii(block.get_rotation(0))
-            rotated_piece = self._piece_to_ascii(block.get_rotation(best_rotation))
-            
-            question = (
+        
+        well_ascii = well.to_ascii()
+        original_piece = self._piece_to_ascii(block.get_rotation(0))
+        rotated_piece = self._piece_to_ascii(block.get_rotation(best_rotation))
+        
+        question = (
                 f"This {piece_type}-shaped block can be rotated (0-3 times, 90° clockwise each) and moved horizontally. "
-                f"What is the optimal number of 90° clockwise rotations to maximize the score "
-                f"(lower placement + line clears)? Answer with the number of rotations (0-3)."
-            )
-            
-            return {
-                "id": f"tetris_logic_{sample_id:03d}",
-                "difficulty": 3,
-                "piece_type": piece_type,
-                "piece_ascii": original_piece,
-                "rotated_piece_ascii": rotated_piece,
-                "well_ascii": well_ascii,
-                "questions": [{
-                    "type": "rotation_optimization",
-                    "question": question,
-                    "answer": best_rotation,
-                    "meta": {
-                        "best_rotation": best_rotation,
-                        "best_col": best_col,
-                        "best_score": best_score
-                    }
-                }]
-            }
+            f"What is the optimal number of 90° clockwise rotations to maximize the score "
+            f"(lower placement + line clears)? Answer with the number of rotations (0-3)."
+        )
+        
+        return {
+            "id": f"tetris_logic_{sample_id:03d}",
+            "difficulty": 3,
+            "piece_type": piece_type,
+            "piece_ascii": original_piece,
+            "rotated_piece_ascii": rotated_piece,
+            "well_ascii": well_ascii,
+            "questions": [{
+                "type": "rotation_optimization",
+                "question": question,
+                "answer": best_rotation,
+                "meta": {
+                    "best_rotation": best_rotation,
+                    "best_col": best_col,
+                    "best_score": best_score
+                }
+            }]
+        }
         return None
     
     def _piece_to_ascii(self, piece_coords: List[Coord]) -> List[str]:
@@ -516,12 +516,12 @@ if __name__ == "__main__":
     for d in [1, 2, 3]:
         sample = None
         while sample is None:
-            if d == 1:
-                sample = gen._generate_basic_drop(d)
-            elif d == 2:
-                sample = gen._generate_line_clear(d)
-            else:
-                sample = gen._generate_rotation_fit(d)
+        if d == 1:
+            sample = gen._generate_basic_drop(d)
+        elif d == 2:
+            sample = gen._generate_line_clear(d)
+        else:
+            sample = gen._generate_rotation_fit(d)
         
         print(f"=== Difficulty {d} sample ===")
         print("Piece:")

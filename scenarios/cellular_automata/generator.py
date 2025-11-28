@@ -181,7 +181,7 @@ class CellularAutomataGenerator:
                 features['gens'] = meta.get('generations_simulated', 0) // 2
         
         return features
-
+    
     def _create_pattern(self, pattern_name: str, offset: Tuple[int, int] = (0, 0)) -> CellularAutomaton:
         """Create CA with a known pattern."""
         ca = CellularAutomaton(self.cfg.grid_size)

@@ -354,39 +354,39 @@ class AsciiRayTracingGenerator:
     def _generate_mirror_reflection(self, sample_id: int) -> Optional[Dict]:
         # Retry until we get a good ray path (at least 1 reflection)
         for _ in range(50):
-            world = RayTracingWorld(self.cfg)
-            self._add_random_internal_walls(world, count=random.randint(5, 10))
+        world = RayTracingWorld(self.cfg)
+        self._add_random_internal_walls(world, count=random.randint(5, 10))
 
-            S = self._random_empty_cell(world)
-            world.place_S(S)
+        S = self._random_empty_cell(world)
+        world.place_S(S)
 
-            # place 1-2 targets
-            target_names = ["T1", "T2"]
-            for name in target_names:
-                pos = self._random_empty_cell(world)
-                world.place_target(name, pos)
+        # place 1-2 targets
+        target_names = ["T1", "T2"]
+        for name in target_names:
+            pos = self._random_empty_cell(world)
+            world.place_target(name, pos)
 
-            # place a few mirrors
+        # place a few mirrors
             num_mirrors = random.randint(2, 5) # Increased mirror count
-            mirror_positions: List[Coord] = []
-            for _ in range(num_mirrors):
-                pos = self._random_empty_cell(world)
-                if pos in mirror_positions:
-                    continue
-                mtype = random.choice(["/", "\\"])
-                world.place_mirror(pos, mtype)
-                mirror_positions.append(pos)
+        mirror_positions: List[Coord] = []
+        for _ in range(num_mirrors):
+            pos = self._random_empty_cell(world)
+            if pos in mirror_positions:
+                continue
+            mtype = random.choice(["/", "\\"])
+            world.place_mirror(pos, mtype)
+            mirror_positions.append(pos)
 
-            # choose a ray direction from 4 cardinal directions
-            directions = {
-                "up": (-1, 0),
-                "down": (1, 0),
-                "left": (0, -1),
-                "right": (0, 1),
-            }
-            dir_name, dir_vec = random.choice(list(directions.items()))
+        # choose a ray direction from 4 cardinal directions
+        directions = {
+            "up": (-1, 0),
+            "down": (1, 0),
+            "left": (0, -1),
+            "right": (0, 1),
+        }
+        dir_name, dir_vec = random.choice(list(directions.items()))
 
-            hit, path, reflections = world.trace_ray(S, dir_vec)
+        hit, path, reflections = world.trace_ray(S, dir_vec)
             
             # CRITICAL: Difficulty 3 MUST involve reflection.
             if reflections == 0:
@@ -396,41 +396,41 @@ class AsciiRayTracingGenerator:
             if hit is None and random.random() < 0.5:
                 continue
 
-            if hit is None:
-                answer = "none"
-            else:
-                answer = hit
+        if hit is None:
+            answer = "none"
+        else:
+            answer = hit
 
-            question = (
-                f"From S, a light ray starts moving {dir_name} and reflects off '/' and '\\' "
-                "mirrors until it hits a wall or leaves the grid. Which target does it hit "
-                "first: T1, T2, or none? Answer 'T1', 'T2', or 'none'."
-            )
+        question = (
+            f"From S, a light ray starts moving {dir_name} and reflects off '/' and '\\' "
+            "mirrors until it hits a wall or leaves the grid. Which target does it hit "
+            "first: T1, T2, or none? Answer 'T1', 'T2', or 'none'."
+        )
 
-            sample = {
-                "id": f"ascii_ray_{sample_id:03d}",
-                "difficulty": 3,
-                "grid": world.to_lines(),
-                "S": list(S),
-                "targets": {name: list(pos) for name, pos in world.targets.items()},
-                "mirrors": [
-                    {"pos": list(pos), "type": world.mirrors[pos]} for pos in mirror_positions
-                ],
-                "questions": [
-                    {
-                        "type": "mirror_ray",
-                        "question": question,
-                        "answer": answer,
-                        "meta": {
-                            "S": list(S),
-                            "direction": dir_name,
-                            "ray_path": [list(p) for p in path],
-                            "reflections": reflections,
-                        },
-                    }
-                ],
-            }
-            return sample
+        sample = {
+            "id": f"ascii_ray_{sample_id:03d}",
+            "difficulty": 3,
+            "grid": world.to_lines(),
+            "S": list(S),
+            "targets": {name: list(pos) for name, pos in world.targets.items()},
+            "mirrors": [
+                {"pos": list(pos), "type": world.mirrors[pos]} for pos in mirror_positions
+            ],
+            "questions": [
+                {
+                    "type": "mirror_ray",
+                    "question": question,
+                    "answer": answer,
+                    "meta": {
+                        "S": list(S),
+                        "direction": dir_name,
+                        "ray_path": [list(p) for p in path],
+                        "reflections": reflections,
+                    },
+                }
+            ],
+        }
+        return sample
         return None
 
     # ---------- public dataset API ----------

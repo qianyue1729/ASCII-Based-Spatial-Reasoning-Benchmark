@@ -120,7 +120,7 @@ class NetRenderer:
             # Variant 4: 1-4-1 shift
             elif v == 4:
                 layout = [['', f['U'], '', ''], [f['L'], f['F'], f['R'], f['B']], ['', '', f['D'], '']]
-            else:
+                else:
                 # Fallback to cross
                 layout = [['', f['U'], ''], [f['L'], f['F'], f['R'], f['B']], ['', f['D'], '', '']]
                 
@@ -565,8 +565,8 @@ class ThreeDFoldingGenerator:
             target = random.choice(valid_targets)
             opp_face = self.topo.opposites[ptype][target]
             opp_sym = face_map[opp_face]
-            
-            return {
+        
+        return {
                 "type": "missing_face_inference",
                 "question": f"This net is missing one face. The rule for this shape is that opposite faces must have the same symbol. Based on the remaining faces, what symbol must be on the missing face?",
                 "answer": opp_sym,
@@ -574,7 +574,7 @@ class ThreeDFoldingGenerator:
             }
             
         return {"question": "Error", "answer": "Error"}
-
+    
     def generate_dataset(self, count: int = 100) -> List[Dict]:
         samples = []
         # We want 100 per difficulty level
@@ -595,9 +595,9 @@ class ThreeDFoldingGenerator:
         # Re-ID
         for i, s in enumerate(samples):
             s['id'] = f"3d_folding_{i+1:03d}"
-            
+        
         return samples
-
+    
     def save_dataset(self, dataset: List[Dict], out_dir: str = None):
         if out_dir is None:
             base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

@@ -1,493 +1,321 @@
 #!/usr/bin/env python3
 """
-ASCII Mechanism Data Generator
+ASCII Mechanism Data Generator (Procedural)
 
 Scenario 8: ASCII Mechanism (mechanical transmission & causal chains)
 
-Difficulties:
-  1. simple_chain      - linear gear chains with 2-4 gears
-  2. branched_system   - systems with multiple paths and branches
-  3. complex_network   - complex networks with potential jams/conflicts
-
-Tests understanding of rotation direction propagation and mechanical causality.
-Focuses on parity checking and causal chain reasoning.
-
-Generates 300 samples: 100 per difficulty.
+Features:
+- Procedural generation of gear systems.
+- Sampler integration for diversity.
+- Difficulties:
+  1. simple_chain: Linear sequence of gears (Mesh/Belt).
+  2. branched_system: Tree structure, one driver, multiple followers.
+  3. complex_network: Graph with loops, potential for jamming.
 """
 
 import json
 import os
+import sys
 import random
 from dataclasses import dataclass
-from typing import List, Tuple, Dict, Optional, Set
+from typing import List, Tuple, Dict, Optional, Set, Any
 from enum import Enum
 
+# Add parent directory to path to import utils
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+try:
+    from scenarios.utils import Sampler
+except ImportError:
+    # Fallback if running from specific directory
+    sys.path.append(os.path.join(os.path.dirname(__file__), '../..'))
+    from scenarios.utils import Sampler
 
 class RotationDirection(Enum):
-    CLOCKWISE = "clockwise"
-    COUNTERCLOCKWISE = "counterclockwise"
+    CW = "clockwise"
+    CCW = "counterclockwise"
     JAMMED = "jammed"
     NONE = "none"
 
-
 class ConnectionType(Enum):
-    GEAR_MESH = "mesh"      # Direct gear meshing (reverses direction)
-    BELT = "belt"           # Belt connection (preserves direction)
-    SHAFT = "shaft"         # Same shaft (preserves direction)
-
+    MESH = "mesh"      # Reverses direction
+    BELT = "belt"      # Preserves direction
+    SHAFT = "shaft"    # Same direction
 
 @dataclass
 class MechanismConfig:
-    max_gears: int = 8
-    max_width: int = 25
-    max_height: int = 10
-
+    width: int = 60
+    height: int = 25
 
 class Gear:
-    """Represents a gear in the mechanism."""
-    
-    def __init__(self, name: str, position: Tuple[int, int]):
+    def __init__(self, name: str, r: int, c: int):
         self.name = name
-        self.position = position
+        self.r = r
+        self.c = c
         self.connections: List[Tuple['Gear', ConnectionType]] = []
-        self.rotation: RotationDirection = RotationDirection.NONE
-    
-    def add_connection(self, other_gear: 'Gear', connection_type: ConnectionType):
-        """Add a connection to another gear."""
-        self.connections.append((other_gear, connection_type))
-        other_gear.connections.append((self, connection_type))
-    
-    def get_connected_gears(self) -> List[Tuple['Gear', ConnectionType]]:
-        """Get all connected gears and their connection types."""
-        return self.connections
-
 
 class MechanismSystem:
-    """Represents a complete mechanical system."""
-    
     def __init__(self, cfg: MechanismConfig):
         self.cfg = cfg
         self.gears: Dict[str, Gear] = {}
-        self.drive_gear: Optional[str] = None
-        self.drive_direction: RotationDirection = RotationDirection.NONE
-    
-    def add_gear(self, name: str, position: Tuple[int, int]):
-        """Add a gear to the system."""
-        gear = Gear(name, position)
-        self.gears[name] = gear
-    
-    def connect_gears(self, gear1_name: str, gear2_name: str, connection_type: ConnectionType):
-        """Connect two gears."""
-        if gear1_name in self.gears and gear2_name in self.gears:
-            gear1 = self.gears[gear1_name]
-            gear2 = self.gears[gear2_name]
-            gear1.add_connection(gear2, connection_type)
-    
-    def set_drive_gear(self, gear_name: str, direction: RotationDirection):
-        """Set the driving gear and its rotation direction."""
-        self.drive_gear = gear_name
-        self.drive_direction = direction
-    
-    def propagate_rotation(self) -> Dict[str, RotationDirection]:
-        """Propagate rotation through the system and detect jams."""
-        if not self.drive_gear or self.drive_gear not in self.gears:
-            return {name: RotationDirection.NONE for name in self.gears}
+        self.grid = [[' ' for _ in range(cfg.width)] for _ in range(cfg.height)]
         
-        # Initialize all gears as not rotating
-        rotations = {name: RotationDirection.NONE for name in self.gears}
+    def add_gear(self, name: str, r: int, c: int) -> bool:
+        # Check bounds
+        if not (0 <= r < self.cfg.height and 0 <= c < self.cfg.width - 2):
+            return False
+        # Check collision (simple distance)
+        for g in self.gears.values():
+            # Min distance: 2 rows, 4 cols
+            if abs(g.r - r) < 3 and abs(g.c - c) < 6:
+                return False
         
-        # Set the drive gear
-        rotations[self.drive_gear] = self.drive_direction
-        
-        # Use BFS to propagate rotation
-        queue = [self.drive_gear]
-        visited = set([self.drive_gear])
-        
-        while queue:
-            current_name = queue.pop(0)
-            current_gear = self.gears[current_name]
-            current_rotation = rotations[current_name]
-            
-            if current_rotation == RotationDirection.JAMMED:
-                continue
-            
-            for connected_gear, connection_type in current_gear.get_connected_gears():
-                connected_name = connected_gear.name
-                
-                # Calculate expected rotation based on connection type
-                if connection_type == ConnectionType.GEAR_MESH:
-                    # Meshing gears rotate in opposite directions
-                    if current_rotation == RotationDirection.CLOCKWISE:
-                        expected_rotation = RotationDirection.COUNTERCLOCKWISE
-                    elif current_rotation == RotationDirection.COUNTERCLOCKWISE:
-                        expected_rotation = RotationDirection.CLOCKWISE
-                    else:
-                        expected_rotation = RotationDirection.NONE
-                else:  # BELT or SHAFT
-                    # Belt/shaft connections preserve direction
-                    expected_rotation = current_rotation
-                
-                # Check for conflicts (jamming)
-                if rotations[connected_name] != RotationDirection.NONE:
-                    if rotations[connected_name] != expected_rotation:
-                        # Conflict detected - system jams
-                        rotations[connected_name] = RotationDirection.JAMMED
-                        # Propagate jam backwards
-                        self._propagate_jam(rotations, connected_name)
-                else:
-                    rotations[connected_name] = expected_rotation
-                    if connected_name not in visited:
-                        queue.append(connected_name)
-                        visited.add(connected_name)
-        
-        return rotations
-    
-    def _propagate_jam(self, rotations: Dict[str, RotationDirection], jammed_gear: str):
-        """Propagate jam through connected gears."""
-        queue = [jammed_gear]
-        while queue:
-            current_name = queue.pop(0)
-            current_gear = self.gears[current_name]
-            
-            for connected_gear, _ in current_gear.get_connected_gears():
-                connected_name = connected_gear.name
-                if rotations[connected_name] != RotationDirection.JAMMED:
-                    rotations[connected_name] = RotationDirection.JAMMED
-                    queue.append(connected_name)
-    
-    def to_ascii(self) -> List[str]:
-        """Convert mechanism to ASCII representation."""
-        if not self.gears:
-            return ["No gears in system"]
-        
-        # Create a grid
-        grid = [[' ' for _ in range(self.cfg.max_width)] for _ in range(self.cfg.max_height)]
-        
-        # Place gears
-        for gear in self.gears.values():
-            row, col = gear.position
-            if 0 <= row < self.cfg.max_height and 0 <= col < self.cfg.max_width - 2:
-                # Draw gear as (X)
-                if col > 0:
-                    grid[row][col-1] = '('
-                grid[row][col] = gear.name
-                if col < self.cfg.max_width - 1:
-                    grid[row][col+1] = ')'
-        
-        # Draw connections
-        for gear in self.gears.values():
-            for connected_gear, connection_type in gear.connections:
-                # Only draw each connection once (from lexicographically smaller name)
-                if gear.name < connected_gear.name:
-                    self._draw_connection(grid, gear, connected_gear, connection_type)
-        
-        # Convert grid to strings
-        lines = []
-        for row in grid:
-            line = ''.join(row).rstrip()
-            if line:  # Only include non-empty lines
-                lines.append(line)
-        
-        return lines if lines else ["Empty mechanism"]
-    
-    def _draw_connection(self, grid: List[List[str]], gear1: Gear, gear2: Gear, connection_type: ConnectionType):
-        """Draw connection between two gears."""
-        r1, c1 = gear1.position
-        r2, c2 = gear2.position
-        
-        # Simple connection drawing
-        if connection_type == ConnectionType.GEAR_MESH:
-            # Draw meshing symbol
-            if c2 > c1:  # gear2 is to the right
-                if c1 + 2 < self.cfg.max_width:
-                    grid[r1][c1 + 2] = '>'
-                if c2 - 1 >= 0:
-                    grid[r2][c2 - 1] = '<'
-            else:  # gear2 is to the left
-                if c1 - 1 >= 0:
-                    grid[r1][c1 - 1] = '<'
-                if c2 + 2 < self.cfg.max_width:
-                    grid[r2][c2 + 2] = '>'
-        
-        elif connection_type == ConnectionType.BELT:
-            # Draw belt connection
-            if r1 == r2:  # Same row
-                start_c = min(c1, c2) + 2
-                end_c = max(c1, c2) - 1
-                for c in range(start_c, end_c):
-                    if 0 <= c < self.cfg.max_width:
-                        grid[r1][c] = '-'
-        
-        # For SHAFT connections, we don't draw anything special
+        self.gears[name] = Gear(name, r, c)
+        return True
 
+    def connect(self, name1: str, name2: str, type: ConnectionType):
+        if name1 in self.gears and name2 in self.gears:
+            g1 = self.gears[name1]
+            g2 = self.gears[name2]
+            # Check existing
+            for neighbor, _ in g1.connections:
+                if neighbor.name == name2: return
+            
+            g1.connections.append((g2, type))
+            g2.connections.append((g1, type))
+
+    def get_topology_sig(self) -> str:
+        edges = []
+        for name, gear in self.gears.items():
+            for neighbor, type in gear.connections:
+                # Undirected edge, sort names
+                n1, n2 = sorted([name, neighbor.name])
+                edges.append(f"{n1}-{type.value}-{n2}")
+        edges.sort()
+        # Unique edges only (since we add both ways)
+        unique_edges = sorted(list(set(edges)))
+        return ";".join(unique_edges)
+
+    def propagate(self, drive_gear: str, drive_dir: RotationDirection) -> Dict[str, RotationDirection]:
+        results = {name: RotationDirection.NONE for name in self.gears}
+        if drive_gear not in self.gears: return results
+        
+        results[drive_gear] = drive_dir
+        q = [drive_gear]
+        
+        jammed = False
+        
+        while q:
+            curr_name = q.pop(0)
+            curr_rot = results[curr_name]
+            if curr_rot == RotationDirection.JAMMED: continue
+            
+            g = self.gears[curr_name]
+            for neighbor, type in g.connections:
+                expected = RotationDirection.NONE
+                if type == ConnectionType.MESH:
+                    expected = RotationDirection.CCW if curr_rot == RotationDirection.CW else RotationDirection.CW
+                elif type == ConnectionType.BELT or type == ConnectionType.SHAFT:
+                    expected = curr_rot
+                
+                if results[neighbor.name] == RotationDirection.NONE:
+                    results[neighbor.name] = expected
+                    q.append(neighbor.name)
+                elif results[neighbor.name] != expected:
+                    jammed = True
+                    break
+            if jammed: break
+            
+        if jammed:
+            return {name: RotationDirection.JAMMED for name in self.gears}
+            
+        return results
+
+    def render(self):
+        # Draw connections first
+        processed = set()
+        for name, gear in self.gears.items():
+            for neighbor, type in gear.connections:
+                pair = tuple(sorted([name, neighbor.name]))
+                if pair in processed: continue
+                processed.add(pair)
+                
+                r1, c1 = gear.r, gear.c
+                r2, c2 = neighbor.r, neighbor.c
+                
+                char = '-' if type == ConnectionType.BELT else '.'
+                if type == ConnectionType.MESH: char = '='
+                
+                # Draw L-shape: H then V
+                start_c, end_c = min(c1, c2), max(c1, c2)
+                for c in range(start_c, end_c + 1):
+                    if self.grid[r1][c] == ' ': self.grid[r1][c] = char
+                
+                start_r, end_r = min(r1, r2), max(r1, r2)
+                for r in range(start_r, end_r + 1):
+                    if self.grid[r][c2] == ' ': self.grid[r][c2] = '|' if char != '=' else ':'
+
+        # Draw Gears
+        for name, gear in self.gears.items():
+            r, c = gear.r, gear.c
+            label = f"({name})"
+            for i, ch in enumerate(label):
+                if 0 <= c - 1 + i < self.cfg.width:
+                    self.grid[r][c - 1 + i] = ch
+
+    def to_ascii(self) -> List[str]:
+        lines = ["".join(row).rstrip() for row in self.grid]
+        while lines and not lines[-1].strip():
+            lines.pop()
+        return lines
 
 class ASCIIMechanismGenerator:
-    """Generates ASCII mechanism puzzles."""
-    
-    def __init__(self, cfg: MechanismConfig = MechanismConfig()):
-        self.cfg = cfg
-    
-    # ---------- Difficulty 1: Simple Chain ----------
-    
-    def _generate_simple_chain(self, sample_id: int) -> Dict:
-        """Generate simple linear gear chain."""
-        system = MechanismSystem(self.cfg)
-        
-        # Create 3-4 gears in a line
-        num_gears = random.randint(3, 4)
-        gear_names = [chr(ord('A') + i) for i in range(num_gears)]
-        
-        # Place gears horizontally
-        for i, name in enumerate(gear_names):
-            system.add_gear(name, (2, 3 + i * 4))
-        
-        # Connect adjacent gears with mesh connections
-        for i in range(len(gear_names) - 1):
-            system.connect_gears(gear_names[i], gear_names[i + 1], ConnectionType.GEAR_MESH)
-        
-        # Set drive gear (first gear)
-        drive_direction = random.choice([RotationDirection.CLOCKWISE, RotationDirection.COUNTERCLOCKWISE])
-        system.set_drive_gear(gear_names[0], drive_direction)
-        
-        # Calculate final rotations
-        rotations = system.propagate_rotation()
-        
-        # Ask about the last gear
-        last_gear = gear_names[-1]
-        final_rotation = rotations[last_gear]
-        
-        drive_dir_text = "clockwise" if drive_direction == RotationDirection.CLOCKWISE else "counterclockwise"
-        
-        if final_rotation == RotationDirection.CLOCKWISE:
-            answer = "clockwise"
-        elif final_rotation == RotationDirection.COUNTERCLOCKWISE:
-            answer = "counterclockwise"
-        elif final_rotation == RotationDirection.JAMMED:
-            answer = "jammed"
+    def __init__(self):
+        self.cfg = MechanismConfig()
+        self.sampler = Sampler()
+
+    def _extract_features(self, sample: Dict) -> Dict[str, Any]:
+        features = {'difficulty': sample['difficulty']}
+        if 'topology_sig' in sample['meta']:
+            features['sig'] = hash(sample['meta']['topology_sig'])
         else:
-            answer = "not rotating"
+            features['hash'] = hash(tuple(sample['mechanism_ascii'])) % 10000
         
-        question = (
-            f"In this gear system, if gear {gear_names[0]} rotates {drive_dir_text}, "
-            f"in which direction will gear {last_gear} rotate? "
-            f"Answer with 'clockwise', 'counterclockwise', 'jammed', or 'not rotating'."
-        )
+        features['ans'] = str(sample['questions'][0]['answer'])
+        return features
+
+    def _generate_procedural(self, sample_id: int, difficulty: int) -> Optional[Dict]:
+        sys_mech = MechanismSystem(self.cfg)
         
-        return {
-            "id": f"ascii_mechanism_{sample_id:03d}",
-            "difficulty": 1,
-            "mechanism_ascii": system.to_ascii(),
-            "questions": [{
-                "type": "rotation_propagation",
-                "question": question,
-                "answer": answer,
-                "meta": {
-                    "drive_gear": gear_names[0],
-                    "drive_direction": drive_dir_text,
-                    "target_gear": last_gear,
-                    "all_rotations": {name: rot.value for name, rot in rotations.items()}
-                }
-            }]
-        }
-    
-    # ---------- Difficulty 2: Branched System ----------
-    
-    def _generate_branched_system(self, sample_id: int) -> Dict:
-        """Generate system with branches and multiple paths."""
-        system = MechanismSystem(self.cfg)
+        # 1. Generate Topology
+        # Names A-Z
+        gear_names = [chr(ord('A') + i) for i in range(26)]
         
-        # Create a Y-shaped system
-        # A drives B, B connects to both C and D
-        system.add_gear('A', (2, 2))
-        system.add_gear('B', (2, 6))
-        system.add_gear('C', (1, 10))
-        system.add_gear('D', (3, 10))
+        num_gears = 0
+        if difficulty == 1: num_gears = random.randint(3, 5)
+        elif difficulty == 2: num_gears = random.randint(5, 8)
+        else: num_gears = random.randint(6, 10)
         
-        # Connect with mesh
-        system.connect_gears('A', 'B', ConnectionType.GEAR_MESH)
-        system.connect_gears('B', 'C', ConnectionType.GEAR_MESH)
-        system.connect_gears('B', 'D', ConnectionType.GEAR_MESH)
+        # Placement: Random Walk / Growth
+        placed_gears = []
         
-        # Set drive gear
-        drive_direction = random.choice([RotationDirection.CLOCKWISE, RotationDirection.COUNTERCLOCKWISE])
-        system.set_drive_gear('A', drive_direction)
+        # Start
+        curr_r, curr_c = random.randint(2, 10), random.randint(5, 15)
+        if not sys_mech.add_gear(gear_names[0], curr_r, curr_c): return None
+        placed_gears.append(gear_names[0])
         
-        # Calculate rotations
-        rotations = system.propagate_rotation()
+        # Add subsequent gears
+        attempts = 0
+        while len(placed_gears) < num_gears and attempts < 100:
+            attempts += 1
+            # Pick a source to grow from
+            src = random.choice(placed_gears)
+            src_gear = sys_mech.gears[src]
+            
+            # Try direction
+            dr = random.choice([-4, 0, 4])
+            dc = random.choice([-8, 0, 8])
+            if dr == 0 and dc == 0: continue
+            
+            nr, nc = src_gear.r + dr, src_gear.c + dc
+            new_name = gear_names[len(placed_gears)]
+            
+            if sys_mech.add_gear(new_name, nr, nc):
+                placed_gears.append(new_name)
+                # Connect to source
+                ctype = ConnectionType.MESH if random.random() < 0.7 else ConnectionType.BELT
+                sys_mech.connect(src, new_name, ctype)
         
-        # Ask about both end gears
-        c_rotation = rotations['C']
-        d_rotation = rotations['D']
+        if len(placed_gears) < 3: return None # Too small
         
-        drive_dir_text = "clockwise" if drive_direction == RotationDirection.CLOCKWISE else "counterclockwise"
+        # Extra wiring for Diff 2/3 (Branch/Loop)
+        if difficulty >= 2:
+            # Add random connections between existing
+            for _ in range(difficulty * 2):
+                g1 = random.choice(placed_gears)
+                g2 = random.choice(placed_gears)
+                if g1 != g2:
+                    # Distance check to avoid long messy lines? 
+                    # Simple heuristic: Manhattan dist < 20
+                    d = abs(sys_mech.gears[g1].r - sys_mech.gears[g2].r) + \
+                        abs(sys_mech.gears[g1].c - sys_mech.gears[g2].c)
+                    if d < 20:
+                        ctype = ConnectionType.MESH if random.random() < 0.5 else ConnectionType.BELT
+                        sys_mech.connect(g1, g2, ctype)
+
+        sys_mech.render()
         
-        # Check if C and D rotate in same direction
-        if c_rotation == d_rotation and c_rotation != RotationDirection.NONE:
-            answer = "same direction"
-        elif c_rotation != d_rotation and c_rotation != RotationDirection.NONE and d_rotation != RotationDirection.NONE:
-            answer = "opposite directions"
+        # Physics & Question
+        drive = placed_gears[0]
+        drive_dir = random.choice([RotationDirection.CW, RotationDirection.CCW])
+        results = sys_mech.propagate(drive, drive_dir)
+        
+        # Check Jam
+        is_jammed = any(r == RotationDirection.JAMMED for r in results.values())
+        
+        if difficulty == 3 and is_jammed:
+            # Jam question
+            q = f"If gear {drive} turns {drive_dir.value}, does the system jam?"
+            return {
+                "id": "temp", "difficulty": 3, "mechanism_ascii": sys_mech.to_ascii(),
+                "questions": [{"type": "jam", "question": q, "answer": "yes"}],
+                "meta": {"topology_sig": sys_mech.get_topology_sig()}
+            }
+            
+        if is_jammed: return None # Retry if jam unwanted
+        
+        # Valid rotation
+        # Diff 1: Chain end
+        # Diff 2: Compare two gears
+        
+        target = placed_gears[-1]
+        if difficulty == 1:
+            ans = results[target].value
+            q = f"If gear {drive} turns {drive_dir.value}, which way does gear {target} turn?"
+            return {
+                "id": "temp", "difficulty": 1, "mechanism_ascii": sys_mech.to_ascii(),
+                "questions": [{"type": "chain", "question": q, "answer": ans}],
+                "meta": {"topology_sig": sys_mech.get_topology_sig()}
+            }
         else:
-            answer = "at least one not rotating"
-        
-        question = (
-            f"In this branched gear system, if gear A rotates {drive_dir_text}, "
-            f"do gears C and D rotate in the same direction or opposite directions? "
-            f"Answer with 'same direction', 'opposite directions', or 'at least one not rotating'."
-        )
-        
-        return {
-            "id": f"ascii_mechanism_{sample_id:03d}",
-            "difficulty": 2,
-            "mechanism_ascii": system.to_ascii(),
-            "questions": [{
-                "type": "branch_analysis",
-                "question": question,
-                "answer": answer,
-                "meta": {
-                    "drive_gear": "A",
-                    "drive_direction": drive_dir_text,
-                    "all_rotations": {name: rot.value for name, rot in rotations.items()}
-                }
-            }]
-        }
-    
-    # ---------- Difficulty 3: Complex Network ----------
-    
-    def _generate_complex_network(self, sample_id: int) -> Dict:
-        """Generate complex network with potential conflicts."""
-        system = MechanismSystem(self.cfg)
-        
-        # Create a system that might jam
-        # A connects to B and C, B connects to D, C connects to D (potential conflict)
-        system.add_gear('A', (2, 2))
-        system.add_gear('B', (1, 6))
-        system.add_gear('C', (3, 6))
-        system.add_gear('D', (2, 10))
-        
-        # Connect with mesh (this creates a potential jam)
-        system.connect_gears('A', 'B', ConnectionType.GEAR_MESH)
-        system.connect_gears('A', 'C', ConnectionType.GEAR_MESH)
-        system.connect_gears('B', 'D', ConnectionType.GEAR_MESH)
-        system.connect_gears('C', 'D', ConnectionType.GEAR_MESH)
-        
-        # Set drive gear
-        drive_direction = random.choice([RotationDirection.CLOCKWISE, RotationDirection.COUNTERCLOCKWISE])
-        system.set_drive_gear('A', drive_direction)
-        
-        # Calculate rotations
-        rotations = system.propagate_rotation()
-        
-        # Check if system jams
-        has_jam = any(rot == RotationDirection.JAMMED for rot in rotations.values())
-        
-        drive_dir_text = "clockwise" if drive_direction == RotationDirection.CLOCKWISE else "counterclockwise"
-        
-        if has_jam:
-            answer = "jams"
-        else:
-            answer = "works normally"
-        
-        question = (
-            f"In this gear network, if you try to rotate gear A {drive_dir_text}, "
-            f"what happens to the system? Does it work normally or does it jam due to conflicts? "
-            f"Answer with 'works normally' or 'jams'."
-        )
-        
-        return {
-            "id": f"ascii_mechanism_{sample_id:03d}",
-            "difficulty": 3,
-            "mechanism_ascii": system.to_ascii(),
-            "questions": [{
-                "type": "jam_detection",
-                "question": question,
-                "answer": answer,
-                "meta": {
-                    "drive_gear": "A",
-                    "drive_direction": drive_dir_text,
-                    "has_jam": has_jam,
-                    "all_rotations": {name: rot.value for name, rot in rotations.items()}
-                }
-            }]
-        }
-    
-    # ---------- Dataset Generation ----------
-    
+            # Diff 2/3 (Working)
+            # Compare 2 random gears
+            g_a, g_b = random.sample(placed_gears, 2)
+            rot_a = results[g_a]
+            rot_b = results[g_b]
+            
+            ans = "same" if rot_a == rot_b else "opposite"
+            q = f"If gear {drive} turns {drive_dir.value}, do gears {g_a} and {g_b} turn in the same or opposite directions?"
+            return {
+                "id": "temp", "difficulty": difficulty, "mechanism_ascii": sys_mech.to_ascii(),
+                "questions": [{"type": "relation", "question": q, "answer": ans}],
+                "meta": {"topology_sig": sys_mech.get_topology_sig()}
+            }
+
     def generate_dataset(self, per_difficulty: int = 100) -> List[Dict]:
         samples = []
-        sample_id = 1
         
-        # Difficulty 1: Simple chain
-        for _ in range(per_difficulty):
-            samples.append(self._generate_simple_chain(sample_id))
-            sample_id += 1
+        def gen_d1(sid): return self._generate_procedural(sid, 1)
+        def gen_d2(sid): return self._generate_procedural(sid, 2)
+        def gen_d3(sid): return self._generate_procedural(sid, 3)
         
-        # Difficulty 2: Branched system
-        for _ in range(per_difficulty):
-            samples.append(self._generate_branched_system(sample_id))
-            sample_id += 1
+        samples.extend(self.sampler.generate_batch(gen_d1, self._extract_features, per_difficulty, 50, 5))
+        samples.extend(self.sampler.generate_batch(gen_d2, self._extract_features, per_difficulty, 50, 5))
+        samples.extend(self.sampler.generate_batch(gen_d3, self._extract_features, per_difficulty, 50, 5))
         
-        # Difficulty 3: Complex network
-        for _ in range(per_difficulty):
-            samples.append(self._generate_complex_network(sample_id))
-            sample_id += 1
-        
-        return samples
-    
-    def save_dataset(self, dataset: List[Dict], out_dir: str = "../../data/ascii_mechanism") -> str:
-        os.makedirs(out_dir, exist_ok=True)
-        path = os.path.join(out_dir, "ascii_mechanism_dataset.json")
-        
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(dataset, f, ensure_ascii=False, indent=2)
-        
-        print(f"Dataset saved to {path}")
-        print(f"Total samples: {len(dataset)}")
-        
-        # Statistics
-        diff_counts = {}
-        qtype_counts = {}
-        
-        for sample in dataset:
-            d = sample["difficulty"]
-            diff_counts[d] = diff_counts.get(d, 0) + 1
+        for i, s in enumerate(samples):
+            s['id'] = f"ascii_mech_{i+1:03d}"
+            if 'features' in s: del s['features']
             
-            for q in sample["questions"]:
-                t = q["type"]
-                qtype_counts[t] = qtype_counts.get(t, 0) + 1
-        
-        print("\n=== Difficulty distribution ===")
-        for d, c in sorted(diff_counts.items()):
-            print(f"  {d}: {c}")
-        
-        print("=== Question type distribution ===")
-        for t, c in qtype_counts.items():
-            print(f"  {t}: {c}")
-        
-        return path
+        return samples
 
+    def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
+        if not out_dir: out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_mechanism"
+        os.makedirs(out_dir, exist_ok=True)
+        with open(os.path.join(out_dir, "ascii_mechanism_dataset.json"), 'w', encoding='utf-8') as f:
+            json.dump(dataset, f, indent=2, ensure_ascii=False)
+        print(f"Saved {len(dataset)} samples.")
 
 if __name__ == "__main__":
     gen = ASCIIMechanismGenerator()
-    
-    # Preview samples
-    for d in [1, 2, 3]:
-        if d == 1:
-            sample = gen._generate_simple_chain(d)
-        elif d == 2:
-            sample = gen._generate_branched_system(d)
-        else:
-            sample = gen._generate_complex_network(d)
-        
-        print(f"=== Difficulty {d} sample ===")
-        print("Mechanism:")
-        for line in sample["mechanism_ascii"]:
-            print(line)
-        print("Questions:")
-        for q in sample["questions"]:
-            print(f"Q: {q['question']}")
-            print(f"A: {q['answer']}")
-        print()
-    
-    print("Generating full dataset (300 samples)...")
-    ds = gen.generate_dataset(per_difficulty=100)
+    ds = gen.generate_dataset(100)
     gen.save_dataset(ds)

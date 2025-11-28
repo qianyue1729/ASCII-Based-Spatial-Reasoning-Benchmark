@@ -84,7 +84,7 @@ class Tower:
             if block.is_supported_by(other):
                 supporters.append(other)
         return supporters
-
+    
     def settle(self):
         """
         Simulate physics: blocks fall if unsupported until they hit something or ground.
@@ -103,7 +103,7 @@ class Tower:
                 # Check support at level-1
                 supporters = [s for s in self.blocks if s.level == block.level - 1 and block.overlaps_with(s)]
                 
-                if not supporters:
+        if not supporters:
                     # Fall one step
                     block.level -= 1
                     changed = True
@@ -115,7 +115,7 @@ class Tower:
         """
         if not self.blocks:
             return "stable"
-
+        
         # Check basic local support first
         for block in self.blocks:
             if block.level > 1:
@@ -141,8 +141,8 @@ class Tower:
                     valid_base_blocks.append(base)
             
             if not valid_base_blocks:
-                return "unstable"
-                
+            return "unstable"
+        
             total_mass = 0
             weighted_center = 0
             for b in upper_blocks:
@@ -158,12 +158,12 @@ class Tower:
             
             epsilon = 0.1
             if com_x < support_min - epsilon:
-                return "tips_left"
+            return "tips_left"
             elif com_x > support_max + epsilon:
-                return "tips_right"
+            return "tips_right"
                 
-        return "stable"
-
+            return "stable"
+    
     def find_critical_blocks(self) -> List[Dict]:
         """
         Find critical blocks and the reason they are critical.
@@ -191,7 +191,7 @@ class Tower:
                 critical.append({"name": block.name, "reason": reason})
                 
         return critical
-
+    
     def to_ascii(self) -> List[str]:
         """Convert tower to ASCII representation."""
         if not self.blocks:
@@ -209,8 +209,8 @@ class Tower:
         for level in range(max_level, 0, -1):
             level_blocks = self.get_blocks_at_level(level)
             line_chars = [' '] * canvas_width
-            
-            for block in level_blocks:
+                
+                for block in level_blocks:
                 start_idx = block.start_col + offset
                 end_idx = block.end_col + offset
                 char_to_use = block.name[0]
@@ -227,14 +227,14 @@ class ASCIIBalanceGenerator:
     def __init__(self):
         self.cfg = BalanceConfig()
         self.sampler = Sampler()
-        
+    
         # Difficulty Thresholds (heuristic scores)
         self.diff_thresholds = {
             1: (0, 10),
             2: (11, 20),
             3: (21, 999)
         }
-
+    
     def _create_random_tower(self, target_diff: int, bias: str = "normal") -> Optional[Tower]:
         """
         Try to create a tower that matches the target difficulty.
@@ -252,7 +252,7 @@ class ASCIIBalanceGenerator:
         else:
             num_levels = random.randint(3, 5)
             target_blocks = random.randint(5, 8)
-            
+        
         # 1. Base Layer
         num_base = random.choice([1, 1, 2])
         current_col = 2
@@ -306,7 +306,7 @@ class ASCIIBalanceGenerator:
                 name_idx += 1
                 if random.random() < 0.3:
                     continue
-                else:
+        else:
                     current_level += 1
             else:
                 failures += 1
@@ -353,7 +353,7 @@ class ASCIIBalanceGenerator:
                 
             stability = tower.calculate_stability()
             critical_data = tower.find_critical_blocks()
-            
+        
             # Calculate actual difficulty
             real_diff = self._calculate_difficulty(tower, stability, critical_data)
             if real_diff != target_diff:
@@ -404,7 +404,7 @@ class ASCIIBalanceGenerator:
                 q_crit = {
                     "type": "critical_block",
                     "question": f"Which block is most critical for the tower's stability? If you remove this block, other blocks would fall. Answer with the block letter ({block_list}) or 'None' if no block is critical.",
-                    "answer": answer,
+                "answer": answer,
                     "meta": {"all_critical": critical_names}
                 }
                 questions.append(q_crit)
@@ -418,7 +418,7 @@ class ASCIIBalanceGenerator:
                     "meta": {"result": stability}
                 }
                 questions.append(q_stable)
-            
+        
             # Features for Sampler
             # Structure signature
             level_feats = []
@@ -435,11 +435,11 @@ class ASCIIBalanceGenerator:
                 "result": stability,
                 "struct": struct_sig
             }
-            
-            return {
+        
+        return {
                 "id": "temp",
                 "difficulty": real_diff,
-                "tower_ascii": tower.to_ascii(),
+            "tower_ascii": tower.to_ascii(),
                 "questions": questions,
                 "features": features,
                 "meta": {
@@ -464,7 +464,7 @@ class ASCIIBalanceGenerator:
                 # Diff 1: 50 Stability, 50 Critical (None)
                 # (Diff 1 is almost always stable and robust, so finding real criticals is hard/impossible)
                 tasks = [('stability', 50), ('critical_none', 50)]
-            else:
+        else:
                 # Diff 2/3: 50 Stability, 50 Critical (REAL)
                 tasks = [('stability', 50), ('critical_real', 50)]
             
@@ -497,7 +497,7 @@ class ASCIIBalanceGenerator:
                 del item["meta"]["features"]
                 
         return dataset
-
+    
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
         if out_dir is None:
              out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_balance"

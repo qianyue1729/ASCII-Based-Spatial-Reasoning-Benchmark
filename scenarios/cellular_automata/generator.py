@@ -16,8 +16,13 @@ import json
 import os
 import random
 import hashlib
+import sys
 from dataclasses import dataclass
-from typing import List, Tuple, Dict, Optional, Set
+from typing import List, Tuple, Dict, Optional, Set, Any
+
+# Add parent directory to path to import utils
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils import Sampler
 
 
 Coord = Tuple[int, int]  # (row, col)
@@ -136,7 +141,7 @@ class CellularAutomataGenerator:
     
     def __init__(self, cfg: CAConfig = CAConfig()):
         self.cfg = cfg
-        self.generated_samples: Set[str] = set()  # For deduplication
+        self.sampler = Sampler()
         
         # Common patterns for seeding
         self.patterns = {
@@ -146,15 +151,37 @@ class CellularAutomataGenerator:
             'toad': [(1, 1), (1, 2), (1, 3), (2, 0), (2, 1), (2, 2)],  # Oscillates
         }
     
-    def _get_sample_hash(self, sample: Dict) -> str:
-        """Generate a hash for a sample based on its key characteristics."""
-        # Create a canonical representation for hashing
-        key_data = {k: v for k, v in sample.items() if k != 'id'}
+    def _extract_features(self, sample: Dict) -> Dict[str, Any]:
+        """Extract features for structural deduplication."""
+        features = {
+            'difficulty': sample['difficulty'],
+        }
         
-        # Convert to string and hash
-        key_str = json.dumps(key_data, sort_keys=True)
-        return hashlib.md5(key_str.encode()).hexdigest()
-    
+        q = sample['questions'][0]
+        meta = q['meta']
+        
+        if sample['difficulty'] == 1:
+            # Next step: current alive vs next alive counts bucketized
+            c_alive = meta.get('alive_count_current', 0)
+            n_alive = meta.get('alive_count_next', 0)
+            features['alive_delta'] = n_alive - c_alive
+            features['alive_bucket'] = c_alive // 2
+            
+        elif sample['difficulty'] == 2:
+            # Reverse engineer: steps, pattern type
+            features['steps'] = meta.get('steps_evolved')
+            features['pattern'] = meta.get('original_pattern')
+            
+        elif sample['difficulty'] == 3:
+            # Stability: behavior type, cycle length
+            features['behavior'] = meta.get('behavior')
+            features['cycle_len'] = meta.get('cycle_length')
+            # For dying patterns, maybe track how fast they die?
+            if meta.get('behavior') == 'dies_out':
+                features['gens'] = meta.get('generations_simulated', 0) // 2
+        
+        return features
+
     def _create_pattern(self, pattern_name: str, offset: Tuple[int, int] = (0, 0)) -> CellularAutomaton:
         """Create CA with a known pattern."""
         ca = CellularAutomaton(self.cfg.grid_size)
@@ -356,22 +383,27 @@ class CellularAutomataGenerator:
     
     def generate_dataset(self, per_difficulty: int = 100) -> List[Dict]:
         samples = []
-        sample_id = 1
         
-        # Difficulty 1: Next step prediction
-        for _ in range(per_difficulty):
-            samples.append(self._generate_next_step(sample_id))
-            sample_id += 1
+        def generate_batch(diff, gen_func):
+            print(f"Generating difficulty {diff}...")
+            return self.sampler.generate_batch(
+                generator_func=gen_func,
+                feature_extractor=self._extract_features,
+                target_count=per_difficulty
+            )
+
+        # Difficulty 1
+        samples.extend(generate_batch(1, self._generate_next_step))
         
-        # Difficulty 2: Reverse engineering
-        for _ in range(per_difficulty):
-            samples.append(self._generate_reverse_engineer(sample_id))
-            sample_id += 1
+        # Difficulty 2
+        samples.extend(generate_batch(2, self._generate_reverse_engineer))
         
-        # Difficulty 3: Stability analysis
-        for _ in range(per_difficulty):
-            samples.append(self._generate_stability_analysis(sample_id))
-            sample_id += 1
+        # Difficulty 3
+        samples.extend(generate_batch(3, self._generate_stability_analysis))
+
+        # Re-assign sequential IDs
+        for i, sample in enumerate(samples):
+            sample['id'] = f"cellular_automata_{i+1:03d}"
         
         return samples
     

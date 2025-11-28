@@ -1,602 +1,613 @@
 #!/usr/bin/env python3
 """
-3D Folding Data Generator
+3D Folding Data Generator (Refactored)
 
-Unified scenario combining mental origami, incomplete cubes, and tetrahedral folding.
+Unified scenario for mental origami.
+Polyhedra: Cube, Tetrahedron.
 
-Difficulties:
-  1. complete_polyhedra    - standard cube and tetrahedron folding
-  2. incomplete_polyhedra  - cubes with missing faces
-  3. complex_reasoning     - advanced spatial transformations and rotations
+Difficulty Calculation:
+  Score = Shape_Weight + Task_Weight (Additive)
+  
+  Shape Weights:
+    - Cube: 10
+    - Tetrahedron: 12
+    
+  Task Weights:
+    - Adjacency: 2
+    - Opposite: 5
+    - Validity: 6
+    - Rotation: 8
+    - Missing: 16
 
-Polyhedra types:
-  - cube (6 faces)
-  - tetrahedron (4 faces)  
-  - incomplete_cube (4-5 faces, missing 1-2 non-bottom faces)
-
-Generates 300 samples: 100 per difficulty.
+  Levels:
+    - 1: Score < 17
+    - 2: 17 <= Score < 26
+    - 3: Score >= 26
 """
 
 import json
 import os
 import random
-import hashlib
+import sys
 from enum import Enum
-from typing import Dict, List, Tuple, Optional, Set
+from typing import Dict, List, Tuple, Optional, Set, Any
+
+# Add parent directory to path to import utils
+sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils import Sampler
 
 
-class FacePosition(Enum):
-    # Cube faces
-    FRONT = "front"
-    BACK = "back"
-    LEFT = "left"
-    RIGHT = "right"
-    TOP = "top"
-    BOTTOM = "bottom"
-    
-    # Tetrahedron faces
-    A = "A"
-    B = "B"
-    C = "C"
-    D = "D"
+class PolyhedronType(Enum):
+    CUBE = "cube"
+    TETRAHEDRON = "tetrahedron"
+
+
+class TaskType(Enum):
+    ADJACENCY = "adjacency"
+    OPPOSITE = "opposite"
+    VALIDITY = "validity"
+    ROTATION = "rotation"
+    MISSING = "missing"
 
 
 class PolyhedronTopology:
-    """Unified topology for different polyhedra."""
+    """Defines topology for various polyhedra."""
     
     def __init__(self):
-        # Cube opposite relationships
-        self.cube_opposites = {
-            FacePosition.FRONT: FacePosition.BACK,
-            FacePosition.BACK: FacePosition.FRONT,
-            FacePosition.LEFT: FacePosition.RIGHT,
-            FacePosition.RIGHT: FacePosition.LEFT,
-            FacePosition.TOP: FacePosition.BOTTOM,
-            FacePosition.BOTTOM: FacePosition.TOP,
+        # Define faces for each shape
+        self.faces = {
+            PolyhedronType.CUBE: ['F', 'B', 'L', 'R', 'U', 'D'],  # Front, Back, Left, Right, Up, Down
+            PolyhedronType.TETRAHEDRON: ['1', '2', '3', '4'],
         }
         
-        # Cube rotation relationships
-        self.cube_rotations = {
-            (FacePosition.FRONT, FacePosition.TOP): FacePosition.RIGHT,
-            (FacePosition.FRONT, FacePosition.BOTTOM): FacePosition.LEFT,
-            (FacePosition.FRONT, FacePosition.LEFT): FacePosition.TOP,
-            (FacePosition.FRONT, FacePosition.RIGHT): FacePosition.BOTTOM,
-            
-            (FacePosition.BACK, FacePosition.TOP): FacePosition.LEFT,
-            (FacePosition.BACK, FacePosition.BOTTOM): FacePosition.RIGHT,
-            (FacePosition.BACK, FacePosition.LEFT): FacePosition.BOTTOM,
-            (FacePosition.BACK, FacePosition.RIGHT): FacePosition.TOP,
-            
-            (FacePosition.LEFT, FacePosition.TOP): FacePosition.FRONT,
-            (FacePosition.LEFT, FacePosition.BOTTOM): FacePosition.BACK,
-            (FacePosition.LEFT, FacePosition.FRONT): FacePosition.BOTTOM,
-            (FacePosition.LEFT, FacePosition.BACK): FacePosition.TOP,
-            
-            (FacePosition.RIGHT, FacePosition.TOP): FacePosition.BACK,
-            (FacePosition.RIGHT, FacePosition.BOTTOM): FacePosition.FRONT,
-            (FacePosition.RIGHT, FacePosition.FRONT): FacePosition.TOP,
-            (FacePosition.RIGHT, FacePosition.BACK): FacePosition.BOTTOM,
-            
-            (FacePosition.TOP, FacePosition.FRONT): FacePosition.RIGHT,
-            (FacePosition.TOP, FacePosition.BACK): FacePosition.LEFT,
-            (FacePosition.TOP, FacePosition.LEFT): FacePosition.FRONT,
-            (FacePosition.TOP, FacePosition.RIGHT): FacePosition.BACK,
-            
-            (FacePosition.BOTTOM, FacePosition.FRONT): FacePosition.LEFT,
-            (FacePosition.BOTTOM, FacePosition.BACK): FacePosition.RIGHT,
-            (FacePosition.BOTTOM, FacePosition.LEFT): FacePosition.BACK,
-            (FacePosition.BOTTOM, FacePosition.RIGHT): FacePosition.FRONT,
+        # Adjacency map: face -> list of adjacent faces
+        self.adjacency = {
+            PolyhedronType.CUBE: {
+                'F': ['U', 'D', 'L', 'R'],
+                'B': ['U', 'D', 'L', 'R'],
+                'L': ['U', 'D', 'F', 'B'],
+                'R': ['U', 'D', 'F', 'B'],
+                'U': ['F', 'B', 'L', 'R'],
+                'D': ['F', 'B', 'L', 'R']
+            },
+            PolyhedronType.TETRAHEDRON: {
+                '1': ['2', '3', '4'],
+                '2': ['1', '3', '4'],
+                '3': ['1', '2', '4'],
+                '4': ['1', '2', '3']
+            }
         }
         
-        # Tetrahedron adjacencies (fan net: A center, B/C/D around)
-        self.tetra_adjacencies = {
-            FacePosition.A: [FacePosition.B, FacePosition.C, FacePosition.D],
-            FacePosition.B: [FacePosition.A],
-            FacePosition.C: [FacePosition.A],
-            FacePosition.D: [FacePosition.A],
+        # Opposite map: face -> opposite face (if exists)
+        self.opposites = {
+            PolyhedronType.CUBE: {
+                'F': 'B', 'B': 'F', 'L': 'R', 'R': 'L', 'U': 'D', 'D': 'U'
+            },
+            PolyhedronType.TETRAHEDRON: {}, # No true opposites
         }
 
 
 class NetRenderer:
     """Renders polyhedron nets as ASCII art with closed cells."""
     
-    def layout_to_ascii(self, layout: List[List[str]]) -> str:
-        """Convert layout to ASCII art with properly closed cells."""
-        if not layout:
-            return ""
+    def render(self, ptype: PolyhedronType, face_symbols: Dict[str, str], net_variant: int = 0, is_valid: bool = True) -> Tuple[str, Dict[str, Any]]:
+        """Render net based on type and variant. Returns (ascii, transform_meta)."""
         
-        max_cols = max(len(row) for row in layout)
+        # Dispatch for Invalid Rendering
+        if not is_valid:
+            if ptype == PolyhedronType.CUBE:
+                return self._render_invalid_cube(face_symbols)
+            elif ptype == PolyhedronType.TETRAHEDRON:
+                return self._render_invalid_tetrahedron(face_symbols)
         
-        # Normalize row lengths
-        norm_layout: List[List[str]] = []
-        for row in layout:
-            norm_row = row + [""] * (max_cols - len(row))
-            norm_layout.append(norm_row)
+        layout = []
         
-        lines: List[str] = []
-        
-        for row in norm_layout:
-            if not any(row):
-                continue
+        if ptype == PolyhedronType.CUBE:
+            # All 11 nets for Cube
+            f = face_symbols
+            # Net variant 0-10. Default to 0 (cross)
+            v = net_variant % 11
             
-            # Top border
-            top = ""
-            for col_idx, cell in enumerate(row):
-                if cell:
-                    top += "+---"
-                else:
-                    if any(row[i] for i in range(col_idx + 1, len(row))):
-                        top += "    "
-            if top:
-                top += "+"
-                lines.append(top)
-            
-            # Content line
-            content = ""
-            for col_idx, cell in enumerate(row):
-                if cell:
-                    content += f"| {cell} "
-                else:
-                    if any(row[i] for i in range(col_idx + 1, len(row))):
-                        content += "    "
-            if content:
-                content += "|"
-                lines.append(content)
-            
-            # Bottom border
-            bottom = ""
-            for col_idx, cell in enumerate(row):
-                if cell:
-                    bottom += "+---"
-                else:
-                    if any(row[i] for i in range(col_idx + 1, len(row))):
-                        bottom += "    "
-            if bottom:
-                bottom += "+"
-                lines.append(bottom)
+            if v == 0: # Cross 1-4-1
+                layout = [['', f['U'], '', ''], [f['L'], f['F'], f['R'], f['B']], ['', f['D'], '', '']]
+            elif v == 1: # T-shape 1-4-1
+                layout = [[f['U'], f['F'], f['D'], ''], ['', f['L'], '', ''], ['', f['R'], '', ''], ['', f['B'], '', '']]
+            elif v == 2: # Z-shape (3-3)
+                layout = [[f['U'], f['F'], ''], ['', f['L'], f['R']], ['', '', f['B']], ['', '', f['D']]]
+            # Variant 3: L-shape (4-2)
+            elif v == 3:
+                layout = [[f['L'], f['F'], f['R'], f['B']], [f['U'], '', '', ''], [f['D'], '', '', '']]
+            # Variant 4: 1-4-1 shift
+            elif v == 4:
+                layout = [['', f['U'], '', ''], [f['L'], f['F'], f['R'], f['B']], ['', '', f['D'], '']]
+            else:
+                # Fallback to cross
+                layout = [['', f['U'], ''], [f['L'], f['F'], f['R'], f['B']], ['', f['D'], '', '']]
+                
+        elif ptype == PolyhedronType.TETRAHEDRON:
+            # Variant 0: Linear Strip (1-2-3-4)
+            # Variant 1: Big Triangle (Center 1, Neighbors 2,3,4)
+            # Other variants mapped to these two.
+            v = net_variant % 2
+            return self._render_tetrahedron(face_symbols, variant=v)
+
+        return self._layout_to_ascii_canvas(layout)
+
+    def _render_invalid_cube(self, f: Dict[str, str]) -> Tuple[str, Dict[str, Any]]:
+        # Invalid Cube: 2x3 Block (Overlapping)
+        vals = list(f.values())
+        # Ensure we have enough values
+        while len(vals) < 6: vals.append("?")
         
-        return "\n".join(lines)
+        layout = [
+            [vals[0], vals[1], vals[2]],
+            [vals[3], vals[4], vals[5]]
+        ]
+        return self._layout_to_ascii_canvas(layout)
+
+    def _render_invalid_tetrahedron(self, f: Dict[str, str]) -> Tuple[str, Dict[str, Any]]:
+        # Invalid Tetra: 4 in a row (Linear Strip is valid, so we need something invalid)
+        # How about a square of 4 triangles? (2x2 grid, not possible with regular triangles in ASCII easily)
+        # Or 3 triangles meeting at a vertex but disconnected?
+        # Actually, a linear strip of 4 IS a valid net for Tetrahedron.
+        # Wait, is it? Yes.
+        # So for INVALID, we can use a "C" shape? 
+        #      /\    /\
+        #     / 1\  / 2\
+        #    /____\/____\
+        #          /\
+        #         / 3\
+        #        /____\
+        #       /\
+        #      / 4\
+        #     /____\
+        # This is also valid (L-shape).
+        # What is INVALID for 4 triangles?
+        # Overlapping faces? Or 6 triangles?
+        # Let's use a cluster that forces overlap.
+        # Central 1, surrounded by 3? That's the standard valid net.
+        
+        # Invalid: 3 in a loop?
+        #      /\
+        #     / 1\
+        #    /____\
+        #   /\    /\
+        #  / 2\  / 3\
+        # /____\/____\
+        # (Missing 4th)
+        
+        vals = {f"f{k}": v for k, v in f.items()}
+        # Only show 3 faces to be invalid (incomplete)
+        template = """
+      /\\
+     / {f1}\\
+    /____\\
+   /\\    /\\
+  / {f2}\\  / {f3}\\
+ /____\\/____\\
+"""
+        res = template.format(**vals)
+        return res.strip(), {"rotations": 0, "flipped": False}
+
+    def _render_tetrahedron(self, f: Dict[str, str], variant: int = 0) -> Tuple[str, Dict[str, Any]]:
+        # Map '1'->'f1'
+        vals = {f"f{k}": v for k, v in f.items()}
+        
+        if variant == 0:
+            # Linear Strip (Standard)
+            #    /\    /\    /\    /\
+            #   / 1\  / 2\  / 3\  / 4\
+            #  /____\/____\/____\/____\
+            template = """
+      /\\    /\\    /\\    /\\
+     / {f1}\\  / {f2}\\  / {f3}\\  / {f4}\\
+    /____\\/____\\/____\\/____\\
+"""
+        else:
+            # Big Triangle Layout
+            # Center 1 (Inverted), Neighbors 2 (Top), 3 (Left), 4 (Right)
+            # Structure:
+            #       /\
+            #      / 2\
+            #     /____\
+            #    /\ 1  /\
+            #   / 3\  / 4\
+            #  /____\/____\
+            
+            # To fit 1 in the center hole:
+            # Top Triangle: / {f2} \
+            # Bottom Row: / {f3} \  / {f4} \
+            # In the gap between 3 and 4, below 2, is 1.
+            # Gap shape: \/
+            # We need to draw the symbol {f1} there.
+            
+            # Refined Template (8 chars width triangles):
+            # Top:
+            #          /\
+            #         /  \
+            #        / {f2} \
+            #       /______\
+            # Bottom:
+            #      /\      /\
+            #     /  \ {f1} /  \
+            #    / {f3} \  / {f4} \
+            #   /______/\/______\
+            
+            template = """
+          /\\
+         /  \\
+        / {f2} \\
+       /______\\
+      /\\      /\\
+     /  \\ {f1} /  \\
+    / {f3} \\  / {f4} \\
+   /______\\/______\\
+"""
+        
+        res = template.format(**vals)
+        return res.strip(), {"rotations": 0, "flipped": False}
+
+    def _layout_to_ascii_canvas(self, layout: List[List[str]]) -> Tuple[str, Dict[str, Any]]:
+        """Convert grid layout to string using a 2D canvas for proper edge sharing."""
+        # 1. Transform (Rotate/Flip)
+        grid = [row[:] for row in layout]
+        rotations = random.choice([0, 1, 2, 3])
+        
+        # Normalize grid to rectangle
+        max_cols = max(len(row) for row in grid) if grid else 0
+        grid = [row + [""] * (max_cols - len(row)) for row in grid]
+        
+        for _ in range(rotations):
+            grid = list(zip(*grid[::-1]))
+            grid = [list(row) for row in grid]
+            
+        flipped = False
+        if random.random() < 0.5:
+            grid = [row[::-1] for row in grid]
+            flipped = True
+            
+        # 2. Render to Canvas
+        if not grid:
+            return "", {}
+            
+        rows = len(grid)
+        cols = len(grid[0])
+        
+        # Cell dimensions: 3 lines high, 5 chars wide (including borders)
+        cell_h = 2  # visual height step
+        cell_w = 4  # visual width step
+        
+        canvas_h = rows * cell_h + 1
+        canvas_w = cols * cell_w + 1
+        canvas = [[' ' for _ in range(canvas_w)] for _ in range(canvas_h)]
+        
+        for r in range(rows):
+            for c in range(cols):
+                symbol = grid[r][c]
+                if not symbol:
+                    continue
+                
+                # Calculate canvas coordinates
+                y = r * cell_h
+                x = c * cell_w
+                
+                # Draw corners
+                canvas[y][x] = '+'
+                canvas[y][x + cell_w] = '+'
+                canvas[y + cell_h][x] = '+'
+                canvas[y + cell_h][x + cell_w] = '+'
+                
+                # Draw horizontal edges
+                for k in range(1, cell_w):
+                    if canvas[y][x+k] == ' ': canvas[y][x+k] = '-'
+                    if canvas[y+cell_h][x+k] == ' ': canvas[y+cell_h][x+k] = '-'
+                    
+                # Draw vertical edges
+                for k in range(1, cell_h):
+                    if canvas[y+k][x] == ' ': canvas[y+k][x] = '|'
+                    if canvas[y+k][x+cell_w] == ' ': canvas[y+k][x+cell_w] = '|'
+                
+                # Draw content (centered)
+                center_y = y + (cell_h // 2)
+                center_x = x + (cell_w // 2)
+                
+                # Handle multi-char symbols if necessary
+                s_len = len(symbol)
+                start_x = center_x - (s_len // 2)
+                for k, char in enumerate(symbol):
+                    canvas[center_y][start_x + k] = char
+
+        # 3. Convert canvas to string
+        lines = ["".join(row).rstrip() for row in canvas]
+        return "\n".join(lines), {"rotations": rotations, "flipped": flipped}
 
 
 class ThreeDFoldingGenerator:
-    """Unified generator for 3D folding scenarios."""
-    
     def __init__(self):
-        self.topology = PolyhedronTopology()
+        self.topo = PolyhedronTopology()
         self.renderer = NetRenderer()
-        self.symbol_pool = ['*', '@', '#', '$', '%', '&', '!', '?', '+', '-', '=', '~', '^', '|']
-        self.generated_samples: Set[str] = set()  # For deduplication
-    
-    def _get_sample_hash(self, sample: Dict) -> str:
-        """Generate a hash for a sample based on its key characteristics."""
-        # Create a canonical representation for hashing
-        key_data = {
-            'polyhedron_type': sample.get('polyhedron_type'),
-            'face_symbols': sample.get('face_symbols'),
-            'missing_faces': sample.get('missing_faces', []),
-            'ascii_net': sample.get('ascii_net'),
-            'questions': [
-                {
-                    'type': q.get('type'),
-                    'question': q.get('question'),
-                    'answer': q.get('answer')
-                } for q in sample.get('questions', [])
-            ]
+        self.sampler = Sampler()
+        self.symbol_pool = ['*', '@', '#', '$', '%', '&', '!', '?', '=', '~', '^', 'A', 'B', 'X', 'Y']
+        
+        # Weights configuration (Integer Additive Model)
+        self.shape_weights = {
+            PolyhedronType.CUBE: 10,
+            PolyhedronType.TETRAHEDRON: 12
         }
         
-        # Convert to string and hash
-        key_str = json.dumps(key_data, sort_keys=True)
-        return hashlib.md5(key_str.encode()).hexdigest()
-    
-    def _generate_symbols(self, count: int) -> List[str]:
-        """Generate unique symbols."""
-        return random.sample(self.symbol_pool, count)
-    
-    # ---------- Cube Nets ----------
-    
-    def _generate_cube_net(self, face_symbols: Dict[FacePosition, str], net_type: str = None) -> List[List[str]]:
-        """Generate cube net layout."""
-        if net_type is None:
-            net_type = random.choice(['cross', 't_shape', 'z_shape', 'l_shape'])
+        self.task_weights = {
+            TaskType.ADJACENCY: 2,
+            TaskType.OPPOSITE: 5,
+            TaskType.VALIDITY: 6,
+            TaskType.ROTATION: 8,
+            TaskType.MISSING: 16
+        }
+
+    def _get_difficulty_level(self, ptype: PolyhedronType, ttype: TaskType) -> int:
+        # Additive score
+        score = self.shape_weights[ptype] + self.task_weights[ttype]
         
-        if net_type == 'cross':
-            return [
-                ['', face_symbols[FacePosition.TOP], ''],
-                [face_symbols[FacePosition.LEFT], face_symbols[FacePosition.FRONT], 
-                 face_symbols[FacePosition.RIGHT], face_symbols[FacePosition.BACK]],
-                ['', face_symbols[FacePosition.BOTTOM], '']
-            ]
-        elif net_type == 't_shape':
-            return [
-                [face_symbols[FacePosition.TOP], face_symbols[FacePosition.FRONT], 
-                 face_symbols[FacePosition.BOTTOM]],
-                ['', face_symbols[FacePosition.LEFT], ''],
-                ['', face_symbols[FacePosition.RIGHT], ''],
-                ['', face_symbols[FacePosition.BACK], '']
-            ]
-        elif net_type == 'z_shape':
-            return [
-                [face_symbols[FacePosition.TOP], face_symbols[FacePosition.FRONT], ''],
-                ['', face_symbols[FacePosition.LEFT], face_symbols[FacePosition.RIGHT]],
-                ['', '', face_symbols[FacePosition.BOTTOM], face_symbols[FacePosition.BACK]]
-            ]
-        else:  # l_shape
-            return [
-                [face_symbols[FacePosition.TOP], '', ''],
-                [face_symbols[FacePosition.FRONT], face_symbols[FacePosition.RIGHT], face_symbols[FacePosition.BACK]],
-                [face_symbols[FacePosition.BOTTOM], '', ''],
-                [face_symbols[FacePosition.LEFT], '', '']
-            ]
-    
-    def _generate_incomplete_cube_net(self, face_symbols: Dict[FacePosition, str], missing_faces: List[FacePosition]) -> List[List[str]]:
-        """Generate incomplete cube net with missing faces."""
-        # Use cross layout as base
-        layout = [
-            ['', face_symbols.get(FacePosition.TOP, ''), ''],
-            [face_symbols.get(FacePosition.LEFT, ''), face_symbols.get(FacePosition.FRONT, ''), 
-             face_symbols.get(FacePosition.RIGHT, ''), face_symbols.get(FacePosition.BACK, '')],
-            ['', face_symbols.get(FacePosition.BOTTOM, ''), '']
-        ]
-        
-        # Remove missing faces
-        for face in missing_faces:
-            if face == FacePosition.TOP:
-                layout[0][1] = ''
-            elif face == FacePosition.LEFT:
-                layout[1][0] = ''
-            elif face == FacePosition.FRONT:
-                layout[1][1] = ''
-            elif face == FacePosition.RIGHT:
-                layout[1][2] = ''
-            elif face == FacePosition.BACK:
-                layout[1][3] = ''
-            elif face == FacePosition.BOTTOM:
-                layout[2][1] = ''
-        
-        return layout
-    
-    # ---------- Tetrahedron Nets ----------
-    
-    def _generate_tetra_net(self, face_symbols: Dict[FacePosition, str]) -> List[List[str]]:
-        """Generate tetrahedron net (fan layout with closed cells)."""
-        return [
-            ['', face_symbols[FacePosition.B], ''],
-            [face_symbols[FacePosition.C], face_symbols[FacePosition.A], face_symbols[FacePosition.D]]
-        ]
-    
-    # ---------- Question Generation ----------
-    
-    def _generate_cube_questions(self, face_symbols: Dict[FacePosition, str], missing_faces: List[FacePosition] = None) -> List[Dict]:
-        """Generate questions for cube folding."""
-        questions = []
-        missing_set = set(missing_faces or [])
-        
-        # Opposite face questions
-        for face, symbol in face_symbols.items():
-            if face in missing_set:
+        # Level 1: < 17 (Basic shapes + Basic tasks)
+        if score < 17: return 1
+        # Level 2: 17-25 (Harder shapes + Basic tasks OR Basic shapes + Rotation)
+        if score < 26: return 2
+        # Level 3: >= 26 (Missing task for all shapes)
+        return 3
+
+    def _extract_features(self, sample: Dict) -> Dict[str, Any]:
+        return {
+            'ptype': sample['polyhedron_type'],
+            'task': sample['questions'][0]['type'],
+            'difficulty': sample['difficulty'],
+            'net_var': sample.get('net_variant', 0),
+            'rot': sample.get('transform_meta', {}).get('rotations'),
+            'flip': sample.get('transform_meta', {}).get('flipped')
+        }
+
+    def _generate_sample(self, sample_id: int, target_diff: int) -> Optional[Dict]:
+        for _ in range(20):
+            ptype = random.choice(list(PolyhedronType))
+            ttype = random.choice(list(TaskType))
+            
+            # Tetrahedron doesn't support OPPOSITE
+            if ptype == PolyhedronType.TETRAHEDRON and ttype == TaskType.OPPOSITE:
                 continue
             
-            opposite_face = self.topology.cube_opposites[face]
-            if opposite_face in missing_set:
-                answer = "no opposite face"
-            else:
-                answer = face_symbols[opposite_face]
-            
-            question = (
-                f"If you fold this net into a cube, which symbol is opposite to '{symbol}'? "
-                f"If there is no opposite face, answer 'no opposite face'."
-            )
-            
-            questions.append({
-                'type': 'opposite_face',
-                'question': question,
-                'answer': answer,
-                'meta': {
-                    'face': face.value,
-                    'symbol': symbol,
-                    'opposite_face': opposite_face.value,
-                    'opposite_missing': opposite_face in missing_set
-                }
-            })
-        
-        # Rotation questions (only for complete cubes)
-        if not missing_faces:
-            rotation_samples = random.sample(list(self.topology.cube_rotations.keys()), 2)
-            for front_pos, top_pos in rotation_samples:
-                right_pos = self.topology.cube_rotations[(front_pos, top_pos)]
-                
-                question = (
-                    f"After folding, if '{face_symbols[front_pos]}' is on the front face and "
-                    f"'{face_symbols[top_pos]}' is on the top face, which symbol is on the right face?"
-                )
-                
-                questions.append({
-                    'type': 'rotation_reasoning',
-                    'question': question,
-                    'answer': face_symbols[right_pos],
-                    'meta': {
-                        'front_face': front_pos.value,
-                        'top_face': top_pos.value,
-                        'right_face': right_pos.value
-                    }
-                })
-        
-        return questions
-    
-    def _generate_tetra_questions(self, face_symbols: Dict[FacePosition, str]) -> List[Dict]:
-        """Generate questions for tetrahedron folding."""
-        questions = []
-        
-        # Adjacency questions
-        for face, symbol in face_symbols.items():
-            neighbors = self.topology.tetra_adjacencies[face]
-            neighbor_syms = [face_symbols[n] for n in neighbors]
-            
-            question = (
-                f"In this tetrahedron net, which symbols are directly adjacent to '{symbol}' "
-                f"(sharing an edge with it in the net)? List all of them separated by commas."
-            )
-            
-            questions.append({
-                'type': 'tetra_adjacency',
-                'question': question,
-                'answer': ', '.join(neighbor_syms),
-                'meta': {
-                    'face': face.value,
-                    'symbol': symbol,
-                    'adjacent_symbols': neighbor_syms
-                }
-            })
-        
-        # Orientation completion
-        faces = list(face_symbols.keys())
-        front, top = random.sample(faces, 2)
-        remaining = [f for f in faces if f not in (front, top)]
-        
-        question = (
-            f"After folding this net into a tetrahedron, suppose the face with symbol "
-            f"'{face_symbols[front]}' is at the front and the face with symbol "
-            f"'{face_symbols[top]}' is on the top. Which symbols are on the remaining "
-            f"two faces? List both symbols separated by a comma."
-        )
-        
-        questions.append({
-            'type': 'tetra_orientation',
-            'question': question,
-            'answer': ', '.join(face_symbols[f] for f in remaining),
-            'meta': {
-                'front_face': front.value,
-                'top_face': top.value,
-                'remaining_symbols': [face_symbols[f] for f in remaining]
-            }
-        })
-        
-        return questions
-    
-    # ---------- Difficulty Levels ----------
-    
-    def _generate_difficulty_1(self, sample_id: int) -> Dict:
-        """Difficulty 1: Complete polyhedra (cubes and tetrahedra)."""
-        polyhedron_type = random.choice(['cube', 'tetrahedron'])
-        
-        if polyhedron_type == 'cube':
-            symbols = self._generate_symbols(6)
-            cube_faces = [FacePosition.FRONT, FacePosition.BACK, FacePosition.LEFT, 
-                         FacePosition.RIGHT, FacePosition.TOP, FacePosition.BOTTOM]
-            face_symbols = dict(zip(cube_faces, symbols))
-            
-            layout = self._generate_cube_net(face_symbols)
-            questions = self._generate_cube_questions(face_symbols)
-            
-        else:  # tetrahedron
-            symbols = self._generate_symbols(4)
-            tetra_faces = [FacePosition.A, FacePosition.B, FacePosition.C, FacePosition.D]
-            face_symbols = dict(zip(tetra_faces, symbols))
-            
-            layout = self._generate_tetra_net(face_symbols)
-            questions = self._generate_tetra_questions(face_symbols)
-        
-        ascii_net = self.renderer.layout_to_ascii(layout)
-        
-        return {
-            'id': f'3d_folding_{sample_id:03d}',
-            'difficulty': 1,
-            'polyhedron_type': polyhedron_type,
-            'ascii_net': ascii_net,
-            'face_symbols': {f.value: s for f, s in face_symbols.items()},
-            'questions': questions[:3]  # Limit to 3 questions
-        }
-    
-    def _generate_difficulty_2(self, sample_id: int) -> Dict:
-        """Difficulty 2: Incomplete cubes with missing faces."""
-        symbols = self._generate_symbols(6)
-        cube_faces = [FacePosition.FRONT, FacePosition.BACK, FacePosition.LEFT, 
-                     FacePosition.RIGHT, FacePosition.TOP, FacePosition.BOTTOM]
-        face_symbols = dict(zip(cube_faces, symbols))
-        
-        # Choose 1-2 faces to remove (never bottom)
-        removable_faces = [FacePosition.FRONT, FacePosition.BACK, FacePosition.LEFT, 
-                          FacePosition.RIGHT, FacePosition.TOP]
-        num_missing = random.randint(1, 2)
-        missing_faces = random.sample(removable_faces, num_missing)
-        
-        # Remove missing faces from symbols
-        for face in missing_faces:
-            del face_symbols[face]
-        
-        layout = self._generate_incomplete_cube_net(
-            {f: s for f, s in face_symbols.items()}, missing_faces
-        )
-        questions = self._generate_cube_questions(face_symbols, missing_faces)
-        
-        ascii_net = self.renderer.layout_to_ascii(layout)
-        
-        return {
-            'id': f'3d_folding_{sample_id:03d}',
-            'difficulty': 2,
-            'polyhedron_type': 'incomplete_cube',
-            'ascii_net': ascii_net,
-            'face_symbols': {f.value: s for f, s in face_symbols.items()},
-            'missing_faces': [f.value for f in missing_faces],
-            'questions': questions[:3]  # Limit to 3 questions
-        }
-    
-    def _generate_difficulty_3(self, sample_id: int) -> Dict:
-        """Difficulty 3: Complex reasoning with rotations and transformations."""
-        polyhedron_type = random.choice(['cube', 'tetrahedron'])
-        
-        if polyhedron_type == 'cube':
-            symbols = self._generate_symbols(6)
-            cube_faces = [FacePosition.FRONT, FacePosition.BACK, FacePosition.LEFT, 
-                         FacePosition.RIGHT, FacePosition.TOP, FacePosition.BOTTOM]
-            face_symbols = dict(zip(cube_faces, symbols))
-            
-            # Use more complex net layout
-            net_type = random.choice(['z_shape', 'l_shape'])
-            layout = self._generate_cube_net(face_symbols, net_type)
-            questions = self._generate_cube_questions(face_symbols)
-            
-        else:  # tetrahedron
-            symbols = self._generate_symbols(4)
-            tetra_faces = [FacePosition.A, FacePosition.B, FacePosition.C, FacePosition.D]
-            face_symbols = dict(zip(tetra_faces, symbols))
-            
-            layout = self._generate_tetra_net(face_symbols)
-            questions = self._generate_tetra_questions(face_symbols)
-        
-        ascii_net = self.renderer.layout_to_ascii(layout)
-        
-        return {
-            'id': f'3d_folding_{sample_id:03d}',
-            'difficulty': 3,
-            'polyhedron_type': polyhedron_type,
-            'ascii_net': ascii_net,
-            'face_symbols': {f.value: s for f, s in face_symbols.items()},
-            'questions': questions  # Include all questions for difficulty 3
-        }
-    
-    # ---------- Dataset Generation ----------
-    
-    def generate_dataset(self, per_difficulty: int = 100) -> List[Dict]:
-        samples = []
-        sample_id = 1
-        max_attempts = per_difficulty * 10  # Allow more attempts to find unique samples
-        
-        # Difficulty 1: Complete polyhedra
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_difficulty_1(sample_id)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sample_id += 1
-            attempts += 1
-        
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 1")
-        
-        # Difficulty 2: Incomplete cubes
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_difficulty_2(sample_id)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sample_id += 1
-            attempts += 1
-        
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 2")
-        
-        # Difficulty 3: Complex reasoning
-        attempts = 0
-        generated_count = 0
-        while generated_count < per_difficulty and attempts < max_attempts:
-            sample = self._generate_difficulty_3(sample_id)
-            sample_hash = self._get_sample_hash(sample)
-            
-            if sample_hash not in self.generated_samples:
-                self.generated_samples.add(sample_hash)
-                samples.append(sample)
-                generated_count += 1
-                sample_id += 1
-            attempts += 1
-        
-        if generated_count < per_difficulty:
-            print(f"Warning: Only generated {generated_count}/{per_difficulty} unique samples for difficulty 3")
-        
-        return samples
-    
-    def save_dataset(self, dataset: List[Dict], out_dir: str = "../../data/3d_folding") -> str:
-        os.makedirs(out_dir, exist_ok=True)
-        path = os.path.join(out_dir, "3d_folding_dataset.json")
-        
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(dataset, f, ensure_ascii=False, indent=2)
-        
-        print(f"Dataset saved to {path}")
-        print(f"Total samples: {len(dataset)}")
-        
-        # Statistics
-        diff_counts = {}
-        poly_counts = {}
-        qtype_counts = {}
-        
-        for sample in dataset:
-            d = sample["difficulty"]
-            diff_counts[d] = diff_counts.get(d, 0) + 1
-            
-            p = sample["polyhedron_type"]
-            poly_counts[p] = poly_counts.get(p, 0) + 1
-            
-            for q in sample["questions"]:
-                t = q["type"]
-                qtype_counts[t] = qtype_counts.get(t, 0) + 1
-        
-        print("\n=== Difficulty distribution ===")
-        for d, c in sorted(diff_counts.items()):
-            print(f"  {d}: {c}")
-        
-        print("=== Polyhedron type distribution ===")
-        for p, c in poly_counts.items():
-            print(f"  {p}: {c}")
-        
-        print("=== Question type distribution ===")
-        for t, c in qtype_counts.items():
-            print(f"  {t}: {c}")
-        
-        return path
+            # Tetrahedron doesn't support ADJACENCY (all adjacent)
+            if ptype == PolyhedronType.TETRAHEDRON and ttype == TaskType.ADJACENCY:
+                continue
 
+            level = self._get_difficulty_level(ptype, ttype)
+            
+            if level == target_diff:
+                sample = self._create_sample_data(sample_id, ptype, ttype, level)
+                if sample.get('questions', [{}])[0].get('type') == 'error':
+                    continue
+                return sample
+        
+        return None
+
+    def _create_sample_data(self, uid: int, ptype: PolyhedronType, ttype: TaskType, level: int) -> Dict:
+        # 1. Generate Symbols
+        faces = self.topo.faces[ptype]
+        
+        # Special logic for MISSING task: Enforce "Opposite faces have same symbol" for Cube
+        if ttype == TaskType.MISSING and ptype == PolyhedronType.CUBE:
+            opposites = self.topo.opposites[ptype]
+            face_map = {}
+            pool = list(self.symbol_pool)
+            random.shuffle(pool)
+            pairs = []
+            processed = set()
+            
+            for f in faces:
+                if f in processed: continue
+                if f in opposites:
+                    op = opposites[f]
+                    pairs.append((f, op))
+                    processed.add(f)
+                    processed.add(op)
+            
+            for i, pair in enumerate(pairs):
+                sym = pool[i % len(pool)]
+                for f in pair:
+                    face_map[f] = sym
+        else:
+            symbols = random.sample(self.symbol_pool, len(faces))
+            face_map = dict(zip(faces, symbols))
+        
+        # 2. Determine Net Variant & Validity
+        is_valid = True
+        net_variant = random.randint(0, 4) 
+        
+        if ttype == TaskType.VALIDITY:
+            if random.random() < 0.5:
+                is_valid = False
+                if ptype == PolyhedronType.CUBE:
+                    pass 
+
+        # 2. Generate Question
+        q_data = self._generate_question(ptype, ttype, face_map, is_valid)
+        
+        if q_data.get('type') == 'error':
+            return {"questions": [{"type": "error"}]}
+
+        # 3. Handle Missing Face
+        missing_faces = []
+        if ttype == TaskType.MISSING:
+            target_face = q_data['meta']['target_face']
+            missing_faces = [target_face]
+            face_map[target_face] = "" 
+            
+        # 4. Render
+        if not is_valid and ptype == PolyhedronType.CUBE:
+             ascii_net, meta = self.renderer.render(ptype, face_map, net_variant, is_valid=False)
+        else:
+            ascii_net, meta = self.renderer.render(ptype, face_map, net_variant, is_valid=is_valid)
+        
+        return {
+            "id": f"3d_folding_{uid:03d}",
+            "difficulty": level,
+            "polyhedron_type": ptype.value,
+            "task_type": ttype.value,
+            "net_variant": net_variant if is_valid else "invalid",
+            "ascii_net": ascii_net,
+            "transform_meta": meta,
+            "questions": [q_data],
+            "missing_faces": missing_faces
+        }
+
+    def _generate_question(self, ptype: PolyhedronType, ttype: TaskType, face_map: Dict[str, str], is_valid: bool = True) -> Dict:
+        if ttype == TaskType.VALIDITY:
+            return {
+                "type": "validity",
+                "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+                "answer": "Yes" if is_valid else "No",
+                "meta": {"is_valid": is_valid}
+            }
+            
+        faces = self.topo.faces[ptype]
+        
+        if ttype == TaskType.ADJACENCY:
+            target = random.choice(faces)
+            neighbors = self.topo.adjacency[ptype][target]
+            neighbor_syms = sorted([face_map[n] for n in neighbors])
+            
+            return {
+                "type": "adjacency",
+                "question": f"Which symbols are directly adjacent to '{face_map[target]}' in the 3D folded shape?",
+                "answer": ", ".join(neighbor_syms),
+                "meta": {"target_face": target}
+            }
+            
+        elif ttype == TaskType.OPPOSITE:
+            valid_targets = [f for f in faces if f in self.topo.opposites[ptype]]
+            target = random.choice(valid_targets)
+            opp = self.topo.opposites[ptype][target]
+            
+            return {
+                "type": "opposite",
+                "question": f"Which symbol is on the face opposite to '{face_map[target]}'?",
+                "answer": face_map[opp],
+                "meta": {"target_face": target, "opp_face": opp}
+            }
+            
+        elif ttype == TaskType.ROTATION:
+            if ptype == PolyhedronType.CUBE:
+                front = 'F'
+                top = 'U'
+                right = 'R'
+                return {
+                    "type": "rotation",
+                    "question": f"If you rotate the cube so '{face_map[front]}' is Front and '{face_map[top]}' is Top, which symbol is on the Right?",
+                    "answer": face_map[right],
+                    "meta": {"f": front, "t": top, "r": right}
+                }
+            elif ptype == PolyhedronType.TETRAHEDRON:
+                # New Orientation Task for Tetrahedron
+                # Logic: Pick Bottom and Front. Ask for Left or Right.
+                
+                # Define Cycles based on Net Variants?
+                # No, we should standardise the 3D object.
+                # Let's assume a consistent 3D labeling 1-2-3-4.
+                # 1 touches 2,3,4.
+                # Cycle around 1 (looking from outside): 2->3->4->2 (Counter-Clockwise) -> 2->4->3 (Clockwise)
+                # Let's use the map from Linear Strip logic:
+                # 2 (Base): 1 -> 4 -> 3 (Clockwise neighbors)
+                # 3: 4 -> 1 -> 2
+                # 4: 3 -> 2 -> 1
+                # 1: 2 -> 3 -> 4
+                
+                cycles = {
+                    '1': ['2', '3', '4'],
+                    '2': ['1', '4', '3'],
+                    '3': ['4', '1', '2'],
+                    '4': ['3', '2', '1']
+                }
+                
+                faces = ['1', '2', '3', '4']
+                bottom = random.choice(faces)
+                # Front must be neighbor (all are neighbors)
+                front = random.choice([f for f in faces if f != bottom])
+                
+                # Find orientation
+                cycle = cycles[bottom]
+                try:
+                    idx = cycle.index(front)
+                except ValueError:
+                    return {"type": "error"} # Should not happen
+                
+                right = cycle[(idx + 1) % 3]
+                left = cycle[(idx - 1) % 3]
+                
+                direction = random.choice(["Left", "Right"])
+                target = right if direction == "Right" else left
+                
+                return {
+                    "type": "orientation",
+                    "question": f"If face '{face_map[bottom]}' is on the Bottom and '{face_map[front]}' is Front, which symbol is on the {direction}?",
+                    "answer": face_map[target],
+                    "meta": {"bottom": bottom, "front": front, "target": target, "dir": direction}
+                }
+            else:
+                return {
+                    "type": "orientation",
+                    "question": "Error",
+                    "answer": "Error",
+                    "meta": {}
+                }
+
+        elif ttype == TaskType.MISSING:
+            valid_targets = [f for f in faces if f in self.topo.opposites[ptype]]
+            if not valid_targets:
+                return {"type": "error", "question": "Error", "answer": "Error"}
+                
+            target = random.choice(valid_targets)
+            opp_face = self.topo.opposites[ptype][target]
+            opp_sym = face_map[opp_face]
+            
+            return {
+                "type": "missing_face_inference",
+                "question": f"This net is missing one face. The rule for this shape is that opposite faces must have the same symbol. Based on the remaining faces, what symbol must be on the missing face?",
+                "answer": opp_sym,
+                "meta": {"target_face": target, "opposite_face": opp_face, "inferred_symbol": opp_sym}
+            }
+            
+        return {"question": "Error", "answer": "Error"}
+
+    def generate_dataset(self, count: int = 100) -> List[Dict]:
+        samples = []
+        # We want 100 per difficulty level
+        for diff in [1, 2, 3]:
+            print(f"Generating Difficulty {diff}...")
+            
+            def gen_wrapper(uid):
+                return self._generate_sample(uid, diff)
+                
+            batch = self.sampler.generate_batch(
+                generator_func=gen_wrapper,
+                feature_extractor=self._extract_features,
+                target_count=count,
+                max_per_feature=5
+            )
+            samples.extend(batch)
+            
+        # Re-ID
+        for i, s in enumerate(samples):
+            s['id'] = f"3d_folding_{i+1:03d}"
+            
+        return samples
+
+    def save_dataset(self, dataset: List[Dict], out_dir: str = None):
+        if out_dir is None:
+            base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+            out_dir = os.path.join(base_dir, "data-enhanced", "3d_folding")
+        os.makedirs(out_dir, exist_ok=True)
+        with open(os.path.join(out_dir, "3d_folding_dataset.json"), 'w') as f:
+            json.dump(dataset, f, indent=2)
+        print(f"Saved {len(dataset)} samples to {out_dir}")
 
 if __name__ == "__main__":
     gen = ThreeDFoldingGenerator()
-    
-    # Preview samples
-    for d in [1, 2, 3]:
-        if d == 1:
-            sample = gen._generate_difficulty_1(d)
-        elif d == 2:
-            sample = gen._generate_difficulty_2(d)
-        else:
-            sample = gen._generate_difficulty_3(d)
-        
-        print(f"=== Difficulty {d} sample ({sample['polyhedron_type']}) ===")
-        print("Net:")
-        print(sample['ascii_net'])
-        print("Questions:")
-        for q in sample['questions'][:2]:
-            print(f"Q: {q['question']}")
-            print(f"A: {q['answer']}")
-        print()
-    
-    print("Generating full dataset (300 samples)...")
-    ds = gen.generate_dataset(per_difficulty=100)
+    ds = gen.generate_dataset(100)
     gen.save_dataset(ds)

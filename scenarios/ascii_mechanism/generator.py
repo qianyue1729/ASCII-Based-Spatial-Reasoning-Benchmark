@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
 """
-ASCII Mechanism Data Generator (Procedural)
+ASCII Mechanism Data Generator (Template-Driven)
 
 Scenario 8: ASCII Mechanism (mechanical transmission & causal chains)
 
 Features:
-- Procedural generation of gear systems.
-- Sampler integration for diversity.
-- Difficulties:
-  1. simple_chain: Linear sequence of gears (Mesh/Belt).
-  2. branched_system: Tree structure, one driver, multiple followers.
-  3. complex_network: Graph with loops, potential for jamming.
+- Template-driven generation for high-quality ASCII art.
+- Logical simulation of gear systems (Direction, Jamming, Ratios).
+- Sampler integration for diversity and uniformity.
 """
 
 import json
 import os
 import sys
 import random
+import re
+import textwrap
 from dataclasses import dataclass
 from typing import List, Tuple, Dict, Optional, Set, Any
 from enum import Enum
@@ -25,10 +24,12 @@ from enum import Enum
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 try:
     from scenarios.utils import Sampler
+    import scenarios.ascii_mechanism.manual_templates as manual_templates
 except ImportError:
     # Fallback if running from specific directory
     sys.path.append(os.path.join(os.path.dirname(__file__), '../..'))
     from scenarios.utils import Sampler
+    import scenarios.ascii_mechanism.manual_templates as manual_templates
 
 class RotationDirection(Enum):
     CW = "clockwise"
@@ -36,275 +37,244 @@ class RotationDirection(Enum):
     JAMMED = "jammed"
     NONE = "none"
 
-class ConnectionType(Enum):
-    MESH = "mesh"      # Reverses direction
-    BELT = "belt"      # Preserves direction
-    SHAFT = "shaft"    # Same direction
-
-@dataclass
-class MechanismConfig:
-    width: int = 60
-    height: int = 25
-
-class Gear:
-    def __init__(self, name: str, r: int, c: int):
-        self.name = name
-        self.r = r
-        self.c = c
-        self.connections: List[Tuple['Gear', ConnectionType]] = []
-
-class MechanismSystem:
-    def __init__(self, cfg: MechanismConfig):
-        self.cfg = cfg
-        self.gears: Dict[str, Gear] = {}
-        self.grid = [[' ' for _ in range(cfg.width)] for _ in range(cfg.height)]
+class ASCIIMechanismGenerator:
+    def __init__(self):
+        self.sampler = Sampler()
+        # Initialize Grid Balancer
+        # Dimensions: Difficulty, Template Type, Question Type
+        self.sampler.init_grid_balancer(["difficulty", "tmpl_type", "q_type"])
         
-    def add_gear(self, name: str, r: int, c: int) -> bool:
-        # Check bounds
-        if not (0 <= r < self.cfg.height and 0 <= c < self.cfg.width - 2):
-            return False
-        # Check collision (simple distance)
-        for g in self.gears.values():
-            # Min distance: 2 rows, 4 cols
-            if abs(g.r - r) < 3 and abs(g.c - c) < 6:
-                return False
+        self.templates = manual_templates.TEMPLATES
         
-        self.gears[name] = Gear(name, r, c)
-        return True
+        # Gear names pool
+        self.gear_names_pool = [
+            "A", "B", "C", "D", "E", "F", "G", "H", "M", "P", "X", "Y", "Z",
+            "G1", "G2", "G3", "G4", "S1", "S2", "M1", "M2"
+        ]
 
-    def connect(self, name1: str, name2: str, type: ConnectionType):
-        if name1 in self.gears and name2 in self.gears:
-            g1 = self.gears[name1]
-            g2 = self.gears[name2]
-            # Check existing
-            for neighbor, _ in g1.connections:
-                if neighbor.name == name2: return
-            
-            g1.connections.append((g2, type))
-            g2.connections.append((g1, type))
+    def _extract_features(self, sample: Dict) -> Dict[str, Any]:
+        # Unique signature for deduplication
+        # Combination of: Template Index, Gear Names Mapping, Drive Dir
+        meta = sample['meta']
+        
+        # Construct a unique hash string
+        # "tmpl_idx|g1=A,g2=B|drive=CW|q=jam"
+        # Sort var_map to ensure consistent string representation
+        sorted_map = sorted(meta['var_map'].items())
+        sig_parts = [
+            f"tmpl_{meta['template_idx']}",
+            f"map_{sorted_map}",
+            f"drive_{meta['drive_gear']}_{meta['drive_dir']}",
+            f"q_{sample['questions'][0]['type']}"
+        ]
+        sig = "|".join(sig_parts)
+        
+        return {
+            'difficulty': sample['difficulty'],
+            'tmpl_type': meta['template_type'],
+            'q_type': sample['questions'][0]['type'],
+            'sig': hash(sig)
+        }
 
-    def get_topology_sig(self) -> str:
-        edges = []
-        for name, gear in self.gears.items():
-            for neighbor, type in gear.connections:
-                # Undirected edge, sort names
-                n1, n2 = sorted([name, neighbor.name])
-                edges.append(f"{n1}-{type.value}-{n2}")
-        edges.sort()
-        # Unique edges only (since we add both ways)
-        unique_edges = sorted(list(set(edges)))
-        return ";".join(unique_edges)
-
-    def propagate(self, drive_gear: str, drive_dir: RotationDirection) -> Dict[str, RotationDirection]:
-        results = {name: RotationDirection.NONE for name in self.gears}
-        if drive_gear not in self.gears: return results
+    def _simulate_system(self, gears: List[str], connections: List[Tuple], 
+                         drive_gear: str, drive_dir: RotationDirection) -> Dict[str, RotationDirection]:
+        
+        results = {g: RotationDirection.NONE for g in gears}
+        if drive_gear not in results: return results
         
         results[drive_gear] = drive_dir
         q = [drive_gear]
-        
         jammed = False
         
+        # Build adjacency list for faster lookup
+        adj = {g: [] for g in gears}
+        for n1, n2, ctype in connections:
+            # Ensure n1 and n2 are in our gears list (template consistency)
+            if n1 in adj: adj[n1].append((n2, ctype))
+            if n2 in adj: adj[n2].append((n1, ctype)) 
+            
         while q:
-            curr_name = q.pop(0)
-            curr_rot = results[curr_name]
+            curr = q.pop(0)
+            curr_rot = results[curr]
             if curr_rot == RotationDirection.JAMMED: continue
             
-            g = self.gears[curr_name]
-            for neighbor, type in g.connections:
+            for neighbor, ctype in adj[curr]:
                 expected = RotationDirection.NONE
-                if type == ConnectionType.MESH:
-                    expected = RotationDirection.CCW if curr_rot == RotationDirection.CW else RotationDirection.CW
-                elif type == ConnectionType.BELT or type == ConnectionType.SHAFT:
-                    expected = curr_rot
                 
-                if results[neighbor.name] == RotationDirection.NONE:
-                    results[neighbor.name] = expected
-                    q.append(neighbor.name)
-                elif results[neighbor.name] != expected:
+                # Determine expected rotation based on connection type
+                if ctype in ["mesh", "cross_belt", "worm"]:
+                    # Reverses direction (Simplified Worm logic)
+                    expected = RotationDirection.CCW if curr_rot == RotationDirection.CW else RotationDirection.CW
+                elif ctype in ["belt", "shaft"]:
+                    # Same direction
+                    expected = curr_rot
+                    
+                # Propagate or Check Conflict
+                if results[neighbor] == RotationDirection.NONE:
+                    results[neighbor] = expected
+                    q.append(neighbor)
+                elif results[neighbor] != expected:
+                    # Conflict detected!
                     jammed = True
                     break
             if jammed: break
             
         if jammed:
-            return {name: RotationDirection.JAMMED for name in self.gears}
+            return {g: RotationDirection.JAMMED for g in gears}
             
         return results
 
-    def render(self):
-        # Draw connections first
-        processed = set()
-        for name, gear in self.gears.items():
-            for neighbor, type in gear.connections:
-                pair = tuple(sorted([name, neighbor.name]))
-                if pair in processed: continue
-                processed.add(pair)
-                
-                r1, c1 = gear.r, gear.c
-                r2, c2 = neighbor.r, neighbor.c
-                
-                char = '-' if type == ConnectionType.BELT else '.'
-                if type == ConnectionType.MESH: char = '='
-                
-                # Draw L-shape: H then V
-                start_c, end_c = min(c1, c2), max(c1, c2)
-                for c in range(start_c, end_c + 1):
-                    if self.grid[r1][c] == ' ': self.grid[r1][c] = char
-                
-                start_r, end_r = min(r1, r2), max(r1, r2)
-                for r in range(start_r, end_r + 1):
-                    if self.grid[r][c2] == ' ': self.grid[r][c2] = '|' if char != '=' else ':'
-
-        # Draw Gears
-        for name, gear in self.gears.items():
-            r, c = gear.r, gear.c
-            label = f"({name})"
-            for i, ch in enumerate(label):
-                if 0 <= c - 1 + i < self.cfg.width:
-                    self.grid[r][c - 1 + i] = ch
-
-    def to_ascii(self) -> List[str]:
-        lines = ["".join(row).rstrip() for row in self.grid]
-        while lines and not lines[-1].strip():
-            lines.pop()
-        return lines
-
-class ASCIIMechanismGenerator:
-    def __init__(self):
-        self.cfg = MechanismConfig()
-        self.sampler = Sampler()
-
-    def _extract_features(self, sample: Dict) -> Dict[str, Any]:
-        features = {'difficulty': sample['difficulty']}
-        if 'topology_sig' in sample['meta']:
-            features['sig'] = hash(sample['meta']['topology_sig'])
-        else:
-            features['hash'] = hash(tuple(sample['mechanism_ascii'])) % 10000
+    def _generate_from_template(self, template_idx: int, tmpl: Dict) -> Optional[Dict]:
+        # 1. Assign Names to Variables
+        var_keys = tmpl['gears'] # ["g1", "g2"]
+        if len(var_keys) > len(self.gear_names_pool): return None
         
-        features['ans'] = str(sample['questions'][0]['answer'])
-        return features
-
-    def _generate_procedural(self, sample_id: int, difficulty: int) -> Optional[Dict]:
-        sys_mech = MechanismSystem(self.cfg)
+        selected_names = random.sample(self.gear_names_pool, len(var_keys))
+        var_map = dict(zip(var_keys, selected_names)) # {'g1': 'A', 'g2': 'B'}
         
-        # 1. Generate Topology
-        # Names A-Z
-        gear_names = [chr(ord('A') + i) for i in range(26)]
-        
-        num_gears = 0
-        if difficulty == 1: num_gears = random.randint(3, 5)
-        elif difficulty == 2: num_gears = random.randint(5, 8)
-        else: num_gears = random.randint(6, 10)
-        
-        # Placement: Random Walk / Growth
-        placed_gears = []
-        
-        # Start
-        curr_r, curr_c = random.randint(2, 10), random.randint(5, 15)
-        if not sys_mech.add_gear(gear_names[0], curr_r, curr_c): return None
-        placed_gears.append(gear_names[0])
-        
-        # Add subsequent gears
-        attempts = 0
-        while len(placed_gears) < num_gears and attempts < 100:
-            attempts += 1
-            # Pick a source to grow from
-            src = random.choice(placed_gears)
-            src_gear = sys_mech.gears[src]
+        # 2. Fill ASCII
+        try:
+            ascii_art = tmpl['template'].format(**var_map)
+        except KeyError:
+            return None # Template format error
             
-            # Try direction
-            dr = random.choice([-4, 0, 4])
-            dc = random.choice([-8, 0, 8])
-            if dr == 0 and dc == 0: continue
+        ascii_art = textwrap.dedent(ascii_art).strip()
+        
+        # 3. Build Logic Graph
+        # Map connection node names
+        connections = []
+        for n1, n2, ctype in tmpl['connections']:
+            connections.append((var_map[n1], var_map[n2], ctype))
             
-            nr, nc = src_gear.r + dr, src_gear.c + dc
-            new_name = gear_names[len(placed_gears)]
-            
-            if sys_mech.add_gear(new_name, nr, nc):
-                placed_gears.append(new_name)
-                # Connect to source
-                ctype = ConnectionType.MESH if random.random() < 0.7 else ConnectionType.BELT
-                sys_mech.connect(src, new_name, ctype)
+        all_gears = list(var_map.values())
         
-        if len(placed_gears) < 3: return None # Too small
-        
-        # Extra wiring for Diff 2/3 (Branch/Loop)
-        if difficulty >= 2:
-            # Add random connections between existing
-            for _ in range(difficulty * 2):
-                g1 = random.choice(placed_gears)
-                g2 = random.choice(placed_gears)
-                if g1 != g2:
-                    # Distance check to avoid long messy lines? 
-                    # Simple heuristic: Manhattan dist < 20
-                    d = abs(sys_mech.gears[g1].r - sys_mech.gears[g2].r) + \
-                        abs(sys_mech.gears[g1].c - sys_mech.gears[g2].c)
-                    if d < 20:
-                        ctype = ConnectionType.MESH if random.random() < 0.5 else ConnectionType.BELT
-                        sys_mech.connect(g1, g2, ctype)
-
-        sys_mech.render()
-        
-        # Physics & Question
-        drive = placed_gears[0]
+        # 4. Simulation Setup
+        drive_gear = var_map[var_keys[0]] # Default to first gear as driver
         drive_dir = random.choice([RotationDirection.CW, RotationDirection.CCW])
-        results = sys_mech.propagate(drive, drive_dir)
         
-        # Check Jam
+        results = self._simulate_system(all_gears, connections, drive_gear, drive_dir)
+        
         is_jammed = any(r == RotationDirection.JAMMED for r in results.values())
         
-        if difficulty == 3 and is_jammed:
-            # Jam question
-            q = f"If gear {drive} turns {drive_dir.value}, does the system jam?"
-            return {
-                "id": "temp", "difficulty": 3, "mechanism_ascii": sys_mech.to_ascii(),
-                "questions": [{"type": "jam", "question": q, "answer": "yes"}],
-                "meta": {"topology_sig": sys_mech.get_topology_sig()}
-            }
-            
-        if is_jammed: return None # Retry if jam unwanted
+        # 5. Generate Question
+        questions = []
         
-        # Valid rotation
-        # Diff 1: Chain end
-        # Diff 2: Compare two gears
+        # Strategy: Pick a question type based on what happened
+        possible_q_types = []
         
-        target = placed_gears[-1]
-        if difficulty == 1:
-            ans = results[target].value
-            q = f"If gear {drive} turns {drive_dir.value}, which way does gear {target} turn?"
-            return {
-                "id": "temp", "difficulty": 1, "mechanism_ascii": sys_mech.to_ascii(),
-                "questions": [{"type": "chain", "question": q, "answer": ans}],
-                "meta": {"topology_sig": sys_mech.get_topology_sig()}
-            }
+        # If template is specifically "jam" type, prioritize jam question
+        if tmpl.get('type') == 'jam':
+            possible_q_types.append("jam")
+        elif is_jammed:
+            possible_q_types.append("jam")
         else:
-            # Diff 2/3 (Working)
-            # Compare 2 random gears
-            g_a, g_b = random.sample(placed_gears, 2)
-            rot_a = results[g_a]
-            rot_b = results[g_b]
+            # If not jammed, we can ask direction, relation, ratio
+            possible_q_types.append("direction")
+            if len(all_gears) >= 2:
+                possible_q_types.append("relation") # Same/Opposite
+            if "ratios" in tmpl:
+                possible_q_types.append("ratio")
+                
+        if not possible_q_types: return None
+        
+        q_type = random.choice(possible_q_types)
+        
+        if q_type == "jam":
+            q_text = f"If gear {drive_gear} rotates {drive_dir.value}, will the system jam?"
+            ans = "yes" if is_jammed else "no"
+            questions.append({"type": "jam", "question": q_text, "answer": ans})
             
-            ans = "same" if rot_a == rot_b else "opposite"
-            q = f"If gear {drive} turns {drive_dir.value}, do gears {g_a} and {g_b} turn in the same or opposite directions?"
-            return {
-                "id": "temp", "difficulty": difficulty, "mechanism_ascii": sys_mech.to_ascii(),
-                "questions": [{"type": "relation", "question": q, "answer": ans}],
-                "meta": {"topology_sig": sys_mech.get_topology_sig()}
-            }
+        elif q_type == "direction":
+            # Pick a target gear (not driver)
+            targets = [g for g in all_gears if g != drive_gear]
+            if not targets: return None
+            target = random.choice(targets)
+            
+            q_text = f"If gear {drive_gear} rotates {drive_dir.value}, in which direction does gear {target} rotate?"
+            ans = results[target].value
+            questions.append({"type": "direction", "question": q_text, "answer": ans})
+            
+        elif q_type == "relation":
+            g1, g2 = random.sample(all_gears, 2)
+            q_text = f"If gear {drive_gear} rotates {drive_dir.value}, do gears {g1} and {g2} rotate in the 'same' or 'opposite' direction?"
+            
+            r1 = results[g1]
+            r2 = results[g2]
+            ans = "same" if r1 == r2 else "opposite"
+            questions.append({"type": "relation", "question": q_text, "answer": ans})
+            
+        elif q_type == "ratio":
+            # Find two gears with ratios
+            ratios = tmpl['ratios'] # {"g1": 20, "g2": 10}
+            
+            # Pick two keys from ratios
+            if len(ratios) < 2: return None
+            k1, k2 = random.sample(list(ratios.keys()), 2)
+            n1, n2 = var_map[k1], var_map[k2]
+            t1, t2 = ratios[k1], ratios[k2]
+            
+            # Calculate: turns of n2 for 1 turn of n1
+            # Ratio = t1 / t2
+            ans_val = t1 / t2
+            if ans_val.is_integer():
+                ans_str = str(int(ans_val))
+            else:
+                ans_str = f"{ans_val:.1f}"
+                
+            q_text = f"Gear {n1} has {t1} teeth and gear {n2} has {t2} teeth. If {n1} makes 1 full rotation, how many rotations does {n2} make?"
+            questions.append({"type": "ratio", "question": q_text, "answer": ans_str})
 
-    def generate_dataset(self, per_difficulty: int = 100) -> List[Dict]:
+        return {
+            "id": "temp",
+            "difficulty": tmpl['difficulty'],
+            "mechanism_ascii": ascii_art.split('\n'),
+            "questions": questions,
+            "meta": {
+                "template_idx": template_idx,
+                "template_type": tmpl['type'],
+                "var_map": var_map,
+                "drive_gear": drive_gear,
+                "drive_dir": drive_dir.value,
+                "is_jammed": is_jammed
+            }
+        }
+
+    def generate_dataset(self, count: int = 300) -> List[Dict]:
         samples = []
         
-        def gen_d1(sid): return self._generate_procedural(sid, 1)
-        def gen_d2(sid): return self._generate_procedural(sid, 2)
-        def gen_d3(sid): return self._generate_procedural(sid, 3)
+        # Group templates by difficulty
+        tmpls_by_diff = {1: [], 2: [], 3: []}
+        for i, t in enumerate(self.templates):
+            tmpls_by_diff[t['difficulty']].append((i, t))
+            
+        # Target distribution: 100 per difficulty
+        targets = {1: count//3, 2: count//3, 3: count - 2*(count//3)}
         
-        samples.extend(self.sampler.generate_batch(gen_d1, self._extract_features, per_difficulty, 50, 5))
-        samples.extend(self.sampler.generate_batch(gen_d2, self._extract_features, per_difficulty, 50, 5))
-        samples.extend(self.sampler.generate_batch(gen_d3, self._extract_features, per_difficulty, 50, 5))
-        
+        for diff, n_target in targets.items():
+            available = tmpls_by_diff[diff]
+            if not available: continue
+            
+            created = 0
+            attempts = 0
+            # We loop until we have enough, picking random templates
+            # Sampler handles the distribution balance
+            while created < n_target and attempts < n_target * 20:
+                attempts += 1
+                
+                # Simple random choice
+                idx, tmpl = random.choice(available)
+                
+                sample = self._generate_from_template(idx, tmpl)
+                if not sample: continue
+                
+                # Sampler register
+                if self.sampler.register(sample, self._extract_features):
+                    samples.append(sample)
+                    created += 1
+                    
+        # Post-process IDs
         for i, s in enumerate(samples):
             s['id'] = f"ascii_mech_{i+1:03d}"
-            if 'features' in s: del s['features']
             
         return samples
 
@@ -317,5 +287,5 @@ class ASCIIMechanismGenerator:
 
 if __name__ == "__main__":
     gen = ASCIIMechanismGenerator()
-    ds = gen.generate_dataset(100)
+    ds = gen.generate_dataset(300)
     gen.save_dataset(ds)

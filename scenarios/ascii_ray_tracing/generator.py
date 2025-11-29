@@ -1,14 +1,12 @@
 #!/usr/bin/env python3
 """
-ASCII Ray Tracing Data Generator
+ASCII Ray Tracing Data Generator (Enhanced)
 
 Scenario: ASCII Ray Tracing (line-of-sight & mirror reflections)
-Difficulty levels:
-  1. direct_visibility   - S/T, walls only, single target LOS
-  2. multi_hide          - choose safe hiding spot among candidates
-  3. mirror_reflection   - ray reflection with '/' and '\\'
-
-Generates 300 samples total: 100 per difficulty.
+Features:
+- Structured map generation (Rooms/Corridors) instead of random noise.
+- Enhanced Ray Tracing logic with higher reflection depth.
+- Sampler with Grid Balancer for uniform distribution.
 """
 
 import json
@@ -21,31 +19,35 @@ from typing import List, Tuple, Dict, Optional, Set, Any
 
 # Add parent directory to path to import utils
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from utils import Sampler
+try:
+    from scenarios.utils import Sampler
+except ImportError:
+    sys.path.append(os.path.join(os.path.dirname(__file__), '../..'))
+    from scenarios.utils import Sampler
 
 Coord = Tuple[int, int]  # (row, col)
 
-
 @dataclass
 class GridConfig:
-    rows: int = 10
-    cols: int = 20
-
+    rows: int = 15
+    cols: int = 30
 
 class RayTracingWorld:
     def __init__(self, cfg: GridConfig) -> None:
         self.cfg = cfg
-        self.grid = [["#" for _ in range(cfg.cols)] for _ in range(cfg.rows)]
-        # carve interior as empty
-        for r in range(1, cfg.rows - 1):
-            for c in range(1, cfg.cols - 1):
-                self.grid[r][c] = " "
+        self.grid = [[" " for _ in range(cfg.cols)] for _ in range(cfg.rows)]
+        
+        # Border walls
+        for r in range(cfg.rows):
+            self.grid[r][0] = "#"
+            self.grid[r][cfg.cols-1] = "#"
+        for c in range(cfg.cols):
+            self.grid[0][c] = "#"
+            self.grid[cfg.rows-1][c] = "#"
 
-        self.S: Optional[Coord] = None
+        self.guards: List[Coord] = []
         self.targets: Dict[str, Coord] = {}
-        self.mirrors: Dict[Coord, str] = {}  # (r,c)->'/' or '\\'
-
-    # ---------- utility ----------
+        self.mirrors: Dict[Coord, str] = {}
 
     def in_bounds(self, pos: Coord) -> bool:
         r, c = pos
@@ -54,6 +56,10 @@ class RayTracingWorld:
     def is_wall(self, pos: Coord) -> bool:
         r, c = pos
         return self.grid[r][c] == "#"
+        
+    def is_empty(self, pos: Coord) -> bool:
+        r, c = pos
+        return self.grid[r][c] == " "
 
     def set_cell(self, pos: Coord, ch: str) -> None:
         r, c = pos
@@ -63,13 +69,13 @@ class RayTracingWorld:
         r, c = pos
         return self.grid[r][c]
 
-    def place_S(self, pos: Coord) -> None:
-        self.S = pos
-        self.set_cell(pos, "S")
+    def place_guard(self, pos: Coord, label="S") -> None:
+        self.guards.append(pos)
+        self.set_cell(pos, label)
 
     def place_target(self, name: str, pos: Coord) -> None:
         self.targets[name] = pos
-        self.set_cell(pos, name[0])  # display first char (T)
+        self.set_cell(pos, name[0])
 
     def place_wall(self, pos: Coord) -> None:
         self.set_cell(pos, "#")
@@ -81,25 +87,41 @@ class RayTracingWorld:
     def to_lines(self) -> List[str]:
         return ["".join(row) for row in self.grid]
 
+    def generate_structured_map(self):
+        """Generates a map with rooms/corridors or structured obstacles."""
+        # 1. Randomly place some internal walls (horizontal or vertical segments)
+        num_walls = random.randint(4, 8)
+        for _ in range(num_walls):
+            # Random length and orientation
+            length = random.randint(3, 8)
+            orient = random.choice(['h', 'v'])
+            
+            if orient == 'h':
+                r = random.randint(2, self.cfg.rows - 3)
+                c_start = random.randint(2, self.cfg.cols - length - 2)
+                for c in range(c_start, c_start + length):
+                    self.grid[r][c] = "#"
+            else:
+                c = random.randint(2, self.cfg.cols - 3)
+                r_start = random.randint(2, self.cfg.rows - length - 2)
+                for r in range(r_start, r_start + length):
+                    self.grid[r][c] = "#"
+
     # ---------- geometry: Bresenham line for LOS ----------
 
     def _bresenham_line(self, start: Coord, end: Coord) -> List[Coord]:
-        """Integer grid line between start and end (inclusive)."""
         (x0, y0) = start
         (x1, y1) = end
         points: List[Coord] = []
-
         dx = abs(x1 - x0)
         dy = abs(y1 - y0)
         sx = 1 if x0 < x1 else -1
         sy = 1 if y0 < y1 else -1
         err = dx - dy
-
         x, y = x0, y0
         while True:
             points.append((x, y))
-            if (x, y) == (x1, y1):
-                break
+            if (x, y) == (x1, y1): break
             e2 = 2 * err
             if e2 > -dy:
                 err -= dy
@@ -110,13 +132,9 @@ class RayTracingWorld:
         return points
 
     def line_of_sight(self, start: Coord, end: Coord) -> Tuple[bool, List[Coord], List[Coord]]:
-        """Check LOS between start and end.
-
-        Returns (visible, path, blocking_cells).
-        """
         line = self._bresenham_line(start, end)
         blocking: List[Coord] = []
-        # ignore first cell (start), check intermediate cells until end
+        # Check intermediate cells
         for pos in line[1:-1]:
             if self.is_wall(pos):
                 blocking.append(pos)
@@ -130,384 +148,394 @@ class RayTracingWorld:
 
     def reflect(self, direction: Coord, mirror_type: str) -> Coord:
         dx, dy = direction
+        # Rule: Reflect 90 degrees
         if mirror_type == "/":
-            # simple 90deg reflection: (dx, dy) -> (-dy, -dx)
+            # Right (0,1) -> Up (-1,0) => (dx,dy) -> (-dy, -dx)
             return -dy, -dx
         elif mirror_type == "\\":
-            # (dx, dy) -> (dy, dx)
+            # Right (0,1) -> Down (1,0) => (dx,dy) -> (dy, dx)
             return dy, dx
         return direction
 
-    def trace_ray(
-        self,
-        start: Coord,
-        direction: Coord,
-        max_steps: int = 200,
-        max_reflections: int = 5,
-    ) -> Tuple[Optional[str], List[Coord], int]:
-        """Trace a ray from start with given direction.
-
-        Returns (hit_target_name or None, path, reflection_count).
-        """
+    def trace_ray(self, start: Coord, direction: Coord, max_steps: int = 200) -> Tuple[Optional[str], List[Coord], int]:
         path: List[Coord] = []
         reflections = 0
-
         pos = start
         dir_vec = direction
 
         for _ in range(max_steps):
             pos = self.step_dir(pos, dir_vec)
-            if not self.in_bounds(pos):
-                break
+            if not self.in_bounds(pos): break
+            
             path.append(pos)
-
+            
+            # Check hit wall
             if self.is_wall(pos):
                 break
-
-            cell = self.get_cell(pos)
-            # check targets (first letter T or specific names)
+                
+            # Check hit target
             for name, tpos in self.targets.items():
                 if pos == tpos:
                     return name, path, reflections
-
-            # mirrors
+            
+            # Check mirror reflection
             if pos in self.mirrors:
-                dir_vec = self.reflect(dir_vec, self.mirrors[pos])
+                mtype = self.mirrors[pos]
+                new_dir = self.reflect(dir_vec, mtype)
+                dir_vec = new_dir
                 reflections += 1
-                if reflections > max_reflections:
-                    break
-
+                
         return None, path, reflections
 
 
 class AsciiRayTracingGenerator:
-    def __init__(self, cfg: GridConfig = GridConfig()) -> None:
-        self.cfg = cfg
+    def __init__(self):
+        self.cfg = GridConfig()
         self.sampler = Sampler()
-    
+        # Balanced distribution for Diff 3: Hit T1, Hit T2, None
+        self.sampler.init_grid_balancer(["difficulty", "ans_bucket", "ref_bucket"])
+
     def _extract_features(self, sample: Dict) -> Dict[str, Any]:
-        """Extract features for structural deduplication."""
-        # Common features
-        features = {
-            'difficulty': sample['difficulty'],
-        }
-        
+        d = sample['difficulty']
         q = sample['questions'][0]
         meta = q['meta']
         
-        # Difficulty specific features
-        if sample['difficulty'] == 1:
-            # For direct visibility: visible status, path length bucket, blocking count
-            features['visible'] = (q['answer'] == 'visible')
-            features['path_len_bucket'] = len(meta.get('los_path', [])) // 3
-            features['blocking_count'] = len(meta.get('blocking_cells', []))
+        features = {'difficulty': d}
+        
+        if d == 1:
+            features['ans'] = q['answer']
+            features['blocking_cnt'] = len(meta.get('blocking_cells', []))
+        elif d == 2:
+            features['ans_len'] = len(q['answer'].split(','))
+            features['safe_cnt'] = meta.get('safe_count', 0)
+        elif d == 3:
+            features['ans'] = q['answer']
+            features['reflections'] = meta.get('min_reflections', 0)
+            features['hit_target'] = meta.get('hit_target')
             
-            # Relative position bucket (quadrant)
-            s, t = meta['S'], meta['T']
-            dr, dc = t[0] - s[0], t[1] - s[1]
-            features['rel_dir'] = (dr > 0, dc > 0, abs(dr) > abs(dc))
-            
-        elif sample['difficulty'] == 2:
-            # Safe hide: safe count, candidate distances
-            features['safe_count'] = sum(1 for v in meta.get('visibility', []) if not v)
-            
-            s = meta['S']
-            # Sort candidate properties to be order-invariant
-            cand_props = []
-            for c, v in zip(meta.get('candidates', []), meta.get('visibility', [])):
-                dist = abs(c[0]-s[0]) + abs(c[1]-s[1])
-                cand_props.append((v, dist // 4))
-            cand_props.sort()
-            features['candidate_props'] = cand_props
-            
-        elif sample['difficulty'] == 3:
-            # Mirror reflection: reflection count, path length, hit target
-            features['reflections'] = meta.get('reflections', 0)
-            features['path_len_bucket'] = len(meta.get('ray_path', [])) // 5
-            features['hit_target'] = q['answer']
-            features['start_dir'] = meta.get('direction')
-
+        # Signature for strict deduplication
+        # Grid hash + Question hash
+        grid_hash = hashlib.md5("".join(sample['grid']).encode()).hexdigest()[:8]
+        features['sig'] = f"{grid_hash}_{q['type']}_{q['answer']}"
+        
+        # Grid Balancer Features
+        features['ans_bucket'] = str(q['answer'])
+        features['ref_bucket'] = 'high' if meta.get('min_reflections', 0) >= 2 else 'low'
+        
         return features
 
-    # ---------- world sampling helpers ----------
-
     def _random_empty_cell(self, world: RayTracingWorld) -> Coord:
-        while True:
+        for _ in range(100):
             r = random.randint(1, world.cfg.rows - 2)
             c = random.randint(1, world.cfg.cols - 2)
-            if world.get_cell((r, c)) == " ":
+            if world.is_empty((r, c)):
                 return (r, c)
+        return (1, 1) # Fallback
+        
+    def _place_corner_mirror(self, world: RayTracingWorld) -> bool:
+        """
+        Places a mirror in a 2x2 block surrounded by 3 walls.
+        CRITICAL: Ensures the 3x3 area (and entry/exit paths) is clear of other walls.
+        Only the 3 structural walls are allowed.
+        """
+        # Try to place
+        for _ in range(50):
+            r = random.randint(2, world.cfg.rows - 4)
+            c = random.randint(2, world.cfg.cols - 4)
+            
+            # Check if area is free of CRITICAL elements (S, Targets)
+            safe_to_place = True
+            for dr in range(-1, 3):
+                for dc in range(-1, 3):
+                    cell = world.get_cell((r+dr, c+dc))
+                    if cell not in [' ', '#']: # If it's S, A, B, or existing Mirror
+                        safe_to_place = False
+                        break
+            if not safe_to_place:
+                continue
+                
+            # Pick a type
+            mtype = random.randint(1, 4)
+            
+            # First, CLEAR the 3x3 area around the target 2x2 block
+            for dr in range(-1, 3):
+                for dc in range(-1, 3):
+                    if world.in_bounds((r+dr, c+dc)):
+                        world.set_cell((r+dr, c+dc), ' ')
 
-    def _add_random_internal_walls(self, world: RayTracingWorld, count: int) -> None:
-        for _ in range(count):
-            pos = self._random_empty_cell(world)
-            world.place_wall(pos)
+            # Now place the structure
+            if mtype == 1: # / at (r,c) -> Needs Left and Top open
+                world.set_cell((r, c), '/')
+                world.set_cell((r, c+1), '#')
+                world.set_cell((r+1, c), '#')
+                world.set_cell((r+1, c+1), '#')
+                world.mirrors[(r, c)] = '/'
+            elif mtype == 2: # \ at (r, c+1) -> Needs Right and Top open
+                world.set_cell((r, c), '#')
+                world.set_cell((r, c+1), '\\')
+                world.set_cell((r+1, c), '#')
+                world.set_cell((r+1, c+1), '#')
+                world.mirrors[(r, c+1)] = '\\'
+            elif mtype == 3: # \ at (r+1, c) -> Needs Left and Bottom open
+                world.set_cell((r, c), '#')
+                world.set_cell((r, c+1), '#')
+                world.set_cell((r+1, c), '\\')
+                world.set_cell((r+1, c+1), '#')
+                world.mirrors[(r+1, c)] = '\\'
+            elif mtype == 4: # / at (r+1, c+1) -> Needs Right and Bottom open
+                world.set_cell((r, c), '#')
+                world.set_cell((r, c+1), '#')
+                world.set_cell((r+1, c), '#')
+                world.set_cell((r+1, c+1), '/')
+                world.mirrors[(r+1, c+1)] = '/'
+                
+            return True
+        return False
 
-    # ---------- difficulty 1: direct visibility ----------
+    # ---------- Generators ----------
 
-    def _generate_direct_visibility(self, sample_id: int) -> Dict:
+    def _generate_direct_visibility(self, sid: int) -> Dict:
         world = RayTracingWorld(self.cfg)
-        self._add_random_internal_walls(world, count=random.randint(5, 12))
-
+        world.generate_structured_map()
+        
         S = self._random_empty_cell(world)
-        world.place_S(S)
-
-        T_name = "T1"
+        world.place_guard(S, "S")
+        
         T = self._random_empty_cell(world)
-        world.place_target(T_name, T)
-
+        world.place_target("T1", T)
+        
         visible, path, blocking = world.line_of_sight(S, T)
-        answer = "visible" if visible else "blocked"
-
-        question = (
-            "From the position of S in the grid, is target T1 directly visible "
-            "(with a clear line of sight), or is the view blocked by walls? "
-            "Answer 'visible' or 'blocked'."
-        )
-
-        sample = {
-            "id": f"ascii_ray_{sample_id:03d}",
+        
+        ans = "visible" if visible else "blocked"
+        q_text = "Is target T1 directly visible from S (straight line)? Answer 'visible' or 'blocked'."
+        
+        return {
+            "id": f"ascii_ray_{sid:03d}",
             "difficulty": 1,
             "grid": world.to_lines(),
             "S": list(S),
-            "targets": {T_name: list(T)},
+            "targets": {"T1": list(T)},
             "mirrors": [],
-            "questions": [
-                {
-                    "type": "direct_visibility",
-                    "question": question,
-                    "answer": answer,
-                    "meta": {
-                        "S": list(S),
-                        "T": list(T),
-                        "los_path": [list(p) for p in path],
-                        "blocking_cells": [
-                            list(p) for p in blocking
-                        ],
-                    },
+            "questions": [{
+                "type": "direct_visibility",
+                "question": q_text,
+                "answer": ans,
+                "meta": {
+                    "blocking_cells": [list(p) for p in blocking]
                 }
-            ],
+            }]
         }
-        return sample
 
-    # ---------- difficulty 2: multi hide / safe position ----------
-
-    def _generate_multi_hide(self, sample_id: int) -> Dict:
+    def _generate_multi_hide(self, sid: int) -> Dict:
         world = RayTracingWorld(self.cfg)
-        self._add_random_internal_walls(world, count=random.randint(8, 16))
-
-        S = self._random_empty_cell(world)
-        world.place_S(S)
-
-        # candidate hiding spots
-        candidates: List[Coord] = []
-        while len(candidates) < 2:
+        world.generate_structured_map()
+        
+        # Place 2 Guards
+        guards = []
+        for i in range(2):
             pos = self._random_empty_cell(world)
-            if pos not in candidates:
-                candidates.append(pos)
+            world.place_guard(pos, f"{i+1}")
+            guards.append(pos)
+            
+        # Generate 3-4 candidates
+        num_candidates = random.randint(3, 4)
+        labels = [chr(ord('A') + i) for i in range(num_candidates)]
+        candidates = [] 
+        
+        for lbl in labels:
+            pos = self._random_empty_cell(world)
+            world.set_cell(pos, lbl) 
+            candidates.append((lbl, pos))
+            
+        # Evaluate visibility
+        # Safe if NOT visible from 1 AND NOT visible from 2
+        safe_labels = []
+        candidate_details = []
+        
+        for lbl, pos in candidates:
+            vis_s1, _, _ = world.line_of_sight(guards[0], pos)
+            vis_s2, _, _ = world.line_of_sight(guards[1], pos)
+            
+            is_safe = (not vis_s1) and (not vis_s2)
+            
+            candidate_details.append({
+                "label": lbl,
+                "pos": list(pos),
+                "visible_from_1": vis_s1,
+                "visible_from_2": vis_s2
+            })
+            
+            if is_safe:
+                safe_labels.append(lbl)
+        
+        if not safe_labels:
+            return None 
 
-        # we do not mark them on the grid as T, keep them visually as empty
-        vis_results = []
-        for pos in candidates:
-            visible, _, _ = world.line_of_sight(S, pos)
-            vis_results.append(visible)
-
-        # choose answer as those that are NOT visible (safer)
-        safe_positions = [pos for pos, vis in zip(candidates, vis_results) if not vis]
-        # if all visible or all blocked (rare), we still give the full list in answer
-        if safe_positions:
-            answer_positions = safe_positions
-        else:
-            answer_positions = candidates
-
-        question = (
-            "You want to hide from S in this grid. You can choose between the "
-            f"two candidate positions {tuple(candidates[0])} and {tuple(candidates[1])}. "
-            "Which position is NOT directly visible from S (i.e., blocked by walls)? "
-            "Answer with the coordinate, e.g., '(r, c)'."
-        )
-
-        sample = {
-            "id": f"ascii_ray_{sample_id:03d}",
+        ans_str = ", ".join(safe_labels)
+        options_str = ", ".join(labels)
+        q_text = (f"There are two guards 1 and 2. Candidate hiding spots are marked {options_str}. "
+                  f"Which of these spots are hidden from BOTH guards (not directly visible from either)? "
+                  f"Answer with the letter(s).")
+        
+        return {
+            "id": f"ascii_ray_{sid:03d}",
             "difficulty": 2,
             "grid": world.to_lines(),
-            "S": list(S),
+            "S": [list(g) for g in guards],
             "targets": {},
             "mirrors": [],
-            "questions": [
-                {
-                    "type": "safe_hide",
-                    "question": question,
-                    "answer": ", ".join(str(tuple(p)) for p in answer_positions),
-                    "meta": {
-                        "S": list(S),
-                        "candidates": [list(p) for p in candidates],
-                        "visibility": vis_results,
-                    },
+            "questions": [{
+                "type": "safe_hide",
+                "question": q_text,
+                "answer": ans_str,
+                "meta": {
+                    "safe_count": len(safe_labels),
+                    "candidates": candidate_details
                 }
-            ],
+            }]
         }
-        return sample
 
-    # ---------- difficulty 3: mirrors & ray tracing ----------
-
-    def _generate_mirror_reflection(self, sample_id: int) -> Optional[Dict]:
-        # Retry until we get a good ray path (at least 1 reflection)
-        for _ in range(50):
-        world = RayTracingWorld(self.cfg)
-        self._add_random_internal_walls(world, count=random.randint(5, 10))
-
-        S = self._random_empty_cell(world)
-        world.place_S(S)
-
-        # place 1-2 targets
-        target_names = ["T1", "T2"]
-        for name in target_names:
-            pos = self._random_empty_cell(world)
-            world.place_target(name, pos)
-
-        # place a few mirrors
-            num_mirrors = random.randint(2, 5) # Increased mirror count
-        mirror_positions: List[Coord] = []
-        for _ in range(num_mirrors):
-            pos = self._random_empty_cell(world)
-            if pos in mirror_positions:
-                continue
-            mtype = random.choice(["/", "\\"])
-            world.place_mirror(pos, mtype)
-            mirror_positions.append(pos)
-
-        # choose a ray direction from 4 cardinal directions
-        directions = {
-            "up": (-1, 0),
-            "down": (1, 0),
-            "left": (0, -1),
-            "right": (0, 1),
-        }
-        dir_name, dir_vec = random.choice(list(directions.items()))
-
-        hit, path, reflections = world.trace_ray(S, dir_vec)
+    def _generate_mirror_reflection(self, sid: int, force_type: str = "any") -> Optional[Dict]:
+        # Retry loop to ensure we get a valid setup
+        # If forcing "yes", we might need many retries to find a connected path
+        max_retries = 200 if force_type == "yes" else 50
+        
+        for _ in range(max_retries):
+            world = RayTracingWorld(self.cfg)
+            world.generate_structured_map()
             
-            # CRITICAL: Difficulty 3 MUST involve reflection.
-            if reflections == 0:
-                continue
+            S = self._random_empty_cell(world)
+            world.place_guard(S, "S")
+            
+            # Place Corner Mirrors
+            # Slightly increase mirror count to boost 'yes' probability
+            for _ in range(random.randint(4, 6)):
+                self._place_corner_mirror(world)
+            
+            # Classify all potential Targets
+            candidates_yes = [] # Blocked directly, but reachable via mirrors
+            candidates_no = []  # Blocked directly, and NOT reachable via mirrors
+            
+            # Check all empty cells
+            for r in range(1, world.cfg.rows - 1):
+                for c in range(1, world.cfg.cols - 1):
+                    pos = (r, c)
+                    if not world.is_empty(pos): continue
+                    if pos == S: continue
+                    
+                    # 1. Check Direct Visibility (Must be BLOCKED)
+                    is_visible, _, _ = world.line_of_sight(S, pos)
+                    if is_visible: 
+                        continue # We don't want simple direct visibility cases
+                    
+                    # 2. Check Mirror Reachability
+                    # Temporarily place T
+                    world.place_target("T", pos)
+                    
+                    reachable = False
+                    path_info = []
+                    
+                    for dname, dvec in [("up", (-1,0)), ("down", (1,0)), ("left", (0,-1)), ("right", (0,1))]:
+                        hit, path, refs = world.trace_ray(S, dvec)
+                        if hit == "T" and refs > 0:
+                            reachable = True
+                            path_info = path
+                            break # One path is enough for "yes"
+                    
+                    del world.targets["T"]
+                    world.set_cell(pos, ' ')
+                    
+                    if reachable:
+                        candidates_yes.append((pos, path_info))
+                    else:
+                        candidates_no.append(pos)
+            
+            # Decide Yes or No sample based on force_type
+            final_type = force_type
+            if final_type == "any":
+                final_type = "yes" if random.random() < 0.5 else "no"
+            
+            if final_type == "yes":
+                if not candidates_yes:
+                    continue # Retry entire map if we need yes but found none
+                chosen_pos, debug_path = random.choice(candidates_yes)
+                ans = "yes"
+                meta_path = [list(p) for p in debug_path]
                 
-            # Soft preference for hits (make 50% of data hits)
-            if hit is None and random.random() < 0.5:
-                continue
+            else: # no
+                if not candidates_no:
+                    # Highly unlikely to have NO 'no' candidates (means perfect coverage), but handle it
+                    continue 
+                chosen_pos = random.choice(candidates_no)
+                ans = "no"
+                meta_path = []
+                
+            world.place_target("T", chosen_pos)
 
-        if hit is None:
-            answer = "none"
-        else:
-            answer = hit
-
-        question = (
-            f"From S, a light ray starts moving {dir_name} and reflects off '/' and '\\' "
-            "mirrors until it hits a wall or leaves the grid. Which target does it hit "
-            "first: T1, T2, or none? Answer 'T1', 'T2', or 'none'."
-        )
-
-        sample = {
-            "id": f"ascii_ray_{sample_id:03d}",
-            "difficulty": 3,
-            "grid": world.to_lines(),
-            "S": list(S),
-            "targets": {name: list(pos) for name, pos in world.targets.items()},
-            "mirrors": [
-                {"pos": list(pos), "type": world.mirrors[pos]} for pos in mirror_positions
-            ],
-            "questions": [
-                {
-                    "type": "mirror_ray",
-                    "question": question,
-                    "answer": answer,
+            q_text = (f"Mirrors '/' and '\\' are placed in corners. "
+                      f"Can a laser shot from S (up, down, left, right) hit target T? "
+                      f"Answer 'yes' or 'no'.")
+            
+            return {
+                "id": f"ascii_ray_{sid:03d}",
+                "difficulty": 3,
+                "grid": world.to_lines(),
+                "S": [list(S)],
+                "targets": {k: list(v) for k,v in world.targets.items()},
+                "mirrors": [{"pos": list(k), "type": v} for k,v in world.mirrors.items()],
+                "questions": [{
+                    "type": "mirror_reachability",
+                    "question": q_text,
+                    "answer": ans,
                     "meta": {
-                        "S": list(S),
-                        "direction": dir_name,
-                        "ray_path": [list(p) for p in path],
-                        "reflections": reflections,
-                    },
-                }
-            ],
-        }
-        return sample
+                        "reachable": (ans == "yes"),
+                        "example_path": meta_path
+                    }
+                }]
+            }
         return None
 
-    # ---------- public dataset API ----------
-
-    def generate_dataset(self, per_difficulty: int = 100) -> List[Dict]:
-        samples: List[Dict] = []
+    def generate_dataset(self, count: int = 300) -> List[Dict]:
+        samples = []
         
-        # Helper to generate batch
-        def generate_batch(diff, gen_func):
-            print(f"Generating difficulty {diff}...")
-            batch = self.sampler.generate_batch(
-                generator_func=gen_func,
-                feature_extractor=self._extract_features,
-                target_count=per_difficulty,
-                max_attempts_factor=20,
-                max_per_feature=5
-            )
-            return batch
-
-        # Difficulty 1
-        samples.extend(generate_batch(1, self._generate_direct_visibility))
+        # Diff 1: 100
+        samples.extend(self.sampler.generate_batch(
+            self._generate_direct_visibility, self._extract_features, count//3, 100, 5
+        ))
         
-        # Difficulty 2
-        samples.extend(generate_batch(2, self._generate_multi_hide))
-
-        # Difficulty 3
-        samples.extend(generate_batch(3, self._generate_mirror_reflection))
-
-        # Re-assign sequential IDs across the whole dataset
-        for i, sample in enumerate(samples):
-            sample['id'] = f"ascii_ray_{i+1:03d}"
-
+        # Diff 2: 100
+        samples.extend(self.sampler.generate_batch(
+            self._generate_multi_hide, self._extract_features, count//3, 100, 5
+        ))
+        
+        # Diff 3: 100 (50 Yes, 50 No)
+        # Generate 50 YES
+        yes_samples = self.sampler.generate_batch(
+            lambda sid: self._generate_mirror_reflection(sid, force_type="yes"), 
+            self._extract_features, count//6, 200, 5
+        )
+        samples.extend(yes_samples)
+        
+        # Generate 50 NO
+        no_samples = self.sampler.generate_batch(
+            lambda sid: self._generate_mirror_reflection(sid, force_type="no"), 
+            self._extract_features, count//6, 200, 5
+        )
+        samples.extend(no_samples)
+        
+        for i, s in enumerate(samples):
+            s['id'] = f"ascii_ray_{i+1:03d}"
+            
         return samples
 
-    def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None) -> str:
-        if out_dir is None:
-             out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_ray_tracing"
-             
+    def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
+        if not out_dir: out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_ray_tracing"
         os.makedirs(out_dir, exist_ok=True)
-        path = os.path.join(out_dir, "ascii_ray_tracing_dataset.json")
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(dataset, f, ensure_ascii=False, indent=2)
-
-        print(f"Dataset saved to {path}")
-        print(f"Total samples: {len(dataset)}")
-
-        # simple stats
-        diff_counts: Dict[int, int] = {}
-        qtype_counts: Dict[str, int] = {}
-        for s in dataset:
-            d = s["difficulty"]
-            diff_counts[d] = diff_counts.get(d, 0) + 1
-            for q in s["questions"]:
-                t = q["type"]
-                qtype_counts[t] = qtype_counts.get(t, 0) + 1
-
-        print("\n=== Difficulty distribution ===")
-        for d, c in sorted(diff_counts.items()):
-            print(f"  {d}: {c}")
-        print("=== Question type distribution ===")
-        for t, c in qtype_counts.items():
-            print(f"  {t}: {c}")
-
-        return path
-
+        with open(os.path.join(out_dir, "ascii_ray_tracing_dataset.json"), 'w', encoding='utf-8') as f:
+            json.dump(dataset, f, indent=2, ensure_ascii=False)
+        print(f"Saved {len(dataset)} samples.")
 
 if __name__ == "__main__":
     gen = AsciiRayTracingGenerator()
-
-    # preview
-    sample = gen._generate_direct_visibility(1)
-    print("=== Direct visibility sample ===")
-    print("\n".join(sample["grid"]))
-    print(sample["questions"][0]["question"])
-    print("Answer:", sample["questions"][0]["answer"])
-    print()
-
-    print("Generating full dataset (300 samples)...")
-    ds = gen.generate_dataset(per_difficulty=100)
+    ds = gen.generate_dataset(300)
     gen.save_dataset(ds)

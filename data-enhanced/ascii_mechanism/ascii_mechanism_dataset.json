@@ -1,0 +1,8843 @@
+[
+  {
+    "id": "ascii_mech_001",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G1 [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "X [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G1 rotates counterclockwise, in which direction does gear X rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G1",
+        "g2": "X"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_002",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " Z  <==>  X  <==>  B"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Z rotates counterclockwise, do gears Z and X rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Z",
+        "g2": "X",
+        "g3": "B"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_003",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "C [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "Z [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear C rotates clockwise, do gears Z and C rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "Z"
+      },
+      "drive_gear": "C",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_004",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "H===P <==> M",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear H rotates clockwise, in which direction does gear P rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "H",
+        "g2": "P",
+        "g3": "M"
+      },
+      "drive_gear": "H",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_005",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- S1",
+      "      / (Belt)",
+      "Y o",
+      "      \\ (Belt)",
+      "       \\-- G3"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear Y rotates clockwise, in which direction does gear G3 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Y",
+        "g2": "S1",
+        "g3": "G3"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_006",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G4(20t) <==> Z(10t)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G4 rotates clockwise, do gears G4 and Z rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G4",
+        "g2": "Z"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_007",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "B===F <==> C",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear B rotates counterclockwise, in which direction does gear C rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "B",
+        "g2": "F",
+        "g3": "C"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_008",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M1===H <==> A",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M1 rotates clockwise, do gears A and M1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M1",
+        "g2": "H",
+        "g3": "A"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_009",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- G",
+      "      / (Belt)",
+      "P o",
+      "      \\ (Belt)",
+      "       \\-- B"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear P rotates clockwise, in which direction does gear G rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "P",
+        "g2": "G",
+        "g3": "B"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_010",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G4(20t) <==> M2(10t)"
+    ],
+    "questions": [
+      {
+        "type": "ratio",
+        "question": "Gear M2 has 10 teeth and gear G4 has 20 teeth. If M2 makes 1 full rotation, how many rotations does G4 make?",
+        "answer": "0.5"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G4",
+        "g2": "M2"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_011",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G4===M2 <==> G2",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G4 rotates counterclockwise, in which direction does gear M2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G4",
+        "g2": "M2",
+        "g3": "G2"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_012",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "P===A <==> G1",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear P rotates counterclockwise, do gears G1 and A rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "P",
+        "g2": "A",
+        "g3": "G1"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_013",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "C [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "M2 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear C rotates clockwise, in which direction does gear M2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "M2"
+      },
+      "drive_gear": "C",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_014",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G4 [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "G1 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G4 rotates clockwise, do gears G1 and G4 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G4",
+        "g2": "G1"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_015",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " M1  <==>  Y  <==>  G2"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M1 rotates counterclockwise, in which direction does gear Y rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M1",
+        "g2": "Y",
+        "g3": "G2"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_016",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " S1  <==>  G2  <==>  E"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates counterclockwise, in which direction does gear E rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "G2",
+        "g3": "E"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_017",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "B(20t) <==> Z(10t)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear B rotates clockwise, in which direction does gear Z rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "B",
+        "g2": "Z"
+      },
+      "drive_gear": "B",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_018",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G3===M <==> M2",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates clockwise, in which direction does gear M2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G3",
+        "g2": "M",
+        "g3": "M2"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_019",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- G3",
+      "      / (Belt)",
+      "X o",
+      "      \\ (Belt)",
+      "       \\-- G4"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear X rotates clockwise, do gears G3 and X rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "G3",
+        "g3": "G4"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_020",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " F  <==>  D  <==>  G4"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear F rotates clockwise, do gears G4 and F rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "F",
+        "g2": "D",
+        "g3": "G4"
+      },
+      "drive_gear": "F",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_021",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M2===Z <==> G4",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M2 rotates counterclockwise, in which direction does gear Z rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M2",
+        "g2": "Z",
+        "g3": "G4"
+      },
+      "drive_gear": "M2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_022",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- B",
+      "      / (Belt)",
+      "G4 o",
+      "      \\ (Belt)",
+      "       \\-- F"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G4 rotates counterclockwise, in which direction does gear F rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G4",
+        "g2": "B",
+        "g3": "F"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_023",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "B(20t) <==> M2(10t)"
+    ],
+    "questions": [
+      {
+        "type": "ratio",
+        "question": "Gear M2 has 10 teeth and gear B has 20 teeth. If M2 makes 1 full rotation, how many rotations does B make?",
+        "answer": "0.5"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "B",
+        "g2": "M2"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_024",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G3 [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "M2 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates counterclockwise, in which direction does gear M2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G3",
+        "g2": "M2"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_025",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- Z",
+      "      / (Belt)",
+      "X o",
+      "      \\ (Belt)",
+      "       \\-- G2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear X rotates counterclockwise, do gears Z and X rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "Z",
+        "g3": "G2"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_026",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "Y===G1 <==> C",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Y rotates counterclockwise, do gears C and Y rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Y",
+        "g2": "G1",
+        "g3": "C"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_027",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- M2",
+      "      / (Belt)",
+      "P o",
+      "      \\ (Belt)",
+      "       \\-- S1"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear P rotates clockwise, do gears P and M2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "P",
+        "g2": "M2",
+        "g3": "S1"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_028",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "H [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "E [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear H rotates clockwise, do gears E and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "H",
+        "g2": "E"
+      },
+      "drive_gear": "H",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_029",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M===P <==> G3",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M rotates counterclockwise, in which direction does gear P rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "P",
+        "g3": "G3"
+      },
+      "drive_gear": "M",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_030",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- Y",
+      "      / (Belt)",
+      "S2 o",
+      "      \\ (Belt)",
+      "       \\-- H"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear S2 rotates clockwise, do gears Y and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S2",
+        "g2": "Y",
+        "g3": "H"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_031",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- G2",
+      "      / (Belt)",
+      "M o",
+      "      \\ (Belt)",
+      "       \\-- F"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M rotates clockwise, in which direction does gear G2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "G2",
+        "g3": "F"
+      },
+      "drive_gear": "M",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_032",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " H  <==>  E  <==>  G1"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear H rotates clockwise, in which direction does gear E rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "H",
+        "g2": "E",
+        "g3": "G1"
+      },
+      "drive_gear": "H",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_033",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- M1",
+      "      / (Belt)",
+      "S1 o",
+      "      \\ (Belt)",
+      "       \\-- G1"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates counterclockwise, in which direction does gear M1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "M1",
+        "g3": "G1"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_034",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "X===G4 <==> H",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates counterclockwise, in which direction does gear G4 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "G4",
+        "g3": "H"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_035",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "X===F <==> M2",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates counterclockwise, in which direction does gear F rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "F",
+        "g3": "M2"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_036",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- G4",
+      "      / (Belt)",
+      "S1 o",
+      "      \\ (Belt)",
+      "       \\-- Y"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates counterclockwise, in which direction does gear G4 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "G4",
+        "g3": "Y"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_037",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- X",
+      "      / (Belt)",
+      "M o",
+      "      \\ (Belt)",
+      "       \\-- G3"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M rotates clockwise, do gears M and G3 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "X",
+        "g3": "G3"
+      },
+      "drive_gear": "M",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_038",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "Y(20t) <==> S2(10t)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Y rotates clockwise, do gears S2 and Y rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Y",
+        "g2": "S2"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_039",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "X(20t) <==> E(10t)"
+    ],
+    "questions": [
+      {
+        "type": "ratio",
+        "question": "Gear X has 20 teeth and gear E has 10 teeth. If X makes 1 full rotation, how many rotations does E make?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "E"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_040",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G4===P <==> Z",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G4 rotates counterclockwise, in which direction does gear P rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G4",
+        "g2": "P",
+        "g3": "Z"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_041",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "P===Z <==> Y",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear P rotates counterclockwise, do gears Y and Z rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "P",
+        "g2": "Z",
+        "g3": "Y"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_042",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- M1",
+      "      / (Belt)",
+      "Z o",
+      "      \\ (Belt)",
+      "       \\-- S2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Z rotates clockwise, do gears S2 and M1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Z",
+        "g2": "M1",
+        "g3": "S2"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_043",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "C(20t) <==> Z(10t)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear C rotates counterclockwise, do gears C and Z rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "Z"
+      },
+      "drive_gear": "C",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_044",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M1===E <==> G2",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M1 rotates counterclockwise, in which direction does gear E rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M1",
+        "g2": "E",
+        "g3": "G2"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_045",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " G1  <==>  M2  <==>  M1"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G1 rotates clockwise, in which direction does gear M2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G1",
+        "g2": "M2",
+        "g3": "M1"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_046",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "C(20t) <==> Z(10t)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear C rotates clockwise, do gears C and Z rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "Z"
+      },
+      "drive_gear": "C",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_047",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "H [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "G [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear H rotates counterclockwise, in which direction does gear G rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "H",
+        "g2": "G"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_048",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " G2  <==>  F  <==>  P"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G2 rotates clockwise, in which direction does gear P rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G2",
+        "g2": "F",
+        "g3": "P"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_049",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "X(20t) <==> S2(10t)"
+    ],
+    "questions": [
+      {
+        "type": "ratio",
+        "question": "Gear X has 20 teeth and gear S2 has 10 teeth. If X makes 1 full rotation, how many rotations does S2 make?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "S2"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_050",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- G1",
+      "      / (Belt)",
+      "M2 o",
+      "      \\ (Belt)",
+      "       \\-- P"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M2 rotates counterclockwise, in which direction does gear G1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M2",
+        "g2": "G1",
+        "g3": "P"
+      },
+      "drive_gear": "M2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_051",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G2 [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "H [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G2 rotates counterclockwise, do gears G2 and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G2",
+        "g2": "H"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_052",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- A",
+      "      / (Belt)",
+      "S1 o",
+      "      \\ (Belt)",
+      "       \\-- C"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates clockwise, in which direction does gear A rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "A",
+        "g3": "C"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_053",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " Y  <==>  D  <==>  G3"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Y rotates clockwise, do gears Y and G3 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Y",
+        "g2": "D",
+        "g3": "G3"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_054",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " S2  <==>  E  <==>  A"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S2 rotates clockwise, in which direction does gear E rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S2",
+        "g2": "E",
+        "g3": "A"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_055",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " M  <==>  G4  <==>  B"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M rotates clockwise, do gears B and G4 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "G4",
+        "g3": "B"
+      },
+      "drive_gear": "M",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_056",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- F",
+      "      / (Belt)",
+      "C o",
+      "      \\ (Belt)",
+      "       \\-- Y"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear C rotates counterclockwise, in which direction does gear F rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "F",
+        "g3": "Y"
+      },
+      "drive_gear": "C",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_057",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " M  <==>  S2  <==>  C"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M rotates clockwise, do gears M and C rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "S2",
+        "g3": "C"
+      },
+      "drive_gear": "M",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_058",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " D  <==>  S2  <==>  G1"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear D rotates clockwise, do gears D and S2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "D",
+        "g2": "S2",
+        "g3": "G1"
+      },
+      "drive_gear": "D",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_059",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "S1===Y <==> Z",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates counterclockwise, in which direction does gear Z rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "Y",
+        "g3": "Z"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_060",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " X  <==>  H  <==>  P"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear X rotates counterclockwise, do gears P and X rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "H",
+        "g3": "P"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_061",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "A [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "M2 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear A rotates counterclockwise, do gears A and M2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "A",
+        "g2": "M2"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_062",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "S1 [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "B [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates clockwise, in which direction does gear B rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "B"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_063",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "B(20t) <==> G4(10t)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear B rotates counterclockwise, do gears B and G4 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "B",
+        "g2": "G4"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_064",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " S1  <==>  M2  <==>  G"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates clockwise, in which direction does gear M2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "M2",
+        "g3": "G"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_065",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "A [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "P [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear A rotates clockwise, in which direction does gear P rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "A",
+        "g2": "P"
+      },
+      "drive_gear": "A",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_066",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "Y [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "G1 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Y rotates counterclockwise, do gears G1 and Y rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Y",
+        "g2": "G1"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_067",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "S1(20t) <==> C(10t)"
+    ],
+    "questions": [
+      {
+        "type": "ratio",
+        "question": "Gear S1 has 20 teeth and gear C has 10 teeth. If S1 makes 1 full rotation, how many rotations does C make?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "C"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_068",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "A [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "S1 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear A rotates counterclockwise, do gears S1 and A rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "A",
+        "g2": "S1"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_069",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "H(20t) <==> G(10t)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear H rotates counterclockwise, do gears H and G rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "H",
+        "g2": "G"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_070",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " E  <==>  S2  <==>  G"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear E rotates clockwise, do gears G and S2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "E",
+        "g2": "S2",
+        "g3": "G"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_071",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- G",
+      "      / (Belt)",
+      "G2 o",
+      "      \\ (Belt)",
+      "       \\-- E"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G2 rotates counterclockwise, in which direction does gear E rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G2",
+        "g2": "G",
+        "g3": "E"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_072",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "F(20t) <==> S1(10t)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear F rotates counterclockwise, in which direction does gear S1 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "F",
+        "g2": "S1"
+      },
+      "drive_gear": "F",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_073",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G3 [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "E [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates counterclockwise, in which direction does gear E rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G3",
+        "g2": "E"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_074",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M1 [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "G [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M1 rotates clockwise, in which direction does gear G rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M1",
+        "g2": "G"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_075",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " A  <==>  D  <==>  X"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear A rotates clockwise, in which direction does gear D rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "A",
+        "g2": "D",
+        "g3": "X"
+      },
+      "drive_gear": "A",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_076",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " F  <==>  G1  <==>  G3"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear F rotates clockwise, in which direction does gear G3 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "F",
+        "g2": "G1",
+        "g3": "G3"
+      },
+      "drive_gear": "F",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_077",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "X [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "S2 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates clockwise, in which direction does gear S2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "S2"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_078",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "C [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "G3 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear C rotates counterclockwise, do gears G3 and C rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "G3"
+      },
+      "drive_gear": "C",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_079",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "A [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "H [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear A rotates counterclockwise, in which direction does gear H rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "A",
+        "g2": "H"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_080",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "X===S1 <==> G2",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates clockwise, in which direction does gear G2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "S1",
+        "g3": "G2"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_081",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- G1",
+      "      / (Belt)",
+      "M2 o",
+      "      \\ (Belt)",
+      "       \\-- M"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M2 rotates counterclockwise, do gears M and G1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M2",
+        "g2": "G1",
+        "g3": "M"
+      },
+      "drive_gear": "M2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_082",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "S2(20t) <==> Y(10t)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S2 rotates counterclockwise, in which direction does gear Y rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S2",
+        "g2": "Y"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_083",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "E [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "M1 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear E rotates clockwise, do gears E and M1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "E",
+        "g2": "M1"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_084",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "F [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "G3 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear F rotates counterclockwise, do gears F and G3 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "F",
+        "g2": "G3"
+      },
+      "drive_gear": "F",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_085",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " E  <==>  B  <==>  Y"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear E rotates clockwise, in which direction does gear B rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "E",
+        "g2": "B",
+        "g3": "Y"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_086",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "S2===Z <==> P",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S2 rotates counterclockwise, in which direction does gear P rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S2",
+        "g2": "Z",
+        "g3": "P"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_087",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " G  <==>  G4  <==>  E"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G rotates clockwise, in which direction does gear E rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G",
+        "g2": "G4",
+        "g3": "E"
+      },
+      "drive_gear": "G",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_088",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "G1 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M rotates counterclockwise, in which direction does gear G1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "G1"
+      },
+      "drive_gear": "M",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_089",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " G2  <==>  Y  <==>  D"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G2 rotates clockwise, do gears Y and G2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G2",
+        "g2": "Y",
+        "g3": "D"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_090",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "C===G <==> A",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear C rotates clockwise, do gears C and G rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "G",
+        "g3": "A"
+      },
+      "drive_gear": "C",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_091",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "/-- E",
+      "      / (Belt)",
+      "P o",
+      "      \\ (Belt)",
+      "       \\-- S2"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear P rotates counterclockwise, in which direction does gear S2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 4,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "P",
+        "g2": "E",
+        "g3": "S2"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_092",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "[Motor]      [Idler]      [Load]",
+      " Z  <==>  F  <==>  S2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Z rotates counterclockwise, do gears Z and S2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 0,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Z",
+        "g2": "F",
+        "g3": "S2"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_093",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "G3===M1 <==> E",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates counterclockwise, in which direction does gear M1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G3",
+        "g2": "M1",
+        "g3": "E"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_094",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M===G <==> Y",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M rotates counterclockwise, in which direction does gear Y rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "G",
+        "g3": "Y"
+      },
+      "drive_gear": "M",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_095",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "F(20t) <==> B(10t)"
+    ],
+    "questions": [
+      {
+        "type": "ratio",
+        "question": "Gear F has 20 teeth and gear B has 10 teeth. If F makes 1 full rotation, how many rotations does B make?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "F",
+        "g2": "B"
+      },
+      "drive_gear": "F",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_096",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M1 [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "G3 [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M1 rotates clockwise, in which direction does gear G3 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M1",
+        "g2": "G3"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_097",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "X [Driver]",
+      " |",
+      " | (Belt)",
+      " v",
+      "H [Follower]"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear X rotates counterclockwise, do gears X and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 1,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "H"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_098",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "P(20t) <==> G2(10t)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear P rotates counterclockwise, in which direction does gear G2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 3,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "P",
+        "g2": "G2"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_099",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "D===G3 <==> G1",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear D rotates counterclockwise, do gears G3 and D rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "D",
+        "g2": "G3",
+        "g3": "G1"
+      },
+      "drive_gear": "D",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_100",
+    "difficulty": 1,
+    "mechanism_ascii": [
+      "M===G1 <==> C",
+      "(Shaft)      (Mesh)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M rotates counterclockwise, do gears M and C rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 2,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "G1",
+        "g3": "C"
+      },
+      "drive_gear": "M",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_101",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "G4 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | G2| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G4 rotates clockwise, do gears G4 and G2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "G4",
+        "g2": "G2"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_102",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "S1 (Big)",
+      "  |",
+      "  +===G4 (Small) <==> X",
+      "  |",
+      "  +===Y (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates clockwise, in which direction does gear X rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "S1",
+        "g2": "G4",
+        "g3": "X",
+        "g4": "Y"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_103",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G1 >----X----< G3",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G1 rotates counterclockwise, in which direction does gear G3 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G1",
+        "g2": "G3"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_104",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Y",
+      "        /",
+      "E <==+",
+      "        \\",
+      "         G2 <==> P"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear E rotates clockwise, in which direction does gear G2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "E",
+        "g2": "Y",
+        "g3": "G2",
+        "g4": "P"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_105",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "F (Big)",
+      "  |",
+      "  +===M1 (Small) <==> A",
+      "  |",
+      "  +===Y (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear F rotates counterclockwise, in which direction does gear A rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "F",
+        "g2": "M1",
+        "g3": "A",
+        "g4": "Y"
+      },
+      "drive_gear": "F",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_106",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "M2",
+      "        /",
+      "G3 <==+",
+      "        \\",
+      "         S2 <==> D"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G3 rotates counterclockwise, do gears D and S2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G3",
+        "g2": "M2",
+        "g3": "S2",
+        "g4": "D"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_107",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "M >----X----< G3",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M rotates counterclockwise, do gears G3 and M rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "M",
+        "g2": "G3"
+      },
+      "drive_gear": "M",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_108",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "S2 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | X| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S2 rotates counterclockwise, in which direction does gear X rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "S2",
+        "g2": "X"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_109",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "X (Big)",
+      "  |",
+      "  +===G3 (Small) <==> M1",
+      "  |",
+      "  +===M2 (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates clockwise, in which direction does gear M2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "X",
+        "g2": "G3",
+        "g3": "M1",
+        "g4": "M2"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_110",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "C (Big)",
+      "  |",
+      "  +===G2 (Small) <==> S1",
+      "  |",
+      "  +===S2 (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear C rotates clockwise, in which direction does gear S2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "C",
+        "g2": "G2",
+        "g3": "S1",
+        "g4": "S2"
+      },
+      "drive_gear": "C",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_111",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "F",
+      "        /",
+      "H <==+",
+      "        \\",
+      "         G1 <==> G2"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear H rotates clockwise, in which direction does gear G1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "H",
+        "g2": "F",
+        "g3": "G1",
+        "g4": "G2"
+      },
+      "drive_gear": "H",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_112",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "G3 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | S2| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G3 rotates counterclockwise, do gears S2 and G3 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "G3",
+        "g2": "S2"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_113",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G3 (Big)",
+      "  |",
+      "  +===B (Small) <==> G1",
+      "  |",
+      "  +===P (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates counterclockwise, in which direction does gear B rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G3",
+        "g2": "B",
+        "g3": "G1",
+        "g4": "P"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_114",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "P | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | G3| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear P rotates clockwise, in which direction does gear G3 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "P",
+        "g2": "G3"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_115",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Z (Big)",
+      "  |",
+      "  +===A (Small) <==> E",
+      "  |",
+      "  +===H (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear Z rotates counterclockwise, in which direction does gear A rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "Z",
+        "g2": "A",
+        "g3": "E",
+        "g4": "H"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_116",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "S2",
+      "        /",
+      "A <==+",
+      "        \\",
+      "         C <==> S1"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear A rotates counterclockwise, do gears S1 and A rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "A",
+        "g2": "S2",
+        "g3": "C",
+        "g4": "S1"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_117",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G >----X----< M1",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G rotates clockwise, in which direction does gear M1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G",
+        "g2": "M1"
+      },
+      "drive_gear": "G",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_118",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G2 >----X----< M",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G2 rotates counterclockwise, in which direction does gear M rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G2",
+        "g2": "M"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_119",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "G4 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | S2| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G4 rotates counterclockwise, do gears S2 and G4 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "G4",
+        "g2": "S2"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_120",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G3 (Big)",
+      "  |",
+      "  +===H (Small) <==> C",
+      "  |",
+      "  +===A (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates counterclockwise, in which direction does gear C rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G3",
+        "g2": "H",
+        "g3": "C",
+        "g4": "A"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_121",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "P",
+      "        /",
+      "G4 <==+",
+      "        \\",
+      "         G1 <==> A"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G4 rotates clockwise, in which direction does gear P rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G4",
+        "g2": "P",
+        "g3": "G1",
+        "g4": "A"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_122",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "M1 (Big)",
+      "  |",
+      "  +===C (Small) <==> M2",
+      "  |",
+      "  +===G (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M1 rotates clockwise, in which direction does gear C rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "M1",
+        "g2": "C",
+        "g3": "M2",
+        "g4": "G"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_123",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G3",
+      "        /",
+      "M1 <==+",
+      "        \\",
+      "         A <==> S2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M1 rotates clockwise, do gears S2 and G3 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "M1",
+        "g2": "G3",
+        "g3": "A",
+        "g4": "S2"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_124",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "C >----X----< G",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear C rotates counterclockwise, do gears C and G rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "G"
+      },
+      "drive_gear": "C",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_125",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G >----X----< F",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G rotates counterclockwise, in which direction does gear F rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G",
+        "g2": "F"
+      },
+      "drive_gear": "G",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_126",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G1 >----X----< S1",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G1 rotates clockwise, do gears G1 and S1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G1",
+        "g2": "S1"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_127",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G1",
+      "        /",
+      "G4 <==+",
+      "        \\",
+      "         M <==> C"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G4 rotates counterclockwise, in which direction does gear M rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G4",
+        "g2": "G1",
+        "g3": "M",
+        "g4": "C"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_128",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "B | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | S2| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear B rotates clockwise, do gears S2 and B rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "B",
+        "g2": "S2"
+      },
+      "drive_gear": "B",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_129",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "D (Big)",
+      "  |",
+      "  +===S1 (Small) <==> B",
+      "  |",
+      "  +===G1 (Small)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear D rotates clockwise, do gears D and S1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "D",
+        "g2": "S1",
+        "g3": "B",
+        "g4": "G1"
+      },
+      "drive_gear": "D",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_130",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G2",
+      "        /",
+      "M2 <==+",
+      "        \\",
+      "         S2 <==> A"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M2 rotates clockwise, in which direction does gear S2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "M2",
+        "g2": "G2",
+        "g3": "S2",
+        "g4": "A"
+      },
+      "drive_gear": "M2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_131",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "S2 >----X----< G4",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S2 rotates clockwise, in which direction does gear G4 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S2",
+        "g2": "G4"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_132",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G2 (Big)",
+      "  |",
+      "  +===E (Small) <==> H",
+      "  |",
+      "  +===G (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G2 rotates clockwise, in which direction does gear H rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G2",
+        "g2": "E",
+        "g3": "H",
+        "g4": "G"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_133",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "H | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | M2| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear H rotates clockwise, do gears M2 and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "H",
+        "g2": "M2"
+      },
+      "drive_gear": "H",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_134",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "D >----X----< S2",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear D rotates counterclockwise, do gears D and S2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "D",
+        "g2": "S2"
+      },
+      "drive_gear": "D",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_135",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G3",
+      "        /",
+      "F <==+",
+      "        \\",
+      "         B <==> S2"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear F rotates clockwise, in which direction does gear G3 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "F",
+        "g2": "G3",
+        "g3": "B",
+        "g4": "S2"
+      },
+      "drive_gear": "F",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_136",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "H >----X----< M1",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear H rotates counterclockwise, do gears M1 and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "H",
+        "g2": "M1"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_137",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G1 (Big)",
+      "  |",
+      "  +===A (Small) <==> C",
+      "  |",
+      "  +===M (Small)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G1 rotates counterclockwise, do gears G1 and A rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G1",
+        "g2": "A",
+        "g3": "C",
+        "g4": "M"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_138",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "H | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | F| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear H rotates clockwise, do gears F and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "H",
+        "g2": "F"
+      },
+      "drive_gear": "H",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_139",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Y",
+      "        /",
+      "A <==+",
+      "        \\",
+      "         G1 <==> B"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear A rotates counterclockwise, do gears A and Y rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "A",
+        "g2": "Y",
+        "g3": "G1",
+        "g4": "B"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_140",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "F",
+      "        /",
+      "C <==+",
+      "        \\",
+      "         E <==> Y"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear C rotates counterclockwise, in which direction does gear F rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "C",
+        "g2": "F",
+        "g3": "E",
+        "g4": "Y"
+      },
+      "drive_gear": "C",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_141",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "X | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | F| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear X rotates clockwise, do gears X and F rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "X",
+        "g2": "F"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_142",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "X (Big)",
+      "  |",
+      "  +===A (Small) <==> Z",
+      "  |",
+      "  +===F (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates counterclockwise, in which direction does gear Z rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "X",
+        "g2": "A",
+        "g3": "Z",
+        "g4": "F"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_143",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "S1 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | Y| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear S1 rotates counterclockwise, do gears Y and S1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "S1",
+        "g2": "Y"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_144",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Z",
+      "        /",
+      "G <==+",
+      "        \\",
+      "         H <==> A"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G rotates counterclockwise, do gears H and A rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G",
+        "g2": "Z",
+        "g3": "H",
+        "g4": "A"
+      },
+      "drive_gear": "G",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_145",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "M",
+      "        /",
+      "P <==+",
+      "        \\",
+      "         M2 <==> Y"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear P rotates counterclockwise, do gears P and M rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "P",
+        "g2": "M",
+        "g3": "M2",
+        "g4": "Y"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_146",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "S2",
+      "        /",
+      "A <==+",
+      "        \\",
+      "         G1 <==> P"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear A rotates counterclockwise, in which direction does gear S2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "A",
+        "g2": "S2",
+        "g3": "G1",
+        "g4": "P"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_147",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "S1 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | G4| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear S1 rotates clockwise, do gears S1 and G4 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "S1",
+        "g2": "G4"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_148",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "M | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | H| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M rotates counterclockwise, do gears H and M rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "M",
+        "g2": "H"
+      },
+      "drive_gear": "M",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_149",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "H | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | B| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear H rotates counterclockwise, do gears B and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "H",
+        "g2": "B"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_150",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "A",
+      "        /",
+      "S2 <==+",
+      "        \\",
+      "         D <==> M2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear S2 rotates counterclockwise, do gears M2 and A rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "S2",
+        "g2": "A",
+        "g3": "D",
+        "g4": "M2"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_151",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "G3 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | Z| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates clockwise, in which direction does gear Z rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "G3",
+        "g2": "Z"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_152",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G3",
+      "        /",
+      "A <==+",
+      "        \\",
+      "         F <==> G2"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear A rotates counterclockwise, in which direction does gear G2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "A",
+        "g2": "G3",
+        "g3": "F",
+        "g4": "G2"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_153",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "E >----X----< X",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear E rotates clockwise, do gears E and X rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "E",
+        "g2": "X"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_154",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "X (Big)",
+      "  |",
+      "  +===S2 (Small) <==> P",
+      "  |",
+      "  +===G3 (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates clockwise, in which direction does gear P rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "X",
+        "g2": "S2",
+        "g3": "P",
+        "g4": "G3"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_155",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Z >----X----< M1",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear Z rotates clockwise, in which direction does gear M1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Z",
+        "g2": "M1"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_156",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "G1 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | X| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G1 rotates counterclockwise, in which direction does gear X rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "G1",
+        "g2": "X"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_157",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "C >----X----< G1",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear C rotates clockwise, in which direction does gear G1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "G1"
+      },
+      "drive_gear": "C",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_158",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "A | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | E| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear A rotates counterclockwise, in which direction does gear E rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "A",
+        "g2": "E"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_159",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "B",
+      "        /",
+      "F <==+",
+      "        \\",
+      "         X <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear F rotates clockwise, do gears B and X rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "F",
+        "g2": "B",
+        "g3": "X",
+        "g4": "G4"
+      },
+      "drive_gear": "F",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_160",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "C >----X----< A",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear C rotates counterclockwise, in which direction does gear A rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "C",
+        "g2": "A"
+      },
+      "drive_gear": "C",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_161",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "B (Big)",
+      "  |",
+      "  +===A (Small) <==> D",
+      "  |",
+      "  +===M1 (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear B rotates clockwise, in which direction does gear A rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "B",
+        "g2": "A",
+        "g3": "D",
+        "g4": "M1"
+      },
+      "drive_gear": "B",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_162",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "B (Big)",
+      "  |",
+      "  +===G1 (Small) <==> D",
+      "  |",
+      "  +===E (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear B rotates clockwise, in which direction does gear E rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "B",
+        "g2": "G1",
+        "g3": "D",
+        "g4": "E"
+      },
+      "drive_gear": "B",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_163",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "F",
+      "        /",
+      "G2 <==+",
+      "        \\",
+      "         B <==> D"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G2 rotates clockwise, do gears F and B rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G2",
+        "g2": "F",
+        "g3": "B",
+        "g4": "D"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_164",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G4",
+      "        /",
+      "B <==+",
+      "        \\",
+      "         G2 <==> M2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear B rotates counterclockwise, do gears M2 and G4 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "B",
+        "g2": "G4",
+        "g3": "G2",
+        "g4": "M2"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_165",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G3 >----X----< S2",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates counterclockwise, in which direction does gear S2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G3",
+        "g2": "S2"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_166",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "E >----X----< G3",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear E rotates counterclockwise, do gears E and G3 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "E",
+        "g2": "G3"
+      },
+      "drive_gear": "E",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_167",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "P >----X----< Z",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear P rotates clockwise, in which direction does gear Z rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "P",
+        "g2": "Z"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_168",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "G | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | P| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G rotates clockwise, in which direction does gear P rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "G",
+        "g2": "P"
+      },
+      "drive_gear": "G",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_169",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Z (Big)",
+      "  |",
+      "  +===X (Small) <==> D",
+      "  |",
+      "  +===E (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear Z rotates counterclockwise, in which direction does gear D rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "Z",
+        "g2": "X",
+        "g3": "D",
+        "g4": "E"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_170",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "B >----X----< E",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear B rotates counterclockwise, do gears B and E rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "B",
+        "g2": "E"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_171",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Y >----X----< G1",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Y rotates clockwise, do gears G1 and Y rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "Y",
+        "g2": "G1"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_172",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "B | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | P| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear B rotates clockwise, do gears B and P rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "B",
+        "g2": "P"
+      },
+      "drive_gear": "B",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_173",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "Z | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | S1| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear Z rotates clockwise, in which direction does gear S1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "Z",
+        "g2": "S1"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_174",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "F | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | G2| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear F rotates counterclockwise, in which direction does gear G2 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "F",
+        "g2": "G2"
+      },
+      "drive_gear": "F",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_175",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G2 >----X----< S1",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G2 rotates clockwise, do gears S1 and G2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G2",
+        "g2": "S1"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_176",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "X >----X----< G3",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates counterclockwise, in which direction does gear G3 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "X",
+        "g2": "G3"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_177",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "P | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | B| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear P rotates clockwise, do gears P and B rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "P",
+        "g2": "B"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_178",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Y",
+      "        /",
+      "D <==+",
+      "        \\",
+      "         B <==> H"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear D rotates counterclockwise, in which direction does gear H rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "D",
+        "g2": "Y",
+        "g3": "B",
+        "g4": "H"
+      },
+      "drive_gear": "D",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_179",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "Z",
+      "        /",
+      "G1 <==+",
+      "        \\",
+      "         C <==> D"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G1 rotates clockwise, in which direction does gear C rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G1",
+        "g2": "Z",
+        "g3": "C",
+        "g4": "D"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_180",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G4",
+      "        /",
+      "M1 <==+",
+      "        \\",
+      "         M2 <==> G"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M1 rotates counterclockwise, do gears M1 and M2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "M1",
+        "g2": "G4",
+        "g3": "M2",
+        "g4": "G"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_181",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "H",
+      "        /",
+      "Y <==+",
+      "        \\",
+      "         M1 <==> M2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Y rotates clockwise, do gears M2 and M1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "Y",
+        "g2": "H",
+        "g3": "M1",
+        "g4": "M2"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_182",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G2 (Big)",
+      "  |",
+      "  +===S1 (Small) <==> A",
+      "  |",
+      "  +===M1 (Small)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G2 rotates clockwise, in which direction does gear M1 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "G2",
+        "g2": "S1",
+        "g3": "A",
+        "g4": "M1"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_183",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "D >----X----< S1",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear D rotates clockwise, do gears S1 and D rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "D",
+        "g2": "S1"
+      },
+      "drive_gear": "D",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_184",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "D | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | M| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear D rotates counterclockwise, do gears D and M rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "D",
+        "g2": "M"
+      },
+      "drive_gear": "D",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_185",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "Z | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | G3| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear Z rotates clockwise, in which direction does gear G3 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "Z",
+        "g2": "G3"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_186",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "X (Big)",
+      "  |",
+      "  +===Z (Small) <==> B",
+      "  |",
+      "  +===G2 (Small)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear X rotates clockwise, do gears B and Z rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "X",
+        "g2": "Z",
+        "g3": "B",
+        "g4": "G2"
+      },
+      "drive_gear": "X",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_187",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "P >----X----< A",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear P rotates counterclockwise, in which direction does gear A rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "P",
+        "g2": "A"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_188",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "S2",
+      "        /",
+      "X <==+",
+      "        \\",
+      "         A <==> M1"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear X rotates counterclockwise, in which direction does gear M1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "X",
+        "g2": "S2",
+        "g3": "A",
+        "g4": "M1"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_189",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "B | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | M1| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear B rotates clockwise, do gears M1 and B rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "B",
+        "g2": "M1"
+      },
+      "drive_gear": "B",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_190",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "C",
+      "        /",
+      "H <==+",
+      "        \\",
+      "         M2 <==> S1"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear H rotates clockwise, do gears H and C rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "H",
+        "g2": "C",
+        "g3": "M2",
+        "g4": "S1"
+      },
+      "drive_gear": "H",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_191",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "M1 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | G3| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M1 rotates clockwise, do gears M1 and G3 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "M1",
+        "g2": "G3"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_192",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "Y | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | E| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear Y rotates clockwise, do gears Y and E rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "Y",
+        "g2": "E"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_193",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G",
+      "        /",
+      "A <==+",
+      "        \\",
+      "         G4 <==> M"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear A rotates counterclockwise, do gears G and G4 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 5,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "A",
+        "g2": "G",
+        "g3": "G4",
+        "g4": "M"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_194",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G3 >----X----< G4",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G3 rotates clockwise, do gears G3 and G4 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G3",
+        "g2": "G4"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_195",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "S1 >----X----< F",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates clockwise, in which direction does gear F rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "S1",
+        "g2": "F"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_196",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "D (Big)",
+      "  |",
+      "  +===E (Small) <==> B",
+      "  |",
+      "  +===S1 (Small)"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear D rotates clockwise, do gears D and B rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 6,
+      "template_type": "branch",
+      "var_map": {
+        "g1": "D",
+        "g2": "E",
+        "g3": "B",
+        "g4": "S1"
+      },
+      "drive_gear": "D",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_197",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "M1 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | D| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M1 rotates clockwise, in which direction does gear D rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "M1",
+        "g2": "D"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_198",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "F | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | H| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear F rotates counterclockwise, do gears H and F rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "F",
+        "g2": "H"
+      },
+      "drive_gear": "F",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_199",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "|",
+      "S1 | (Worm)",
+      "     |",
+      "    ---",
+      "   /   \\",
+      "  | Z| (Gear)",
+      "   \\___/"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear S1 rotates clockwise, do gears S1 and Z rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 8,
+      "template_type": "worm",
+      "var_map": {
+        "g1": "S1",
+        "g2": "Z"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_200",
+    "difficulty": 2,
+    "mechanism_ascii": [
+      "G >----X----< E",
+      "    (Crossed Belt)"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G rotates counterclockwise, in which direction does gear E rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 7,
+      "template_type": "chain",
+      "var_map": {
+        "g1": "G",
+        "g2": "E"
+      },
+      "drive_gear": "G",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_201",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "A <==> P",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "Y <==> G3"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear A rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "A",
+        "g2": "P",
+        "g3": "Y",
+        "g4": "G3"
+      },
+      "drive_gear": "A",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_202",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "A <==> M2",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "Z <==> S1"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear A rotates clockwise, do gears A and S1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "A",
+        "g2": "M2",
+        "g3": "S1",
+        "g4": "Z"
+      },
+      "drive_gear": "A",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_203",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "M2 <==> B",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "E <==> G1"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M2 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M2",
+        "g2": "B",
+        "g3": "E",
+        "g4": "G1"
+      },
+      "drive_gear": "M2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_204",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "M <==> E",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "M1 <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M",
+        "g2": "E",
+        "g3": "M1",
+        "g4": "G4"
+      },
+      "drive_gear": "M",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_205",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "S1 <==> A",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "M1 <==> M2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear S1 rotates clockwise, do gears S1 and M1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "S1",
+        "g2": "A",
+        "g3": "M2",
+        "g4": "M1"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_206",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G3 <==> B",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "S1 <==> P"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates counterclockwise, in which direction does gear S1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "G3",
+        "g2": "B",
+        "g3": "P",
+        "g4": "S1"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_207",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "M1 <==> C",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "A <==> Z"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M1 rotates clockwise, do gears A and C rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "M1",
+        "g2": "C",
+        "g3": "Z",
+        "g4": "A"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_208",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G4 <==> A",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "G3 <==> E"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear G4 rotates clockwise, do gears G4 and E rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "G4",
+        "g2": "A",
+        "g3": "E",
+        "g4": "G3"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_209",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "P",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "Y <==> G1"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear P rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "P",
+        "g2": "Y",
+        "g3": "G1"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_210",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "E",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "G1 <==> P"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear E rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "E",
+        "g2": "G1",
+        "g3": "P"
+      },
+      "drive_gear": "E",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_211",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "Y <==> M",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G2 <==> Z"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear Y rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "Y",
+        "g2": "M",
+        "g3": "G2",
+        "g4": "Z"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_212",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "P",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "Z <==> X"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear P rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "P",
+        "g2": "Z",
+        "g3": "X"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_213",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G1 <==> M",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "H <==> G3"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G1 rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G1",
+        "g2": "M",
+        "g3": "H",
+        "g4": "G3"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_214",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "S1",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "M1 <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear S1 rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "S1",
+        "g2": "M1",
+        "g3": "H"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_215",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G2 <==> X",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "M2 <==> D"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G2 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G2",
+        "g2": "X",
+        "g3": "M2",
+        "g4": "D"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_216",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "Z",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "M2 <==> G"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear Z rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "Z",
+        "g2": "M2",
+        "g3": "G"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_217",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "S1",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "Z <==> C"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear S1 rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "S1",
+        "g2": "Z",
+        "g3": "C"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_218",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G3 <==> M",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "D <==> S1"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G3 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G3",
+        "g2": "M",
+        "g3": "D",
+        "g4": "S1"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_219",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "E <==> M2",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "M <==> G"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear E rotates clockwise, in which direction does gear M2 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "E",
+        "g2": "M2",
+        "g3": "G",
+        "g4": "M"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_220",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "M1 <==> M",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "E <==> G2"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M1 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M1",
+        "g2": "M",
+        "g3": "E",
+        "g4": "G2"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_221",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "M1 <==> S1",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "H <==> F"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M1 rotates clockwise, do gears S1 and M1 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "M1",
+        "g2": "S1",
+        "g3": "F",
+        "g4": "H"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_222",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "Y <==> G",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G3 <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear Y rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "Y",
+        "g2": "G",
+        "g3": "G3",
+        "g4": "G4"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_223",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "M2 <==> G3",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "A <==> G"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M2 rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M2",
+        "g2": "G3",
+        "g3": "A",
+        "g4": "G"
+      },
+      "drive_gear": "M2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_224",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "P",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "M2 <==> F"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear P rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "P",
+        "g2": "M2",
+        "g3": "F"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_225",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "M <==> E",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "D <==> G2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M rotates counterclockwise, do gears D and E rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "M",
+        "g2": "E",
+        "g3": "G2",
+        "g4": "D"
+      },
+      "drive_gear": "M",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_226",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G4 <==> A",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "M1 <==> G1"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G4 rotates counterclockwise, in which direction does gear A rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "G4",
+        "g2": "A",
+        "g3": "G1",
+        "g4": "M1"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_227",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "B",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "P <==> S1"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear B rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "B",
+        "g2": "P",
+        "g3": "S1"
+      },
+      "drive_gear": "B",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_228",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "M1",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "G4 <==> M"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M1 rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M1",
+        "g2": "G4",
+        "g3": "M"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_229",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "B",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "S2 <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear B rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "B",
+        "g2": "S2",
+        "g3": "H"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_230",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "S2 <==> F",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "E <==> Y"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S2 rotates counterclockwise, in which direction does gear F rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "S2",
+        "g2": "F",
+        "g3": "Y",
+        "g4": "E"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_231",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "A <==> E",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "M1 <==> G"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear A rotates counterclockwise, in which direction does gear M1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "A",
+        "g2": "E",
+        "g3": "G",
+        "g4": "M1"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_232",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "D",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "H <==> C"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear D rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "D",
+        "g2": "H",
+        "g3": "C"
+      },
+      "drive_gear": "D",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_233",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "D <==> M",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G1 <==> S2"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear D rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "D",
+        "g2": "M",
+        "g3": "G1",
+        "g4": "S2"
+      },
+      "drive_gear": "D",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_234",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "A <==> F",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G2 <==> G3"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear A rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "A",
+        "g2": "F",
+        "g3": "G2",
+        "g4": "G3"
+      },
+      "drive_gear": "A",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_235",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "S2 <==> F",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "M1 <==> Y"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear S2 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "S2",
+        "g2": "F",
+        "g3": "M1",
+        "g4": "Y"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_236",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G2 <==> H",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "S2 <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G2 rotates counterclockwise, in which direction does gear G4 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "G2",
+        "g2": "H",
+        "g3": "G4",
+        "g4": "S2"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_237",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "Z",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "S2 <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear Z rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "Z",
+        "g2": "S2",
+        "g3": "G4"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_238",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "F",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "G4 <==> M1"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear F rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "F",
+        "g2": "G4",
+        "g3": "M1"
+      },
+      "drive_gear": "F",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_239",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "S1",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "G1 <==> B"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear S1 rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "S1",
+        "g2": "G1",
+        "g3": "B"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_240",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "F <==> G4",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "B <==> S2"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear F rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "F",
+        "g2": "G4",
+        "g3": "B",
+        "g4": "S2"
+      },
+      "drive_gear": "F",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_241",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "B <==> C",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G3 <==> M"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear B rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "B",
+        "g2": "C",
+        "g3": "G3",
+        "g4": "M"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_242",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "M1 <==> E",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "D <==> A"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M1 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M1",
+        "g2": "E",
+        "g3": "D",
+        "g4": "A"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_243",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "M <==> G3",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "X <==> S1"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear M rotates counterclockwise, in which direction does gear G3 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "M",
+        "g2": "G3",
+        "g3": "S1",
+        "g4": "X"
+      },
+      "drive_gear": "M",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_244",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "S1 <==> G3",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "H <==> B"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear S1 rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "S1",
+        "g2": "G3",
+        "g3": "H",
+        "g4": "B"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_245",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G1",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "B <==> X"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G1 rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G1",
+        "g2": "B",
+        "g3": "X"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_246",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G3 <==> G4",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "Y <==> D"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G3 rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G3",
+        "g2": "G4",
+        "g3": "Y",
+        "g4": "D"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_247",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "S1 <==> X",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "M <==> M1"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear S1 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "S1",
+        "g2": "X",
+        "g3": "M",
+        "g4": "M1"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_248",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "M <==> Y",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "M2 <==> P"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M",
+        "g2": "Y",
+        "g3": "M2",
+        "g4": "P"
+      },
+      "drive_gear": "M",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_249",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "Z <==> B",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "P <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear Z rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "Z",
+        "g2": "B",
+        "g3": "P",
+        "g4": "H"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_250",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "P <==> G1",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "D <==> S1"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear P rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "P",
+        "g2": "G1",
+        "g3": "D",
+        "g4": "S1"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_251",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "P <==> Y",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "M2 <==> C"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear P rotates counterclockwise, in which direction does gear C rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "P",
+        "g2": "Y",
+        "g3": "C",
+        "g4": "M2"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_252",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "E",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "X <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear E rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "E",
+        "g2": "X",
+        "g3": "G4"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_253",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "M",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "A <==> D"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M",
+        "g2": "A",
+        "g3": "D"
+      },
+      "drive_gear": "M",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_254",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "Y",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "Z <==> G"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear Y rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "Y",
+        "g2": "Z",
+        "g3": "G"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_255",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "P <==> G3",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "G4 <==> B"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear P rotates clockwise, in which direction does gear G4 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "P",
+        "g2": "G3",
+        "g3": "B",
+        "g4": "G4"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_256",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "Y",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "Z <==> G"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear Y rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "Y",
+        "g2": "Z",
+        "g3": "G"
+      },
+      "drive_gear": "Y",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_257",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "D",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "H <==> P"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear D rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "D",
+        "g2": "H",
+        "g3": "P"
+      },
+      "drive_gear": "D",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_258",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "S1 <==> X",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "Y <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear S1 rotates clockwise, do gears G4 and Y rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "S1",
+        "g2": "X",
+        "g3": "G4",
+        "g4": "Y"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_259",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "M2 <==> G2",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "S2 <==> G"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M2 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M2",
+        "g2": "G2",
+        "g3": "S2",
+        "g4": "G"
+      },
+      "drive_gear": "M2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_260",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "C",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "G4 <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear C rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "C",
+        "g2": "G4",
+        "g3": "H"
+      },
+      "drive_gear": "C",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_261",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G3 <==> Z",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "A <==> G1"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G3 rotates counterclockwise, in which direction does gear G1 rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "G3",
+        "g2": "Z",
+        "g3": "G1",
+        "g4": "A"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_262",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "H",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "M <==> Z"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear H rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "H",
+        "g2": "M",
+        "g3": "Z"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_263",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G <==> G1",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "M <==> Z"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear G rotates clockwise, in which direction does gear G1 rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "G",
+        "g2": "G1",
+        "g3": "Z",
+        "g4": "M"
+      },
+      "drive_gear": "G",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_264",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "D",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "G4 <==> S1"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear D rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "D",
+        "g2": "G4",
+        "g3": "S1"
+      },
+      "drive_gear": "D",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_265",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "E <==> Y",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G2 <==> G3"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear E rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "E",
+        "g2": "Y",
+        "g3": "G2",
+        "g4": "G3"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_266",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "B <==> D",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "S2 <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear B rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "B",
+        "g2": "D",
+        "g3": "S2",
+        "g4": "H"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_267",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "P <==> A",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "B <==> E"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear P rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "P",
+        "g2": "A",
+        "g3": "B",
+        "g4": "E"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_268",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "D <==> F",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "C <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear D rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "D",
+        "g2": "F",
+        "g3": "C",
+        "g4": "H"
+      },
+      "drive_gear": "D",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_269",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "S2 <==> G1",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "M2 <==> G2"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear S2 rotates counterclockwise, do gears G1 and S2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "S2",
+        "g2": "G1",
+        "g3": "G2",
+        "g4": "M2"
+      },
+      "drive_gear": "S2",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_270",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "E <==> A",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "Z <==> G"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear E rotates clockwise, in which direction does gear Z rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "E",
+        "g2": "A",
+        "g3": "G",
+        "g4": "Z"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_271",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "E <==> Z",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G1 <==> A"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear E rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "E",
+        "g2": "Z",
+        "g3": "G1",
+        "g4": "A"
+      },
+      "drive_gear": "E",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_272",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G3 <==> M1",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "Y <==> Z"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G3 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G3",
+        "g2": "M1",
+        "g3": "Y",
+        "g4": "Z"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_273",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "M1 <==> G",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "C <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M1 rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M1",
+        "g2": "G",
+        "g3": "C",
+        "g4": "H"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_274",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G2 <==> A",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "B <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G2 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G2",
+        "g2": "A",
+        "g3": "B",
+        "g4": "H"
+      },
+      "drive_gear": "G2",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_275",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "C <==> F",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "P <==> G3"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear C rotates counterclockwise, in which direction does gear F rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "C",
+        "g2": "F",
+        "g3": "G3",
+        "g4": "P"
+      },
+      "drive_gear": "C",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_276",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "E",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "H <==> X"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear E rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "E",
+        "g2": "H",
+        "g3": "X"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_277",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "Z <==> P",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "M1 <==> S2"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear Z rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "Z",
+        "g2": "P",
+        "g3": "M1",
+        "g4": "S2"
+      },
+      "drive_gear": "Z",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_278",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "B",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "H <==> Y"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear B rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "B",
+        "g2": "H",
+        "g3": "Y"
+      },
+      "drive_gear": "B",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_279",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "P <==> E"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G",
+        "g2": "P",
+        "g3": "E"
+      },
+      "drive_gear": "G",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_280",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "P",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "Z <==> A"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear P rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "P",
+        "g2": "Z",
+        "g3": "A"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_281",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "H",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "S2 <==> M"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear H rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "H",
+        "g2": "S2",
+        "g3": "M"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_282",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G1 <==> M2",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "D <==> G3"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G1 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G1",
+        "g2": "M2",
+        "g3": "D",
+        "g4": "G3"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_283",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "D <==> G1",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "S2 <==> Z"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear D rotates counterclockwise, do gears D and S2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "same"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "D",
+        "g2": "G1",
+        "g3": "Z",
+        "g4": "S2"
+      },
+      "drive_gear": "D",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_284",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "H",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "Y <==> F"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear H rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "H",
+        "g2": "Y",
+        "g3": "F"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_285",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G4 <==> F",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G2 <==> G"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G4 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G4",
+        "g2": "F",
+        "g3": "G2",
+        "g4": "G"
+      },
+      "drive_gear": "G4",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_286",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "E <==> M2",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G2 <==> M"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear E rotates counterclockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "E",
+        "g2": "M2",
+        "g3": "G2",
+        "g4": "M"
+      },
+      "drive_gear": "E",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_287",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "S1 <==> F",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "G1 <==> G2"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear S1 rotates counterclockwise, in which direction does gear F rotate?",
+        "answer": "clockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "S1",
+        "g2": "F",
+        "g3": "G2",
+        "g4": "G1"
+      },
+      "drive_gear": "S1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_288",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "P <==> E",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G1 <==> M2"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear P rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "P",
+        "g2": "E",
+        "g3": "G1",
+        "g4": "M2"
+      },
+      "drive_gear": "P",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_289",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "M1",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "C <==> B"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear M1 rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "M1",
+        "g2": "C",
+        "g3": "B"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_290",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "A",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "F <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear A rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "A",
+        "g2": "F",
+        "g3": "G4"
+      },
+      "drive_gear": "A",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_291",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "G3",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "B <==> F"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G3 rotates clockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G3",
+        "g2": "B",
+        "g3": "F"
+      },
+      "drive_gear": "G3",
+      "drive_dir": "clockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_292",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "G1 <==> D",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "S1 <==> G3"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear G1 rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "G1",
+        "g2": "D",
+        "g3": "S1",
+        "g4": "G3"
+      },
+      "drive_gear": "G1",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_293",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "(Locked System)",
+      "E <==> C",
+      " ^         ^",
+      " | (Belt)  | (Belt)",
+      " |         |",
+      "G2 <==> G4"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear E rotates clockwise, will the system jam?",
+        "answer": "no"
+      }
+    ],
+    "meta": {
+      "template_idx": 10,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "E",
+        "g2": "C",
+        "g3": "G2",
+        "g4": "G4"
+      },
+      "drive_gear": "E",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_294",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "H",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "Z <==> M"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear H rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "H",
+        "g2": "Z",
+        "g3": "M"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_295",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "P",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "F <==> E"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear P rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "P",
+        "g2": "F",
+        "g3": "E"
+      },
+      "drive_gear": "P",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_296",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "M1 <==> S2",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "G1 <==> B"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear M1 rotates counterclockwise, do gears G1 and S2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "M1",
+        "g2": "S2",
+        "g3": "B",
+        "g4": "G1"
+      },
+      "drive_gear": "M1",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_297",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "X",
+      "    /    \\",
+      " (Mesh) (Mesh)",
+      "  /        \\",
+      "B <==> H"
+    ],
+    "questions": [
+      {
+        "type": "jam",
+        "question": "If gear X rotates counterclockwise, will the system jam?",
+        "answer": "yes"
+      }
+    ],
+    "meta": {
+      "template_idx": 11,
+      "template_type": "jam",
+      "var_map": {
+        "g1": "X",
+        "g2": "B",
+        "g3": "H"
+      },
+      "drive_gear": "X",
+      "drive_dir": "counterclockwise",
+      "is_jammed": true
+    }
+  },
+  {
+    "id": "ascii_mech_298",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "D <==> E",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "G2 <==> X"
+    ],
+    "questions": [
+      {
+        "type": "direction",
+        "question": "If gear D rotates clockwise, in which direction does gear E rotate?",
+        "answer": "counterclockwise"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "D",
+        "g2": "E",
+        "g3": "X",
+        "g4": "G2"
+      },
+      "drive_gear": "D",
+      "drive_dir": "clockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_299",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "F <==> E",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "G2 <==> P"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear F rotates counterclockwise, do gears E and G2 rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "F",
+        "g2": "E",
+        "g3": "P",
+        "g4": "G2"
+      },
+      "drive_gear": "F",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  },
+  {
+    "id": "ascii_mech_300",
+    "difficulty": 3,
+    "mechanism_ascii": [
+      "H <==> Y",
+      " |         |",
+      " | (Belt)  | (Belt)",
+      " v         v",
+      "M2 <==> D"
+    ],
+    "questions": [
+      {
+        "type": "relation",
+        "question": "If gear H rotates counterclockwise, do gears D and H rotate in the 'same' or 'opposite' direction?",
+        "answer": "opposite"
+      }
+    ],
+    "meta": {
+      "template_idx": 9,
+      "template_type": "loop",
+      "var_map": {
+        "g1": "H",
+        "g2": "Y",
+        "g3": "D",
+        "g4": "M2"
+      },
+      "drive_gear": "H",
+      "drive_dir": "counterclockwise",
+      "is_jammed": false
+    }
+  }
+]

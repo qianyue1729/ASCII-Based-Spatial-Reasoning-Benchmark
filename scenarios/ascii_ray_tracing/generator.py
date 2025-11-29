@@ -509,19 +509,25 @@ class AsciiRayTracingGenerator:
         ))
         
         # Diff 3: 100 (50 Yes, 50 No)
+        diff3_samples = []
+        
         # Generate 50 YES
         yes_samples = self.sampler.generate_batch(
             lambda sid: self._generate_mirror_reflection(sid, force_type="yes"), 
             self._extract_features, count//6, 200, 5
         )
-        samples.extend(yes_samples)
+        diff3_samples.extend(yes_samples)
         
         # Generate 50 NO
         no_samples = self.sampler.generate_batch(
             lambda sid: self._generate_mirror_reflection(sid, force_type="no"), 
             self._extract_features, count//6, 200, 5
         )
-        samples.extend(no_samples)
+        diff3_samples.extend(no_samples)
+        
+        # Shuffle Diff 3 samples to mix Yes/No
+        random.shuffle(diff3_samples)
+        samples.extend(diff3_samples)
         
         for i, s in enumerate(samples):
             s['id'] = f"ascii_ray_{i+1:03d}"

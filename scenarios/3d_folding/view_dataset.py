@@ -22,7 +22,7 @@ def clear_screen():
 def main():
     # Path to the dataset
     base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    dataset_path = os.path.join(base_dir, "data0", "3d_folding", "3d_folding_dataset.json")
+    dataset_path = os.path.join(base_dir, "data-enhanced", "3d_folding", "3d_folding_dataset.json")
     
     if not os.path.exists(dataset_path):
         print(f"Dataset not found at {dataset_path}")

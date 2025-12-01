@@ -46,10 +46,10 @@ class ASCIIMechanismGenerator:
         
         self.templates = manual_templates.TEMPLATES
         
-        # Gear names pool
+        # Gear names pool (Single characters to preserve ASCII layout)
         self.gear_names_pool = [
             "A", "B", "C", "D", "E", "F", "G", "H", "M", "P", "X", "Y", "Z",
-            "G1", "G2", "G3", "G4", "S1", "S2", "M1", "M2"
+            "L", "R", "S", "T", "U", "V", "W", "J", "K"
         ]
 
     def _extract_features(self, sample: Dict) -> Dict[str, Any]:
@@ -126,19 +126,58 @@ class ASCIIMechanismGenerator:
 
     def _generate_from_template(self, template_idx: int, tmpl: Dict) -> Optional[Dict]:
         # 1. Assign Names to Variables
-        var_keys = tmpl['gears'] # ["g1", "g2"]
+        # Current templates have Literal IDs (A, B, C) in the ASCII and 'gears' list as ['a', 'b'...]
+        # We need to map 'a' -> 'A' (current literal) -> 'X' (new random name)
+        
+        var_keys = tmpl['gears'] # ["a", "b"]
         if len(var_keys) > len(self.gear_names_pool): return None
         
+        # Choose new names for this sample
         selected_names = random.sample(self.gear_names_pool, len(var_keys))
-        var_map = dict(zip(var_keys, selected_names)) # {'g1': 'A', 'g2': 'B'}
+        var_map = dict(zip(var_keys, selected_names)) # {'a': 'X', 'b': 'Y'}
         
-        # 2. Fill ASCII
-        try:
-            ascii_art = tmpl['template'].format(**var_map)
-        except KeyError:
-            return None # Template format error
+        # 2. Fill/Replace ASCII
+        # The template is raw string with literals A, B, C... (assuming 'a' maps to 'A')
+        ascii_art = tmpl['template']
+        
+        # We need to perform substitution on the ASCII string.
+        # Since literals are single chars A, B, C..., we must be careful not to swap A->B then B->A incorrectly.
+        # And we must ensure we don't replace structural chars (though unlikely if we stick to A-Z).
+        
+        # Create a translation map
+        # Current Literal in ASCII is implied to be key.upper()
+        # e.g. key='a' -> literal='A'
+        
+        # However, if we simply use str.replace, order matters.
+        # Better: Identify all gear positions? No, too hard.
+        # Safe approach: Replace A->§0, B->§1, then §0->X, §1->Y
+        
+        # Map from Current Literal (e.g. 'A') to New Name (e.g. 'X')
+        replacements = {}
+        for k, new_name in var_map.items():
+            current_literal = k.upper() 
+            replacements[current_literal] = new_name
             
-        ascii_art = textwrap.dedent(ascii_art).strip()
+        # Apply replacement safely
+        # First pass: Literal -> Temp
+        temp_ascii = ascii_art
+        temp_map = {}
+        for i, (literal, target) in enumerate(replacements.items()):
+            token = f"§{i}§"
+            temp_map[token] = target
+            # Only replace if it looks like a gear label? 
+            # " * A * " -> " * §0§ * "
+            # Since our layout is fixed " * X * ", we can replace " X " or just "X"
+            # But be careful not to replace "A" in other text? There is no other text in ASCII art.
+            temp_ascii = temp_ascii.replace(literal, token)
+            
+        # Second pass: Temp -> Target
+        for token, target in temp_map.items():
+            temp_ascii = temp_ascii.replace(token, target)
+            
+        # Use strip('\n') to preserve horizontal indentation of the first/last lines
+        # textwrap.dedent is still useful if the docstring itself was indented in the python file
+        ascii_art = textwrap.dedent(temp_ascii).strip('\n')
         
         # 3. Build Logic Graph
         # Map connection node names
@@ -190,13 +229,15 @@ class ASCIIMechanismGenerator:
             if not targets: return None
             target = random.choice(targets)
             
-            q_text = f"If gear {drive_gear} rotates {drive_dir.value}, in which direction does gear {target} rotate?"
+            intro = "Legend: '><' and 'v/^' indicate meshed gears (reverses direction). '==' indicates belt connection (same direction).\n"
+            q_text = f"{intro}If gear {drive_gear} rotates {drive_dir.value}, in which direction does gear {target} rotate?"
             ans = results[target].value
             questions.append({"type": "direction", "question": q_text, "answer": ans})
             
         elif q_type == "relation":
             g1, g2 = random.sample(all_gears, 2)
-            q_text = f"If gear {drive_gear} rotates {drive_dir.value}, do gears {g1} and {g2} rotate in the 'same' or 'opposite' direction?"
+            intro = "Legend: '><' and 'v/^' indicate meshed gears (reverses direction). '==' indicates belt connection (same direction).\n"
+            q_text = f"{intro}If gear {drive_gear} rotates {drive_dir.value}, do gears {g1} and {g2} rotate in the 'same' or 'opposite' direction?"
             
             r1 = results[g1]
             r2 = results[g2]
@@ -218,7 +259,7 @@ class ASCIIMechanismGenerator:
             ans_val = t1 / t2
             if ans_val.is_integer():
                 ans_str = str(int(ans_val))
-        else:
+            else:
                 ans_str = f"{ans_val:.1f}"
                 
             q_text = f"Gear {n1} has {t1} teeth and gear {n2} has {t2} teeth. If {n1} makes 1 full rotation, how many rotations does {n2} make?"
@@ -279,7 +320,10 @@ class ASCIIMechanismGenerator:
         return samples
     
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
-        if not out_dir: out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_mechanism"
+        if not out_dir: 
+            base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+            out_dir = os.path.join(base_dir, "data-enhanced", "ascii_mechanism")
+        
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "ascii_mechanism_dataset.json"), 'w', encoding='utf-8') as f:
             json.dump(dataset, f, indent=2, ensure_ascii=False)

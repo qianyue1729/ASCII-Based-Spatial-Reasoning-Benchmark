@@ -92,7 +92,7 @@ class ASCIIMechanismGenerator:
             # Ensure n1 and n2 are in our gears list (template consistency)
             if n1 in adj: adj[n1].append((n2, ctype))
             if n2 in adj: adj[n2].append((n1, ctype)) 
-            
+        
         while q:
             curr = q.pop(0)
             curr_rot = results[curr]
@@ -108,7 +108,7 @@ class ASCIIMechanismGenerator:
                 elif ctype in ["belt", "shaft"]:
                     # Same direction
                     expected = curr_rot
-                    
+                
                 # Propagate or Check Conflict
                 if results[neighbor] == RotationDirection.NONE:
                     results[neighbor] = expected
@@ -218,27 +218,27 @@ class ASCIIMechanismGenerator:
             ans_val = t1 / t2
             if ans_val.is_integer():
                 ans_str = str(int(ans_val))
-            else:
+        else:
                 ans_str = f"{ans_val:.1f}"
                 
             q_text = f"Gear {n1} has {t1} teeth and gear {n2} has {t2} teeth. If {n1} makes 1 full rotation, how many rotations does {n2} make?"
             questions.append({"type": "ratio", "question": q_text, "answer": ans_str})
-
+        
         return {
             "id": "temp",
             "difficulty": tmpl['difficulty'],
             "mechanism_ascii": ascii_art.split('\n'),
             "questions": questions,
-            "meta": {
+                "meta": {
                 "template_idx": template_idx,
                 "template_type": tmpl['type'],
                 "var_map": var_map,
                 "drive_gear": drive_gear,
                 "drive_dir": drive_dir.value,
                 "is_jammed": is_jammed
-            }
+                }
         }
-
+    
     def generate_dataset(self, count: int = 300) -> List[Dict]:
         samples = []
         
@@ -275,9 +275,9 @@ class ASCIIMechanismGenerator:
         # Post-process IDs
         for i, s in enumerate(samples):
             s['id'] = f"ascii_mech_{i+1:03d}"
-            
+        
         return samples
-
+    
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
         if not out_dir: out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_mechanism"
         os.makedirs(out_dir, exist_ok=True)

@@ -92,7 +92,7 @@ def solve_min_reflections(grid: List[str], start: Tuple[int, int]) -> Tuple[int,
 def validate_dataset(file_path: str):
     with open(file_path, 'r') as f:
         data = json.load(f)
-        
+
     print(f"Validating {len(data)} samples...")
     errors = 0
     
@@ -150,7 +150,7 @@ def validate_dataset(file_path: str):
             
     if errors == 0:
         print("SUCCESS: All samples passed validation.")
-    else:
+            else:
         print(f"FAILURE: Found {errors} errors.")
 
 if __name__ == "__main__":

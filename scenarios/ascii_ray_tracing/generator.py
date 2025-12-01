@@ -168,23 +168,23 @@ class RayTracingWorld:
             if not self.in_bounds(pos): break
             
             path.append(pos)
-            
+
             # Check hit wall
             if self.is_wall(pos):
                 break
-                
+
             # Check hit target
             for name, tpos in self.targets.items():
                 if pos == tpos:
                     return name, path, reflections
-            
+
             # Check mirror reflection
             if pos in self.mirrors:
                 mtype = self.mirrors[pos]
                 new_dir = self.reflect(dir_vec, mtype)
                 dir_vec = new_dir
                 reflections += 1
-                
+
         return None, path, reflections
 
 
@@ -297,13 +297,13 @@ class AsciiRayTracingGenerator:
     def _generate_direct_visibility(self, sid: int) -> Dict:
         world = RayTracingWorld(self.cfg)
         world.generate_structured_map()
-        
+
         S = self._random_empty_cell(world)
         world.place_guard(S, "S")
-        
+
         T = self._random_empty_cell(world)
         world.place_target("T1", T)
-        
+
         visible, path, blocking = world.line_of_sight(S, T)
         
         ans = "visible" if visible else "blocked"
@@ -317,10 +317,10 @@ class AsciiRayTracingGenerator:
             "targets": {"T1": list(T)},
             "mirrors": [],
             "questions": [{
-                "type": "direct_visibility",
+                    "type": "direct_visibility",
                 "question": q_text,
                 "answer": ans,
-                "meta": {
+                    "meta": {
                     "blocking_cells": [list(p) for p in blocking]
                 }
             }]
@@ -336,7 +336,7 @@ class AsciiRayTracingGenerator:
             pos = self._random_empty_cell(world)
             world.place_guard(pos, f"{i+1}")
             guards.append(pos)
-            
+
         # Generate 3-4 candidates
         num_candidates = random.randint(3, 4)
         labels = [chr(ord('A') + i) for i in range(num_candidates)]
@@ -376,7 +376,7 @@ class AsciiRayTracingGenerator:
         q_text = (f"There are two guards 1 and 2. Candidate hiding spots are marked {options_str}. "
                   f"Which of these spots are hidden from BOTH guards (not directly visible from either)? "
                   f"Answer with the letter(s).")
-        
+
         return {
             "id": f"ascii_ray_{sid:03d}",
             "difficulty": 2,
@@ -385,10 +385,10 @@ class AsciiRayTracingGenerator:
             "targets": {},
             "mirrors": [],
             "questions": [{
-                "type": "safe_hide",
+                    "type": "safe_hide",
                 "question": q_text,
                 "answer": ans_str,
-                "meta": {
+                    "meta": {
                     "safe_count": len(safe_labels),
                     "candidates": candidate_details
                 }
@@ -401,12 +401,12 @@ class AsciiRayTracingGenerator:
         max_retries = 200 if force_type == "yes" else 50
         
         for _ in range(max_retries):
-            world = RayTracingWorld(self.cfg)
+        world = RayTracingWorld(self.cfg)
             world.generate_structured_map()
-            
-            S = self._random_empty_cell(world)
+
+        S = self._random_empty_cell(world)
             world.place_guard(S, "S")
-            
+
             # Place Corner Mirrors
             # Slightly increase mirror count to boost 'yes' probability
             for _ in range(random.randint(4, 6)):
@@ -447,7 +447,7 @@ class AsciiRayTracingGenerator:
                     
                     if reachable:
                         candidates_yes.append((pos, path_info))
-                    else:
+        else:
                         candidates_no.append(pos)
             
             # Decide Yes or No sample based on force_type
@@ -478,8 +478,8 @@ class AsciiRayTracingGenerator:
             
             return {
                 "id": f"ascii_ray_{sid:03d}",
-                "difficulty": 3,
-                "grid": world.to_lines(),
+            "difficulty": 3,
+            "grid": world.to_lines(),
                 "S": [list(S)],
                 "targets": {k: list(v) for k,v in world.targets.items()},
                 "mirrors": [{"pos": list(k), "type": v} for k,v in world.mirrors.items()],
@@ -492,7 +492,7 @@ class AsciiRayTracingGenerator:
                         "example_path": meta_path
                     }
                 }]
-            }
+        }
         return None
 
     def generate_dataset(self, count: int = 300) -> List[Dict]:
@@ -531,7 +531,7 @@ class AsciiRayTracingGenerator:
         
         for i, s in enumerate(samples):
             s['id'] = f"ascii_ray_{i+1:03d}"
-            
+
         return samples
 
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):

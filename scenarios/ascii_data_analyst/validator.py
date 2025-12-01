@@ -53,7 +53,7 @@ def validate_dataset(path: str = "/home/ICML/ASCII-copy/data-enhanced/ascii_data
         for q in sample["questions"]:
             qtype = q.get("type")
             ans = q.get("answer")
-            
+
             if qtype == "peak_label":
                 max_val = max(visual_vals.values())
                 expected_lbls = sorted([k for k, v in visual_vals.items() if v == max_val])
@@ -68,7 +68,7 @@ def validate_dataset(path: str = "/home/ICML/ASCII-copy/data-enhanced/ascii_data
                     # Try fallback sort logic to match generator exactly
                     # But set equality is safer for validation
                     errors.append(f"{sid}: peak mismatch (got {ans}, expected {expected_lbls})")
-            
+
             elif qtype == "min_label":
                 min_val = min(visual_vals.values())
                 expected_lbls = sorted([k for k, v in visual_vals.items() if v == min_val])
@@ -82,7 +82,7 @@ def validate_dataset(path: str = "/home/ICML/ASCII-copy/data-enhanced/ascii_data
                 meta_idx = sample["meta"].get("anomaly_index")
                 if meta_idx is None:
                     errors.append(f"{sid}: anomaly question but no anomaly in meta")
-                else:
+            else:
                     expected = sample["meta"]["x_labels"][meta_idx]
                     if ans != expected:
                         errors.append(f"{sid}: anomaly mismatch (got {ans}, expected {expected})")

@@ -10,7 +10,7 @@ def calculate_hash(obj):
     return hashlib.sha256(s.encode('utf-8')).hexdigest()
 
 def check_diversity():
-    dataset_path = os.path.join("data-enhanced", "ascii_mechanism", "ascii_mechanism_dataset.json")
+    dataset_path = os.path.join("data", "ascii_mechanism", "ascii_mechanism_dataset.json")
     if not os.path.exists(dataset_path):
         print(f"Dataset not found: {dataset_path}")
         return

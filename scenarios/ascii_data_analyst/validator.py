@@ -7,7 +7,7 @@ import json
 import os
 from typing import Dict, List
 
-def validate_dataset(path: str = "/home/ICML/ASCII-copy/data-enhanced/ascii_data_analyst/ascii_data_analyst_dataset.json") -> bool:
+def validate_dataset(path: str = "/home/ICML/ASCII-copy/data/ascii_data_analyst/ascii_data_analyst_dataset.json") -> bool:
     if not os.path.exists(path):
         print(f"Dataset not found: {path}")
         return False

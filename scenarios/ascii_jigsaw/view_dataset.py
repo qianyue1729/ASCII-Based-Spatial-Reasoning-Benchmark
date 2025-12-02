@@ -20,7 +20,7 @@ def clear_screen():
     os.system('cls' if os.name == 'nt' else 'clear')
 
 def view_dataset_interactive():
-    path = "data-enhanced/ascii_jigsaw/ascii_jigsaw_dataset.json"
+    path = "data/ascii_jigsaw/ascii_jigsaw_dataset.json"
     if not os.path.exists(path):
         print(f"Dataset not found at {path}")
         return

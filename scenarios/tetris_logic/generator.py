@@ -557,7 +557,7 @@ class TetrisLogicGenerator:
     
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None) -> str:
         if out_dir is None:
-             out_dir = "/home/ICML/ASCII-copy/data-enhanced/tetris_logic"
+             out_dir = "/home/ICML/ASCII-copy/data/tetris_logic"
         
         os.makedirs(out_dir, exist_ok=True)
         path = os.path.join(out_dir, "tetris_logic_dataset.json")

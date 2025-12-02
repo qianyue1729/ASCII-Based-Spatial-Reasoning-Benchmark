@@ -500,7 +500,7 @@ class ASCIIBalanceGenerator:
     
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
         if out_dir is None:
-             out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_balance"
+             out_dir = "/home/ICML/ASCII-copy/data/ascii_balance"
 
         os.makedirs(out_dir, exist_ok=True)
         path = os.path.join(out_dir, "ascii_balance_dataset.json")

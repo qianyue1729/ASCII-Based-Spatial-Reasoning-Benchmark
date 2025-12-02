@@ -322,7 +322,7 @@ class ASCIIMechanismGenerator:
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
         if not out_dir: 
             base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-            out_dir = os.path.join(base_dir, "data-enhanced", "ascii_mechanism")
+            out_dir = os.path.join(base_dir, "data", "ascii_mechanism")
         
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "ascii_mechanism_dataset.json"), 'w', encoding='utf-8') as f:

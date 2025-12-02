@@ -150,11 +150,11 @@ def validate_dataset(file_path: str):
             
     if errors == 0:
         print("SUCCESS: All samples passed validation.")
-            else:
+    else:
         print(f"FAILURE: Found {errors} errors.")
 
 if __name__ == "__main__":
-    path = "/home/ICML/ASCII-copy/data-enhanced/ascii_ray_tracing/ascii_ray_tracing_dataset.json"
+    path = "/home/ICML/ASCII-copy/data/ascii_ray_tracing/ascii_ray_tracing_dataset.json"
     if os.path.exists(path):
         validate_dataset(path)
     else:

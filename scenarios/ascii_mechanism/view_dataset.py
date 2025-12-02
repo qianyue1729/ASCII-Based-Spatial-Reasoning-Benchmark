@@ -30,7 +30,7 @@ def load_dataset(path):
 
 def view_dataset():
     dataset_path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 
-                               "data-enhanced", "ascii_mechanism", "ascii_mechanism_dataset.json")
+                               "data", "ascii_mechanism", "ascii_mechanism_dataset.json")
     
     samples = load_dataset(dataset_path)
     if not samples:

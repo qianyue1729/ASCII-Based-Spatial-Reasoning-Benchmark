@@ -186,7 +186,7 @@ class MazeGenerator:
     def save_dataset(self, dataset: List[Dict], out_dir: str = None):
         if out_dir is None:
             base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-            out_dir = os.path.join(base_dir, "data-enhanced", "maze_pathfinding")
+            out_dir = os.path.join(base_dir, "data", "maze_pathfinding")
             
         os.makedirs(out_dir, exist_ok=True)
         out_path = os.path.join(out_dir, "maze_pathfinding_dataset.json")

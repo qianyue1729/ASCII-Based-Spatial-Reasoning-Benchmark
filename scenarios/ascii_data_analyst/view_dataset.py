@@ -24,7 +24,7 @@ def clear_screen():
     os.system('cls' if os.name == 'nt' else 'clear')
 
 def load_dataset():
-    path = "/home/ICML/ASCII-copy/data-enhanced/ascii_data_analyst/ascii_data_analyst_dataset.json"
+    path = "/home/ICML/ASCII-copy/data/ascii_data_analyst/ascii_data_analyst_dataset.json"
     if not os.path.exists(path):
         print(f"Dataset not found at {path}")
         return []

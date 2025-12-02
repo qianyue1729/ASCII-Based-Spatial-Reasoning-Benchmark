@@ -22,7 +22,7 @@ def clear_screen():
 def main():
     # Path to the dataset
     base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    dataset_path = os.path.join(base_dir, "data-enhanced", "maze_pathfinding", "maze_pathfinding_dataset.json")
+    dataset_path = os.path.join(base_dir, "data", "maze_pathfinding", "maze_pathfinding_dataset.json")
     
     if not os.path.exists(dataset_path):
         print(f"Dataset not found at {dataset_path}")

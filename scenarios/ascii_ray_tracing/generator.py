@@ -535,7 +535,7 @@ class AsciiRayTracingGenerator:
         return samples
 
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
-        if not out_dir: out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_ray_tracing"
+        if not out_dir: out_dir = "/home/ICML/ASCII-copy/data/ascii_ray_tracing"
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "ascii_ray_tracing_dataset.json"), 'w', encoding='utf-8') as f:
             json.dump(dataset, f, indent=2, ensure_ascii=False)

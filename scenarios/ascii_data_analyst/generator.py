@@ -500,4 +500,4 @@ class AsciiChartGenerator:
 if __name__ == "__main__":
     gen = AsciiChartGenerator()
     ds = gen.generate_dataset(300)
-    gen.save(ds, "/home/ICML/ASCII-copy/data-enhanced/ascii_data_analyst/ascii_data_analyst_dataset.json")
+    gen.save(ds, "/home/ICML/ASCII-copy/data/ascii_data_analyst/ascii_data_analyst_dataset.json")

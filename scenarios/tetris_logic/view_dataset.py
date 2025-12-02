@@ -22,19 +22,15 @@ def clear_screen():
     os.system('cls' if os.name == 'nt' else 'clear')
 
 def load_dataset():
-    # Try paths in priority (Prefer data-enhanced)
-    paths = [
-        os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data-enhanced", "tetris_logic", "tetris_logic_dataset.json"),
-        os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data0", "tetris_logic", "tetris_logic_dataset.json"),
-    ]
+    # Load from data folder
+    dataset_path = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "data", "tetris_logic", "tetris_logic_dataset.json")
     
-    for path in paths:
-        if os.path.exists(path):
-            print(f"Loading dataset from: {path}")
-            with open(path, 'r', encoding='utf-8') as f:
-                return json.load(f)
+    if os.path.exists(dataset_path):
+        print(f"Loading dataset from: {dataset_path}")
+        with open(dataset_path, 'r', encoding='utf-8') as f:
+            return json.load(f)
     
-    print("No dataset found in data0 or data-enhanced.")
+    print(f"No dataset found at {dataset_path}")
     return []
 
 def view_dataset():

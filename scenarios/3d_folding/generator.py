@@ -525,9 +525,9 @@ class ThreeDFoldingGenerator:
     
     def save_dataset(self, dataset: List[Dict], out_dir: str = None):
         if out_dir is None:
-            # Save to data-enhanced/3d_folding
+            # Save to data/3d_folding
             base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-            out_dir = os.path.join(base_dir, "data-enhanced", "3d_folding")
+            out_dir = os.path.join(base_dir, "data", "3d_folding")
             
         os.makedirs(out_dir, exist_ok=True)
         out_path = os.path.join(out_dir, "3d_folding_dataset.json")

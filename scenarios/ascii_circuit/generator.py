@@ -434,7 +434,7 @@ class ManualTemplateGenerator:
         return samples
 
     def save_dataset(self, dataset, out_dir=None):
-        if not out_dir: out_dir = "/home/ICML/ASCII-copy/data-enhanced/ascii_circuit"
+        if not out_dir: out_dir = "/home/ICML/ASCII-copy/data/ascii_circuit"
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "ascii_circuit_dataset.json"), 'w', encoding='utf-8') as f:
             json.dump(dataset, f, indent=2, ensure_ascii=False)

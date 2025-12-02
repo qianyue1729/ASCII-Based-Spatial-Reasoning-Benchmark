@@ -40,7 +40,7 @@ def view_dataset(filepath):
     print("\nDone.")
 
 if __name__ == "__main__":
-    target_file = "/home/ICML/ASCII-copy/data-enhanced/ascii_circuit/ascii_circuit_dataset.json"
+    target_file = "/home/ICML/ASCII-copy/data/ascii_circuit/ascii_circuit_dataset.json"
     if len(sys.argv) > 1:
         target_file = sys.argv[1]
     view_dataset(target_file)

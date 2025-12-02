@@ -94,7 +94,7 @@ def validate_dataset(file_path):
     return len(errors) == 0
 
 if __name__ == "__main__":
-    dataset_path = "/home/ICML/ASCII-copy/data-enhanced/ascii_circuit/ascii_circuit_dataset.json"
+    dataset_path = "/home/ICML/ASCII-copy/data/ascii_circuit/ascii_circuit_dataset.json"
     if len(sys.argv) > 1:
         dataset_path = sys.argv[1]
         

@@ -61,7 +61,7 @@ def view_dataset(file_path):
         elif ch == 'z': idx = (idx - 1 + total) % total
 
 if __name__ == "__main__":
-    path = "/home/ICML/ASCII-copy/data-enhanced/ascii_ray_tracing/ascii_ray_tracing_dataset.json"
+    path = "/home/ICML/ASCII-copy/data/ascii_ray_tracing/ascii_ray_tracing_dataset.json"
     if not os.path.exists(path):
         # Try generating a small batch if not exists
         print("Dataset not found. Please generate it first.")

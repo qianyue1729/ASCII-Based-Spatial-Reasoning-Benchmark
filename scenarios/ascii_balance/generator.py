@@ -11,7 +11,7 @@ from typing import List, Dict, Tuple, Optional
 from dataclasses import dataclass
 
 # Add parent directory to path
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "utils"))
 from utils import Sampler
 
 @dataclass
@@ -287,53 +287,67 @@ class ASCIIBalanceGenerator:
         """
         score = 0
         
-        # Number of blocks (fewer blocks = easier)
+        # Number of blocks (more blocks = harder)
         num_blocks = len(tower.blocks)
-        if num_blocks <= 3:
-            score += 3
-        elif num_blocks <= 5:
-            score += 6
-        else:
-            score += 10
+        score += num_blocks * 3
         
         # Number of levels (more levels = harder)
         max_level = max(b.level for b in tower.blocks) if tower.blocks else 0
-        score += max_level * 4
+        score += max_level * 5
         
         # Check stability margins (how close to tipping)
         min_margin = float('inf')
+        unstable_count = 0
+        
         for block in tower.blocks:
             if block.level == 1:
                 continue
+            
             supporters = tower.get_supporting_blocks(block)
-            if supporters:
-                support_min = min(s.start_col for s in supporters)
-                support_max = max(s.end_col for s in supporters)
-                
-                # Calculate margin (how far center is from edge)
-                left_margin = block.center - support_min
-                right_margin = support_max - block.center
-                margin = min(left_margin, right_margin)
+            if not supporters:
+                unstable_count += 1
+                continue
+            
+            support_min = min(s.start_col for s in supporters)
+            support_max = max(s.end_col for s in supporters)
+            
+            # Calculate margin (how far center is from edge)
+            left_margin = block.center - support_min
+            right_margin = support_max - block.center
+            margin = min(left_margin, right_margin)
+            
+            if margin < 0:
+                unstable_count += 1
+            else:
                 min_margin = min(min_margin, margin)
         
         # Smaller margin = harder to judge
-        if min_margin < 1.0:
-            score += 5
-        elif min_margin < 2.0:
-            score += 3
+        if min_margin != float('inf'):
+            if min_margin < 0.5:
+                score += 8
+            elif min_margin < 1.0:
+                score += 6
+            elif min_margin < 2.0:
+                score += 3
+        
+        # Unstable blocks add complexity
+        score += unstable_count * 4
         
         # For critical block questions, add difficulty
         if question_type == "critical":
             critical = tower.find_critical_blocks()
-            if len(critical) >= 2:
-                score += 8
-            elif len(critical) == 1:
-                score += 4
+            num_critical = len(critical)
+            if num_critical >= 3:
+                score += 10
+            elif num_critical == 2:
+                score += 6
+            elif num_critical == 1:
+                score += 3
         
-        # Map to difficulty 1-3
-        if score <= 15:
+        # Map to difficulty 1-3 with better thresholds
+        if score <= 18:
             return 1
-        elif score <= 25:
+        elif score <= 30:
             return 2
         else:
             return 3
@@ -469,6 +483,34 @@ class ASCIIBalanceGenerator:
         
         return dataset
     
+    def _extract_ascii_lines(self, sample: Dict) -> List[str]:
+        """Extract ASCII lines for rendering"""
+        return sample.get("tower_ascii", [])
+    
+    def _render_images(self, dataset: List[Dict], out_dir: str):
+        """Render ASCII art images for the dataset"""
+        try:
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "utils"))
+            from render_utils import ASCIIImageRenderer
+            
+            images_dir = os.path.join(out_dir, "images")
+            os.makedirs(images_dir, exist_ok=True)
+            
+            renderer = ASCIIImageRenderer()
+            
+            for i, sample in enumerate(dataset):
+                lines = self._extract_ascii_lines(sample)
+                img = renderer.render_lines(lines)
+                img_path = os.path.join(images_dir, f"{sample['id']}.png")
+                img.save(img_path)
+                
+                if (i + 1) % 50 == 0:
+                    print(f"  Rendered: {i + 1}/{len(dataset)} images")
+            
+            print(f"✓ All images saved to: {images_dir}")
+        except Exception as e:
+            print(f"Warning: Failed to render images: {e}")
+    
     def save_dataset(self, dataset: List[Dict], output_dir: str = None):
         """Save dataset to JSON file"""
         if output_dir is None:
@@ -484,6 +526,10 @@ class ASCIIBalanceGenerator:
             json.dump(dataset, f, indent=2, ensure_ascii=False)
         
         print(f"Saved {len(dataset)} samples to {output_path}")
+        
+        # Render images
+        print("\n=== Rendering ASCII images ===")
+        self._render_images(dataset, output_dir)
 
 if __name__ == "__main__":
     gen = ASCIIBalanceGenerator()

@@ -1,70 +1,100 @@
 #!/usr/bin/env python3
-"""
-ASCII Ray Tracing Dataset Viewer
-"""
+"""ASCII Ray Tracing Dataset Viewer"""
 import json
 import os
 import sys
 import tty
 import termios
 
-def get_char():
+def get_key():
+    """Read a single keypress"""
     fd = sys.stdin.fileno()
     old_settings = termios.tcgetattr(fd)
     try:
         tty.setraw(sys.stdin.fileno())
         ch = sys.stdin.read(1)
+    except:
+        ch = input("Enter command (z=prev, c=next, x=reload, q=quit): ").strip()[:1]
     finally:
         termios.tcsetattr(fd, termios.TCSADRAIN, old_settings)
     return ch
 
 def clear_screen():
+    """Clear the screen"""
     os.system('cls' if os.name == 'nt' else 'clear')
 
-def view_dataset(file_path):
-    with open(file_path, 'r') as f:
-        data = json.load(f)
+def load_dataset():
+    """Load the dataset"""
+    base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    dataset_path = os.path.join(base_dir, "data", "ascii_ray_tracing", "ascii_ray_tracing_dataset.json")
+    
+    if os.path.exists(dataset_path):
+        with open(dataset_path, 'r', encoding='utf-8') as f:
+            return json.load(f)
+    
+    print(f"Dataset not found: {dataset_path}")
+    return []
 
-    idx = 0
-    total = len(data)
+def view_dataset():
+    """View the dataset"""
+    samples = load_dataset()
+    if not samples:
+        return
 
+    index = 0
+    total = len(samples)
+    
     while True:
-        sample = data[idx]
+        sample = samples[index]
         clear_screen()
-        print(f"Sample {idx + 1}/{total} (ID: {sample['id']})")
-        print(f"Difficulty: {sample['difficulty']}")
-        print("-" * 40)
         
-        # Print Grid
-        for line in sample['grid']:
-            print(line)
-            
-        print("-" * 40)
+        # Header
+        print(f"Sample {index + 1}/{total} (ID: {sample.get('id', 'N/A')})")
+        print(f"Difficulty: {sample.get('difficulty', 'N/A')}")
+        print("-" * 60)
         
-        # Print Question & Answer
-        q = sample['questions'][0]
-        print(f"Type: {q['type']}")
-        print(f"Q: {q['question']}")
-        print(f"A: {q['answer']}")
+        # ASCII Grid
+        grid = sample.get('grid', [])
+        if isinstance(grid, list):
+            for row in grid:
+                if isinstance(row, list):
+                    print(''.join(str(c) for c in row))
+                else:
+                    print(row)
         
-        if 'meta' in q:
-            meta = q['meta']
-            if 'reflections' in meta:
-                print(f"Reflections: {meta['reflections']}")
-
-        print("-" * 40)
-        print("[z]Prev  [c]Next  [q]Quit")
-
-        ch = get_char().lower()
-        if ch == 'q': break
-        elif ch == 'c': idx = (idx + 1) % total
-        elif ch == 'z': idx = (idx - 1 + total) % total
+        print("-" * 60)
+        
+        # Question and Answer
+        questions = sample.get('questions', [])
+        if questions:
+            q = questions[0]
+            print(f"Question: {q.get('question', 'N/A')}")
+            print(f"Answer: {q.get('answer', 'N/A')}")
+        else:
+            print("No questions")
+        
+        print("-" * 60)
+        print("[z] Previous  [c] Next  [x] Reload  [q] Quit")
+        
+        key = get_key().lower()
+        
+        if key == 'q':
+            break
+        elif key == 'c':
+            index = (index + 1) % total
+        elif key == 'z':
+            index = (index - 1 + total) % total
+        elif key == 'x':
+            samples = load_dataset()
+            total = len(samples)
+            index = min(index, total - 1)
 
 if __name__ == "__main__":
-    path = "/home/ICML/ASCII-copy/data/ascii_ray_tracing/ascii_ray_tracing_dataset.json"
-    if not os.path.exists(path):
-        # Try generating a small batch if not exists
-        print("Dataset not found. Please generate it first.")
-    else:
-        view_dataset(path)
-
+    try:
+        view_dataset()
+    except KeyboardInterrupt:
+        print("\nExited")
+    except Exception as e:
+        print(f"\nError: {e}")
+        import traceback
+        traceback.print_exc()

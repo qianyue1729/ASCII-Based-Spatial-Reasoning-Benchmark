@@ -6,8 +6,8 @@ import sys
 from typing import List, Tuple, Dict, Any, Optional
 from collections import deque
 
-# Add parent directory to path to import utils
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+# Add utils to path
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "utils"))
 from utils import Sampler
 
 class MazeGenerator:
@@ -183,6 +183,28 @@ class MazeGenerator:
                 
         return samples
 
+    def _extract_ascii_lines(self, sample):
+        maze = sample.get("ascii_maze", sample.get("maze_ascii", ""))
+        if isinstance(maze, str):
+            return maze.split("\n")
+        return maze
+    
+    def _render_images(self, dataset, out_dir):
+        try:
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "utils"))
+            from render_utils import ASCIIImageRenderer
+            images_dir = os.path.join(out_dir, "images")
+            os.makedirs(images_dir, exist_ok=True)
+            renderer = ASCIIImageRenderer()
+            for i, sample in enumerate(dataset):
+                img = renderer.render_lines(self._extract_ascii_lines(sample))
+                img.save(os.path.join(images_dir, f"{sample['id']}.png"))
+                if (i + 1) % 50 == 0:
+                    print(f"  Rendered: {i + 1}/{len(dataset)} images")
+            print(f"✓ All images saved to: {images_dir}")
+        except Exception as e:
+            print(f"Warning: Failed to render images: {e}")
+    
     def save_dataset(self, dataset: List[Dict], out_dir: str = None):
         if out_dir is None:
             base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -194,6 +216,8 @@ class MazeGenerator:
         with open(out_path, 'w') as f:
             json.dump(dataset, f, indent=2)
         print(f"Saved {len(dataset)} samples to {out_path}")
+        print("\n=== Rendering ASCII images ===")
+        self._render_images(dataset, out_dir)
 
 if __name__ == "__main__":
     gen = MazeGenerator()

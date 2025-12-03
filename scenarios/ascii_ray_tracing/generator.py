@@ -17,13 +17,9 @@ import sys
 from dataclasses import dataclass
 from typing import List, Tuple, Dict, Optional, Set, Any
 
-# Add parent directory to path to import utils
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-try:
-    from scenarios.utils import Sampler
-except ImportError:
-    sys.path.append(os.path.join(os.path.dirname(__file__), '../..'))
-    from scenarios.utils import Sampler
+# Add utils to path
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "utils"))
+from utils import Sampler
 
 Coord = Tuple[int, int]  # (row, col)
 
@@ -534,12 +530,44 @@ class AsciiRayTracingGenerator:
 
         return samples
 
+    def _extract_ascii_lines(self, sample):
+        grid = sample.get("grid", [])
+        if isinstance(grid, list) and len(grid) > 0:
+            lines = []
+            for row in grid:
+                if isinstance(row, list):
+                    lines.append("".join(str(cell) for cell in row))
+                else:
+                    lines.append(str(row))
+            return lines
+        return []
+    
+    def _render_images(self, dataset, out_dir):
+        try:
+            sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "utils"))
+            from render_utils import ASCIIImageRenderer
+            images_dir = os.path.join(out_dir, "images")
+            os.makedirs(images_dir, exist_ok=True)
+            renderer = ASCIIImageRenderer()
+            for i, sample in enumerate(dataset):
+                img = renderer.render_lines(self._extract_ascii_lines(sample))
+                img.save(os.path.join(images_dir, f"{sample['id']}.png"))
+                if (i + 1) % 50 == 0:
+                    print(f"  Rendered: {i + 1}/{len(dataset)} images")
+            print(f"✓ All images saved to: {images_dir}")
+        except Exception as e:
+            print(f"Warning: Failed to render images: {e}")
+    
     def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
-        if not out_dir: out_dir = "/home/ICML/ASCII-copy/data/ascii_ray_tracing"
+        if not out_dir:
+            base_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+            out_dir = os.path.join(base_dir, "data", "ascii_ray_tracing")
         os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(out_dir, "ascii_ray_tracing_dataset.json"), 'w', encoding='utf-8') as f:
             json.dump(dataset, f, indent=2, ensure_ascii=False)
         print(f"Saved {len(dataset)} samples.")
+        print("\n=== Rendering ASCII images ===")
+        self._render_images(dataset, out_dir)
 
 if __name__ == "__main__":
     gen = AsciiRayTracingGenerator()

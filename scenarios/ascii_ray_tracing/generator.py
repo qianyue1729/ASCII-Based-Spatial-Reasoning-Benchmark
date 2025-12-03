@@ -401,10 +401,10 @@ class AsciiRayTracingGenerator:
         max_retries = 200 if force_type == "yes" else 50
         
         for _ in range(max_retries):
-        world = RayTracingWorld(self.cfg)
+            world = RayTracingWorld(self.cfg)
             world.generate_structured_map()
 
-        S = self._random_empty_cell(world)
+            S = self._random_empty_cell(world)
             world.place_guard(S, "S")
 
             # Place Corner Mirrors
@@ -447,8 +447,8 @@ class AsciiRayTracingGenerator:
                     
                     if reachable:
                         candidates_yes.append((pos, path_info))
-        else:
-                        candidates_no.append(pos)
+            else:
+                candidates_no.append(pos)
             
             # Decide Yes or No sample based on force_type
             final_type = force_type

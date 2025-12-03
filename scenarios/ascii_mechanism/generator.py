@@ -259,7 +259,7 @@ class ASCIIMechanismGenerator:
             ans_val = t1 / t2
             if ans_val.is_integer():
                 ans_str = str(int(ans_val))
-        else:
+            else:
                 ans_str = f"{ans_val:.1f}"
                 
             q_text = f"Gear {n1} has {t1} teeth and gear {n2} has {t2} teeth. If {n1} makes 1 full rotation, how many rotations does {n2} make?"

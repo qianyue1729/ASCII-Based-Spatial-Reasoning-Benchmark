@@ -1,199 +1,162 @@
 #!/usr/bin/env python3
 """
-ASCII Balance Data Generator (Refactored)
-
-Scenario 7: ASCII Balance (physical intuition & stability analysis)
-
-Features:
-- Dynamic tower generation using physics-based stacking logic.
-- Feature-based sampling for structural diversity.
-- Weighted difficulty scoring.
-- Clearer ASCII representation.
-- Balanced dataset distribution (Stability vs Critical Block).
-
+ASCII Balance Tower Generator
+Generates balance/stability problems with blocks stacked vertically
 """
-
+import random
 import json
 import os
 import sys
-import random
-import copy
-from dataclasses import dataclass, field
-from typing import List, Tuple, Dict, Optional, Set
+from typing import List, Dict, Tuple, Optional
+from dataclasses import dataclass
 
-# Add path to utils
-sys.path.append(os.path.join(os.path.dirname(__file__), '../../'))
-try:
-    from scenarios.utils import Sampler
-except ImportError:
-    # Fallback if running from specific directory
-    sys.path.append(os.path.join(os.path.dirname(__file__), '../..'))
-    from scenarios.utils import Sampler
+# Add parent directory to path
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from utils import Sampler
 
 @dataclass
 class BalanceConfig:
-    max_width: int = 20
-    max_height: int = 8
-    block_names: str = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    max_height: int = 4
+    max_blocks_per_level: int = 3
+    min_block_width: int = 3
+    max_block_width: int = 8
 
 class Block:
-    """Represents a block in the tower."""
-    
     def __init__(self, name: str, start_col: int, width: int, level: int):
         self.name = name
         self.start_col = start_col
         self.width = width
         self.level = level
         self.end_col = start_col + width - 1
-        self.center = start_col + (width - 1) / 2.0  # Logical center
+        self.center = (start_col + self.end_col) / 2.0
     
     def overlaps_with(self, other: 'Block') -> bool:
-        """Check if this block overlaps with another block horizontally."""
-        return not (self.end_col < other.start_col or other.end_col < self.start_col)
+        """Check if this block horizontally overlaps with another block"""
+        return not (self.end_col < other.start_col or self.start_col > other.end_col)
     
-    def is_supported_by(self, other: 'Block') -> bool:
-        """Check if this block is supported by another block (must be level below)."""
-        if other.level != self.level - 1:
-            return False
-        return self.overlaps_with(other)
-
     def __repr__(self):
-        return f"Block({self.name}, x={self.start_col}, w={self.width}, y={self.level})"
+        return f"Block({self.name}, col={self.start_col}-{self.end_col}, lvl={self.level})"
 
 class Tower:
-    """Represents a tower of blocks."""
-    
     def __init__(self, cfg: BalanceConfig):
         self.cfg = cfg
         self.blocks: List[Block] = []
     
-    def add_block(self, name: str, start_col: int, width: int, level: int):
-        """Add a block to the tower."""
-        block = Block(name, start_col, width, level)
-        self.blocks.append(block)
-        return block
+    def add_block(self, name: str, start_col: int, width: int, level: int) -> bool:
+        """
+        Add a block to the tower
+        Returns False if block would overlap with another block at same level
+        """
+        new_block = Block(name, start_col, width, level)
+        
+        # Check if this block overlaps with any existing block at the same level
+        for existing in self.blocks:
+            if existing.level == level and new_block.overlaps_with(existing):
+                return False  # Overlap detected, don't add
+        
+        self.blocks.append(new_block)
+        return True
     
     def get_blocks_at_level(self, level: int) -> List[Block]:
-        """Get all blocks at a specific level."""
+        """Get all blocks at a specific level"""
         return [b for b in self.blocks if b.level == level]
     
     def get_supporting_blocks(self, block: Block) -> List[Block]:
-        """Get all blocks that support the given block."""
-        supporters = []
-        for other in self.blocks:
-            if block.is_supported_by(other):
-                supporters.append(other)
-        return supporters
+        """Get blocks that support this block (at level-1)"""
+        if block.level == 1:
+            return []  # Ground level has no supporters
+        return [b for b in self.blocks if b.level == block.level - 1 and block.overlaps_with(b)]
     
     def settle(self):
-        """
-        Simulate physics: blocks fall if unsupported until they hit something or ground.
-        Iteratively apply gravity.
-        """
-        changed = True
-        # Limit iterations to avoid infinite loops
-        for _ in range(self.cfg.max_height + 5):
-            if not changed: break
+        """Let blocks fall down if they have no support"""
+        max_iterations = self.cfg.max_height + 5
+        for _ in range(max_iterations):
             changed = False
             
             for block in self.blocks:
                 if block.level == 1:
                     continue
                 
-                # Check support at level-1
-                supporters = [s for s in self.blocks if s.level == block.level - 1 and block.overlaps_with(s)]
+                # Check if block has support
+                supporters = self.get_supporting_blocks(block)
                 
-        if not supporters:
-                    # Fall one step
+                if not supporters:
+                    # Fall one level
                     block.level -= 1
                     changed = True
-
-    def calculate_stability(self) -> str:
+                    # Update end_col and center after falling
+                    block.end_col = block.start_col + block.width - 1
+                    block.center = (block.start_col + block.end_col) / 2.0
+            
+            if not changed:
+                break
+    
+    def is_stable(self) -> bool:
         """
-        Calculate overall tower stability.
-        Returns: 'stable', 'tips_left', 'tips_right', 'unstable'
+        Check if tower is stable by checking EACH INDIVIDUAL BLOCK
+        Each block is independent and must be stable on its own support
+        Returns True if stable, False if unstable
         """
         if not self.blocks:
-            return "stable"
+            return True
         
-        # Check basic local support first
+        # Check each block individually
         for block in self.blocks:
-            if block.level > 1:
-                supporters = self.get_supporting_blocks(block)
-                if not supporters:
-                    return "unstable"
-
-        max_level = max(b.level for b in self.blocks)
+            if block.level == 1:
+                # Ground level blocks are always stable
+                continue
+            
+            # Get blocks that support this block
+            supporters = self.get_supporting_blocks(block)
+            
+            if not supporters:
+                # No support at all
+                return False
+            
+            # Calculate this block's center of mass (just its own center)
+            block_com = block.center
+            
+            # Find the support range for this specific block
+            support_min = min(s.start_col for s in supporters)
+            support_max = max(s.end_col for s in supporters)
+            
+            # Check if block's COM is within its support range
+            epsilon = 0.5
+            if block_com < support_min - epsilon or block_com > support_max + epsilon:
+                # This block would tip over
+                return False
         
-        # Check interfaces from top down
-        for lvl in range(max_level, 1, -1):
-            upper_blocks = [b for b in self.blocks if b.level >= lvl]
-            if not upper_blocks: continue
-            
-            base_blocks = [b for b in self.blocks if b.level == lvl - 1]
-            if not base_blocks: return "unstable" 
-            
-            layer_above_blocks = [b for b in upper_blocks if b.level == lvl]
-            
-            valid_base_blocks = []
-            for base in base_blocks:
-                if any(base.overlaps_with(upper) for upper in layer_above_blocks):
-                    valid_base_blocks.append(base)
-            
-            if not valid_base_blocks:
-            return "unstable"
-        
-            total_mass = 0
-            weighted_center = 0
-            for b in upper_blocks:
-                mass = b.width
-                total_mass += mass
-                weighted_center += mass * b.center
-            
-            if total_mass == 0: continue
-            com_x = weighted_center / total_mass
-            
-            support_min = min(b.start_col for b in valid_base_blocks)
-            support_max = max(b.end_col for b in valid_base_blocks)
-            
-            epsilon = 0.1
-            if com_x < support_min - epsilon:
-            return "tips_left"
-            elif com_x > support_max + epsilon:
-            return "tips_right"
-                
-            return "stable"
+        return True
     
-    def find_critical_blocks(self) -> List[Dict]:
+    def find_critical_blocks(self) -> List[str]:
         """
-        Find critical blocks and the reason they are critical.
-        Returns: List of {"name": str, "reason": "support"|"balance"}
+        Find critical blocks: blocks whose removal would make the tower unstable.
+        Returns list of critical block names.
         """
-        critical = []
-        original_state = self.calculate_stability()
-        if original_state != "stable":
+        if not self.is_stable():
+            # If tower is already unstable, no blocks are "critical"
             return []
-            
+        
+        critical = []
+        
         for block in self.blocks:
-            remaining_blocks = [b for b in self.blocks if b.name != block.name]
-            
+            # Create a copy without this block
             temp_tower = Tower(self.cfg)
-            for rb in remaining_blocks:
-                temp_tower.add_block(rb.name, rb.start_col, rb.width, rb.level)
+            for b in self.blocks:
+                if b.name != block.name:
+                    temp_tower.add_block(b.name, b.start_col, b.width, b.level)
             
+            # Let blocks settle after removal
             temp_tower.settle()
             
-            reason = None
-            new_state = temp_tower.calculate_stability()
-            
-            if new_state != "stable":
-                reason = "balance"
-                critical.append({"name": block.name, "reason": reason})
-                
+            # Check if resulting tower is unstable
+            if not temp_tower.is_stable():
+                critical.append(block.name)
+        
         return critical
     
     def to_ascii(self) -> List[str]:
-        """Convert tower to ASCII representation."""
+        """Convert tower to ASCII representation"""
         if not self.blocks:
             return ["(Empty Tower)"]
         
@@ -209,17 +172,17 @@ class Tower:
         for level in range(max_level, 0, -1):
             level_blocks = self.get_blocks_at_level(level)
             line_chars = [' '] * canvas_width
-                
-                for block in level_blocks:
+            
+            for block in level_blocks:
                 start_idx = block.start_col + offset
                 end_idx = block.end_col + offset
-                char_to_use = block.name[0]
+                char = block.name[0]
                 for k in range(start_idx, end_idx + 1):
                     if 0 <= k < canvas_width:
-                        line_chars[k] = char_to_use
+                        line_chars[k] = char
             
             lines.append(f"Level {level}: " + "".join(line_chars).rstrip())
-            
+        
         lines.append("Ground: " + "-" * canvas_width)
         return lines
 
@@ -228,289 +191,301 @@ class ASCIIBalanceGenerator:
         self.cfg = BalanceConfig()
         self.sampler = Sampler()
     
-        # Difficulty Thresholds (heuristic scores)
-        self.diff_thresholds = {
-            1: (0, 10),
-            2: (11, 20),
-            3: (21, 999)
-        }
-    
-    def _create_random_tower(self, target_diff: int, bias: str = "normal") -> Optional[Tower]:
-        """
-        Try to create a tower that matches the target difficulty.
-        bias: "normal" (random) or "precarious" (favor overhangs/imbalance)
-        """
+    def _generate_random_tower(self) -> Tower:
+        """Generate a random tower"""
         tower = Tower(self.cfg)
         
-        # Random parameters based on difficulty intent
-        if target_diff == 1:
-            num_levels = random.randint(2, 3)
-            target_blocks = random.randint(2, 3)
-        elif target_diff == 2:
-            num_levels = random.randint(2, 4)
-            target_blocks = random.randint(4, 6)
-        else:
-            num_levels = random.randint(3, 5)
-            target_blocks = random.randint(5, 8)
+        # Decide number of levels (2-4)
+        num_levels = random.randint(2, self.cfg.max_height)
         
-        # 1. Base Layer
-        num_base = random.choice([1, 1, 2])
-        current_col = 2
-        names = list(self.cfg.block_names)
+        # Generate blocks level by level
+        names = list("ABCDEFGHIJ")
         name_idx = 0
         
-        for _ in range(num_base):
-            width = random.randint(4, 8)
-            tower.add_block(names[name_idx], current_col, width, 1)
-            name_idx += 1
-            current_col += width + random.randint(1, 3) # Gap
+        for level in range(1, num_levels + 1):
+            # Number of blocks at this level
+            num_blocks = random.randint(1, self.cfg.max_blocks_per_level)
             
-        # 2. Build Up
-        current_level = 2
-        failures = 0
-        
-        while len(tower.blocks) < target_blocks and current_level <= num_levels:
-            lower_blocks = tower.get_blocks_at_level(current_level - 1)
-            if not lower_blocks: break
-                
-            supporter = random.choice(lower_blocks)
-            width = random.randint(3, min(6, supporter.width + 2))
+            added_at_level = 0
+            attempts = 0
+            max_attempts = 20
             
-            if bias == "precarious":
-                align_options = ['overhang_left', 'overhang_right', 'overhang_left', 'overhang_right', 'center']
-            else:
-                align_options = ['left', 'right', 'center', 'overhang_left', 'overhang_right']
+            while added_at_level < num_blocks and attempts < max_attempts:
+                attempts += 1
                 
-            align_mode = random.choice(align_options)
-            
-            if align_mode == 'left':
-                start = supporter.start_col
-            elif align_mode == 'right':
-                start = supporter.end_col - width + 1
-            elif align_mode == 'center':
-                start = int(supporter.center - width / 2)
-            elif align_mode == 'overhang_left':
-                start = supporter.start_col - random.randint(1, width // 2 + 1)
-            else: # overhang_right
-                start = supporter.end_col - width + 1 + random.randint(1, width // 2 + 1)
-                
-            new_block = Block(names[name_idx], start, width, current_level)
-            collision = False
-            for b in tower.get_blocks_at_level(current_level):
-                if new_block.overlaps_with(b):
-                    collision = True
+                if name_idx >= len(names):
                     break
-            
-            if not collision:
-                tower.add_block(names[name_idx], start, width, current_level)
-                name_idx += 1
-                if random.random() < 0.3:
-                    continue
-        else:
-                    current_level += 1
-            else:
-                failures += 1
-                if failures > 10: break
-                    
+                
+                width = random.randint(self.cfg.min_block_width, self.cfg.max_block_width)
+                
+                # Position: random but try to overlap with blocks below
+                if level == 1:
+                    # Ground level: anywhere, but avoid overlap
+                    # Try multiple positions
+                    for _ in range(10):
+                        start_col = random.randint(-5, 10)
+                        if tower.add_block(names[name_idx], start_col, width, level):
+                            name_idx += 1
+                            added_at_level += 1
+                            break
+                else:
+                    # Upper levels: try to position near blocks below
+                    blocks_below = tower.get_blocks_at_level(level - 1)
+                    if blocks_below:
+                        base = random.choice(blocks_below)
+                        # Position relative to base
+                        for _ in range(10):
+                            offset = random.randint(-width, base.width)
+                            start_col = base.start_col + offset
+                            if tower.add_block(names[name_idx], start_col, width, level):
+                                name_idx += 1
+                                added_at_level += 1
+                                break
+                    else:
+                        start_col = random.randint(-5, 10)
+                        if tower.add_block(names[name_idx], start_col, width, level):
+                            name_idx += 1
+                            added_at_level += 1
+        
+        # Settle the tower
+        tower.settle()
+        
         return tower
-
-    def _calculate_difficulty(self, tower: Tower, result: str, critical_blocks: List[Dict]) -> int:
-        score = 0
-        score += len(tower.blocks) * 1
-        score += max(b.level for b in tower.blocks) * 2
-        
-        if critical_blocks:
-            score += 2
-            if any(c['reason'] == 'balance' for c in critical_blocks):
-                score += 4
-            crit_names = [c['name'] for c in critical_blocks]
-            crit_levels = [b.level for b in tower.blocks if b.name in crit_names]
-            if any(l > 1 for l in crit_levels):
-                score += 2
-            
-        if score <= 8: return 1
-        if score <= 14: return 2
-        return 3
-
-    def _generate_sample(self, target_diff: int, task_target: str) -> Optional[Dict]:
-        """
-        Generate a single sample matching target difficulty and task.
-        
-        Args:
-            target_diff: Desired difficulty level.
-            task_target: 'stability', 'critical_real', 'critical_none'
-        """
-        
-        # Bias logic
-        require_critical = (task_target == 'critical_real')
-        bias = "precarious" if require_critical else "normal"
-        max_attempts = 500 if require_critical else 50
-        
+    
+    def _generate_stable_tower(self, max_attempts: int = 100) -> Optional[Tower]:
+        """Generate a stable tower"""
         for _ in range(max_attempts):
-            tower = self._create_random_tower(target_diff, bias=bias)
-            if not tower or not tower.blocks:
-                continue
-                
-            stability = tower.calculate_stability()
-            critical_data = tower.find_critical_blocks()
-        
-            # Calculate actual difficulty
-            real_diff = self._calculate_difficulty(tower, stability, critical_data)
-            if real_diff != target_diff:
-                continue
-            
-            # --- Strict Task Filtering ---
-            if task_target == 'critical_real':
-                # Must be stable AND have critical blocks
-                if stability != "stable" or not critical_data:
-                    continue
-            elif task_target == 'critical_none':
-                # Must be stable but NO critical blocks (robust)
-                if stability != "stable" or critical_data:
-                    continue
-            elif task_target == 'stability':
-                # Just needs to be a valid tower. 
-                # Optionally ensure a mix of stable/unstable?
-                pass
-
-            # --- Question Generation (ONE question per sample) ---
-            questions = []
-            
-            if 'critical' in task_target:
-                # Generate Critical Block Question
-                critical_names = [c['name'] for c in critical_data]
-                target_crit = None
-                
-                if critical_data:
-                    # Preference: Balance > Support
-                    balance_crits = [c['name'] for c in critical_data if c['reason'] == 'balance']
-                    support_crits_high = []
-                    for c in critical_data:
-                        if c['reason'] == 'support':
-                            block_obj = next((b for b in tower.blocks if b.name == c['name']), None)
-                            if block_obj and block_obj.level > 1:
-                                support_crits_high.append(c['name'])
-                    
-                    if balance_crits:
-                        target_crit = random.choice(balance_crits)
-                    elif support_crits_high:
-                        target_crit = random.choice(support_crits_high)
-                    elif critical_names:
-                        target_crit = random.choice(critical_names)
-                
-                answer = target_crit if target_crit else "None"
-                
-                block_list = ", ".join(sorted([b.name for b in tower.blocks]))
-                q_crit = {
-                    "type": "critical_block",
-                    "question": f"Which block is most critical for the tower's stability? If you remove this block, other blocks would fall. Answer with the block letter ({block_list}) or 'None' if no block is critical.",
-                "answer": answer,
-                    "meta": {"all_critical": critical_names}
-                }
-                questions.append(q_crit)
-                
-            else:
-                # Generate Stability Question
-                q_stable = {
-                    "type": "stability_prediction",
-                    "question": "Looking at this tower of blocks, will it remain stable, tip to the left, or tip to the right? Answer with 'stable', 'tips left', or 'tips right'.",
-                    "answer": stability.replace('_', ' '),
-                    "meta": {"result": stability}
-                }
-                questions.append(q_stable)
-        
-            # Features for Sampler
-            # Structure signature
-            level_feats = []
-            for l in range(1, max(b.level for b in tower.blocks)+1):
-                blocks = tower.get_blocks_at_level(l)
-                count = len(blocks)
-                pos_hash = sum(b.start_col for b in blocks) % 5
-                level_feats.append(f"L{l}n{count}p{pos_hash}")
-            struct_sig = "-".join(level_feats)
-            
-            features = {
-                "difficulty": real_diff,
-                "task": task_target, # Important: distinguish samples by task intent
-                "result": stability,
-                "struct": struct_sig
-            }
-        
-        return {
-                "id": "temp",
-                "difficulty": real_diff,
-            "tower_ascii": tower.to_ascii(),
-                "questions": questions,
-                "features": features,
-                "meta": {
-                    "blocks": [(b.name, b.start_col, b.width, b.level) for b in tower.blocks],
-                    "features": features
-                }
-            }
-            
+            tower = self._generate_random_tower()
+            if tower.is_stable():
+                return tower
         return None
-
-    def generate_dataset(self, count_per_diff: int = 100):
+    
+    def _generate_unstable_tower(self, max_attempts: int = 100) -> Optional[Tower]:
+        """Generate an unstable tower"""
+        for _ in range(max_attempts):
+            tower = self._generate_random_tower()
+            if not tower.is_stable():
+                return tower
+        return None
+    
+    def _generate_tower_with_critical(self, max_attempts: int = 100) -> Optional[Tower]:
+        """Generate a stable tower that has at least one critical block"""
+        for _ in range(max_attempts):
+            tower = self._generate_random_tower()
+            if tower.is_stable():
+                critical = tower.find_critical_blocks()
+                if len(critical) > 0:
+                    return tower
+        return None
+    
+    def _calculate_difficulty(self, tower: Tower, question_type: str) -> int:
+        """
+        Calculate difficulty score based on:
+        - Number of blocks
+        - Number of levels
+        - How "close" blocks are to being unstable (margin)
+        """
+        score = 0
+        
+        # Number of blocks (fewer blocks = easier)
+        num_blocks = len(tower.blocks)
+        if num_blocks <= 3:
+            score += 3
+        elif num_blocks <= 5:
+            score += 6
+        else:
+            score += 10
+        
+        # Number of levels (more levels = harder)
+        max_level = max(b.level for b in tower.blocks) if tower.blocks else 0
+        score += max_level * 4
+        
+        # Check stability margins (how close to tipping)
+        min_margin = float('inf')
+        for block in tower.blocks:
+            if block.level == 1:
+                continue
+            supporters = tower.get_supporting_blocks(block)
+            if supporters:
+                support_min = min(s.start_col for s in supporters)
+                support_max = max(s.end_col for s in supporters)
+                
+                # Calculate margin (how far center is from edge)
+                left_margin = block.center - support_min
+                right_margin = support_max - block.center
+                margin = min(left_margin, right_margin)
+                min_margin = min(min_margin, margin)
+        
+        # Smaller margin = harder to judge
+        if min_margin < 1.0:
+            score += 5
+        elif min_margin < 2.0:
+            score += 3
+        
+        # For critical block questions, add difficulty
+        if question_type == "critical":
+            critical = tower.find_critical_blocks()
+            if len(critical) >= 2:
+                score += 8
+            elif len(critical) == 1:
+                score += 4
+        
+        # Map to difficulty 1-3
+        if score <= 15:
+            return 1
+        elif score <= 25:
+            return 2
+        else:
+            return 3
+    
+    def _generate_sample(self, target_difficulty: int, question_type: str) -> Optional[Dict]:
+        """
+        Generate a single sample
+        question_type: 'stability' or 'critical'
+        """
+        max_attempts = 50
+        
+        for attempt in range(max_attempts):
+            if question_type == 'stability':
+                # Generate either stable or unstable tower
+                if random.random() < 0.5:
+                    tower = self._generate_stable_tower()
+                    if tower:
+                        stability = True
+                else:
+                    tower = self._generate_unstable_tower()
+                    if tower:
+                        stability = False
+                
+                if not tower:
+                    continue
+                
+                diff = self._calculate_difficulty(tower, question_type)
+                
+                # Accept if difficulty matches (with some tolerance)
+                if abs(diff - target_difficulty) <= 1:
+                    ascii_art = tower.to_ascii()
+                    
+                    return {
+                        "id": "temp",
+                        "difficulty": target_difficulty,
+                        "tower_ascii": ascii_art,
+                        "questions": [{
+                            "type": "stability_prediction",
+                            "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+                            "answer": "stable" if stability else "unstable",
+                            "meta": {
+                                "is_stable": stability
+                            }
+                        }],
+                        "meta": {
+                            "num_blocks": len(tower.blocks),
+                            "max_level": max(b.level for b in tower.blocks) if tower.blocks else 0
+                        }
+                    }
+            
+            elif question_type == 'critical':
+                # Generate stable tower (may or may not have critical blocks)
+                tower = self._generate_stable_tower()
+                
+                if not tower or len(tower.blocks) == 0:
+                    continue
+                
+                diff = self._calculate_difficulty(tower, question_type)
+                
+                if abs(diff - target_difficulty) <= 1:
+                    critical_blocks = tower.find_critical_blocks()
+                    ascii_art = tower.to_ascii()
+                    
+                    # Pick a random block to ask about
+                    asked_block = random.choice(tower.blocks)
+                    
+                    # Check if this block is critical
+                    is_critical = asked_block.name in critical_blocks
+                    
+                    return {
+                        "id": "temp",
+                        "difficulty": target_difficulty,
+                        "tower_ascii": ascii_art,
+                        "questions": [{
+                            "type": "critical_block",
+                            "question": f"Is block {asked_block.name} a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+                            "answer": "true" if is_critical else "false",
+                            "meta": {
+                                "asked_block": asked_block.name,
+                                "all_critical_blocks": critical_blocks,
+                                "is_critical": is_critical
+                            }
+                        }],
+                        "meta": {
+                            "num_blocks": len(tower.blocks),
+                            "max_level": max(b.level for b in tower.blocks) if tower.blocks else 0
+                        }
+                    }
+        
+        return None
+    
+    def generate_dataset(self, samples_per_difficulty: int = 100) -> List[Dict]:
+        """Generate full dataset"""
         dataset = []
         
-        def feature_extractor(sample):
-            return sample.get('features', {})
-
-        for d in [1, 2, 3]:
-            print(f"Generating difficulty {d}...")
+        for difficulty in [1, 2, 3]:
+            print(f"Generating difficulty {difficulty}...")
             
-            # --- Define quotas for uniformity ---
-            if d == 1:
-                # Diff 1: 50 Stability, 50 Critical (None)
-                # (Diff 1 is almost always stable and robust, so finding real criticals is hard/impossible)
-                tasks = [('stability', 50), ('critical_none', 50)]
-        else:
-                # Diff 2/3: 50 Stability, 50 Critical (REAL)
-                tasks = [('stability', 50), ('critical_real', 50)]
+            # 50% stability questions, 50% critical block questions
+            tasks = [
+                ('stability', samples_per_difficulty // 2),
+                ('critical', samples_per_difficulty // 2)
+            ]
             
-            for task_name, target_count in tasks:
-                print(f"  - Generating {target_count} samples for task '{task_name}'...")
+            for question_type, count in tasks:
+                print(f"  - Generating {count} samples for '{question_type}' questions...")
                 
-                def gen_func(idx): 
-                    return self._generate_sample(d, task_target=task_name)
+                def gen_func(idx):
+                    return self._generate_sample(difficulty, question_type)
+                
+                def feature_extractor(sample):
+                    if sample is None:
+                        return None
+                    return (
+                        sample['difficulty'],
+                        sample['questions'][0]['type'],
+                        sample['meta']['num_blocks'],
+                        sample['meta']['max_level']
+                    )
                 
                 batch = self.sampler.generate_batch(
                     generator_func=gen_func,
                     feature_extractor=feature_extractor,
-                    target_count=target_count,
-                    max_attempts_factor=50, 
-                    max_per_feature=5
+                    target_count=count,
+                    max_per_feature=10
                 )
                 
-                # Assign IDs and cleanup
-                for item in batch:
-                    dataset.append(item)
-            
-        # Re-sort dataset by ID for cleanliness? Or just assign sequential IDs at end
-        # Let's assign sequential IDs at the end to handle any batch ordering issues
-        for i, item in enumerate(dataset):
-            item["id"] = f"ascii_balance_{i+1:03d}"
-            # Clean up internal keys used for sampling
-            if "features" in item:
-                del item["features"]
-            if "meta" in item and "features" in item["meta"]:
-                del item["meta"]["features"]
-                
+                dataset.extend(batch)
+        
+        # Assign proper IDs
+        for i, sample in enumerate(dataset, 1):
+            sample['id'] = f"ascii_balance_{i:03d}"
+        
         return dataset
     
-    def save_dataset(self, dataset: List[Dict], out_dir: Optional[str] = None):
-        if out_dir is None:
-             out_dir = "/home/ICML/ASCII-copy/data/ascii_balance"
-
-        os.makedirs(out_dir, exist_ok=True)
-        path = os.path.join(out_dir, "ascii_balance_dataset.json")
+    def save_dataset(self, dataset: List[Dict], output_dir: str = None):
+        """Save dataset to JSON file"""
+        if output_dir is None:
+            output_dir = os.path.join(
+                os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                "data", "ascii_balance"
+            )
         
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(dataset, f, ensure_ascii=False, indent=2)
+        os.makedirs(output_dir, exist_ok=True)
+        output_path = os.path.join(output_dir, "ascii_balance_dataset.json")
         
-        print(f"Saved {len(dataset)} samples to {path}")
+        with open(output_path, 'w', encoding='utf-8') as f:
+            json.dump(dataset, f, indent=2, ensure_ascii=False)
+        
+        print(f"Saved {len(dataset)} samples to {output_path}")
 
 if __name__ == "__main__":
     gen = ASCIIBalanceGenerator()
-    ds = gen.generate_dataset(100) # 100 per diff
+    ds = gen.generate_dataset(100)  # 100 per difficulty = 300 total
     gen.save_dataset(ds)

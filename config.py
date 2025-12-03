@@ -3,6 +3,79 @@ import os
 Generator配置文件 - 管理API密钥和模型信息
 
 """
+# 项目根目录
+PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
+
+# 数据目录
+DATA_DIR = os.path.join(PROJECT_ROOT, "data")
+DATA_ENHANCED_DIR = os.path.join(PROJECT_ROOT, "data-enhanced")
+
+# 场景目录
+SCENARIOS_DIR = os.path.join(PROJECT_ROOT, "scenarios")
+
+# 数据集列表
+DATASETS = [
+    "3d_folding",
+    "ascii_balance",
+    "ascii_circuit",
+    "ascii_data_analyst",
+    "ascii_jigsaw",
+    "ascii_mechanism",
+    "ascii_ray_tracing",
+    "maze_pathfinding",
+    "tetris_logic"
+]
+
+# 数据集配置
+DATASET_CONFIG = {
+    "3d_folding": {
+        "name": "3D折叠",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    },
+    "ascii_balance": {
+        "name": "天平平衡",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    },
+    "ascii_circuit": {
+        "name": "电路逻辑",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    },
+    "ascii_data_analyst": {
+        "name": "数据分析",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    },
+    "ascii_jigsaw": {
+        "name": "拼图问题",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    },
+    "ascii_mechanism": {
+        "name": "机械齿轮",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    },
+    "ascii_ray_tracing": {
+        "name": "光线追踪",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    },
+    "maze_pathfinding": {
+        "name": "迷宫寻路",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    },
+    "tetris_logic": {
+        "name": "俄罗斯方块",
+        "num_samples": 300,
+        "difficulties": [1, 2, 3]
+    }
+}
+
+
 
 # OpenRouter平台配置 - 用于变体生成
 OPENROUTER_CONFIG = {
@@ -144,77 +217,6 @@ SILICONFLOW_CONFIG = {
 }
 
 
-# 项目根目录
-PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__))
-
-# 数据目录
-DATA_DIR = os.path.join(PROJECT_ROOT, "data")
-DATA_ENHANCED_DIR = os.path.join(PROJECT_ROOT, "data-enhanced")
-
-# 场景目录
-SCENARIOS_DIR = os.path.join(PROJECT_ROOT, "scenarios")
-
-# 数据集列表
-DATASETS = [
-    "3d_folding",
-    "ascii_balance",
-    "ascii_circuit",
-    "ascii_data_analyst",
-    "ascii_jigsaw",
-    "ascii_mechanism",
-    "ascii_ray_tracing",
-    "maze_pathfinding",
-    "tetris_logic"
-]
-
-# 数据集配置
-DATASET_CONFIG = {
-    "3d_folding": {
-        "name": "3D折叠",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    },
-    "ascii_balance": {
-        "name": "天平平衡",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    },
-    "ascii_circuit": {
-        "name": "电路逻辑",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    },
-    "ascii_data_analyst": {
-        "name": "数据分析",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    },
-    "ascii_jigsaw": {
-        "name": "拼图问题",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    },
-    "ascii_mechanism": {
-        "name": "机械齿轮",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    },
-    "ascii_ray_tracing": {
-        "name": "光线追踪",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    },
-    "maze_pathfinding": {
-        "name": "迷宫寻路",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    },
-    "tetris_logic": {
-        "name": "俄罗斯方块",
-        "num_samples": 300,
-        "difficulties": [1, 2, 3]
-    }
-}
 
 def get_dataset_path(dataset_name: str, enhanced: bool = False) -> str:
     """获取数据集路径"""

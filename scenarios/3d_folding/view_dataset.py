@@ -64,12 +64,12 @@ def main():
                 print(f"Meta:     {q['meta']}")
             print("-" * 30)
 
-        print("\nControls: [z] Prev | [c] Next | [j] Jump to ID | [q] Quit")
+        print("\n[z] Previous  [c] Next  [x] Reload  [q] Quit")
         
         try:
             k = get_key()
         except:
-            k = input("Command (z/c/j/q): ").strip().lower()
+            k = input("Command (z/c/x/q): ").strip().lower()
             if k: k = k[0]
             
         if k == 'q':
@@ -78,17 +78,15 @@ def main():
             idx = (idx - 1 + total) % total
         elif k == 'c':
             idx = (idx + 1) % total
-        elif k == 'j':
+        elif k == 'x':
+            # Reload dataset
             try:
-                # Jump logic
-                termios.tcsetattr(sys.stdin.fileno(), termios.TCSADRAIN, termios.tcgetattr(sys.stdin.fileno()))
-                val = input("\nEnter sample index (1-300): ")
-                new_idx = int(val) - 1
-                if 0 <= new_idx < total:
-                    idx = new_idx
-                else:
-                    input("Index out of range. Press Enter...")
-            except ValueError:
+                with open(dataset_path, 'r') as f:
+                    data = json.load(f)
+                total = len(data)
+                idx = min(idx, total - 1)
+                print("Dataset reloaded")
+            except:
                 pass
 
 if __name__ == "__main__":

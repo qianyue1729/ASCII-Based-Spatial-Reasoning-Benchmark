@@ -73,7 +73,7 @@ def render_sample(data, index):
         print("-" * 10)
         
     print("="*60)
-    print("[z]Prev  [c]Next  [q]Quit")
+    print("[z] Previous  [c] Next  [x] Reload  [q] Quit")
     return len(data)
 
 def main():
@@ -87,17 +87,25 @@ def main():
         ch = get_char().lower()
         
         if ch == 'q' or ch == '\x03':
-            print("\nBye!")
+            print("\nExited")
             break
         elif ch == 'c':
-            if index < total - 1:
-                index += 1
-                render_sample(data, index)
+            index = (index + 1) % total
+            render_sample(data, index)
         elif ch == 'z':
-            if index > 0:
-                index -= 1
-                render_sample(data, index)
+            index = (index - 1 + total) % total
+            render_sample(data, index)
+        elif ch == 'x':
+            data = load_dataset()
+            total = len(data)
+            index = min(index, total - 1)
+            render_sample(data, index)
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("\nExited")
+    except Exception as e:
+        print(f"\nError: {e}")
 

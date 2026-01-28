@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "siliconflow",
+    "model": "Qwen/Qwen2.5-72B-Instruct",
+    "timestamp": "20260106_005526",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "maze_001",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6287317276000977,
+      "error": null
+    },
+    {
+      "sample_id": "maze_002",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.46594810485839844,
+      "error": null
+    },
+    {
+      "sample_id": "maze_003",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.064413070678711,
+      "error": null
+    },
+    {
+      "sample_id": "maze_004",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5079646110534668,
+      "error": null
+    },
+    {
+      "sample_id": "maze_005",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4874608516693115,
+      "error": null
+    },
+    {
+      "sample_id": "maze_006",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5912742614746094,
+      "error": null
+    },
+    {
+      "sample_id": "maze_007",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.511491060256958,
+      "error": null
+    },
+    {
+      "sample_id": "maze_008",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 2.181284189224243,
+      "error": null
+    },
+    {
+      "sample_id": "maze_009",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.409837007522583,
+      "error": null
+    },
+    {
+      "sample_id": "maze_010",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.500931978225708,
+      "error": null
+    },
+    {
+      "sample_id": "maze_011",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6604185104370117,
+      "error": null
+    },
+    {
+      "sample_id": "maze_012",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5487873554229736,
+      "error": null
+    },
+    {
+      "sample_id": "maze_013",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.5274438858032227,
+      "error": null
+    },
+    {
+      "sample_id": "maze_014",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.237583875656128,
+      "error": null
+    },
+    {
+      "sample_id": "maze_015",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5206692218780518,
+      "error": null
+    },
+    {
+      "sample_id": "maze_016",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5128433704376221,
+      "error": null
+    },
+    {
+      "sample_id": "maze_017",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5184781551361084,
+      "error": null
+    },
+    {
+      "sample_id": "maze_018",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.48548078536987305,
+      "error": null
+    },
+    {
+      "sample_id": "maze_019",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5787770748138428,
+      "error": null
+    },
+    {
+      "sample_id": "maze_020",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5121421813964844,
+      "error": null
+    },
+    {
+      "sample_id": "maze_021",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.6308803558349609,
+      "error": null
+    },
+    {
+      "sample_id": "maze_022",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.4383518695831299,
+      "error": null
+    },
+    {
+      "sample_id": "maze_023",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5518665313720703,
+      "error": null
+    },
+    {
+      "sample_id": "maze_024",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4997119903564453,
+      "error": null
+    },
+    {
+      "sample_id": "maze_025",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.4498472213745117,
+      "error": null
+    },
+    {
+      "sample_id": "maze_026",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5521864891052246,
+      "error": null
+    },
+    {
+      "sample_id": "maze_027",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5106472969055176,
+      "error": null
+    },
+    {
+      "sample_id": "maze_028",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.47014546394348145,
+      "error": null
+    },
+    {
+      "sample_id": "maze_029",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.5514311790466309,
+      "error": null
+    },
+    {
+      "sample_id": "maze_030",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.6024408340454102,
+      "error": null
+    },
+    {
+      "sample_id": "maze_031",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.5021283626556396,
+      "error": null
+    },
+    {
+      "sample_id": "maze_032",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4519660472869873,
+      "error": null
+    },
+    {
+      "sample_id": "maze_033",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6124112606048584,
+      "error": null
+    },
+    {
+      "sample_id": "maze_034",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.45588040351867676,
+      "error": null
+    },
+    {
+      "sample_id": "maze_035",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.3655943870544434,
+      "error": null
+    },
+    {
+      "sample_id": "maze_036",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6962440013885498,
+      "error": null
+    },
+    {
+      "sample_id": "maze_037",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5020945072174072,
+      "error": null
+    },
+    {
+      "sample_id": "maze_038",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5109958648681641,
+      "error": null
+    },
+    {
+      "sample_id": "maze_039",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.47737693786621094,
+      "error": null
+    },
+    {
+      "sample_id": "maze_040",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.4310338497161865,
+      "error": null
+    },
+    {
+      "sample_id": "maze_041",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4875447750091553,
+      "error": null
+    },
+    {
+      "sample_id": "maze_042",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.3338959217071533,
+      "error": null
+    },
+    {
+      "sample_id": "maze_043",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5040006637573242,
+      "error": null
+    },
+    {
+      "sample_id": "maze_044",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.421123743057251,
+      "error": null
+    },
+    {
+      "sample_id": "maze_045",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.47615575790405273,
+      "error": null
+    },
+    {
+      "sample_id": "maze_046",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6456241607666016,
+      "error": null
+    },
+    {
+      "sample_id": "maze_047",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.4584817886352539,
+      "error": null
+    },
+    {
+      "sample_id": "maze_048",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.48764896392822266,
+      "error": null
+    },
+    {
+      "sample_id": "maze_049",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.3979816436767578,
+      "error": null
+    },
+    {
+      "sample_id": "maze_050",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.44664740562438965,
+      "error": null
+    },
+    {
+      "sample_id": "maze_051",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.39519333839416504,
+      "error": null
+    },
+    {
+      "sample_id": "maze_052",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.44310927391052246,
+      "error": null
+    },
+    {
+      "sample_id": "maze_053",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.42400145530700684,
+      "error": null
+    },
+    {
+      "sample_id": "maze_054",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.555656909942627,
+      "error": null
+    },
+    {
+      "sample_id": "maze_055",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5942337512969971,
+      "error": null
+    },
+    {
+      "sample_id": "maze_056",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4167063236236572,
+      "error": null
+    },
+    {
+      "sample_id": "maze_057",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5227820873260498,
+      "error": null
+    },
+    {
+      "sample_id": "maze_058",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5227060317993164,
+      "error": null
+    },
+    {
+      "sample_id": "maze_059",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.45574092864990234,
+      "error": null
+    },
+    {
+      "sample_id": "maze_060",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6336381435394287,
+      "error": null
+    },
+    {
+      "sample_id": "maze_061",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.7391204833984375,
+      "error": null
+    },
+    {
+      "sample_id": "maze_062",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5693936347961426,
+      "error": null
+    },
+    {
+      "sample_id": "maze_063",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5437278747558594,
+      "error": null
+    },
+    {
+      "sample_id": "maze_064",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4385073184967041,
+      "error": null
+    },
+    {
+      "sample_id": "maze_065",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.4863591194152832,
+      "error": null
+    },
+    {
+      "sample_id": "maze_066",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.386951208114624,
+      "error": null
+    },
+    {
+      "sample_id": "maze_067",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 2.6757712364196777,
+      "error": null
+    },
+    {
+      "sample_id": "maze_068",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5605068206787109,
+      "error": null
+    },
+    {
+      "sample_id": "maze_069",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5687458515167236,
+      "error": null
+    },
+    {
+      "sample_id": "maze_070",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5420458316802979,
+      "error": null
+    },
+    {
+      "sample_id": "maze_071",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5508933067321777,
+      "error": null
+    },
+    {
+      "sample_id": "maze_072",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.45738673210144043,
+      "error": null
+    },
+    {
+      "sample_id": "maze_073",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.9056017398834229,
+      "error": null
+    },
+    {
+      "sample_id": "maze_074",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.513197660446167,
+      "error": null
+    },
+    {
+      "sample_id": "maze_075",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.840825080871582,
+      "error": null
+    },
+    {
+      "sample_id": "maze_076",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5579137802124023,
+      "error": null
+    },
+    {
+      "sample_id": "maze_077",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.6157169342041016,
+      "error": null
+    },
+    {
+      "sample_id": "maze_078",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.7293148040771484,
+      "error": null
+    },
+    {
+      "sample_id": "maze_079",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.134758710861206,
+      "error": null
+    },
+    {
+      "sample_id": "maze_080",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6772420406341553,
+      "error": null
+    },
+    {
+      "sample_id": "maze_081",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.48805761337280273,
+      "error": null
+    },
+    {
+      "sample_id": "maze_082",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 2.2550783157348633,
+      "error": null
+    },
+    {
+      "sample_id": "maze_083",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.7168693542480469,
+      "error": null
+    },
+    {
+      "sample_id": "maze_084",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.46717143058776855,
+      "error": null
+    },
+    {
+      "sample_id": "maze_085",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5536024570465088,
+      "error": null
+    },
+    {
+      "sample_id": "maze_086",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6585865020751953,
+      "error": null
+    },
+    {
+      "sample_id": "maze_087",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.6015377044677734,
+      "error": null
+    },
+    {
+      "sample_id": "maze_088",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4095940589904785,
+      "error": null
+    },
+    {
+      "sample_id": "maze_089",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.44721245765686035,
+      "error": null
+    },
+    {
+      "sample_id": "maze_090",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.5175185203552246,
+      "error": null
+    },
+    {
+      "sample_id": "maze_091",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.6413905620574951,
+      "error": null
+    },
+    {
+      "sample_id": "maze_092",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.4701406955718994,
+      "error": null
+    },
+    {
+      "sample_id": "maze_093",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.45934295654296875,
+      "error": null
+    },
+    {
+      "sample_id": "maze_094",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4782702922821045,
+      "error": null
+    },
+    {
+      "sample_id": "maze_095",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.1449344158172607,
+      "error": null
+    },
+    {
+      "sample_id": "maze_096",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.47757387161254883,
+      "error": null
+    },
+    {
+      "sample_id": "maze_097",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.4176204204559326,
+      "error": null
+    },
+    {
+      "sample_id": "maze_098",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.522580623626709,
+      "error": null
+    },
+    {
+      "sample_id": "maze_099",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4955558776855469,
+      "error": null
+    },
+    {
+      "sample_id": "maze_100",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.45330309867858887,
+      "error": null
+    },
+    {
+      "sample_id": "maze_101",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5600221157073975,
+      "error": null
+    },
+    {
+      "sample_id": "maze_102",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5211296081542969,
+      "error": null
+    },
+    {
+      "sample_id": "maze_103",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4530758857727051,
+      "error": null
+    },
+    {
+      "sample_id": "maze_104",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.49695801734924316,
+      "error": null
+    },
+    {
+      "sample_id": "maze_105",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5259487628936768,
+      "error": null
+    },
+    {
+      "sample_id": "maze_106",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.49323272705078125,
+      "error": null
+    },
+    {
+      "sample_id": "maze_107",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.39544129371643066,
+      "error": null
+    },
+    {
+      "sample_id": "maze_108",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5512938499450684,
+      "error": null
+    },
+    {
+      "sample_id": "maze_109",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5849502086639404,
+      "error": null
+    },
+    {
+      "sample_id": "maze_110",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6602396965026855,
+      "error": null
+    },
+    {
+      "sample_id": "maze_111",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.1986384391784668,
+      "error": null
+    },
+    {
+      "sample_id": "maze_112",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5116071701049805,
+      "error": null
+    },
+    {
+      "sample_id": "maze_113",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5777926445007324,
+      "error": null
+    },
+    {
+      "sample_id": "maze_114",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.42064929008483887,
+      "error": null
+    },
+    {
+      "sample_id": "maze_115",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4235718250274658,
+      "error": null
+    },
+    {
+      "sample_id": "maze_116",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.41402411460876465,
+      "error": null
+    },
+    {
+      "sample_id": "maze_117",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7574684619903564,
+      "error": null
+    },
+    {
+      "sample_id": "maze_118",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.633059024810791,
+      "error": null
+    },
+    {
+      "sample_id": "maze_119",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 8.164715051651001,
+      "error": null
+    },
+    {
+      "sample_id": "maze_120",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4770197868347168,
+      "error": null
+    },
+    {
+      "sample_id": "maze_121",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4726986885070801,
+      "error": null
+    },
+    {
+      "sample_id": "maze_122",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.5832419395446777,
+      "error": null
+    },
+    {
+      "sample_id": "maze_123",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.9943137168884277,
+      "error": null
+    },
+    {
+      "sample_id": "maze_124",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5016500949859619,
+      "error": null
+    },
+    {
+      "sample_id": "maze_125",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5961732864379883,
+      "error": null
+    },
+    {
+      "sample_id": "maze_126",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4778447151184082,
+      "error": null
+    },
+    {
+      "sample_id": "maze_127",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5015730857849121,
+      "error": null
+    },
+    {
+      "sample_id": "maze_128",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4275074005126953,
+      "error": null
+    },
+    {
+      "sample_id": "maze_129",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5789191722869873,
+      "error": null
+    },
+    {
+      "sample_id": "maze_130",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6018319129943848,
+      "error": null
+    },
+    {
+      "sample_id": "maze_131",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4838449954986572,
+      "error": null
+    },
+    {
+      "sample_id": "maze_132",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.47429585456848145,
+      "error": null
+    },
+    {
+      "sample_id": "maze_133",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.45758938789367676,
+      "error": null
+    },
+    {
+      "sample_id": "maze_134",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.2241921424865723,
+      "error": null
+    },
+    {
+      "sample_id": "maze_135",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5185849666595459,
+      "error": null
+    },
+    {
+      "sample_id": "maze_136",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6687517166137695,
+      "error": null
+    },
+    {
+      "sample_id": "maze_137",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5504322052001953,
+      "error": null
+    },
+    {
+      "sample_id": "maze_138",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4799766540527344,
+      "error": null
+    },
+    {
+      "sample_id": "maze_139",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.446028470993042,
+      "error": null
+    },
+    {
+      "sample_id": "maze_140",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5576176643371582,
+      "error": null
+    },
+    {
+      "sample_id": "maze_141",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.466404676437378,
+      "error": null
+    },
+    {
+      "sample_id": "maze_142",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5961155891418457,
+      "error": null
+    },
+    {
+      "sample_id": "maze_143",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4631679058074951,
+      "error": null
+    },
+    {
+      "sample_id": "maze_144",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5216250419616699,
+      "error": null
+    },
+    {
+      "sample_id": "maze_145",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4521207809448242,
+      "error": null
+    },
+    {
+      "sample_id": "maze_146",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.46294164657592773,
+      "error": null
+    },
+    {
+      "sample_id": "maze_147",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.42261195182800293,
+      "error": null
+    },
+    {
+      "sample_id": "maze_148",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6400086879730225,
+      "error": null
+    },
+    {
+      "sample_id": "maze_149",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.45325255393981934,
+      "error": null
+    },
+    {
+      "sample_id": "maze_150",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.46799468994140625,
+      "error": null
+    },
+    {
+      "sample_id": "maze_151",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5723702907562256,
+      "error": null
+    },
+    {
+      "sample_id": "maze_152",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.44600534439086914,
+      "error": null
+    },
+    {
+      "sample_id": "maze_153",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.8470630645751953,
+      "error": null
+    },
+    {
+      "sample_id": "maze_154",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.48749232292175293,
+      "error": null
+    },
+    {
+      "sample_id": "maze_155",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5873527526855469,
+      "error": null
+    },
+    {
+      "sample_id": "maze_156",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.8078174591064453,
+      "error": null
+    },
+    {
+      "sample_id": "maze_157",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 2.2506444454193115,
+      "error": null
+    },
+    {
+      "sample_id": "maze_158",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.433469295501709,
+      "error": null
+    },
+    {
+      "sample_id": "maze_159",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.3632128238677979,
+      "error": null
+    },
+    {
+      "sample_id": "maze_160",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6251893043518066,
+      "error": null
+    },
+    {
+      "sample_id": "maze_161",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4614098072052002,
+      "error": null
+    },
+    {
+      "sample_id": "maze_162",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4804205894470215,
+      "error": null
+    },
+    {
+      "sample_id": "maze_163",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6713464260101318,
+      "error": null
+    },
+    {
+      "sample_id": "maze_164",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.84688401222229,
+      "error": null
+    },
+    {
+      "sample_id": "maze_165",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4695243835449219,
+      "error": null
+    },
+    {
+      "sample_id": "maze_166",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5120911598205566,
+      "error": null
+    },
+    {
+      "sample_id": "maze_167",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4416232109069824,
+      "error": null
+    },
+    {
+      "sample_id": "maze_168",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.551532506942749,
+      "error": null
+    },
+    {
+      "sample_id": "maze_169",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6005904674530029,
+      "error": null
+    },
+    {
+      "sample_id": "maze_170",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.545560359954834,
+      "error": null
+    },
+    {
+      "sample_id": "maze_171",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4430532455444336,
+      "error": null
+    },
+    {
+      "sample_id": "maze_172",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.1013767719268799,
+      "error": null
+    },
+    {
+      "sample_id": "maze_173",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 2.84452748298645,
+      "error": null
+    },
+    {
+      "sample_id": "maze_174",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.631537675857544,
+      "error": null
+    },
+    {
+      "sample_id": "maze_175",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5295205116271973,
+      "error": null
+    },
+    {
+      "sample_id": "maze_176",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.49751758575439453,
+      "error": null
+    },
+    {
+      "sample_id": "maze_177",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5078697204589844,
+      "error": null
+    },
+    {
+      "sample_id": "maze_178",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7892706394195557,
+      "error": null
+    },
+    {
+      "sample_id": "maze_179",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.434394359588623,
+      "error": null
+    },
+    {
+      "sample_id": "maze_180",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5201659202575684,
+      "error": null
+    },
+    {
+      "sample_id": "maze_181",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.49236035346984863,
+      "error": null
+    },
+    {
+      "sample_id": "maze_182",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5137572288513184,
+      "error": null
+    },
+    {
+      "sample_id": "maze_183",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5044538974761963,
+      "error": null
+    },
+    {
+      "sample_id": "maze_184",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4310262203216553,
+      "error": null
+    },
+    {
+      "sample_id": "maze_185",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.49518823623657227,
+      "error": null
+    },
+    {
+      "sample_id": "maze_186",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5686781406402588,
+      "error": null
+    },
+    {
+      "sample_id": "maze_187",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6129922866821289,
+      "error": null
+    },
+    {
+      "sample_id": "maze_188",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4226875305175781,
+      "error": null
+    },
+    {
+      "sample_id": "maze_189",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6129353046417236,
+      "error": null
+    },
+    {
+      "sample_id": "maze_190",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6148996353149414,
+      "error": null
+    },
+    {
+      "sample_id": "maze_191",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5343890190124512,
+      "error": null
+    },
+    {
+      "sample_id": "maze_192",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.46908068656921387,
+      "error": null
+    },
+    {
+      "sample_id": "maze_193",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7049541473388672,
+      "error": null
+    },
+    {
+      "sample_id": "maze_194",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.3403992652893066,
+      "error": null
+    },
+    {
+      "sample_id": "maze_195",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6729698181152344,
+      "error": null
+    },
+    {
+      "sample_id": "maze_196",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.4688754081726074,
+      "error": null
+    },
+    {
+      "sample_id": "maze_197",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5372562408447266,
+      "error": null
+    },
+    {
+      "sample_id": "maze_198",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6056652069091797,
+      "error": null
+    },
+    {
+      "sample_id": "maze_199",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5914099216461182,
+      "error": null
+    },
+    {
+      "sample_id": "maze_200",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.513979434967041,
+      "error": null
+    },
+    {
+      "sample_id": "maze_201",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.8032448291778564,
+      "error": null
+    },
+    {
+      "sample_id": "maze_202",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6643092632293701,
+      "error": null
+    },
+    {
+      "sample_id": "maze_203",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.7424149513244629,
+      "error": null
+    },
+    {
+      "sample_id": "maze_204",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6805973052978516,
+      "error": null
+    },
+    {
+      "sample_id": "maze_205",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5632297992706299,
+      "error": null
+    },
+    {
+      "sample_id": "maze_206",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6111752986907959,
+      "error": null
+    },
+    {
+      "sample_id": "maze_207",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.273193120956421,
+      "error": null
+    },
+    {
+      "sample_id": "maze_208",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.7490437030792236,
+      "error": null
+    },
+    {
+      "sample_id": "maze_209",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5865967273712158,
+      "error": null
+    },
+    {
+      "sample_id": "maze_210",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7324743270874023,
+      "error": null
+    },
+    {
+      "sample_id": "maze_211",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7618656158447266,
+      "error": null
+    },
+    {
+      "sample_id": "maze_212",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.7811586856842041,
+      "error": null
+    },
+    {
+      "sample_id": "maze_213",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6186070442199707,
+      "error": null
+    },
+    {
+      "sample_id": "maze_214",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6883776187896729,
+      "error": null
+    },
+    {
+      "sample_id": "maze_215",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 2.144772529602051,
+      "error": null
+    },
+    {
+      "sample_id": "maze_216",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.709444284439087,
+      "error": null
+    },
+    {
+      "sample_id": "maze_217",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7654895782470703,
+      "error": null
+    },
+    {
+      "sample_id": "maze_218",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5544664859771729,
+      "error": null
+    },
+    {
+      "sample_id": "maze_219",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7969422340393066,
+      "error": null
+    },
+    {
+      "sample_id": "maze_220",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6374855041503906,
+      "error": null
+    },
+    {
+      "sample_id": "maze_221",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.7488281726837158,
+      "error": null
+    },
+    {
+      "sample_id": "maze_222",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6012413501739502,
+      "error": null
+    },
+    {
+      "sample_id": "maze_223",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.48241567611694336,
+      "error": null
+    },
+    {
+      "sample_id": "maze_224",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6616284847259521,
+      "error": null
+    },
+    {
+      "sample_id": "maze_225",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7391688823699951,
+      "error": null
+    },
+    {
+      "sample_id": "maze_226",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.579981803894043,
+      "error": null
+    },
+    {
+      "sample_id": "maze_227",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.350527286529541,
+      "error": null
+    },
+    {
+      "sample_id": "maze_228",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5930469036102295,
+      "error": null
+    },
+    {
+      "sample_id": "maze_229",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.738999605178833,
+      "error": null
+    },
+    {
+      "sample_id": "maze_230",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5941958427429199,
+      "error": null
+    },
+    {
+      "sample_id": "maze_231",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6879932880401611,
+      "error": null
+    },
+    {
+      "sample_id": "maze_232",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6624679565429688,
+      "error": null
+    },
+    {
+      "sample_id": "maze_233",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.604238748550415,
+      "error": null
+    },
+    {
+      "sample_id": "maze_234",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4598977565765381,
+      "error": null
+    },
+    {
+      "sample_id": "maze_235",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.9723122119903564,
+      "error": null
+    },
+    {
+      "sample_id": "maze_236",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.843921422958374,
+      "error": null
+    },
+    {
+      "sample_id": "maze_237",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5287857055664062,
+      "error": null
+    },
+    {
+      "sample_id": "maze_238",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.6301980018615723,
+      "error": null
+    },
+    {
+      "sample_id": "maze_239",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5255811214447021,
+      "error": null
+    },
+    {
+      "sample_id": "maze_240",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6220793724060059,
+      "error": null
+    },
+    {
+      "sample_id": "maze_241",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.714207649230957,
+      "error": null
+    },
+    {
+      "sample_id": "maze_242",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5930883884429932,
+      "error": null
+    },
+    {
+      "sample_id": "maze_243",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6513261795043945,
+      "error": null
+    },
+    {
+      "sample_id": "maze_244",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.8352649211883545,
+      "error": null
+    },
+    {
+      "sample_id": "maze_245",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5598528385162354,
+      "error": null
+    },
+    {
+      "sample_id": "maze_246",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5466699600219727,
+      "error": null
+    },
+    {
+      "sample_id": "maze_247",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.4139518737792969,
+      "error": null
+    },
+    {
+      "sample_id": "maze_248",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6767008304595947,
+      "error": null
+    },
+    {
+      "sample_id": "maze_249",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6623678207397461,
+      "error": null
+    },
+    {
+      "sample_id": "maze_250",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.0121428966522217,
+      "error": null
+    },
+    {
+      "sample_id": "maze_251",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6237733364105225,
+      "error": null
+    },
+    {
+      "sample_id": "maze_252",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5963599681854248,
+      "error": null
+    },
+    {
+      "sample_id": "maze_253",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6971347332000732,
+      "error": null
+    },
+    {
+      "sample_id": "maze_254",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5893011093139648,
+      "error": null
+    },
+    {
+      "sample_id": "maze_255",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6061792373657227,
+      "error": null
+    },
+    {
+      "sample_id": "maze_256",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6143651008605957,
+      "error": null
+    },
+    {
+      "sample_id": "maze_257",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.7791657447814941,
+      "error": null
+    },
+    {
+      "sample_id": "maze_258",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5534148216247559,
+      "error": null
+    },
+    {
+      "sample_id": "maze_259",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.1868460178375244,
+      "error": null
+    },
+    {
+      "sample_id": "maze_260",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.9986686706542969,
+      "error": null
+    },
+    {
+      "sample_id": "maze_261",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6224191188812256,
+      "error": null
+    },
+    {
+      "sample_id": "maze_262",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.734410285949707,
+      "error": null
+    },
+    {
+      "sample_id": "maze_263",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.3197376728057861,
+      "error": null
+    },
+    {
+      "sample_id": "maze_264",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.1484582424163818,
+      "error": null
+    },
+    {
+      "sample_id": "maze_265",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.7620563507080078,
+      "error": null
+    },
+    {
+      "sample_id": "maze_266",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5935540199279785,
+      "error": null
+    },
+    {
+      "sample_id": "maze_267",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.0673646926879883,
+      "error": null
+    },
+    {
+      "sample_id": "maze_268",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6230862140655518,
+      "error": null
+    },
+    {
+      "sample_id": "maze_269",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5851731300354004,
+      "error": null
+    },
+    {
+      "sample_id": "maze_270",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 3.2882590293884277,
+      "error": null
+    },
+    {
+      "sample_id": "maze_271",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6652100086212158,
+      "error": null
+    },
+    {
+      "sample_id": "maze_272",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6412138938903809,
+      "error": null
+    },
+    {
+      "sample_id": "maze_273",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6123571395874023,
+      "error": null
+    },
+    {
+      "sample_id": "maze_274",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6167697906494141,
+      "error": null
+    },
+    {
+      "sample_id": "maze_275",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.46250104904174805,
+      "error": null
+    },
+    {
+      "sample_id": "maze_276",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.567760944366455,
+      "error": null
+    },
+    {
+      "sample_id": "maze_277",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6173310279846191,
+      "error": null
+    },
+    {
+      "sample_id": "maze_278",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5705747604370117,
+      "error": null
+    },
+    {
+      "sample_id": "maze_279",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6235277652740479,
+      "error": null
+    },
+    {
+      "sample_id": "maze_280",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5931603908538818,
+      "error": null
+    },
+    {
+      "sample_id": "maze_281",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.4750096797943115,
+      "error": null
+    },
+    {
+      "sample_id": "maze_282",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.7547550201416016,
+      "error": null
+    },
+    {
+      "sample_id": "maze_283",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.9011869430541992,
+      "error": null
+    },
+    {
+      "sample_id": "maze_284",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6517257690429688,
+      "error": null
+    },
+    {
+      "sample_id": "maze_285",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.7652812004089355,
+      "error": null
+    },
+    {
+      "sample_id": "maze_286",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.6772570610046387,
+      "error": null
+    },
+    {
+      "sample_id": "maze_287",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 5.367825508117676,
+      "error": null
+    },
+    {
+      "sample_id": "maze_288",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.7723698616027832,
+      "error": null
+    },
+    {
+      "sample_id": "maze_289",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.5829777717590332,
+      "error": null
+    },
+    {
+      "sample_id": "maze_290",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6575052738189697,
+      "error": null
+    },
+    {
+      "sample_id": "maze_291",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.0035340785980225,
+      "error": null
+    },
+    {
+      "sample_id": "maze_292",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5169360637664795,
+      "error": null
+    },
+    {
+      "sample_id": "maze_293",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6343913078308105,
+      "error": null
+    },
+    {
+      "sample_id": "maze_294",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.8907864093780518,
+      "error": null
+    },
+    {
+      "sample_id": "maze_295",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.5951230525970459,
+      "error": null
+    },
+    {
+      "sample_id": "maze_296",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5853893756866455,
+      "error": null
+    },
+    {
+      "sample_id": "maze_297",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6141626834869385,
+      "error": null
+    },
+    {
+      "sample_id": "maze_298",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.6247336864471436,
+      "error": null
+    },
+    {
+      "sample_id": "maze_299",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.5922327041625977,
+      "error": null
+    },
+    {
+      "sample_id": "maze_300",
+      "question_type": "reachability",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.8541243076324463,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+3d_folding_001,validity_check,True,4.612233877182007,No,No,
+3d_folding_002,validity_check,False,23.116804122924805,Yes,No,
+3d_folding_003,validity_check,True,21.07438039779663,No,No,
+3d_folding_004,validity_check,True,25.763764142990112,No,No,
+3d_folding_005,validity_check,True,3.28005051612854,No,No,
+3d_folding_006,validity_check,False,1.061873197555542,Yes,No,
+3d_folding_007,validity_check,False,10.34619402885437,Yes,No,
+3d_folding_008,validity_check,False,0.46332454681396484,Yes,No,
+3d_folding_009,validity_check,False,2.963564872741699,Yes,No,
+3d_folding_010,validity_check,True,0.4187467098236084,No,No,
+3d_folding_011,validity_check,True,0.5799221992492676,No,No,
+3d_folding_012,validity_check,False,0.42545104026794434,Yes,No,
+3d_folding_013,validity_check,True,0.42582058906555176,No,No,
+3d_folding_014,validity_check,True,0.9240412712097168,No,No,
+3d_folding_015,validity_check,True,0.6806361675262451,No,No,
+3d_folding_016,validity_check,True,0.7358829975128174,No,No,
+3d_folding_017,validity_check,True,0.40530848503112793,No,No,
+3d_folding_018,validity_check,False,0.5012478828430176,Yes,No,
+3d_folding_019,validity_check,False,5.964827537536621,Yes,No,
+3d_folding_020,validity_check,True,44.79618549346924,No,No,
+3d_folding_021,validity_check,False,0.3848698139190674,Yes,No,
+3d_folding_022,validity_check,False,0.4388084411621094,Yes,No,
+3d_folding_023,validity_check,True,0.4564220905303955,No,No,
+3d_folding_024,validity_check,False,0.4355659484863281,Yes,No,
+3d_folding_025,validity_check,True,41.19446611404419,No,No,
+3d_folding_026,validity_check,False,0.4695606231689453,Yes,No,
+3d_folding_027,validity_check,False,0.35061120986938477,Yes,No,
+3d_folding_028,validity_check,True,0.8248929977416992,No,No,
+3d_folding_029,validity_check,False,0.4014317989349365,Yes,No,
+3d_folding_030,validity_check,False,0.4015974998474121,Yes,No,
+3d_folding_031,validity_check,False,0.3803122043609619,Yes,No,
+3d_folding_032,validity_check,True,0.4902031421661377,No,No,
+3d_folding_033,validity_check,False,0.419327974319458,Yes,No,
+3d_folding_034,validity_check,True,0.37828707695007324,No,No,
+3d_folding_035,validity_check,True,0.4223651885986328,No,No,
+3d_folding_036,validity_check,True,0.9875009059906006,No,No,
+3d_folding_037,validity_check,False,0.3994560241699219,Yes,No,
+3d_folding_038,validity_check,True,0.8966164588928223,No,No,
+3d_folding_039,validity_check,False,0.45037388801574707,Yes,No,
+3d_folding_040,validity_check,True,0.44924354553222656,No,No,
+3d_folding_041,validity_check,True,16.765907287597656,No,No,
+3d_folding_042,validity_check,True,0.5013606548309326,No,No,
+3d_folding_043,validity_check,False,0.376201868057251,Yes,No,
+3d_folding_044,validity_check,False,52.706337213516235,Yes,No,
+3d_folding_045,validity_check,True,0.405836820602417,No,No,
+3d_folding_046,validity_check,True,0.529712438583374,No,No,
+3d_folding_047,validity_check,False,4.689287424087524,Yes,No,
+3d_folding_048,validity_check,True,0.39447951316833496,No,No,
+3d_folding_049,validity_check,True,0.3887763023376465,No,No,
+3d_folding_050,validity_check,False,0.4007599353790283,Yes,No,
+3d_folding_051,validity_check,True,0.38507771492004395,No,No,
+3d_folding_052,validity_check,False,0.3964853286743164,Yes,No,
+3d_folding_053,validity_check,False,0.39434313774108887,Yes,No,
+3d_folding_054,validity_check,False,0.41081738471984863,Yes,No,
+3d_folding_055,validity_check,False,0.40285801887512207,Yes,No,
+3d_folding_056,validity_check,False,0.40887451171875,Yes,No,
+3d_folding_057,validity_check,False,0.45987963676452637,Yes,No,
+3d_folding_058,validity_check,True,0.43000364303588867,No,No,
+3d_folding_059,validity_check,True,0.3732936382293701,No,No,
+3d_folding_060,validity_check,True,0.37996625900268555,No,No,
+3d_folding_061,validity_check,False,0.39192843437194824,Yes,No,
+3d_folding_062,validity_check,True,0.37406015396118164,No,No,
+3d_folding_063,validity_check,False,0.450345516204834,Yes,No,
+3d_folding_064,validity_check,True,0.42737674713134766,No,No,
+3d_folding_065,validity_check,False,0.3831663131713867,Yes,No,
+3d_folding_066,validity_check,False,0.39337897300720215,Yes,No,
+3d_folding_067,validity_check,False,0.4582648277282715,Yes,No,
+3d_folding_068,validity_check,True,19.11627960205078,No,No,
+3d_folding_069,validity_check,False,0.39997220039367676,Yes,No,
+3d_folding_070,validity_check,False,0.40186333656311035,Yes,No,
+3d_folding_071,validity_check,False,0.4847865104675293,Yes,No,
+3d_folding_072,validity_check,True,0.3936197757720947,No,No,
+3d_folding_073,validity_check,False,0.5502779483795166,Yes,No,
+3d_folding_074,validity_check,False,29.77655029296875,Yes,No,
+3d_folding_075,validity_check,False,6.979686498641968,Yes,No,
+3d_folding_076,validity_check,True,0.409027099609375,No,No,
+3d_folding_077,validity_check,True,36.112242698669434,No,No,
+3d_folding_078,validity_check,False,0.49001526832580566,Yes,No,
+3d_folding_079,validity_check,False,0.37259387969970703,Yes,No,
+3d_folding_080,validity_check,True,1.179133415222168,No,No,
+3d_folding_081,validity_check,False,60.218937158584595,Yes,api_error,
+3d_folding_082,validity_check,False,60.17174768447876,Yes,api_error,
+3d_folding_083,validity_check,True,0.38568544387817383,No,No,
+3d_folding_084,validity_check,True,0.37185215950012207,No,No,
+3d_folding_085,validity_check,True,0.4024367332458496,No,No,
+3d_folding_086,validity_check,False,0.37238359451293945,Yes,No,
+3d_folding_087,validity_check,True,0.44275426864624023,No,No,
+3d_folding_088,validity_check,True,0.8040769100189209,No,No,
+3d_folding_089,validity_check,True,0.3832857608795166,No,No,
+3d_folding_090,validity_check,False,21.368232011795044,Yes,No,
+3d_folding_091,validity_check,False,0.3677496910095215,Yes,No,
+3d_folding_092,validity_check,False,60.20934224128723,Yes,api_error,
+3d_folding_093,validity_check,True,10.235280990600586,No,No,
+3d_folding_094,validity_check,True,23.24864411354065,No,No,
+3d_folding_095,validity_check,False,0.41695737838745117,Yes,No,
+3d_folding_096,validity_check,True,1.3459882736206055,No,No,
+3d_folding_097,validity_check,False,0.4282662868499756,No,Yes,
+3d_folding_098,validity_check,False,0.356325626373291,Yes,No,
+3d_folding_099,validity_check,False,60.19436717033386,Yes,api_error,
+3d_folding_100,validity_check,False,0.3702678680419922,Yes,No,
+3d_folding_101,validity_check,True,0.4483523368835449,No,No,
+3d_folding_102,reasoning_opposite,False,0.4303467273712158,Q,No,
+3d_folding_103,reasoning_side_identification,False,0.48886895179748535,"&, D, N",No,
+3d_folding_104,reasoning_adjacency,False,0.3565521240234375,"@, C, R, ^",No,
+3d_folding_105,validity_check,False,0.37563371658325195,Yes,No,
+3d_folding_106,reasoning_side_identification,False,0.3827083110809326,"B, R, Z",No,
+3d_folding_107,reasoning_opposite,False,0.4234888553619385,=,No,
+3d_folding_108,reasoning_side_identification,False,0.36990785598754883,"*, ?, Z",No,
+3d_folding_109,validity_check,True,0.39812779426574707,Yes,Yes,
+3d_folding_110,reasoning_opposite,False,0.42403459548950195,!,No,
+3d_folding_111,validity_check,True,0.3884730339050293,No,No,
+3d_folding_112,reasoning_adjacency,False,0.3915131092071533,"=, P, W, ~",No,
+3d_folding_113,validity_check,True,0.6944723129272461,No,No,
+3d_folding_114,reasoning_orientation_right,False,0.3630557060241699,=,No,
+3d_folding_115,reasoning_adjacency,False,60.19714093208313,"%, ?, M, ~",api_error,
+3d_folding_116,validity_check,False,32.86649012565613,Yes,No,
+3d_folding_117,validity_check,False,0.41835713386535645,Yes,No,
+3d_folding_118,validity_check,True,43.197052240371704,No,No,
+3d_folding_119,reasoning_opposite,False,5.9979939460754395,C,Yes,
+3d_folding_120,validity_check,False,0.462799072265625,Yes,No,
+3d_folding_121,validity_check,True,0.39159703254699707,No,No,
+3d_folding_122,validity_check,False,60.12977886199951,No,api_error,
+3d_folding_123,reasoning_side_identification,False,16.342634916305542,"$, Q, Y",No,
+3d_folding_124,reasoning_adjacency,False,0.4660766124725342,"$, D, X, Z",No,
+3d_folding_125,reasoning_opposite,False,0.4598212242126465,R,No,
+3d_folding_126,reasoning_orientation_right,False,7.117258787155151,R,No,
+3d_folding_127,validity_check,False,0.47182774543762207,Yes,No,
+3d_folding_128,reasoning_adjacency,False,0.5290553569793701,"&, *, H, R",Yes,
+3d_folding_129,reasoning_side_identification,False,60.14797496795654,"*, Q, Z",api_error,
+3d_folding_130,validity_check,False,0.7315752506256104,Yes,No,
+3d_folding_131,reasoning_adjacency,False,0.9682645797729492,"?, A, G, ~",No,
+3d_folding_132,validity_check,True,0.44383978843688965,Yes,Yes,
+3d_folding_133,reasoning_side_identification,False,34.082372188568115,"!, %, G",Yes,
+3d_folding_134,reasoning_side_identification,False,39.484490394592285,"?, A, M",Yes,
+3d_folding_135,reasoning_side_identification,False,15.519314289093018,"$, A, ~",No,
+3d_folding_136,validity_check,False,0.48451805114746094,Yes,No,
+3d_folding_137,reasoning_side_identification,False,14.259058237075806,"H, ^, ~",No,
+3d_folding_138,reasoning_orientation_right,False,4.250497817993164,D,No,
+3d_folding_139,reasoning_orientation_right,False,0.41425156593322754,B,No,
+3d_folding_140,validity_check,False,0.3856668472290039,Yes,No,
+3d_folding_141,reasoning_side_identification,False,0.3998255729675293,"$, *, P",No,
+3d_folding_142,validity_check,False,0.4531087875366211,Yes,No,
+3d_folding_143,validity_check,True,0.4099733829498291,No,No,
+3d_folding_144,validity_check,True,0.44232869148254395,Yes,Yes,
+3d_folding_145,reasoning_side_identification,False,0.41049790382385254,"A, B, Z",No,
+3d_folding_146,validity_check,False,0.4473745822906494,Yes,No,
+3d_folding_147,validity_check,False,0.41521596908569336,No,Yes,
+3d_folding_148,reasoning_orientation_right,False,23.440147638320923,N,No,
+3d_folding_149,reasoning_side_identification,False,3.013620615005493,"?, C, M","No
+
+The net provided does not seem to form a closed 3D shape with the '@' as the base. When attempting to visualize the folding, the '?' face would not properly align to form a closed shape without either overlapping or leaving gaps.",
+3d_folding_150,reasoning_opposite,False,60.180408000946045,E,api_error,
+3d_folding_151,reasoning_adjacency,False,60.21151924133301,"$, C, H, R",api_error,
+3d_folding_152,validity_check,True,23.563840866088867,No,No,
+3d_folding_153,reasoning_opposite,False,0.42458224296569824,H,No,
+3d_folding_154,reasoning_orientation_right,False,0.5234127044677734,M,No,
+3d_folding_155,reasoning_opposite,False,0.4324958324432373,C,No,
+3d_folding_156,reasoning_side_identification,False,0.3880314826965332,"#, E, Q",No,
+3d_folding_157,reasoning_orientation_right,False,0.4429435729980469,N,No,
+3d_folding_158,validity_check,False,60.167410135269165,No,api_error,
+3d_folding_159,reasoning_side_identification,False,60.20266652107239,"*, G, N",api_error,
+3d_folding_160,validity_check,False,60.208386182785034,No,api_error,
+3d_folding_161,reasoning_side_identification,False,50.87586426734924,"#, $, A",Yes,
+3d_folding_162,reasoning_side_identification,False,0.3817925453186035,"=, K, Y",Yes,
+3d_folding_163,reasoning_orientation_right,False,0.35684871673583984,B,No,
+3d_folding_164,reasoning_side_identification,False,0.4552428722381592,"$, A, B",No,
+3d_folding_165,reasoning_side_identification,False,60.186461448669434,"B, W, Z",api_error,
+3d_folding_166,validity_check,False,0.42818164825439453,Yes,No,
+3d_folding_167,validity_check,True,0.4036896228790283,No,No,
+3d_folding_168,validity_check,True,9.209542751312256,No,No,
+3d_folding_169,validity_check,True,0.38950634002685547,No,No,
+3d_folding_170,reasoning_side_identification,False,40.344056844711304,"K, Q, Y",No,
+3d_folding_171,validity_check,False,0.3848876953125,Yes,No,
+3d_folding_172,validity_check,False,0.7270946502685547,Yes,No,
+3d_folding_173,validity_check,False,1.8942625522613525,Yes,No,
+3d_folding_174,reasoning_side_identification,False,0.4270939826965332,"#, Z, ^",Yes,
+3d_folding_175,reasoning_orientation_right,False,0.3965930938720703,N,No,
+3d_folding_176,validity_check,False,1.2759180068969727,Yes,No,
+3d_folding_177,validity_check,True,0.3847477436065674,No,No,
+3d_folding_178,reasoning_side_identification,False,13.879990816116333,"C, D, E",No,
+3d_folding_179,reasoning_side_identification,False,8.018255472183228,"K, N, P",No,
+3d_folding_180,reasoning_side_identification,False,0.400848388671875,"%, C, R",No,
+3d_folding_181,validity_check,True,45.71503162384033,No,No,
+3d_folding_182,reasoning_orientation_right,False,53.3339581489563,!,No,
+3d_folding_183,reasoning_side_identification,False,0.383833646774292,"A, ^, ~",No,
+3d_folding_184,validity_check,False,35.03581380844116,No,Yes,
+3d_folding_185,reasoning_adjacency,False,2.37300705909729,"!, #, =, H","Yes
+
+In the given net, the symbol '~' is adjacent to the symbols on the top, right, bottom, and left sides. When folded, '~' will be adjacent to '!', '#', '=', and 'W'.",
+3d_folding_186,reasoning_side_identification,False,60.16170954704285,"!, *, W",api_error,
+3d_folding_187,reasoning_opposite,False,60.18773674964905,=,api_error,
+3d_folding_188,validity_check,True,0.387739896774292,No,No,
+3d_folding_189,validity_check,True,10.838957071304321,No,No,
+3d_folding_190,reasoning_side_identification,False,0.47539496421813965,"&, C, K",Yes,
+3d_folding_191,validity_check,True,0.3886713981628418,No,No,
+3d_folding_192,reasoning_adjacency,False,0.3764352798461914,"$, =, R, Z",No,
+3d_folding_193,reasoning_side_identification,False,0.45139026641845703,"=, ?, C",Yes,
+3d_folding_194,reasoning_adjacency,False,0.41590380668640137,"$, *, =, G",No,
+3d_folding_195,reasoning_adjacency,False,0.3823227882385254,"#, *, G, ^",No,
+3d_folding_196,reasoning_opposite,False,0.4001893997192383,K,No,
+3d_folding_197,validity_check,False,0.41571664810180664,No,Yes,
+3d_folding_198,reasoning_opposite,False,0.4251842498779297,%,No,
+3d_folding_199,reasoning_orientation_right,False,0.4274170398712158,Q,No,
+3d_folding_200,validity_check,False,0.3849477767944336,Yes,No,
+3d_folding_201,reasoning_adjacency,False,0.38486194610595703,"&, =, A",No,
+3d_folding_202,reasoning_side_identification,False,0.3569178581237793,"=, @, M, ~",Yes,
+3d_folding_203,reasoning_side_identification,False,0.46146655082702637,"#, ?, A, Z",No,
+3d_folding_204,reasoning_opposite,False,0.335843563079834,&,No,
+3d_folding_205,reasoning_side_identification,False,0.38884782791137695,"!, =, P, Y",No,
+3d_folding_206,reasoning_opposite,False,0.48125433921813965,*,No,
+3d_folding_207,reasoning_adjacency,False,0.37447404861450195,"&, A, N, P",No,
+3d_folding_208,reasoning_opposite,False,0.43059706687927246,G,No,
+3d_folding_209,reasoning_adjacency,False,0.5493650436401367,"%, &, N",Yes,
+3d_folding_210,reasoning_side_identification,False,0.4483475685119629,"B, M, N, Y",No,
+3d_folding_211,reasoning_opposite,False,0.7454891204833984,$,No,
+3d_folding_212,reasoning_adjacency,False,0.4773902893066406,"#, ?, A, M",No,
+3d_folding_213,reasoning_opposite,False,0.795182466506958,R,No,
+3d_folding_214,reasoning_side_identification,False,17.329453945159912,"%, C, W","No
+
+Explanation:
+To determine if this net can form a closed 3D shape, let's analyze the connections:
+
+- The '+' symbol is at the top and bottom, indicating that it will form the top and bottom faces of a prism.
+- The '&' symbol is designated as the base, so it will form one of the side faces.
+- The '%' symbol is adjacent to the '&' symbol, so it will form another side face.
+- The 'W' and 'C' symbols are adjacent to each other and to the '+' symbol, suggesting they will be part of the side faces.
+- The 'N' symbol is at the bottom and will form the bottom face.
+
+Given the configuration, the 'W' and 'C' symbols will form the remaining side faces, making a total of 5 faces in a hexagonal prism-like structure. However, the net as drawn does not allow for a proper connection of all edges to form a closed 3D shape without overlaps or gaps. The '&' and '%' symbols are directly adjacent and will not form a valid side of a closed 3D shape when folded, leading to an overlap or gap. Therefore, this net cannot form a closed 3D shape as described.",
+3d_folding_215,reasoning_opposite,False,1.522341251373291,P,No,
+3d_folding_216,reasoning_adjacency,False,1.0346801280975342,"!, C, K, R",No,
+3d_folding_217,reasoning_adjacency,False,0.41912174224853516,"&, ?, H, W",No,
+3d_folding_218,reasoning_side_identification,False,0.39276885986328125,"C, M, N, R",No,
+3d_folding_219,reasoning_adjacency,False,0.3970527648925781,"?, A, C, K",No,
+3d_folding_220,reasoning_adjacency,False,60.19155216217041,"&, D, X",api_error,
+3d_folding_221,reasoning_adjacency,False,0.4375734329223633,"%, *, D, H",No,
+3d_folding_222,reasoning_adjacency,False,57.54248523712158,"E, X, Z",No,
+3d_folding_223,reasoning_side_identification,False,0.3846750259399414,"%, A, X, ~",No,
+3d_folding_224,reasoning_side_identification,False,60.16750907897949,"=, K, ~",api_error,
+3d_folding_225,reasoning_side_identification,False,0.4335968494415283,"*, ?, G, W",No,
+3d_folding_226,reasoning_opposite,False,0.415585994720459,M,No,
+3d_folding_227,reasoning_adjacency,False,0.39324402809143066,"*, D, N, X",No,
+3d_folding_228,reasoning_side_identification,False,1.1026110649108887,"&, G, Y, ^",No,
+3d_folding_229,reasoning_adjacency,False,0.3791067600250244,"*, W, Z",No,
+3d_folding_230,reasoning_side_identification,False,0.48041367530822754,"&, Q, X, Y",No,
+3d_folding_231,reasoning_opposite,False,0.342832088470459,%,No,
+3d_folding_232,reasoning_side_identification,False,60.14515042304993,"%, =, @, A",api_error,
+3d_folding_233,reasoning_adjacency,False,60.17276692390442,"$, =, B, Q",api_error,
+3d_folding_234,reasoning_side_identification,False,0.3977952003479004,"B, E, X",Yes,
+3d_folding_235,reasoning_opposite,False,20.52337670326233,Y,No,
+3d_folding_236,reasoning_opposite,False,0.41784143447875977,=,No,
+3d_folding_237,reasoning_opposite,False,0.37990379333496094,X,No,
+3d_folding_238,reasoning_opposite,False,0.37993407249450684,N,No,
+3d_folding_239,reasoning_adjacency,False,0.9238617420196533,"$, %, E, Q",No,
+3d_folding_240,reasoning_adjacency,False,0.3344874382019043,"&, B, H, M",No,
+3d_folding_241,reasoning_adjacency,False,3.2282042503356934,"*, =, ?, A","Yes
+
+To determine which symbols are directly adjacent to 'K' in the folded shape, let's analyze the net:
+
+```
+                  +
+                 / \
+                / = \
+               /     \
++ - - - + - - - + - - - +
+|  K    |  ?    |  A    |
+|       |       |       |
++ - - - + - - - + - - - +
+  \     /
+   \ * /
+    \ /
+     +
+```
+
+In this net, 'K' is surrounded by three other faces:
+1. The face on the right, which contains 'A'.
+2. The face above, which contains '?'.
+3. The face on the left, which is a '+'.
+
+When folded, these faces will be directly adjacent to 'K'. Therefore, the symbols directly adjacent to 'K' are 'A', '?', and '+'.",
+3d_folding_242,reasoning_adjacency,False,0.393451452255249,"!, H, K, Z",No,
+3d_folding_243,reasoning_adjacency,False,0.3652009963989258,"#, G, R, W",No,
+3d_folding_244,reasoning_opposite,False,0.36377716064453125,A,No,
+3d_folding_245,reasoning_adjacency,False,7.254028081893921,"*, N, R",No,
+3d_folding_246,reasoning_side_identification,False,0.42049264907836914,"!, ?, G, N",No,
+3d_folding_247,reasoning_side_identification,False,0.37991905212402344,"?, @, G, Q",No,
+3d_folding_248,reasoning_adjacency,False,0.3788759708404541,"%, *, N, Z",No,
+3d_folding_249,reasoning_side_identification,False,11.763188362121582,"#, K, R, ^","Yes
+
+Given that 'E' is the base, let's visualize the folding:
+
+```
+      + - - - +
+      |  E    |
+      |       |
+      + - - - +
+   *  |   R   |  K  *
++  ^  |       |     +
+   *  |       |  *
+      + - - - +
+      |  #    |
+      |       |
+      + - - - +
+```
+
+When folded, the net would form a triangular prism. The symbols on the sides would align as follows:
+- 'R' and 'K' would be on two of the side faces.
+- '#' would be on the other side face.
+
+Since this configuration forms a closed 3D shape without overlaps or gaps, the answer is ""Yes"".",
+3d_folding_250,reasoning_side_identification,False,0.4540560245513916,"=, H, R, W",No,
+3d_folding_251,reasoning_side_identification,False,0.367598295211792,"!, $, &, A",No,
+3d_folding_252,reasoning_adjacency,False,0.45503711700439453,"B, E, M, R",No,
+3d_folding_253,reasoning_side_identification,False,0.47592616081237793,"@, A, M",Yes,
+3d_folding_254,reasoning_adjacency,False,0.43141698837280273,"$, W, Y",No,
+3d_folding_255,reasoning_side_identification,False,0.35812950134277344,"=, G, Q",No,
+3d_folding_256,reasoning_side_identification,False,0.3972311019897461,"*, D, K",No,
+3d_folding_257,reasoning_side_identification,False,0.7495081424713135,"C, G, H",No,
+3d_folding_258,reasoning_adjacency,False,0.4124777317047119,"=, R, Z",No,
+3d_folding_259,reasoning_adjacency,False,4.184290409088135,"*, A, W, ~","To determine which symbols are directly adjacent to 'K' in the folded shape, let's first identify the possible connections in the net. The net given is:
+
+```
++ - - - +
+*  |       |  
++  W  |   K   |  
+*  |       |  
++ - - - +
+|   ~   |
+|       |
++ - - - +
+|       |  *
+|   A   |  *  +
+|       |  *
++ - - - +
+```
+
+When folded, the net would form a shape where the edges match up properly. The key is to see which faces are next to 'K' without any overlaps or gaps.
+
+- 'K' is at the center of the middle row.
+- Directly above 'K' is 'W'.
+- Directly below 'K' is a blank space which will eventually be the bottom face.
+- On the left of 'K' is a blank space which will eventually connect to the left side.
+- On the right of 'K' is a blank space which will eventually connect to the right side.
+- The '~' symbol is directly below 'K' and 'A' is directly to the right of 'K' when the bottom part is folded up.
+
+Thus, when folded, the faces directly adjacent to 'K' are 'W', '~', and 'A'.
+
+So, the answer is: Yes",
+3d_folding_260,reasoning_opposite,False,52.243972301483154,R,No,
+3d_folding_261,reasoning_opposite,False,0.4628119468688965,%,No,
+3d_folding_262,reasoning_opposite,False,0.37075066566467285,P,No,
+3d_folding_263,reasoning_side_identification,False,0.36722612380981445,"#, %, K",No,
+3d_folding_264,reasoning_opposite,False,0.3368041515350342,A,No,
+3d_folding_265,reasoning_opposite,False,0.34478282928466797,=,No,
+3d_folding_266,reasoning_side_identification,False,0.4215223789215088,"?, Q, Y, ^",No,
+3d_folding_267,reasoning_side_identification,False,0.35826921463012695,"K, R, Z",No,
+3d_folding_268,reasoning_adjacency,False,0.3717834949493408,"$, ?, Y, Z",No,
+3d_folding_269,reasoning_side_identification,False,1.3557775020599365,"%, P, Q, Y",Yes,
+3d_folding_270,reasoning_adjacency,False,0.37360334396362305,"%, @, D, Y",No,
+3d_folding_271,reasoning_opposite,False,0.44623398780822754,Y,No,
+3d_folding_272,reasoning_opposite,False,4.604115724563599,B,"Yes
+
+Here's the reasoning:
+1. The net consists of a central row of three squares with additional squares extending upwards and to the sides.
+2. With 'H' as the Bottom, the square directly above it in the central row would be the Top if the net folds correctly.
+3. The net can be visualized as folding into a shape where the central column of squares forms the sides, and the squares extending upwards form the top.
+4. The square labeled 'C' would be at the back, and the square labeled '?' would be on the front.
+5. The square labeled 'B' would form the side, and 'H' would be at the bottom, making the square directly above 'H' in the central row the Top.
+
+Thus, the symbol on the Top is '?' when 'H' is the Bottom.",
+3d_folding_273,reasoning_adjacency,False,3.9218766689300537,"$, G, K, Y",Yes,
+3d_folding_274,reasoning_adjacency,False,0.5499532222747803,"G, H, ~",No,
+3d_folding_275,reasoning_opposite,False,0.8341081142425537,M,No,
+3d_folding_276,reasoning_side_identification,False,0.4154019355773926,"H, X, Y, ~",Yes,
+3d_folding_277,reasoning_opposite,False,60.13944864273071,C,api_error,
+3d_folding_278,reasoning_side_identification,False,0.38835859298706055,"#, A, Q",No,
+3d_folding_279,reasoning_opposite,False,0.4072880744934082,W,No,
+3d_folding_280,reasoning_opposite,False,0.4332253932952881,Z,No,
+3d_folding_281,reasoning_opposite,False,0.35841870307922363,#,No,
+3d_folding_282,reasoning_adjacency,False,0.4129619598388672,"!, C, D, Q",Yes,
+3d_folding_283,reasoning_adjacency,False,5.57971453666687,"$, %, N","Yes
+
+Explanation: In the given net, 'Q' is part of two triangles that are directly connected to the 'N' and 'M' triangles. When folded, 'N', '$', and '%' will form the sides, with 'Q' having direct adjacency to 'N' and 'M'.",
+3d_folding_284,reasoning_opposite,False,2.0328428745269775,M,No,
+3d_folding_285,reasoning_side_identification,False,0.3674325942993164,"=, @, Z, ^",No,
+3d_folding_286,reasoning_adjacency,False,1.3493521213531494,"$, E, G",No,
+3d_folding_287,reasoning_adjacency,False,1.1158967018127441,"#, A, Q",No,
+3d_folding_288,reasoning_side_identification,False,0.9460098743438721,"Q, Y, ~",No,
+3d_folding_289,reasoning_opposite,False,0.6322946548461914,M,No,
+3d_folding_290,reasoning_adjacency,False,1.2196190357208252,"!, B, K, Y",No,
+3d_folding_291,reasoning_adjacency,False,0.36629462242126465,"B, G, K, X",No,
+3d_folding_292,reasoning_adjacency,False,0.42751240730285645,"#, B, Z",No,
+3d_folding_293,reasoning_side_identification,False,0.49941277503967285,"!, #, %, *",No,
+3d_folding_294,reasoning_opposite,False,41.591388463974,Q,No,
+3d_folding_295,reasoning_opposite,False,0.43636488914489746,K,No,
+3d_folding_296,reasoning_adjacency,False,23.698028326034546,"!, E, Q, Y","To determine which symbols are directly adjacent to 'P' in the folded shape, let's analyze the net step by step.
+
+The net consists of three squares connected horizontally, and each square has a unique symbol: E, P, and Y. There's also a cross (Q) and an exclamation mark (!) symbol in the middle, but they are not directly connected to the squares with E, P, and Y.
+
+1. **Identify the connections:**
+   - The square with 'P' is connected to the squares with 'E' and 'Y' on either side.
+   - The cross (Q) is not connected to any of the squares E, P, or Y.
+   - The exclamation mark (!) is also not connected to any of the squares E, P, or Y.
+
+2. **Visualize the folding:**
+   - When folded, the squares 'E', 'P', and 'Y' will form a tube-like shape where 'E' and 'Y' are adjacent to 'P' on both sides.
+
+3. **Determine the adjacency:**
+   - In the folded shape, 'P' will be directly adjacent to 'E' and 'Y'.
+
+Therefore, the symbols directly adjacent to 'P' in the folded shape are 'E' and 'Y'.
+
+Answer: Yes",
+3d_folding_297,reasoning_opposite,False,1.91485595703125,%,Yes,
+3d_folding_298,reasoning_opposite,False,0.4287574291229248,W,No,
+3d_folding_299,reasoning_opposite,False,0.3698403835296631,K,No,
+3d_folding_300,reasoning_opposite,False,0.7617807388305664,R,No,

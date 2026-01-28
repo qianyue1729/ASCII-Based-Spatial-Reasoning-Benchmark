@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "yunwu",
+    "model": "gpt-4.1-mini",
+    "timestamp": "20260105_210326",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "ascii_circuit_d1_0",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "19",
+      "model_answer": "19",
+      "is_correct": true,
+      "response_time": 2.134885549545288,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_1",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "15",
+      "model_answer": "15",
+      "is_correct": true,
+      "response_time": 3.885387420654297,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_2",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "20",
+      "model_answer": "20",
+      "is_correct": true,
+      "response_time": 1.048279047012329,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_3",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.8392200469970703,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_4",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 2.093522310256958,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_5",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "24",
+      "model_answer": "24",
+      "is_correct": true,
+      "response_time": 2.096630573272705,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_6",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "1",
+      "model_answer": "1",
+      "is_correct": true,
+      "response_time": 1.9480373859405518,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_7",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "25",
+      "is_correct": false,
+      "response_time": 1.88441801071167,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_8",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "Starting with y = 5\n\nStep 1: y *= 2 → y = 5 * 2 = 10  \nStep 2: y -= 1 → y = 10 - 1 = 9\n\nFinal y = 9",
+      "is_correct": false,
+      "response_time": 2.2298569679260254,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_9",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "res = 25\n\nStart:\nIs res < 5? No (25 < 5 is false)\nGo to next condition\n\nIs res < 17? No (25 < 17 is false)\nGo to Case3\n\nAnswer: Case3",
+      "is_correct": true,
+      "response_time": 2.8159544467926025,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_10",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "Given y = 12:\n\n- Start at [Start]\n- First condition: y < 7? 12 < 7? No\n- Since No, move to second condition: y < 20? 12 < 20? Yes\n- Yes branch leads to [Case2]\n\nYour answer: 2",
+      "is_correct": true,
+      "response_time": 5.5006842613220215,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_11",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "38",
+      "model_answer": "res = 19\nCheck: 19 > 13? Yes\nThen res *= 2\nres = 19 * 2 = 38\n\nFinal res = 38",
+      "is_correct": false,
+      "response_time": 2.202984571456909,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_12",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "23",
+      "model_answer": "Step 1: Start with res = 23  \nStep 2: Check if res > 14?  \n23 > 14 is Yes  \nStep 3: Execute res *= 1 (res = 23 * 1 = 23)  \nStep 4: End\n\nFinal res = 23",
+      "is_correct": false,
+      "response_time": 5.568096876144409,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_13",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 1.898956298828125,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_14",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "8",
+      "model_answer": "8",
+      "is_correct": true,
+      "response_time": 3.6580190658569336,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_15",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "18",
+      "model_answer": "25",
+      "is_correct": false,
+      "response_time": 5.120421886444092,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_16",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "res=1  \nStart -> Is res<6? Yes (1<6) -> Case1\n\nYour answer: 1",
+      "is_correct": true,
+      "response_time": 2.148069381713867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_17",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Given a=30:\n\nCheck (<7 ?): Is 30 < 7? No  \nCheck (<19 ?): Is 30 < 19? No  \nElse: Case3\n\nYour answer: 3",
+      "is_correct": true,
+      "response_time": 2.2469234466552734,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_18",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-1",
+      "model_answer": "- Start with y = 5\n- Check if y > 12? No (5 is not greater than 12)\n- Follow \"No\" branch: y = y - 6 → y = 5 - 6 = -1\n- End\n\nYour answer: -1",
+      "is_correct": true,
+      "response_time": 2.6519970893859863,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_19",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "11",
+      "model_answer": "a = 19\nCheck if a > 7: 19 > 7 is Yes\nThen a -= 8: a = 19 - 8 = 11\nEnd\n\nFinal a = 11",
+      "is_correct": false,
+      "response_time": 2.2518136501312256,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_20",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 1.8962950706481934,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_21",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 5.5524280071258545,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_22",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "z = 13\n\nStart -> z?  \nCheck if z < 7: 13 < 7? No  \nCheck if z < 19: 13 < 19? Yes  \n\nSo, Case C2\n\nYour answer: 2",
+      "is_correct": true,
+      "response_time": 5.973362922668457,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_23",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "6",
+      "is_correct": false,
+      "response_time": 1.446164846420288,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_24",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "189",
+      "model_answer": "cnt = 21  \nCheck if cnt > 16: 21 > 16 is Yes  \nExecute cnt *= 9: cnt = 21 * 9 = 189  \nEnd  \n\nAnswer: 189",
+      "is_correct": true,
+      "response_time": 2.381655693054199,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_25",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "12",
+      "model_answer": "Starting with res = 7:\n\nStep 1: res *= 3  \nres = 7 * 3 = 21\n\nStep 2: res -= 9  \nres = 21 - 9 = 12\n\nFinal res = 12\n\nYour answer: 12",
+      "is_correct": true,
+      "response_time": 2.6939709186553955,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_26",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "15",
+      "is_correct": false,
+      "response_time": 2.0428335666656494,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_27",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 2.082214832305908,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_28",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "21",
+      "model_answer": "Starting with res = 15:\n\nCheck if res > 17? \n15 > 17? No.\n\nFollow the \"N\" path: res += 6  \nres = 15 + 6 = 21\n\nEnd.\n\nFinal res = 21",
+      "is_correct": false,
+      "response_time": 10.453262090682983,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_29",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "27",
+      "model_answer": "27",
+      "is_correct": true,
+      "response_time": 2.0103719234466553,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_30",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.7767996788024902,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_31",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "44",
+      "is_correct": false,
+      "response_time": 2.1656246185302734,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_32",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 1.9871277809143066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_33",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "Starting value: a = 1\n\nCheck condition: a > 5?\n1 > 5? No\n\nFollow No branch: a *= 9\na = 1 * 9 = 9\n\nEnd.\n\nYour answer: 9",
+      "is_correct": true,
+      "response_time": 4.146274566650391,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_34",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "288",
+      "model_answer": "The flowchart is:\n\n [Start]\n   |\n[ b*=4 ]\n   \\\n   /\n[ b*=8 ]\n   |\n [End]\n\nThere is no conditional branch shown explicitly, so the steps are sequential:\n\n1. Start with b = 9\n2. b *= 4 → b = 9 * 4 = 36\n3. b *= 8 → b = 36 * 8 = 288\n4. End\n\nFinal b = 288\n\nYour answer: 288",
+      "is_correct": true,
+      "response_time": 1.9893379211425781,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_35",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "14",
+      "model_answer": "28",
+      "is_correct": false,
+      "response_time": 1.1278445720672607,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_36",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 2.1468567848205566,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_37",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "54",
+      "model_answer": "54",
+      "is_correct": true,
+      "response_time": 1.7686963081359863,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_38",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 2.1169910430908203,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_39",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "17",
+      "model_answer": "17",
+      "is_correct": true,
+      "response_time": 4.986587047576904,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_40",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "18",
+      "model_answer": "18",
+      "is_correct": true,
+      "response_time": 3.2166988849639893,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_41",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "0",
+      "model_answer": "0",
+      "is_correct": true,
+      "response_time": 3.4219768047332764,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_42",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 5.198290109634399,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_43",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "19",
+      "model_answer": "19",
+      "is_correct": true,
+      "response_time": 2.996506452560425,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_44",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "1",
+      "is_correct": true,
+      "response_time": 1.884214162826538,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_45",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Case3",
+      "is_correct": true,
+      "response_time": 4.160492897033691,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_46",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "42",
+      "model_answer": "Starting with y = 14:\n\nCheck condition: y > 13?  \n14 > 13 is True (Y)\n\nFollow the Yes branch:  \ny *= 3  \ny = 14 * 3 = 42\n\nEnd.\n\nYour answer: 42",
+      "is_correct": true,
+      "response_time": 3.968327522277832,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_47",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 1.9185938835144043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_48",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 3.5393457412719727,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_49",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "48",
+      "model_answer": "48",
+      "is_correct": true,
+      "response_time": 2.0666699409484863,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_50",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "12",
+      "model_answer": "12",
+      "is_correct": true,
+      "response_time": 2.031400203704834,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_51",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "cnt=16\n\nStart:\nCheck cnt < 6? 16 < 6? No -> go to next condition\nCheck cnt < 17? 16 < 17? Yes -> [Case2]\n\nYour answer: 2",
+      "is_correct": true,
+      "response_time": 2.2537078857421875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_52",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Given z = 30:\n\n- Check if z < 6? No (30 is not less than 6)\n- Check if z < 20? No (30 is not less than 20)\n- Else condition applies\n\nAnswer: Case3",
+      "is_correct": true,
+      "response_time": 2.9557478427886963,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_53",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "10",
+      "model_answer": "10",
+      "is_correct": true,
+      "response_time": 1.0823733806610107,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_54",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "Starting val = 3\n\nCheck if val > 20? No (3 > 20 is false)\n\nSo, val += 4 → val = 3 + 4 = 7\n\nFinal val = 7",
+      "is_correct": false,
+      "response_time": 2.326622486114502,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_55",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 1.9925031661987305,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_56",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 3.8401238918304443,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_57",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "a = 10\n\nStep 1: Start\nStep 2: Check if a < 5? No (10 is not less than 5)\nStep 3: Check if a < 20? Yes (10 is less than 20)\nStep 4: Go to Case C2\n\nYour answer: C2",
+      "is_correct": true,
+      "response_time": 2.745215654373169,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_58",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.3608191013336182,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_59",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "138",
+      "model_answer": "cnt=23  \nCheck if cnt > 19? Yes (23 > 19)  \nExecute cnt *= 6 → cnt = 23 * 6 = 138  \nEnd\n\nYour answer: 138",
+      "is_correct": true,
+      "response_time": 2.331925630569458,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_60",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "9",
+      "is_correct": false,
+      "response_time": 1.5921344757080078,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_61",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 4.155668020248413,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_62",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The condition `<res>14 ?>` is not a valid condition syntax. It appears malformed and unclear.\n\nTherefore, the flowchart is not valid.",
+      "is_correct": false,
+      "response_time": 3.4666192531585693,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_63",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "b = 6",
+      "is_correct": true,
+      "response_time": 2.2196338176727295,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_64",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "y = 11\n\nCheck condition: y > 12?\n11 > 12? No\n\nFollow No branch: y = 7\n\nEnd\n\nYour answer: 7",
+      "is_correct": false,
+      "response_time": 2.303948402404785,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_65",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "15",
+      "is_correct": false,
+      "response_time": 1.9436686038970947,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_66",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 1.8776509761810303,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_67",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "13",
+      "model_answer": "13",
+      "is_correct": true,
+      "response_time": 2.1516239643096924,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_68",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "Given b=6:\n\nCheck if b > 19?  \n6 > 19? No\n\nSo, follow the No branch: b = 4\n\nEnd.\n\nFinal b = 4",
+      "is_correct": false,
+      "response_time": 2.406463623046875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_69",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 4.3206048011779785,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_70",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-1",
+      "model_answer": "- Start with a = 7\n- Check if a > 8: 7 > 8? No\n- Follow No branch: execute a -= 8 → a = 7 - 8 = -1\n- End\n\nYour answer: -1",
+      "is_correct": true,
+      "response_time": 2.001995801925659,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_71",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "12",
+      "model_answer": "1. Start with cnt = 17\n2. Check if cnt > 9: Yes (17 > 9)\n3. Execute cnt -= 5: cnt = 17 - 5 = 12\n4. End\n\nYour answer: 12",
+      "is_correct": true,
+      "response_time": 2.5025553703308105,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_72",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 2.05829119682312,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_73",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 6.707005500793457,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_74",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 1.1034209728240967,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_75",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 1.9249467849731445,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_76",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-3",
+      "model_answer": "- Start with z = 2\n- z -= 3 → z = 2 - 3 = -1\n- z *= 3 → z = -1 * 3 = -3\n\nFinal z = -3",
+      "is_correct": false,
+      "response_time": 2.2414166927337646,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_77",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "48",
+      "model_answer": "48",
+      "is_correct": true,
+      "response_time": 3.6873862743377686,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_78",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "13",
+      "model_answer": "13",
+      "is_correct": true,
+      "response_time": 3.494554281234741,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_79",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "Case1",
+      "is_correct": true,
+      "response_time": 1.8092231750488281,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_80",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "For y = 25:\n\n- Check if y < 8: 25 < 8? No\n- Check if y < 16: 25 < 16? No\n- Else: Case3\n\nYour answer: 3",
+      "is_correct": true,
+      "response_time": 3.4256768226623535,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_81",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.796581506729126,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_82",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "23",
+      "model_answer": "a = 15  \nCheck if a > 13? Yes (15 > 13)  \nThen a += 8 → a = 15 + 8 = 23  \nEnd\n\nFinal a = 23",
+      "is_correct": false,
+      "response_time": 2.7062222957611084,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_83",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "20",
+      "model_answer": "20",
+      "is_correct": true,
+      "response_time": 4.876605033874512,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_84",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-4",
+      "model_answer": "- Start with val = 5\n- val -= 2 → val = 5 - 2 = 3\n- val -= 7 → val = 3 - 7 = -4\n\nFinal val = -4",
+      "is_correct": false,
+      "response_time": 2.548546075820923,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_85",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 1.665496826171875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_86",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "z=9\n\nStart:\nCheck if z < 9?  \n9 < 9? No\n\nNext:\nCheck if z < 18?  \n9 < 18? Yes\n\nGo to [Case2]\n\nYour answer: 2",
+      "is_correct": true,
+      "response_time": 2.4821174144744873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_87",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "The flowchart has two conditional checks, presumably in sequence:\n\n1. Check if the value (not specified here) is less than 10:\n   - If Yes, go to Case1\n   - If No, check if less than 17:\n     - If Yes, go to Case2\n     - Else, go to Case3\n\nGiven that res = 2 corresponds to Case2.\n\nYour answer: 2",
+      "is_correct": false,
+      "response_time": 3.3490185737609863,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_88",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 1.8910796642303467,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_89",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "18",
+      "model_answer": "18",
+      "is_correct": true,
+      "response_time": 4.0439372062683105,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_90",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-2",
+      "model_answer": "- Start with a = 0\n- a += 6 → a = 0 + 6 = 6\n- a -= 8 → a = 6 - 8 = -2\n\nFinal answer: -2",
+      "is_correct": true,
+      "response_time": 2.293180227279663,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_91",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 1.5447003841400146,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_92",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "b = 22\n\nStart -> Check if b < 6? No (22 is not less than 6)\nNext, check if b < 19? No (22 is not less than 19)\nElse -> [C3]\n\nYour answer: 3",
+      "is_correct": true,
+      "response_time": 2.543402910232544,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_93",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "11",
+      "is_correct": false,
+      "response_time": 2.1543006896972656,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_94",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "63",
+      "model_answer": "63",
+      "is_correct": true,
+      "response_time": 1.843787431716919,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_95",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 2.132188558578491,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_96",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 3.7286651134490967,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_97",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart checks if a > 5.\n\n- If Yes (a > 5), then it executes a *= 2 (a = a * 2).\n- If No (a ≤ 5), it skips the operation and directly goes to End.\n\nThe flowchart is valid as it has a clear start, a decision, an operation for the Yes branch, and an End.\n\nYour answer: Valid",
+      "is_correct": false,
+      "response_time": 2.8247838020324707,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_98",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "22",
+      "model_answer": "b=16  \nCheck condition: b > 20?  \n16 > 20? No  \nFollow No branch: b += 6  \nb = 16 + 6 = 22  \n\nFinal b = 22",
+      "is_correct": false,
+      "response_time": 1.9649286270141602,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_99",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 2.696112632751465,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_0",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "res=4\nStart\nIs res>8? No (4>8? No)\nGo to EndA\n\nYour answer: EndA",
+      "is_correct": true,
+      "response_time": 2.5410614013671875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_1",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 1.9517805576324463,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_2",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "15 > 7? Yes, go down  \n15 > 11? Yes, go down  \nReach [EndC]\n\nYour answer: EndC",
+      "is_correct": true,
+      "response_time": 3.7972233295440674,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_3",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "8",
+      "model_answer": "8",
+      "is_correct": true,
+      "response_time": 1.7723963260650635,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_4",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "Given val=13:\n\n- Start at [Start]\n- First condition: val < 10? 13 < 10? No → go to next condition\n- Second condition: val < 20? 13 < 20? Yes → go to [Case2]\n\nYour answer: 2",
+      "is_correct": true,
+      "response_time": 2.77731990814209,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_5",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 2.208401679992676,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_6",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.8458306789398193,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_7",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "Start with b=5\n\nStep 1: b *= 8 -> b = 5 * 8 = 40  \nStep 2: b = 7\n\nFinal b = 7",
+      "is_correct": false,
+      "response_time": 2.710819959640503,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_8",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "25 > 6? Yes  \n25 > 12? Yes  \nTherefore, EndC\n\nYour answer: EndC",
+      "is_correct": true,
+      "response_time": 2.482255697250366,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_9",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 1.890960693359375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_10",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "16 > 5 is Yes, so move to next condition: 16 > 23? No.\n\nSo, EndB.\n\nYour answer: EndB",
+      "is_correct": false,
+      "response_time": 2.1624255180358887,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_11",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "20",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 3.868407726287842,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_12",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "9 is equal to 9, so the first condition <cnt> 9 ?> is Yes.\n\nFollowing the flowchart:\n\n- Start\n- Check if cnt = 9: Yes\n- Go to EndC\n\nYour answer: EndC",
+      "is_correct": false,
+      "response_time": 2.3023221492767334,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_13",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "Since y=19:\n\n- First condition: y < 8? No, because 19 is not less than 8.\n- Second condition: y < 20? Yes, because 19 is less than 20.\n\nTherefore, the flow goes to [C2].\n\nYour answer: 2",
+      "is_correct": true,
+      "response_time": 2.865954637527466,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_14",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.0430824756622314,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_15",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 1.8542299270629883,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_16",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "Step 1: Start at [S]  \nStep 2: Check if a > 9?  \na = 4, so 4 > 9? No  \nStep 3: Follow the No branch to [EA] — This is an End node  \n\nFinal answer: 10 (assuming EA corresponds to End 10, EB to End 11, EC to End 12, but since only EA is reached and no number is given, we take the flowchart as is.)\n\nBut since the flowchart only shows [EA], [EB], [EC] as End nodes without numbers, and the question asks \"If a=4, which End?\", the answer is EA.\n\nYour answer: EA",
+      "is_correct": false,
+      "response_time": 3.5477070808410645,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_17",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "Start at [S]:\n\nCheck: b > 9?  \nb = 15, so 15 > 9 is Yes (Y) -> go down to next decision\n\nCheck: b > 19?  \n15 > 19 is No (N) -> go right to [EB]\n\nAnswer: EB",
+      "is_correct": false,
+      "response_time": 2.6040377616882324,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_18",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 2.073441982269287,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_19",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "20",
+      "model_answer": "20",
+      "is_correct": true,
+      "response_time": 1.854353666305542,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_20",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "cnt=16\n\n1. Check if cnt > 6?  \n   16 > 6? Yes → move to next condition\n\n2. Check if cnt > 18?  \n   16 > 18? No → go to [EndB]\n\nFinal answer: EndB",
+      "is_correct": true,
+      "response_time": 2.6656899452209473,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_21",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "Start:\nval = 15\n\nCheck: val > 6?\n15 > 6 is Yes, so move to the right branch.\n\nCheck: val > 13?\n15 > 13 is Yes, so move to the right branch.\n\nFinal End: EndC\n\nYour answer: EndC",
+      "is_correct": true,
+      "response_time": 4.291687965393066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_22",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 3.939601421356201,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_23",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Given y=30:\n\nStart at [S]\n\nCheck y < 1? No (30 < 1? No)\n\nCheck y < 2? No (30 < 2? No)\n\nElse: [C]\n\nFinal answer: C",
+      "is_correct": false,
+      "response_time": 2.5838961601257324,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_24",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "88",
+      "model_answer": "88",
+      "is_correct": true,
+      "response_time": 1.656219244003296,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_25",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "1",
+      "model_answer": "b = 1\n\nStart: b = 1  \nCondition: b > 6?  \n1 > 6 is False (0)  \nFollow the 0 branch directly to End\n\nNo operations performed.\n\nFinal b = 1\n\nYour answer: 1",
+      "is_correct": true,
+      "response_time": 2.181544303894043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_26",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "Start at [Start]\n\nFirst condition: val > 7?\nFor val=19, 19 > 7 is Yes (Y)\n\nGo to next condition: val > 14?\nFor val=19, 19 > 14 is Yes (Y)\n\nGo to [EndC]\n\nYour answer: EndC",
+      "is_correct": true,
+      "response_time": 3.160184144973755,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_27",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-1",
+      "model_answer": "- Start\n- cnt = 5\n- cnt -= 6 → cnt = 5 - 6 = -1\n- End\n\nFinal cnt = -1",
+      "is_correct": false,
+      "response_time": 2.3765859603881836,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_28",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "x=4\nCheck if x > 10? No (4 > 10 is False)\nGo to [EA]\n\nFinal answer: EA",
+      "is_correct": false,
+      "response_time": 2.539353370666504,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_29",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "11",
+      "is_correct": false,
+      "response_time": 2.9217097759246826,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_30",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EndA",
+      "is_correct": true,
+      "response_time": 1.8613946437835693,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_31",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-2",
+      "model_answer": "- Start\n- z = 7\n- z = z - 9 → z = 7 - 9 = -2\n- End\n\nYour answer: -2",
+      "is_correct": true,
+      "response_time": 2.005047559738159,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_32",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "Start at [Start]\n\nCheck if a > 7?\na = 7, so 7 > 7 is No (N)\nGo to [EndA]\n\nYour answer: EndA",
+      "is_correct": true,
+      "response_time": 7.516741991043091,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_33",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "4",
+      "is_correct": false,
+      "response_time": 4.51251745223999,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_34",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "14",
+      "model_answer": "Final b = 14",
+      "is_correct": true,
+      "response_time": 6.671159744262695,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_35",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "Start\ncnt=12\n\nFirst condition: cnt > 9?\n12 > 9? Yes\n\nGo to next condition: cnt > 19?\n12 > 19? No\n\nGo to EndB\n\nAnswer: EndB",
+      "is_correct": true,
+      "response_time": 4.073559522628784,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_36",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 3.0975489616394043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_37",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "b = 3\n\nStart\n|\nIs b > 7? \n3 > 7? No\nFollow \"No\" branch to [EndB]\n\nAnswer: EndB corresponds to 2 (since EndA, EndB, EndC are labeled in order, EndB is the second End)\n\nYour answer: 2",
+      "is_correct": false,
+      "response_time": 3.703289031982422,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_38",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "115",
+      "model_answer": "115",
+      "is_correct": true,
+      "response_time": 2.9008195400238037,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_39",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "cnt=2\n\nStart:\n- First check: (< 9 ?)\n  Is 2 < 9? Yes\n- So go to [Case1]\n\nYour answer: Case1",
+      "is_correct": true,
+      "response_time": 5.455276250839233,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_40",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "For b=5:\n\nStart -> Is b > 6?  \n5 > 6? No -> EndA\n\nYour answer: EndA",
+      "is_correct": true,
+      "response_time": 2.44936466217041,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_41",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "40",
+      "model_answer": "40",
+      "is_correct": true,
+      "response_time": 5.953461170196533,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_42",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "Starting cnt = 0\n\nStep 1: [cnt+=8] → cnt = 0 + 8 = 8  \nStep 2: [cnt=7] → cnt = 7  \nStep 3: [End]\n\nFinal cnt = 7\n\n7",
+      "is_correct": false,
+      "response_time": 2.5654804706573486,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_43",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "For a=0:\n\nStep 1: Is a > 7? No (0 > 7 is false)  \nGo to [EndA]\n\nYour answer: EndA",
+      "is_correct": true,
+      "response_time": 2.9098451137542725,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_44",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 2.278839111328125,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_45",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 1.9577879905700684,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_46",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "50",
+      "model_answer": "50",
+      "is_correct": true,
+      "response_time": 1.9590709209442139,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_47",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 1.9718286991119385,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_48",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "b = 15\n\nStep 1: Is b < 7?  \n15 < 7? No → go to next condition\n\nStep 2: Is b < 18?  \n15 < 18? Yes → go to [C2]\n\nAnswer: 2",
+      "is_correct": true,
+      "response_time": 2.3365814685821533,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_49",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 2.174006938934326,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_50",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "val=20\n\nStep 1: Check if val > 10?  \n20 > 10 → Yes  \nGo to next condition.\n\nStep 2: Check if val > 16?  \n20 > 16 → Yes  \nGo to [EndB].\n\nFinal answer: EndB corresponds to 2 (assuming EndA=1, EndB=2, EndC=3)  \nBut the question says: \"If val=20, which End?\"  \nOnly the labels [EndA], [EndB], [EndC] are given, no numerical mapping.\n\nSince the instructions say: \"Provide only the final numerical answer\" and the flowchart ends at [EndB], the final numerical answer is 2.\n\nYour answer: 2",
+      "is_correct": false,
+      "response_time": 3.7123470306396484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_51",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "x=0\n\nStart at [S]\n\nCheck if x > 9? 0 > 9? No\n\nGo to [EA]\n\nNo further conditions or ends shown, but presumably [EA] is an end.\n\nFinal answer: EA",
+      "is_correct": false,
+      "response_time": 2.7910373210906982,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_52",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "y=20\n\nStep 1: Is y > 6? Yes (20 > 6)\nGo down to next decision.\n\nStep 2: Is y > 16? Yes (20 > 16)\nGo down to [EC]\n\n[EC] is the End.\n\nYour answer: EC",
+      "is_correct": false,
+      "response_time": 2.5171797275543213,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_53",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "56",
+      "model_answer": "63",
+      "is_correct": false,
+      "response_time": 2.11234712600708,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_54",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "40",
+      "model_answer": "40",
+      "is_correct": true,
+      "response_time": 1.716421365737915,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_55",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "cnt=24\n\nStep 1: Check if cnt > 10?  \n24 > 10 → Yes  \nBut the flowchart says:  \n[Start]  \n  |  \n  +-- <cnt>10?> --No--> [EndA]  \n  |  \n  +-- <cnt>16?> --No--> [EndB]  \n  |  \n  +-- Yes --> [EndC]\n\nThe first condition is \"<cnt>10?\", with arrows labeled \"No\" to EndA and \"Yes\" continuing to next condition.\n\nSince cnt=24, cnt > 10 is Yes, so proceed to next condition.\n\nStep 2: Check if cnt > 16?  \n24 > 16 → Yes\n\nAgain, arrows say:  \n\"<cnt>16?\" → No --> EndB  \nYes --> EndC\n\nSince cnt=24 >16, Yes, so go to EndC.\n\nAnswer: EndC\n\nYour answer: EndC",
+      "is_correct": true,
+      "response_time": 3.772068977355957,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_56",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "y=4\n\nStart at [Start]\n\nCheck: y > 9? 4 > 9? No\n\nSo, follow the \"No\" path to [EndA]\n\nAnswer: EndA",
+      "is_correct": true,
+      "response_time": 3.469222068786621,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_57",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "13",
+      "model_answer": "13",
+      "is_correct": true,
+      "response_time": 2.340933084487915,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_58",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Given z = 20:\n\nStart at [S]\n\nFirst decision: is z < 1?  \n20 < 1? No → go to next decision\n\nSecond decision: is z < 2?  \n20 < 2? No → go to Else (El)\n\nResult: Case [C]\n\nYour answer: 3",
+      "is_correct": true,
+      "response_time": 7.757914781570435,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_59",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 5.36367130279541,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_60",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "y=6 is not greater than 12, so the condition < y >12 ?> is No (0).  \nFollow the arrow labeled 0 straight to Out:[End].  \nNo operations executed, so y remains 6.\n\nYour answer: 6",
+      "is_correct": true,
+      "response_time": 7.154829025268555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_61",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "cnt=7\n\nStart:\nCheck if cnt > 10?\n7 > 10? No -> Go to EndA\n\nYour answer: EndA",
+      "is_correct": true,
+      "response_time": 4.086140871047974,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_62",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "17",
+      "model_answer": "17",
+      "is_correct": true,
+      "response_time": 2.3625640869140625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_63",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "Start at [S]\n\nCondition: y > 10?  \ny=2, 2 > 10? No -> go to [EA]\n\nAnswer: EA",
+      "is_correct": false,
+      "response_time": 1.5729155540466309,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_64",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "160",
+      "model_answer": "160",
+      "is_correct": true,
+      "response_time": 2.8248136043548584,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_65",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "9 > 5? Yes, so go to the right branch.\n\n9 > 19? No, so go to EndB.\n\nYour answer: EndB",
+      "is_correct": true,
+      "response_time": 5.684439659118652,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_66",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "14",
+      "model_answer": "Starting with y = 9:\n\n1. y += 9 → y = 9 + 9 = 18\n2. y -= 4 → y = 18 - 4 = 14\n\nFinal y = 14",
+      "is_correct": false,
+      "response_time": 6.050892114639282,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_67",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "val=7\n\nStart -> Is val > 10? No (7 > 10? No)\n\nGo to EndA\n\nAnswer: A",
+      "is_correct": false,
+      "response_time": 3.435884475708008,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_68",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 2.273367166519165,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_69",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 3.2696456909179688,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_70",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "For y=2:\n\n- Check if y > 7? No (2 is not greater than 7)\n- Follow No branch to [EndA]\n\nYour answer: A",
+      "is_correct": false,
+      "response_time": 4.1290669441223145,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_71",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 1.10504150390625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_72",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "[EndB]",
+      "is_correct": false,
+      "response_time": 2.223496913909912,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_73",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-2",
+      "model_answer": "- Start with res = 3\n- Check condition: res > 9? (3 > 9) → No\n- Follow No branch: res -= 5 → res = 3 - 5 = -2\n- End\n\nYour answer: -2",
+      "is_correct": true,
+      "response_time": 2.6707847118377686,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_74",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 2.9023265838623047,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_75",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "20 > 7? Yes  \nThen check 20 > 19? Yes  \nGo to EndC  \n\nYour answer: EndC",
+      "is_correct": true,
+      "response_time": 4.419309616088867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_76",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "19",
+      "model_answer": "19",
+      "is_correct": true,
+      "response_time": 1.2082998752593994,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_77",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "13",
+      "model_answer": "13",
+      "is_correct": true,
+      "response_time": 1.5433320999145508,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_78",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 1.7855184078216553,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_79",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EndA",
+      "is_correct": true,
+      "response_time": 1.215791940689087,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_80",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 1.3045268058776855,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_81",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "17",
+      "model_answer": "27",
+      "is_correct": false,
+      "response_time": 1.4491586685180664,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_82",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "19 > 8? Yes, so continue.\n19 > 20? No, so go to EndB.\n\nYour answer: EndB",
+      "is_correct": true,
+      "response_time": 2.1251962184906006,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_83",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "The flowchart conditions are:\n\n- If input < 10, go to Case 1 (C1)\n- Else if input < 15, go to Case 2 (C2)\n- Else, go to Case 3 (C3)\n\nGiven res = 28:\n\n- 28 < 10? No\n- 28 < 15? No\n- Else → Case 3\n\nYour answer: 3",
+      "is_correct": true,
+      "response_time": 5.0011913776397705,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_84",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 1.1404497623443604,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_85",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "cnt=17\n\nStep 1: Is cnt > 5? 17 > 5: Yes → go to next condition\nStep 2: Is cnt > 15? 17 > 15: Yes → EndB\n\nYour answer: EndB",
+      "is_correct": false,
+      "response_time": 2.0129566192626953,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_86",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "Starting from [S]:\n\n1. Check if z > 7:\n   - z = 23, so 23 > 7 is Yes (Y)\n   \n2. Next, check if z > 15:\n   - z = 23, so 23 > 15 is Yes (Y)\n   \n3. Follow to [EC] (End C)\n\nFinal answer: C",
+      "is_correct": false,
+      "response_time": 2.0280470848083496,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_87",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "Start at [S].\n\nCheck if a > 8:\na = 2, 2 > 8? No (N)\nGo to [EB]\n\nNo further conditions after [EB], so end at [EB].\n\nYour answer: EB",
+      "is_correct": false,
+      "response_time": 1.7946290969848633,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_88",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 2.607231378555298,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_89",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "64",
+      "model_answer": "a=16  \nCheck if a > 9: Yes (16 > 9)  \nExecute a *= 4: a = 16 * 4 = 64  \nEnd  \n\nFinal a = 64",
+      "is_correct": false,
+      "response_time": 1.8603782653808594,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_90",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "cnt=11\n\nStep 1: Check if cnt > 6?\n11 > 6? Yes → proceed to next condition\n\nStep 2: Check if cnt > 16?\n11 > 16? No → go to EndB\n\nYour answer: EndB",
+      "is_correct": true,
+      "response_time": 2.086698055267334,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_91",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "y=13\nCheck if y > 6? Yes (13 > 6)\nGo to next condition: y > 12?\nYes (13 > 12)\nGo to [EndC]\n\nYour answer: EndC",
+      "is_correct": true,
+      "response_time": 2.4957921504974365,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_92",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "0",
+      "model_answer": "0",
+      "is_correct": true,
+      "response_time": 1.2324886322021484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_93",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "b=12\n\nCheck conditions:\n- Is b < 1? No (12 < 1? No)\n- Is b < 2? No (12 < 2? No)\n\nElse (El) branch is taken.\n\nFinal case: C\n\nAnswer: C",
+      "is_correct": false,
+      "response_time": 2.3433239459991455,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_94",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "26",
+      "model_answer": "26",
+      "is_correct": true,
+      "response_time": 1.237924337387085,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_95",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "0",
+      "model_answer": "a=0 is not greater than 12, so the condition < a >12 ?> is false (0).\n\nFollowing the 0 branch, it goes directly to [End] without any operation.\n\nFinal a = 0",
+      "is_correct": true,
+      "response_time": 2.1887428760528564,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_96",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "1",
+      "model_answer": "Starting with cnt = 1:\n\n1. cnt *= 7  → cnt = 1 * 7 = 7\n2. cnt -= 6  → cnt = 7 - 6 = 1\n\nFinal cnt = 1\n\nYour answer: 1",
+      "is_correct": true,
+      "response_time": 1.6538174152374268,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_97",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "Start at [S]\n\nCheck: res > 9? res=20, so 20 > 9 is Yes (Y)\n\nGo right to next condition: res > 14?\n\nres=20, so 20 > 14 is Yes (Y)\n\nGo right to [EC] (End C)\n\nAnswer: C corresponds to 3rd End, but the problem asks for numerical answer.\n\nFrom the flowchart, the possible Ends are [EA], [EB], [EC].\n\nSince we ended at [EC], the answer is the End labeled EC.\n\nAssuming the problem wants the number after \"End\", that is the last letter's number:\n\nEA -> A = 1\n\nEB -> B = 2\n\nEC -> C = 3\n\nTherefore, the final numerical answer is 3.\n\nYour answer: 3",
+      "is_correct": false,
+      "response_time": 4.384648561477661,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_98",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "25",
+      "model_answer": "25",
+      "is_correct": true,
+      "response_time": 1.2464072704315186,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_99",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 1.263192892074585,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_0",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.3557119369506836,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_1",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 2.6026573181152344,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_2",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 1.1233341693878174,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_3",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 1.4600274562835693,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_4",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 1.157353401184082,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_5",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.2120072841644287,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_6",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.0323622226715088,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_7",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.1517720222473145,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_8",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "Start: x = 2\n\nLoop:\nCheck x < 6?\nYes (2 < 6):\n  x += 1 → x = 3\nCheck x < 6?\nYes (3 < 6):\n  x += 1 → x = 4\nCheck x < 6?\nYes (4 < 6):\n  x += 1 → x = 5\nCheck x < 6?\nYes (5 < 6):\n  x += 1 → x = 6\nCheck x < 6?\nNo (6 < 6? No)\nEnd\n\nFinal value of x = 6\n\nYour answer: 6",
+      "is_correct": true,
+      "response_time": 3.1324622631073,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_9",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No, the flowchart is not valid because it creates an infinite loop. After setting x = 14, it checks if x > 0; since it is, it subtracts 1 from x and loops back to the condition. This repeats until x reaches 0, where the flow would end. However, in the flowchart, the condition branches to \"End\" only if x > 0 is No, which is when x ≤ 0. Since x is decremented by 1 each time, it will eventually reach 0, and the flow will end.\n\nTherefore, the flowchart is valid and will end after x is decremented from 14 down to 0.\n\nThe final value of x at [End] is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 3.1495790481567383,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_10",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 1.542052984237671,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_11",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 1.038858413696289,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_12",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes x = 0, then checks if x < 10. If yes, increments x by 1 and repeats the check. When x is no longer less than 10, it ends.\n\nStep-by-step:\n- x = 0\n- x < 10? Yes (0 < 10)\n- x = 1\n- x < 10? Yes (1 < 10)\n- x = 2\n- ...\n- x = 9\n- x < 10? Yes (9 < 10)\n- x = 10\n- x < 10? No (10 < 10 is false)\n- End\n\nFinal value of x is 10.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 2.4248671531677246,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_13",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 1.196455717086792,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_14",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes, the program terminates.",
+      "is_correct": false,
+      "response_time": 1.2603764533996582,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_15",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.2738797664642334,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_16",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Step-by-step analysis:\n\n1. Start at [S]\n2. Assign x = 1\n3. Check if x > 0? Yes, since x=1\n4. Decrement x by 1 → x = 0\n5. Loop back to check if x > 0? Now x=0, so No\n6. Exit to [E]\n\nThe flowchart is valid and terminates with x = 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 3.071324348449707,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_17",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 1.5925822257995605,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_18",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.6947824954986572,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_19",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 1.1836655139923096,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_20",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 1.224562644958496,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_21",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.2792887687683105,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_22",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 1.6916160583496094,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_23",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes y = 0, then checks if y < 11. If yes, it increments y by 1 and loops back to the condition. This repeats until y is no longer less than 11.\n\nStepwise:\n- Start with y=0\n- y < 11? Yes (0<11)\n- y = y + 1 → y=1\n- y < 11? Yes (1<11)\n- y = y + 1 → y=2\n- ...\n- y=10, y<11? Yes\n- y=11\n- y<11? No (11<11 is false)\n- Exit loop and End\n\nFinal value of y is 11.\n\nThe flowchart is valid.\n\nYour answer: 11",
+      "is_correct": false,
+      "response_time": 3.2374963760375977,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_24",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with z = 0.\n\nNext, it checks if z < 0.\n\nSince z = 0, z < 0 is false (No).\n\nFollowing the No branch, the flowchart goes directly to [End].\n\nNo increments or further operations occur.\n\nFinal value of z is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.2136688232421875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_25",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart logic:\n\n1. Start\n2. x = 9\n3. Check if x > 0? Yes, because 9 > 0\n4. x -= 1 → x = 8\n5. Loop back to condition x > 0?\n6. x = 8 > 0 → Yes\n7. x -= 1 → x = 7\n8. Repeat this decrement and check until x = 0\n9. When x = 0, condition x > 0? No → End\n\nThus, the loop runs 9 times, decrementing x from 9 down to 0, then stops.\n\nIs this flowchart valid? Yes, it eventually terminates.\n\nFinal numerical answer: 0",
+      "is_correct": false,
+      "response_time": 3.615978956222534,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_26",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Start:\nval = 0\n\nCheck condition val < 0?\nval = 0, so condition is false (No)\n\nNo branch leads directly to [End]\n\nTherefore, flow ends with val = 0\n\nIs the flowchart valid?\n\nNo, because the loop will never execute (val is 0, not less than 0), and the flow goes directly to End without any changes.\n\nBut the question is \"Is this flowchart valid?\"\n\nGiven the loop is a do-while type but condition is false initially and loop body is only executed if val < 0 is true.\n\nSince val starts at 0 and condition is val < 0, which is false, the loop never executes and ends immediately.\n\nSo logically, yes, the flowchart is valid, but it does not perform any increment.\n\nTherefore, the final val is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 3.6027469635009766,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_27",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 1.3040025234222412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_28",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes y = 0, then checks if y < 10. If yes, it increments y by 1 and checks again. This loop continues until y is no longer less than 10, then it ends.\n\nStep-by-step:\n- y = 0\n- Check y < 10? Yes (0 < 10)\n- y = 1\n- Check y < 10? Yes (1 < 10)\n- y = 2\n- ...\n- y = 9\n- Check y < 10? Yes (9 < 10)\n- y = 10\n- Check y < 10? No (10 < 10 is false)\n- End\n\nFinal value of y = 10\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 2.5187196731567383,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_29",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes, the program terminates.",
+      "is_correct": false,
+      "response_time": 1.2837505340576172,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_30",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Step-by-step analysis:\n\n1. Start at [S]\n2. Execute y = 1\n3. Condition: y > 0?\n   - y = 1, so yes (Y)\n4. Execute y -= 1 → y = 0\n5. Loop back to condition y > 0?\n   - y = 0, so no (N)\n6. Go to [E] (End)\n\nNo infinite loops, the process ends with y = 0.\n\nIs the flowchart valid? Yes, it terminates properly.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.9119317531585693,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_31",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with b = 0.\n\nThen it checks if b < 5:\n- If Yes, it performs b += 1 and loops back to the condition.\n- If No, it ends.\n\nLet's trace the values of b:\n\nInitial: b = 0\nCheck: 0 < 5? Yes -> b = 1\nCheck: 1 < 5? Yes -> b = 2\nCheck: 2 < 5? Yes -> b = 3\nCheck: 3 < 5? Yes -> b = 4\nCheck: 4 < 5? Yes -> b = 5\nCheck: 5 < 5? No -> End\n\nAt the end of the flowchart, b = 5.\n\nIs the flowchart valid? Yes, it correctly increments b from 0 to 5 and ends.\n\nYour answer: 5",
+      "is_correct": false,
+      "response_time": 3.349182605743408,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_32",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes x = 0, then checks if x < 17. If yes, it increments x by 1 and repeats the check. If no, it ends.\n\nTracing:\n- Start: x = 0\n- Check: x < 17? Yes (0 < 17)\n- x += 1 → x = 1\n- Check: x < 17? Yes (1 < 17)\n- x += 1 → x = 2\n- ...\n- Continue until x = 17\n- Check: x < 17? No (17 < 17 is false)\n- End\n\nAt end, x = 17\n\nIs the flowchart valid? Yes, it correctly increments x from 0 to 17 and then ends.\n\nYour answer: 17",
+      "is_correct": false,
+      "response_time": 2.8842921257019043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_33",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart steps:\n\n1. Start\n2. z = 0\n3. Check if z < 0:\n   - z = 0, so condition is No\n4. Since condition is No, go to End\n\nNo changes to z after initialization.\n\nFinal value of z = 0\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 1.8730061054229736,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_34",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.0718889236450195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_35",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart logic:\n\n1. Start\n2. res = 0\n3. Check if res < 0\n   - res = 0, so res < 0 is False (No)\n4. Since No, go to End\n\nNo operations to change res.\n\nFinal value of res: 0\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.3455944061279297,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_36",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes z = 0.\n\nThen it checks if z < 10.\n\nIf Yes, it increments z by 1 and loops back to the condition.\n\nIf No, it ends.\n\nStep-by-step:\n\n- z = 0\n- Check z < 10? Yes (0 < 10)\n- z = 1\n- Check z < 10? Yes (1 < 10)\n- z = 2\n- ...\n- Continue incrementing until z = 10\n- Check z < 10? No (10 < 10 is false)\n- End\n\nAt the end, z = 10.\n\nIs the flowchart valid?\n\nYes, the logic is valid and will terminate when z reaches 10.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 3.046765089035034,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_37",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No, this program does not terminate. \n\nExplanation:\n- Start with i = 1.\n- Then i += 1 makes i = 2.\n- Check if i > 0: Yes (2 > 0).\n- Loop back and increment i again (i = 3, 4, 5, ...).\n- Since i is always positive and increasing, the condition i > 0 is always true.\n- The program never reaches the \"No\" branch and thus never ends.\n\nFinal answer: 0 (the program does not terminate, so no final numerical value)",
+      "is_correct": false,
+      "response_time": 2.4291889667510986,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_38",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Starting from [S]:\n\n1. cnt = 1\n2. Check if cnt > 0? Yes, since cnt = 1\n3. cnt -= 1 -> cnt = 0\n4. Loop back to condition\n5. Check if cnt > 0? No, since cnt = 0\n6. Go to [E]\n\nThe flowchart completes without infinite loop.\n\nIs the flowchart valid?\n\nYes, it is valid — it initializes cnt to 1 and decrements it until it reaches 0, then ends.\n\nYour answer: 1",
+      "is_correct": false,
+      "response_time": 2.7161262035369873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_39",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart logic:\n\n1. Start\n2. a = 0\n3. Check if a < 5:\n   - Yes: a += 1, then repeat check\n   - No: End\n\nTracing values of a:\n\n- a = 0 (initial)\n- a < 5? Yes → a = 1\n- a < 5? Yes → a = 2\n- a < 5? Yes → a = 3\n- a < 5? Yes → a = 4\n- a < 5? Yes → a = 5\n- a < 5? No → End\n\nWhen the flow ends, a = 5.\n\nThe flowchart is valid and terminates.\n\nYour answer: 5",
+      "is_correct": false,
+      "response_time": 3.1387853622436523,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_40",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes b = 0, then checks if b < 6:\n\n- If Yes, increments b by 1 and loops back to the condition.\n- Repeats until b < 6 is No.\n\nStep by step:\n\n- b=0, check b<6? Yes → b=1\n- b=1, check b<6? Yes → b=2\n- b=2, check b<6? Yes → b=3\n- b=3, check b<6? Yes → b=4\n- b=4, check b<6? Yes → b=5\n- b=5, check b<6? Yes → b=6\n- b=6, check b<6? No → End\n\nAt the end, b=6.\n\nIs the flowchart valid?\n\nYes, it is valid: initialization, condition, increment, and exit are well defined without infinite loops.\n\nYour answer: 6",
+      "is_correct": false,
+      "response_time": 4.041717290878296,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_41",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.3013007640838623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_42",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes x = 6.\n\nThen it checks if x > 0:\n- If No, it ends.\n- If Yes, it subtracts 1 from x and then loops back to the condition.\n\nTracing the values:\n\nStart: x = 6  \nCheck: 6 > 0? Yes  \nSubtract: x = 5  \nLoop: Check 5 > 0? Yes  \nSubtract: x = 4  \nLoop: Check 4 > 0? Yes  \nSubtract: x = 3  \nLoop: Check 3 > 0? Yes  \nSubtract: x = 2  \nLoop: Check 2 > 0? Yes  \nSubtract: x = 1  \nLoop: Check 1 > 0? Yes  \nSubtract: x = 0  \nLoop: Check 0 > 0? No -> End\n\nNo infinite loop, and operations are clear.\n\nAnswer: Valid",
+      "is_correct": false,
+      "response_time": 3.7105534076690674,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_43",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.725646734237671,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_44",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes a = 0, then checks if a < 10. If yes, it increments a by 1 and repeats the check. When a is no longer less than 10, it ends.\n\nStep-by-step:\n\n- a = 0\n- Check a < 10? Yes (0 < 10)\n- a = a + 1 → a = 1\n- Check a < 10? Yes (1 < 10)\n- a = 2\n- ...\n- Continue until a = 9\n- Check a < 10? Yes (9 < 10)\n- a = 10\n- Check a < 10? No (10 is not less than 10)\n- End\n\nSo, the loop runs 10 times, incrementing a from 0 to 10.\n\nFinal value of a when the flowchart ends is 10.\n\nIs the flowchart valid? Yes, it is valid and terminates.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 4.910030126571655,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_45",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes b = 1.\n\nThen it checks if b > 0:\n- Since b = 1, condition is true (Yes).\n- Then executes b -= 1, so b becomes 0.\n- Loops back to the condition.\n\nNext iteration:\n- b = 0, condition b > 0 is false (No).\n- Flow goes to [End].\n\nThe flowchart is valid and terminates.\n\nFinal value of b at [End] is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.843252420425415,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_46",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes res = 0, then checks if res < 5. If yes, it increments res by 1 and repeats the check. This continues until res is no longer less than 5, then it ends.\n\nStep-by-step:\n- res = 0\n- res < 5? Yes -> res = 1\n- res < 5? Yes -> res = 2\n- res < 5? Yes -> res = 3\n- res < 5? Yes -> res = 4\n- res < 5? Yes -> res = 5\n- res < 5? No -> End\n\nFinal value of res when ending: 5\n\nIs the flowchart valid? Yes, it terminates correctly.\n\nYour answer: 5",
+      "is_correct": false,
+      "response_time": 3.271226406097412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_47",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes res = 0.\n\nThen it checks if res < 6.\n\n- If Yes, it increments res by 1 and loops back to the condition.\n\n- If No, it proceeds to End.\n\nLet's trace step by step:\n\nres=0\n\nCheck res<6? Yes (0<6)\n\nres=1\n\nCheck res<6? Yes (1<6)\n\nres=2\n\nCheck res<6? Yes (2<6)\n\nres=3\n\nCheck res<6? Yes (3<6)\n\nres=4\n\nCheck res<6? Yes (4<6)\n\nres=5\n\nCheck res<6? Yes (5<6)\n\nres=6\n\nCheck res<6? No (6<6 is false)\n\nEnd.\n\nFinal value of res is 6.\n\nIs the flowchart valid?\n\nYes, it is valid. It initializes res, uses a loop with clear exit condition, and terminates properly.\n\nYour answer: 6",
+      "is_correct": false,
+      "response_time": 4.397583723068237,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_48",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.168747901916504,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_49",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with y = 12.\n\nThen it checks if y > 0:\n- If No, it ends.\n- If Yes, it decrements y by 1 and loops back to the condition.\n\nThis repeats until y > 0 is false.\n\nStepwise:\n\n- y = 12\n- y > 0? Yes -> y = 11\n- y > 0? Yes -> y = 10\n- y > 0? Yes -> y = 9\n- y > 0? Yes -> y = 8\n- y > 0? Yes -> y = 7\n- y > 0? Yes -> y = 6\n- y > 0? Yes -> y = 5\n- y > 0? Yes -> y = 4\n- y > 0? Yes -> y = 3\n- y > 0? Yes -> y = 2\n- y > 0? Yes -> y = 1\n- y > 0? Yes -> y = 0\n- y > 0? No -> End\n\nAt the end, y = 0.\n\nIs the flowchart valid?\n\nYes, it is valid because it eventually terminates when y reaches 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 5.221417665481567,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_50",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Step-by-step reasoning:\n\n1. Start.\n2. res = 0.\n3. Check condition: res < 0?\n   - Is 0 < 0? No.\n4. Since No, go to [End].\n\nNo loops are executed.\n\nFinal value of res: 0\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 1.750532627105713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_51",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes val = 0.\n\nThen it checks if val < 10:\n- If Yes, it increments val by 1 and loops back to the condition.\n- If No, it ends.\n\nTracing the values:\nval = 0  \nval < 10? Yes -> val = 1  \nval < 10? Yes -> val = 2  \nval < 10? Yes -> val = 3  \nval < 10? Yes -> val = 4  \nval < 10? Yes -> val = 5  \nval < 10? Yes -> val = 6  \nval < 10? Yes -> val = 7  \nval < 10? Yes -> val = 8  \nval < 10? Yes -> val = 9  \nval < 10? Yes -> val = 10  \nval < 10? No -> End\n\nAt the end, val = 10.\n\nIs the flowchart valid?  \nYes, it is valid; it correctly increments val until val is no longer less than 10.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 4.286799192428589,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_52",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes i = 0, then checks if i < 5:\n- If Yes (i < 5), it loops back to the condition without changing i.\n- If No (i >= 5), it increments i by 1 and then ends.\n\nSince i is never incremented when i < 5, this causes an infinite loop at i=0.\n\nTherefore, the program does not terminate.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 3.148777484893799,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_53",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Start: val = 1\n\nCheck: val > 0? Yes (1 > 0)\n\nThen: val -= 1 → val = 0\n\nGo back to check val > 0?\n\nNow val = 0, so val > 0? No\n\nReach [End]\n\nFinal val = 0\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.177557945251465,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_54",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 1.212923526763916,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_55",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.0769991874694824,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_56",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.2095458507537842,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_57",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with z = 14.\n\nThen it checks if z > 0:\n- Initially, z = 14, which is > 0, so Yes branch.\n- Then z -= 1 (z = 13)\n- Then it loops back to the condition.\n\nThis loop continues, decrementing z by 1 each time the condition is true.\n\nThe loop ends when z > 0 is No, i.e., when z is no longer greater than 0.\n\nWhen z = 0, condition z > 0 is false, so it goes to [End].\n\nThus, the loop runs from z=14 down to z=1, decrementing z each time, and ends when z=0.\n\nIs this flowchart valid?\n\nYes, because it has a well-defined start, a decrementing loop, and an end condition that stops the loop.\n\nFinal numerical answer: 0",
+      "is_correct": false,
+      "response_time": 3.634068012237549,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_58",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with x = 0.\n\nThen it checks if x < 0:\n- Since x = 0, the condition x < 0 is false (No).\n- From No, it goes directly to [End].\n\nNo loop or further increment occurs.\n\nFinal value of x when reaching [End] is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.565112829208374,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_59",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes z = 0.\n\nThen it checks if z < 10:\n- If Yes, it increments z by 1 and loops back to the condition.\n- If No, it ends.\n\nTracing step-by-step:\n\nz = 0  \nCheck z < 10? Yes (0 < 10)  \nz = 1  \n\nCheck z < 10? Yes (1 < 10)  \nz = 2  \n\nCheck z < 10? Yes (2 < 10)  \nz = 3  \n\nCheck z < 10? Yes (3 < 10)  \nz = 4  \n\nCheck z < 10? Yes (4 < 10)  \nz = 5  \n\nCheck z < 10? Yes (5 < 10)  \nz = 6  \n\nCheck z < 10? Yes (6 < 10)  \nz = 7  \n\nCheck z < 10? Yes (7 < 10)  \nz = 8  \n\nCheck z < 10? Yes (8 < 10)  \nz = 9  \n\nCheck z < 10? Yes (9 < 10)  \nz = 10  \n\nCheck z < 10? No (10 < 10 is false)  \nEnd\n\nFinal value of z is 10.\n\nIs this flowchart valid?\n\nYes, it follows a proper loop and terminates correctly.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 4.73322319984436,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_60",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let's analyze the flowchart step by step:\n\n1. Start at [S].\n2. Execute y = 1.\n3. Check condition: y > 0?\n   - y is 1, so condition is Yes.\n4. Execute y -= 1 -> y becomes 0.\n5. Loop back to condition: y > 0?\n   - y is now 0, so condition is No.\n6. Exit loop and reach [E].\n\nThe flowchart is valid and terminates properly.\n\nFinal value of y is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.3441429138183594,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_61",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart logic:\n\n1. Start\n2. val = 0\n3. Check if val < 5\n   - Initially val=0, so Yes\n4. val += 1  (val=1)\n5. Loop back to check val < 5 (val=1, Yes)\n6. val +=1 (val=2)\n7. Loop back (val=2, Yes)\n8. val +=1 (val=3)\n9. Loop back (val=3, Yes)\n10. val +=1 (val=4)\n11. Loop back (val=4, Yes)\n12. val +=1 (val=5)\n13. Loop back (val=5, No)\n14. End\n\nFinal val when reaching [End] is 5.\n\nYour answer: 5",
+      "is_correct": false,
+      "response_time": 2.975053071975708,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_62",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with y = 0.\n\nThen it checks if y < 17:\n\n- If Yes: y += 1, then loops back to the condition y < 17.\n- If No: proceed to End.\n\nLet's trace the values of y:\n\nStart: y = 0  \nCheck y < 17: 0 < 17 → Yes  \ny = 1  \nCheck y < 17: 1 < 17 → Yes  \ny = 2  \n...  \nContinue incrementing y by 1 until y = 17\n\nCheck y < 17: 17 < 17 → No  \nExit loop.\n\nAt the end, y = 17.\n\nIs this flowchart valid?\n\nYes, it's valid as it initializes y, increments y until y is no longer less than 17, then ends.\n\nYour answer: 17",
+      "is_correct": false,
+      "response_time": 3.4481353759765625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_63",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.267531394958496,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_64",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.2119090557098389,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_65",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Step-by-step analysis:\n\n1. Start\n2. val = 0\n3. Check condition: val < 0?\n   - val = 0, so 0 < 0 is False (No)\n4. On No, go to End\n\nNo increments occur, val remains 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.192431926727295,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_66",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes a = 0, then checks if a < 10. If yes, it increments a by 1 and repeats the check. When a is no longer less than 10, it ends.\n\nStep-by-step:\n\n- Start with a = 0\n- Check a < 10: 0 < 10? Yes → a = 1\n- a < 10: 1 < 10? Yes → a = 2\n- a < 10: 2 < 10? Yes → a = 3\n- a < 10: 3 < 10? Yes → a = 4\n- a < 10: 4 < 10? Yes → a = 5\n- a < 10: 5 < 10? Yes → a = 6\n- a < 10: 6 < 10? Yes → a = 7\n- a < 10: 7 < 10? Yes → a = 8\n- a < 10: 8 < 10? Yes → a = 9\n- a < 10: 9 < 10? Yes → a = 10\n- a < 10: 10 < 10? No → end\n\nAt end, a = 10\n\nIs the flowchart valid?\n\nYes, it correctly increments a from 0 to 10 and then ends.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 5.646595001220703,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_67",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let's analyze the flowchart step by step:\n\n1. Start at [S].\n2. Execute `z = 1`.\n3. Check condition: `z > 0?`\n   - Since z = 1, `z > 0` is True (Yes).\n4. Execute `z -= 1`, so z becomes 0.\n5. Loop back to condition `z > 0?`\n   - Now z = 0, so `z > 0` is False (No).\n6. Exit to [E].\n\nFinal value of z at the end: 0\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 3.9640650749206543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_68",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart logic:\n\n1. Start\n2. val = 0\n3. Check if val < 5\n   - If Yes: val += 1, then loop back to check val < 5 again\n   - If No: End\n\nStep-by-step:\n\n- val = 0\n- val < 5? Yes (0 < 5)\n- val = val + 1 = 1\n- val < 5? Yes (1 < 5)\n- val = 2\n- val < 5? Yes (2 < 5)\n- val = 3\n- val < 5? Yes (3 < 5)\n- val = 4\n- val < 5? Yes (4 < 5)\n- val = 5\n- val < 5? No (5 < 5 is false)\n- End\n\nFinal val = 5\n\nAnswer: 5",
+      "is_correct": false,
+      "response_time": 5.853256464004517,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_69",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes a = 0, then checks if a < 16. If yes, it increments a by 1 and loops back to the condition. This repeats until a is no longer less than 16.\n\nStepwise:\n- Start: a = 0\n- Check: a < 16? Yes (0 <16)\n- a = a + 1 → a = 1\n- Loop back: a <16? Yes (1 <16)\n- a = a + 1 → a = 2\n...\n- Continue until a = 15\n- a <16? Yes (15 <16)\n- a = a + 1 → a = 16\n- Loop back: a <16? No (16 <16? No)\n- Exit loop and reach End.\n\nFinal value of a = 16\n\nIs the flowchart valid?\n\nYes, it correctly increments a from 0 to 16, then ends.\n\nYour answer: 16",
+      "is_correct": false,
+      "response_time": 3.61716890335083,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_70",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with:\n\nz = 0\n\nThen it checks:\n\nIs z < 0?\n\nSince z = 0, the condition z < 0 is false (No branch).\n\nThe No branch goes directly to [End].\n\nNo increments or other operations occur.\n\nFinal value of z is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.1187965869903564,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_71",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.3075296878814697,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_72",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.0823252201080322,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_73",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes y = 0.\n\nThen it checks if y < 10:\n- If yes, increments y by 1 and repeats the check.\n- If no, ends.\n\nStep-by-step:\ny=0\nCheck y<10? Yes\ny=1\nCheck y<10? Yes\ny=2\nCheck y<10? Yes\ny=3\n...\ny=9\nCheck y<10? Yes\ny=10\nCheck y<10? No -> End\n\nFinal value of y is 10.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 2.5650906562805176,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_74",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let's analyze the flowchart step by step:\n\n1. Start at [S].\n2. Execute a = 1.\n3. Check condition: a > 0?\n   - a = 1, so a > 0 is True (Yes).\n4. Since Yes, execute a -= 1 (a = a - 1), so a = 0.\n5. Loop back to condition: a > 0?\n   - a = 0, so a > 0 is False (No).\n6. Since No, go to [E] (end).\n\nAt the end, the value of a is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 5.075897455215454,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_75",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart logic:\n\n1. Start\n2. a = 0\n3. Check if a < 5?\n   - Yes: a += 1, then loop back to check a < 5 again\n   - No: End\n\nStep-by-step:\n\n- a = 0\n- Check a < 5? 0 < 5 Yes -> a = 1\n- Check a < 5? 1 < 5 Yes -> a = 2\n- Check a < 5? 2 < 5 Yes -> a = 3\n- Check a < 5? 3 < 5 Yes -> a = 4\n- Check a < 5? 4 < 5 Yes -> a = 5\n- Check a < 5? 5 < 5 No -> End\n\nFinal value of a is 5.\n\nIs the flowchart valid?\n\nYes, it is valid because it initializes a, increments it until the condition fails, then ends.\n\nYour answer: 5",
+      "is_correct": false,
+      "response_time": 3.4446816444396973,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_76",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes a = 0, then checks if a < 16. If Yes, it increments a by 1 and checks again. This repeats until a is no longer less than 16.\n\nStepwise:\n- a = 0\n- Check a < 16? Yes (0 <16)\n- a = 1\n- Check a <16? Yes (1 <16)\n- a = 2\n- ...\n- a = 15\n- Check a <16? Yes (15 <16)\n- a = 16\n- Check a <16? No (16 not <16)\n- End\n\nThe flowchart is valid and terminates with a = 16.\n\nYour answer: 16",
+      "is_correct": false,
+      "response_time": 2.7152421474456787,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_77",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with b = 0.\n\nThen it checks if b < 0:\n- Since b = 0, the condition b < 0 is false (No).\n- The flow goes directly to End.\n\nNo changes are made to b.\n\nFinal value of b is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 1.8836066722869873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_78",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.9373018741607666,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_79",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 2.0521585941314697,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_80",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with b = 0.\n\nThen it checks the condition: b < 10?\n\n- If Yes: b += 1, then loop back to the condition.\n- If No: End.\n\nTracing:\n\n- b=0, check b<10? Yes → b=1\n- b=1, b<10? Yes → b=2\n- ...\n- b=9, b<10? Yes → b=10\n- b=10, b<10? No → End\n\nAt the end, b = 10.\n\nIs the flowchart valid?\n\nYes, it is valid since it initializes b and increments until b reaches 10, then exits.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 3.6816251277923584,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_81",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let's analyze the flowchart step by step:\n\n1. Start at [S]\n2. Execute res=1\n3. Next, check if res > 0:\n   - res = 1, so res > 0 is True (Yes)\n4. Since the condition is Yes, go to [E] (End)\n\nNo subtraction occurs because the condition was true on the first check.\n\nIs this flowchart valid? The flowchart contains a loop but the loop condition immediately leads to the end without any changes, so the loop will not iterate.\n\nAnswer: Yes, the flowchart is valid.",
+      "is_correct": false,
+      "response_time": 3.39343523979187,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_82",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 2.0357413291931152,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_83",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes x = 0, then checks if x < 8. If yes, increments x by 1 and loops back to the condition. When x is no longer less than 8 (i.e., x = 8), it ends.\n\nStep by step:\n\n- Start: x = 0\n- Check: 0 < 8? Yes → x = 1\n- Check: 1 < 8? Yes → x = 2\n- Check: 2 < 8? Yes → x = 3\n- Check: 3 < 8? Yes → x = 4\n- Check: 4 < 8? Yes → x = 5\n- Check: 5 < 8? Yes → x = 6\n- Check: 6 < 8? Yes → x = 7\n- Check: 7 < 8? Yes → x = 8\n- Check: 8 < 8? No → End\n\nFinal x value is 8.\n\nYour answer: 8",
+      "is_correct": false,
+      "response_time": 7.5416810512542725,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_84",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with cnt = 0.\n\nNext, it checks if cnt < 0:\n- Since cnt = 0, cnt < 0 is false (No),\n- So it goes directly to [End].\n\nNo increments or loops occur.\n\nFinal value of cnt is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.832695722579956,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_85",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.6303598880767822,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_86",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart starts with a = 0.\n\nThen it checks if a < 0:\n- Since a = 0, a < 0 is False (No branch).\n- The No branch goes directly to [End].\n\nTherefore, no changes to a occur.\n\nFinal value of a at the end: 0\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 4.695634365081787,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_87",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes z = 0, then checks if z < 10. If yes, it increments z by 1 and loops back to the condition. When z is no longer less than 10, it ends.\n\nStep-by-step:\n- z = 0\n- Check: z < 10? Yes (0 < 10)\n- z = z + 1 → z = 1\n- Check: z < 10? Yes (1 < 10)\n- z = z + 1 → z = 2\n- ...\n- Repeats until z = 10\n- Check: z < 10? No (10 < 10 is false)\n- End\n\nFinal value of z is 10.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 4.137835264205933,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_88",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart logic:\n\n1. Start [S]\n2. Set x = 1\n3. Check if x > 0\n   - Yes: x -= 1 (x = 0)\n4. Loop back to condition: x > 0?\n   - No (x = 0)\n5. End [E]\n\nNo infinite loops, valid control flow.\n\nFinal x value before ending: 0\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 4.938779354095459,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_89",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart runs as follows:\n\n- Start\n- res = 0\n- Check if res < 5? Yes (0 < 5)\n- res += 1 => res = 1\n- Loop back to condition: res < 5? Yes (1 < 5)\n- res += 1 => res = 2\n- Loop back: res < 5? Yes (2 < 5)\n- res += 1 => res = 3\n- Loop back: res < 5? Yes (3 < 5)\n- res += 1 => res = 4\n- Loop back: res < 5? Yes (4 < 5)\n- res += 1 => res = 5\n- Loop back: res < 5? No (5 < 5 is false)\n- End\n\nThe flowchart is valid and terminates with res = 5.\n\nYour answer: 5",
+      "is_correct": false,
+      "response_time": 4.829284191131592,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_90",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes y = 0.\n\nThen it checks if y < 17:\n- If yes, y is incremented by 1, then the flow returns to the condition y < 17.\n- If no, it ends.\n\nLet's follow the flow:\n\nStart: y = 0  \nCheck y < 17: 0 < 17 → Yes  \ny = y + 1 → y = 1\n\nCheck y < 17: 1 < 17 → Yes  \ny = y + 1 → y = 2\n\n...\n\nThis repeats until y = 16:\n\nCheck y < 17: 16 < 17 → Yes  \ny = y + 1 → y = 17\n\nCheck y < 17: 17 < 17 → No, end.\n\nSo the loop runs until y reaches 17, then stops.\n\nFinal value of y is 17.\n\nIs this flowchart valid?\n\nYes, it is valid and terminates correctly.\n\nYour answer: 17",
+      "is_correct": false,
+      "response_time": 4.652262449264526,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_91",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.9954519271850586,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_92",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.847620964050293,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_93",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 2.2575321197509766,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_94",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes res = 0, then checks if res < 10. If Yes, it increments res by 1 and loops back to the condition. This repeats until res is no longer less than 10, then it ends.\n\nTracing the loop:\nres: 0 -> 1 -> 2 -> ... -> 9 -> 10\n\nWhen res = 10, res < 10? No, so the loop ends.\n\nThe flowchart is valid and ends with res = 10.\n\nYour answer: 10",
+      "is_correct": false,
+      "response_time": 3.270545482635498,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_95",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart logic:\n\n1. Start at [S]\n2. Set x = 1\n3. Check if x > 0? Yes, since x=1\n4. Execute x -= 1, so x = 0\n5. Loop back to condition x > 0?\n6. Now x=0, condition is No\n7. Go to [E] (end)\n\nThe flowchart is valid and terminates.\n\nFinal value of x at end is 0.\n\nYour answer: 0",
+      "is_correct": false,
+      "response_time": 2.8369576930999756,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_96",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 1.792191743850708,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_97",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart initializes cnt to 0, then checks if cnt < 14. If yes, it increments cnt by 1 and loops back to the check. When cnt is no longer less than 14, it proceeds to End.\n\nCounting the steps:\n\n- Start with cnt = 0\n- Loop: cnt increments by 1 each time\n- Loop continues while cnt < 14\n- When cnt = 14, cnt < 14 is false, exit loop\n\nSo final cnt value at End is 14.\n\nIs the flowchart valid? Yes, it properly initializes, checks the condition, increments, and terminates.\n\nYour answer: 14",
+      "is_correct": false,
+      "response_time": 3.6790711879730225,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_98",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 1.816356897354126,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_99",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 2.0871546268463135,
+      "error": null
+    }
+  ]
+}

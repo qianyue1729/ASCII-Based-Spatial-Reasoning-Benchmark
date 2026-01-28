@@ -1,0 +1,943 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+maze_001,reachability,False,60.53729772567749,No,api_error,
+maze_002,reachability,False,60.4939866065979,No,api_error,
+maze_003,reachability,True,56.484254360198975,Yes,Yes,
+maze_004,reachability,False,60.62143135070801,No,api_error,
+maze_005,reachability,False,60.53407287597656,Yes,api_error,
+maze_006,reachability,True,40.529945611953735,Yes,Yes,
+maze_007,reachability,True,27.481666803359985,Yes,"Yes
+
+A path exists from S to E. One valid path is:
+
+- Start at S (row 1, column 1)
+- Down to (row 2, column 1)
+- Down to (row 3, column 1)
+- Right to (row 3, column 2)
+- Right to (row 3, column 3)
+- Down to (row 4, column 3)
+- Down to E (row 5, column 3)
+
+All moves are through open spaces (' '), S, or E, with no walls ('#') traversed and only orthogonal (up/down/left/right) movement.",
+maze_008,reachability,True,55.15764784812927,Yes,Yes,
+maze_009,reachability,True,44.731483697891235,Yes,Yes,
+maze_010,reachability,True,30.125151872634888,No,"No
+
+The start position 'S' at (row 1, column 1) is completely surrounded by walls '#' on all four sides (up, down, left, right). No valid move is possible from 'S' to any open space. The 'E' position is in a separate connected open area on the right side of the maze, unreachable from 'S'.",
+maze_011,reachability,False,60.36549353599548,No,api_error,
+maze_012,reachability,False,60.53563928604126,No,api_error,
+maze_013,reachability,True,34.9768123626709,Yes,"**Yes**
+
+There is a valid path from S to E.
+
+The maze grid (rows 0–4 top to bottom, columns 0–4 left to right):
+
+- S is at (1,1)
+- E is at (3,3)
+- Open cells (' ', S, E) are traversable; '#' are walls
+- Allowed moves: up, down, left, right (no diagonals)
+
+One valid path (found via mental BFS/pathfinding):
+
+(1,1) S → down to (2,1) → down to (3,1) → right to (3,2) → right to (3,3) E
+
+All steps are on open cells with no walls blocking this route in row 3. The upper-right open area is isolated, but it is not needed since the bottom row connects the start side to E.",
+maze_014,reachability,True,38.663679361343384,No,No,
+maze_015,reachability,True,41.81472659111023,Yes,Yes,
+maze_016,reachability,True,29.011121034622192,Yes,Yes,
+maze_017,reachability,True,39.576013803482056,No,No,
+maze_018,reachability,True,32.79349446296692,No,"No
+
+The maze is divided into two disconnected regions by a continuous vertical wall of '#' in column 2 (0-indexed, rows 1–3). The start 'S' at position (row 1, column 1) is confined to the left region (open cells: (1,1), (2,1), (3,1)). The end 'E' at position (row 3, column 5) is in the separate right region (open cells: (1,3), (1,4), (1,5), (2,5), (3,3), (3,4), (3,5)). No open path connects the two regions, so 'E' is unreachable from 'S' using up/down/left/right moves.",
+maze_019,reachability,False,60.533637285232544,No,api_error,
+maze_020,reachability,True,39.27682113647461,No,No,
+maze_021,reachability,True,27.711171865463257,No,No,
+maze_022,reachability,True,52.937323331832886,Yes,"Yes
+
+A path exists from S to E. From the start at row 1, column 1, move down the open left column (column 1) through rows 2–5, reaching the open space at row 5, column 1. Then move right across the open bottom row (columns 1 → 2 → 3 in row 5) to reach E at row 5, column 3. All moves are to open cells with no walls blocking.",
+maze_023,reachability,True,43.311620473861694,Yes,"Yes
+
+A path exists, for example:  
+(1,1) S → (2,1) → (3,1) → (3,5) → (4,5) → (5,5) → (5,6) → (5,7) E  
+
+(Rows and columns indexed from 0; only orthogonal moves through open spaces '.', 'S', or 'E'.)",
+maze_024,reachability,True,51.44029641151428,Yes,"Yes
+
+A valid path exists from S to E. One possible path, found via BFS-style exploration:
+
+Start at (row 1, col 1) → right to (1,2) → right to (1,3) → down to (2,3) → down to (3,3) → left to (3,2) → left to (3,1) → down to (4,1) → down to (5,1) → down to (6,1) → down to (7,1) → right to (7,2) → right to (7,3) → right to (7,4) → right to (7,5) E.
+
+The vertical corridor in column 1 (rows 3–7) is fully open, and row 7 connects horizontally from column 1 to column 5.",
+maze_025,reachability,True,44.12835621833801,No,"No
+
+The maze has two disconnected open regions separated by walls:
+
+- The start 'S' is trapped in a small upper region consisting of positions (row 1, col 1), (1,2), (1,3), and (2,3).
+- The end 'E' is in a larger lower region consisting of (3,1), (4,1), (4,3), (5,1), (5,2), and (5,3).
+
+No valid up/down/left/right moves connect the upper region to the lower region, as walls block all possible crossings (particularly the solid barriers in rows 2–3). Pathfinding algorithms such as BFS or DFS confirm that 'E' is unreachable from 'S'.",
+maze_026,reachability,True,43.47622203826904,No,"No
+
+The start position 'S' at row 1, column 1 is only connected to the adjacent open space at row 1, column 2. From there, all directions lead to walls('#') or back to 'S'. There is no downward or sideways passage that connects this isolated pocket to the lower open areas of the maze. The region containing 'E' (row 5, column 3) is reachable within its own connected component, but that component is completely separated from the start by continuous walls in row 2. Therefore, no valid path exists from 'S' to 'E'.",
+maze_027,reachability,True,26.801517724990845,No,"No
+
+The maze has two disconnected open regions:
+
+- One region contains only S at (row 1, column 1) and the adjacent open space at (row 1, column 2). All four directions from these cells lead to walls (#).
+
+- The other region contains E at (row 3, column 3) and the open spaces at (row 2, column 3), (row 3, column 1), and (row 3, column 2).
+
+There is no connection between these regions, as walls block all possible paths (e.g., the wall at row 1 column 3 and the walls in row 2 columns 1-2 prevent any downward or rightward movement from the start area).
+
+Therefore, no valid path exists from S to E.",
+maze_028,reachability,True,48.663469076156616,Yes,Yes,
+maze_029,reachability,True,52.67822575569153,Yes,"Yes
+
+A path exists from S to E, for example:
+
+- Start at (1,1)
+- Down to (2,1)
+- Down to (3,1)
+- Right to (3,2)
+- Right to (3,3)
+- Down to (4,3)
+- Down to (5,3)
+- Down to (6,3)
+- Down to (7,3)
+- Right to (7,4)
+- Right to (7,5) E
+
+All steps are on open spaces or E, moving only up/down/left/right, without crossing any # walls.",
+maze_030,reachability,False,60.81652069091797,Yes,api_error,
+maze_031,reachability,True,24.445413827896118,Yes,Yes,
+maze_032,reachability,True,32.48169159889221,Yes,"Yes
+
+The maze has an open path from S to E:
+
+- Start at S (row 1, column 1)
+- Move right to (row 1, column 2)
+- Move right to (row 1, column 3)
+- Move down to (row 2, column 3) — the only opening in the wall row
+- Move down to (row 3, column 3) — E
+
+All moves are through open spaces (' ' or E), no walls ('#') are crossed, and only orthogonal moves are used. Reachability confirmed via standard pathfinding (e.g., BFS or manual traversal on this small grid).",
+maze_033,reachability,False,60.418564319610596,Yes,api_error,
+maze_034,reachability,False,60.47967743873596,No,api_error,
+maze_035,reachability,True,55.52092909812927,No,"No
+
+There is no path from S to E.
+
+The maze has three separate vertical corridors in columns 1, 3, and 5 (0-indexed), all open from row 1 to row 5.
+
+- Columns 1 and 3 connect at the bottom (row 5) through the open cells in columns 1–3.
+- Column 5 (containing E) is completely isolated: the wall in column 4 blocks any horizontal connection in every row, and there are no openings to enter the right corridor from the left or middle.
+
+S is in the left corridor (column 1), so it can reach all open cells in columns 1 and 3, but cannot reach column 5 or E.",
+maze_036,reachability,True,36.783480644226074,Yes,Yes,
+maze_037,reachability,False,60.53224277496338,No,api_error,
+maze_038,reachability,True,41.01535487174988,No,"No
+
+The maze has two disconnected open regions separated by walls:
+
+- The start 'S' is connected only to the left-bottom region: positions allowing movement through (row 1, col 1) → (row 2, col 1) → (row 3, col 1) → (row 3, col 2) → (row 3, col 3).
+- The end 'E' is in a separate right region: connected through (row 1, cols 3–5) → (row 2, col 5) → (row 3, col 5).
+
+No adjacent open cells connect the two regions (blocked by '#' in columns 2 and 4 across rows). Using BFS or DFS from 'S', 'E' is unreachable.",
+maze_039,reachability,True,49.62529969215393,Yes,Yes,
+maze_040,reachability,True,37.142078161239624,No,"No
+
+The maze has two disconnected open regions due to impassable walls('#'):
+
+- The start 'S' (row 1, column 1) connects only to the left-side open cells: (row 2 col 1), (row 3 col 1), (row 3 col 2).
+- The end 'E' (row 3, column 5) connects only to the right-side open cells: (row 1 cols 3–5), (row 2 col 3), (row 2 col 5).
+
+No sequence of up/down/left/right moves through open spaces connects the left region to the right region. Therefore, 'E' is unreachable from 'S'.",
+maze_041,reachability,False,60.5327525138855,No,api_error,
+maze_042,reachability,True,49.69870662689209,Yes,Yes,
+maze_043,reachability,True,36.78411054611206,No,"No
+
+The maze has two disconnected open regions:
+
+- The region reachable from S includes positions in rows 1–5, specifically the top corridor (row 1, columns 1–3), a small pocket in row 2 column 3, the open corridor in row 3 columns 1–3, and the left-side path down to row 5 columns 1–2.
+- The region containing E includes only row 6 column 3 and row 7 columns 1–3.
+
+Walls in rows 4–6 completely block any connection between these regions (no adjacent open cells link the left-side path to the bottom-right area). A BFS or DFS from S never reaches E.",
+maze_044,reachability,True,52.84552192687988,Yes,"Yes
+
+A valid path exists from S to E. One example path (row, column coordinates, 0-indexed from top-left):
+
+(1,1) → (2,1) → (3,1) → (3,2) → (3,3) → (4,3) → (5,3) → (5,4) → (5,5) → (4,5) → (3,5) → (3,6) → (3,7) → (4,7) → (5,7)
+
+All steps move through open spaces (' ', S, or E), avoiding walls ('#'). The key connection is the open cell at (4,5), which bridges the left/bottom region to the right region containing E. BFS or DFS would confirm reachability from S to E.",
+maze_045,reachability,False,60.51283264160156,Yes,api_error,
+maze_046,reachability,False,60.63889145851135,Yes,api_error,
+maze_047,reachability,False,60.611327171325684,No,api_error,
+maze_048,reachability,True,42.159236907958984,No,"**No**
+
+The maze has no valid path from 'S' to 'E'. A BFS pathfinding search from the start position (row 1, column 1) only reaches a small isolated area: the cells at (1,1), (1,2), (1,3), and (2,3). Walls ('#') block all exits from this region, preventing access to the larger open areas on the right and bottom where 'E' (row 7, column 7) is located. The start pocket is completely separated from the rest of the maze.",
+maze_049,reachability,False,60.5331015586853,Yes,api_error,
+maze_050,reachability,True,49.892143964767456,No,"No
+
+The maze has two disconnected open regions separated by walls:
+
+- The start 'S' at position (1,1) connects only to a small dead-end area: down to (2,1), then (3,1)–(3,3).
+- The end 'E' at (5,5) is part of a separate region reachable via the upper-right open spaces (row 1, columns 3–5) → (2,5) → (3,5) → (4,5) → row 5.
+
+No walls allow crossing between these regions (blocked by '#' at (1,2), the triple '#' in row 2 columns 2–4, '#' at (3,4), and the wall in row 4 columns 0–4). Pathfinding (e.g., BFS/DFS) from 'S' reaches only 5 cells and never 'E'.",
+maze_051,reachability,True,43.84301137924194,No,No,
+maze_052,reachability,False,60.81294012069702,No,api_error,
+maze_053,reachability,False,60.53473711013794,No,api_error,
+maze_054,reachability,True,56.063753843307495,No,No,
+maze_055,reachability,True,57.93026351928711,Yes,"Yes
+
+The maze has a valid path from S to E. A reachable route exists via BFS traversal (or manual tracing) through open cells, for example:
+
+- Start at row 1, col 1
+- Move right → right → down → down → right → right → down → down → left → left → down → down → right → right to reach E at row 7, col 5
+
+All moves stay on open cells (' ', 'S', 'E') with orthogonal movement only.",
+maze_056,reachability,True,40.34429383277893,Yes,Yes,
+maze_057,reachability,True,42.2096905708313,Yes,"Yes
+
+A valid path exists from S to E. One such path moves right along the open spaces in row 1 to reach column 3, then moves straight down the fully open column 3 (rows 1 through 5) to reach E. No walls block this route, and movement is restricted to up/down/left/right as specified.",
+maze_058,reachability,True,40.02518010139465,No,"No
+
+The maze has two disconnected open regions separated by walls. The 'S' position (row 1, column 1) connects only to one adjacent open cell (row 2, column 1), forming an isolated dead-end pocket. The 'E' position (row 5, column 3) is part of a separate connected region on the right side of the maze. No sequence of up/down/left/right moves through open spaces can bridge the gap between these regions.",
+maze_059,reachability,True,53.85484504699707,No,"No
+
+The maze has two disjoint open regions separated by walls:
+
+- One region contains S: the left vertical corridor (column 1, rows 1–5), connected at the bottom (row 5, columns 1–3) to a short vertical segment in column 3 (rows 3–5).
+- The other region contains E: the right vertical corridor (column 5, rows 1–5), connected at the top (row 1, columns 3–5).
+
+No open cell connects these two regions (blocked by walls, particularly in column 4 across most rows and column 2 in upper rows, with no bridging path). A pathfinding search (BFS/DFS) from S cannot reach E.",
+maze_060,reachability,True,23.95854949951172,Yes,Yes,
+maze_061,reachability,False,61.412179470062256,Yes,api_error,
+maze_062,reachability,True,35.180299520492554,No,"No
+
+The start position 'S' at row 1, column 1 is connected only to the adjacent open space at row 1, column 2. This forms an isolated pocket completely enclosed by walls ('#') with no exits upward, downward, leftward, or further rightward. The end position 'E' is reachable from other open areas (via row 1 column 5 → row 2 column 5 → row 3 column 5, or via row 2 column 3 → row 3), but these regions are separated from the start pocket by impassable walls. No path exists from 'S' to 'E'.",
+maze_063,reachability,True,43.12555480003357,Yes,"Yes
+
+A path exists from S to E. One valid path is:  
+S (row 1, col 1) → down to (row 2, col 1) → down to (row 3, col 1) → right to (row 3, col 2) → right to (row 3, col 3) → up to (row 2, col 3) → up to (row 1, col 3) → right to (row 1, col 4) → right to (row 1, col 5) → down to (row 2, col 5) → down to (row 3, col 5) → right to (row 3, col 6) → right to (row 3, col 7) E.
+
+The open areas in the top row connect the left side to the middle-right column, allowing descent to the bottom row where the right side is open to E. No walls block this route.",
+maze_064,reachability,True,53.40573811531067,Yes,Yes,
+maze_065,reachability,False,60.42386031150818,No,api_error,
+maze_066,reachability,True,53.04694986343384,Yes,Yes,
+maze_067,reachability,True,36.782273054122925,No,No,
+maze_068,reachability,True,24.352853536605835,No,No,
+maze_069,reachability,True,32.97147059440613,No,"No
+
+The maze has disconnected open regions separated by walls with no crossing path:
+
+- Reachable from S (row 1, col 1): positions (1,1), (1,2), (1,3), (1,4), (1,5), (2,5). This is a dead-end area.
+- E (row 3, col 7) is in a separate region: (1,7), (2,7), (3,6), (3,7).
+
+No connection exists across the walls blocking horizontal and vertical movement between these regions. BFS or DFS confirms no path.",
+maze_070,reachability,False,60.527684450149536,No,api_error,
+maze_071,reachability,True,25.24892544746399,No,"No
+
+The maze has a solid wall of `#` in the third row that completely separates the start `S` (in row 1) from the lower section containing `E` (in row 5). The area around `S` is an isolated corridor with no exit downward or upward, while the area around `E` is reachable within its own connected open spaces, but the two regions have no connecting path.",
+maze_072,reachability,True,35.17942810058594,No,"No
+
+The maze has a complete vertical wall in column 2 that separates the grid into two disconnected regions:
+
+- Left region (column 1, rows 1–3): contains S at (1,1), open cell at (2,1), open cell at (3,1) — fully connected vertically.
+- Right region (column 3, rows 1–3): contains open cell at (1,3), open cell at (2,3), E at (3,3) — fully connected vertically.
+
+There are no horizontal connections across the central wall (# in every row of column 2), and no way to move around it. S is in the left region and E is in the right region, so no path exists.",
+maze_073,reachability,True,20.610971689224243,Yes,Yes,
+maze_074,reachability,False,60.61259746551514,No,api_error,
+maze_075,reachability,True,52.132272243499756,Yes,"The maze is a 9x9 grid with walls('#'), open spaces(' '), start('S') at position (1,1), and end('E') at (7,7) (0-indexed rows/columns).
+
+The layout features full top/bottom borders and internal barriers that create separated horizontal corridors, connected only via single-cell passages:
+- Right-side passage at column 7 (between rows 1-3)
+- Left-side passage at column 1 (between rows 3-5)
+- Right-side passage at column 7 (between rows 5-7)
+
+Using breadth-first search (BFS), a standard pathfinding algorithm for unweighted grids with 4-directional movement, exploration from 'S' reaches all passable cells (any cell ≠ '#', including 'S' and 'E').
+
+BFS confirms the end position is visited, proving connectivity.
+
+**Yes**",
+maze_076,reachability,True,37.12208294868469,No,No,
+maze_077,reachability,True,52.7792763710022,Yes,Yes,
+maze_078,reachability,True,28.780861854553223,Yes,Yes,
+maze_079,reachability,False,60.53321433067322,No,api_error,
+maze_080,reachability,True,56.15350675582886,No,"No
+
+The maze has two disconnected open regions separated by walls:
+
+- The region containing 'S' includes positions reachable via open paths in the upper and middle sections, extending down to row 5, column 3.
+- The region containing 'E' is a separate lower-left area starting from row 5, column 1 downward.
+
+No connecting path exists between these regions, as walls in row 4 (columns 0-2) and row 5 (column 2) block all horizontal and vertical crossings. Pathfinding (e.g., BFS or DFS) from 'S' cannot reach 'E'.",
+maze_081,reachability,True,36.66066026687622,No,"No
+
+The maze consists of 9 rows and 7 columns. 'S' is located at row 1, column 1. 'E' is located at row 7, column 5.
+
+Row 6 is a solid wall of '#' characters (#######), completely separating the upper section (rows 1–5, containing 'S') from the lower section (row 7, containing 'E'). 
+
+Since movement is restricted to up, down, left, right on open spaces (' ', 'S', 'E') and walls ('#') are impassable, no path can cross the solid wall in row 6.
+
+A standard pathfinding algorithm like BFS or DFS would find reachable cells only within the upper connected component, never reaching the lower section.
+
+Thus, 'E' is unreachable from 'S'.",
+maze_082,reachability,True,57.2439649105072,No,"No
+
+The start position 'S' at row 1, column 1 connects horizontally across row 1 to column 5, then downward only through column 5 to row 3, column 5—a small isolated region blocked by walls on all sides below and to the left/right. The end 'E' at row 7, column 5 is in a separate larger connected region accessible via the left-side corridors (primarily column 1 downward through rows 4–7, branching right in lower rows). No passage connects the upper-right dead-end region containing 'S' to the lower region containing 'E'. Therefore, no valid path exists.",
+maze_083,reachability,True,36.023348331451416,Yes,"Yes
+
+The maze has an open path from S to E:
+
+- S is at row 1, column 1.
+- Move down to row 2, column 1 (open).
+- Move down to row 3, column 1 (open).
+- Move right along row 3 (columns 1 through 7 are all open, ending at E in column 7).
+
+No walls block this route, and movement is restricted to up/down/left/right.",
+maze_084,reachability,True,32.69149088859558,Yes,Yes,
+maze_085,reachability,False,60.423638105392456,Yes,api_error,
+maze_086,reachability,False,60.49988317489624,No,api_error,
+maze_087,reachability,True,23.650230169296265,No,"No
+
+The maze has a complete wall of '#' in the middle row (#####), fully separating the upper section containing 'S' from the lower section containing 'E'. No position allows movement across this wall, as all downward moves from the upper open cells lead to '#' and all upward moves from the lower open cells lead to '#'. The two areas are disconnected, so no path exists from 'S' to 'E'.",
+maze_088,reachability,True,37.986382246017456,Yes,Yes,
+maze_089,reachability,False,60.5314826965332,No,api_error,
+maze_090,reachability,True,35.95124077796936,No,"No
+
+The maze has a vertical wall of '#' in column 4 across rows 1–3, completely separating the left side (containing 'S' and connected open spaces in columns 1 and 3) from the right side (containing 'E' and connected open spaces in column 5). No path can cross this wall, as movement is restricted to up/down/left/right on open spaces (' ', 'S', 'E').",
+maze_091,reachability,False,60.495282888412476,No,api_error,
+maze_092,reachability,True,20.645075798034668,No,"No
+
+The start position 'S' is completely enclosed by walls ('#') on all four sides (up, down, left, right), with no adjacent open space to move into. It is impossible to leave the starting cell, so 'E' cannot be reached.",
+maze_093,reachability,True,46.11874079704285,Yes,Yes,
+maze_094,reachability,True,43.753151178359985,No,"No
+
+The maze has disconnected regions due to walls blocking all possible paths:
+
+- Start 'S' at position (1,1) can only reach cells (1,1), (1,2), (1,3), and (2,3).
+- These are isolated by '#' at (1,4), row 2 columns 1–2 and 4–6, and row 3 column 3.
+- 'E' at (3,7) is in a separate connected component including row 1 columns 5–7, row 2 column 7, and row 3 columns 4–7.
+
+No path exists from S to E.",
+maze_095,reachability,False,60.53397083282471,Yes,api_error,
+maze_096,reachability,False,60.80620503425598,Yes,api_error,
+maze_097,reachability,True,39.013497829437256,No,"No
+
+The maze has two completely separate vertical corridors divided by a solid wall in column 2:
+
+- Left corridor (column 1): contains S and open spaces from row 1 to row 5.
+- Right corridor (column 3): contains open spaces from row 1 to row 4 and E in row 5.
+
+There are no horizontal connections between column 1 and column 3 in any row, and the top and bottom borders are fully walled. Therefore, the start position S and end position E are in disconnected components, and no path exists.",
+maze_098,reachability,True,40.27836847305298,Yes,Yes,
+maze_099,reachability,True,47.358946084976196,Yes,Yes,
+maze_100,reachability,True,36.70940279960632,No,"No
+
+The maze has two disconnected open regions separated by walls:
+
+- The start 'S' is trapped in a small pocket consisting of positions (1,1), (1,2), (1,3), and (2,3).
+- The end 'E' is in a separate region consisting of (3,1), (3,2), (4,1), (5,1), (5,2), and (5,3).
+
+There is no open connection between row 2 and row 3, so no path exists from S to E.",
+maze_101,reachability,False,60.551477670669556,Yes,api_error,
+maze_102,reachability,False,62.98424959182739,No,api_error,
+maze_103,reachability,True,59.99840426445007,No,"**No**
+
+After performing a breadth-first search (BFS) on the maze grid—treating ' ', 'S', and 'E' as traversable cells and '#' as walls, with movement restricted to up, down, left, and right—the algorithm explored all reachable positions from the start 'S' at row 1, column 1 but did not reach the end 'E' at row 13, column 11. This confirms the two points are in disconnected regions separated by walls.",
+maze_104,reachability,False,60.48970341682434,Yes,api_error,
+maze_105,reachability,False,60.79939007759094,No,api_error,
+maze_106,reachability,True,56.359431743621826,No,"**No**
+
+I analyzed the maze using BFS, a standard pathfinding algorithm for determining reachability in grids with 4-directional movement.
+
+- The start is at position (1, 1) and the end at (13, 11) (0-indexed rows/columns).
+- BFS explores all reachable open cells (' ', 'S', 'E') from the start, marking visited positions to avoid cycles.
+- The search exhausts all possible paths without reaching the end position.
+- The maze structure creates disconnected regions, with walls blocking any connection from the start area to the end area.
+
+Thus, no valid path exists.",
+maze_107,reachability,False,60.51029419898987,Yes,api_error,
+maze_108,reachability,True,23.95134210586548,No,"**No**
+
+A breadth-first search (BFS) from the start position 'S' at (row 1, column 1) explores all reachable open cells (' ', 'S', 'E') while moving only up, down, left, or right and avoiding walls ('#'). The search does not reach the end position 'E' at (row 9, column 13), indicating that no valid path exists due to disconnected regions separated by walls.",
+maze_109,reachability,False,60.532827854156494,No,api_error,
+maze_110,reachability,True,45.75421977043152,No,"**No**
+
+A breadth-first search (BFS) from the start position at (row 1, column 1) explores all reachable open cells (' ', 'S', or 'E') while moving only up, down, left, or right and avoiding walls ('#'). The search covers the connected component around the start but does not reach the end position at (row 13, column 9), indicating the maze has disconnected regions or blockages that prevent a valid path.",
+maze_111,reachability,True,26.98646116256714,Yes,"**Yes**
+
+A path exists from S to E. This was confirmed using BFS pathfinding on the 11×11 grid, treating ' ', 'S', and 'E' as passable cells and '#' as walls, with movement restricted to up/down/left/right. The search successfully reached the end position from the start.",
+maze_112,reachability,True,30.158459901809692,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms a path to the end at row 11, column 11. The algorithm explores all valid adjacent cells (up, down, left, right) through open spaces (' ', 'S', 'E'), avoiding walls ('#'), and successfully reaches the end, proving the positions are connected.",
+maze_113,reachability,True,38.945210456848145,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 9, column 11 is not reachable. The maze's walls divide the open spaces into disconnected regions, blocking all possible paths while allowing only up, down, left, and right movements through open cells (' ', 'S', 'E').",
+maze_114,reachability,True,36.14279127120972,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from S to E. The maze is modeled as a grid where '#' are walls and all other cells (including 'S', 'E', and spaces) are passable. Starting from S's position, BFS explores adjacent cells (up, down, left, right) and reaches E without blockage.",
+maze_115,reachability,False,60.42281532287598,No,api_error,
+maze_116,reachability,True,42.84861135482788,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 11, column 11 is not reachable. The maze contains impassable wall segments (e.g., the near-complete barrier in row 4 and other compartmentalizing walls) that separate the start region from the end region, preventing any valid up/down/left/right path through open spaces.",
+maze_117,reachability,True,56.67508792877197,No,"**No**
+
+The maze was modeled as a grid graph where open spaces (' ', 'S', 'E') are traversable nodes and walls ('#') are impassable. A BFS pathfinding algorithm was executed from the start position at row 1, column 1 to the end position at row 11, column 13, allowing only up, down, left, and right moves.
+
+The search explored all reachable cells from 'S' but did not reach 'E', indicating the two positions are in disconnected regions separated by walls.",
+maze_118,reachability,True,40.015207290649414,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms reachability to the end position at row 9, column 11. The algorithm explores all valid adjacent cells (up, down, left, right) where the cell is not a wall('#'), marking visited positions to avoid cycles, and successfully reaches 'E' through connected open paths (' ', 'S', 'E').",
+maze_119,reachability,True,37.36670136451721,No,"**No**
+
+I analyzed the maze using BFS (Breadth-First Search), a standard pathfinding algorithm for unweighted grids with orthogonal movement. The maze is a 15×13 grid where '#' are walls and open spaces (including 'S' and 'E') are passable.
+
+- Start position: row 1, column 1 ('S')
+- End position: row 13, column 11 ('E')
+
+BFS explored all reachable cells from 'S', marking visited positions to avoid cycles. The search exhausted the queue without reaching 'E', indicating the regions containing 'S' and 'E' are disconnected by walls.
+
+Therefore, no valid path exists.",
+maze_120,reachability,True,43.984689235687256,No,"**No**
+
+As an expert in spatial reasoning and pathfinding algorithms, I modeled the maze as a grid graph where open spaces (' ', 'S', 'E') are walkable nodes and '#' are impassable walls. I applied BFS (Breadth-First Search) from the start position at row 1, column 1 to explore all reachable cells via up/down/left/right moves.
+
+BFS exhaustively checked all possible paths and did not reach the end position at row 9, column 13, indicating the start and end are in disconnected components separated by walls. Therefore, no valid path exists.",
+maze_121,reachability,False,60.535393953323364,No,api_error,
+maze_122,reachability,True,57.356637716293335,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms reachability to the end position at row 13, column 9. The algorithm explores all valid adjacent cells (up, down, left, right) that are not walls('#'), marking visited positions to avoid cycles, and successfully reaches 'E' through open paths (' ', 'S', or 'E'). The maze structure allows a connected path despite multiple wall segments.",
+maze_123,reachability,True,40.06303787231445,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from 'S' at position (row 1, column 1) to 'E' at (row 9, column 13). The search explores all adjacent open cells (spaces, 'S', or 'E') in up/down/left/right directions, avoiding walls ('#'), and successfully reaches the end position.",
+maze_124,reachability,True,44.10105013847351,No,"**No**
+
+A BFS pathfinding search confirms no valid path exists from S (row 1, column 1) to E (row 13, column 13). The start position is isolated in a small open area in the top-left section of the maze, separated by impassable walls—specifically, a wall at column 8 in row 1 blocks access to the right side, and the solid wall row in row 2 prevents downward movement from the left section. Movement is restricted to up, down, left, right through open spaces (' ', 'S', 'E'), without crossing '#'.",
+maze_125,reachability,False,60.535218477249146,Yes,api_error,
+maze_126,reachability,True,49.14973568916321,Yes,"**Yes**, there is a valid path from 'S' to 'E'.
+
+I modeled the maze as a 13x13 grid and applied BFS (Breadth-First Search), a standard pathfinding algorithm for unweighted grids with 4-directional movement. BFS explores all reachable open cells (' ', 'S', 'E') level by level from the start position at (row 1, column 1), treating '#' as impassable walls.
+
+The search reaches the end position at (row 11, column 11), confirming connectivity. BFS is complete and optimal for this scenario, so if it finds a path, one exists; if not, none does. Here, it succeeded.",
+maze_127,reachability,True,30.589006662368774,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that no path reaches the end position at row 13, column 11. The maze walls block all possible routes, as the algorithm explores all valid adjacent open cells (' ', 'S', 'E') in four directions without finding the end.",
+maze_128,reachability,True,45.77814483642578,No,No,
+maze_129,reachability,True,27.101853847503662,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms no path reaches the end at row 13, column 13. The maze walls ('#') block all possible routes while allowing only up, down, left, and right moves through open spaces (' ', 'S', 'E').",
+maze_130,reachability,False,60.59632062911987,No,api_error,
+maze_131,reachability,False,60.53289771080017,No,api_error,
+maze_132,reachability,True,53.4072527885437,No,"**No**
+
+The maze isolates the start position 'S' at row 1, column 1. From 'S', the only possible move is down to row 2, column 1 (an open space), but that position is a dead end, surrounded by walls ('#') on all sides except back to 'S'. No other moves are possible from 'S' or the adjacent space, preventing access to the rest of the maze where 'E' is located at row 9, column 13. A BFS pathfinding algorithm confirms no reachable path exists, as the start region is completely disconnected from the end.",
+maze_133,reachability,True,53.18382525444031,No,No,
+maze_134,reachability,True,37.66316223144531,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from 'S' at position (1,1) to 'E' at (13,9). The maze treats ' ', 'S', and 'E' as passable cells, with '#' as walls, and allows only up/down/left/right moves. The search explores all reachable open cells from the start and successfully reaches the end position.",
+maze_135,reachability,True,27.49589991569519,Yes,Yes,
+maze_136,reachability,True,43.1503050327301,Yes,"**Yes**
+
+A path exists from S to E. This was confirmed using BFS pathfinding on the 15×13 grid, treating ' ', 'S', and 'E' as walkable cells and '#' as walls. The search from S at position (1,1) successfully reached E at (13,11) through connected open spaces with 4-directional movement.",
+maze_137,reachability,True,60.48459243774414,No,"**No**
+
+The maze was modeled as a 13×11 grid and analyzed using BFS (breadth-first search), a standard pathfinding algorithm for unweighted grids with orthogonal movement.
+
+- Start position: (1, 1)
+- End position: (11, 9)
+- Valid cells: any position where the character is not '#'
+
+BFS explored all reachable cells from the start. The search reached the open corridor in row 1 (columns 1–9) and the isolated vertical path down column 9 through rows 1–4, but no further connections exist due to walls blocking downward and lateral movement from row 4 onward. The end position in the lower section is not reachable from the start's connected component.
+
+Thus, no valid path exists from S to E.",
+maze_138,reachability,False,60.476022243499756,Yes,api_error,
+maze_139,reachability,True,41.932366609573364,Yes,"**Yes**
+
+A path exists from S to E. Using BFS (a standard pathfinding algorithm for unweighted grids), the start position at row 1, column 1 is reachable to the end at row 11, column 11 by moving only through open spaces (' ', 'S', 'E') in four directions, avoiding walls ('#'). The search confirms connectivity across the maze's open corridors.",
+maze_140,reachability,True,46.194441080093384,Yes,"**Yes**
+
+A path exists from 'S' to 'E'. This was confirmed using BFS (Breadth-First Search), a standard pathfinding algorithm that explores all reachable cells level by level from the start position (row 1, column 1). The search treats any non-'#' cell (including spaces, 'S', and 'E') as passable and moves only up, down, left, or right. The algorithm successfully reached the end position (row 13, column 13) without encountering impassable walls that block all routes.",
+maze_141,reachability,True,38.31189465522766,Yes,"**Yes**
+
+A path exists from S to E. This was confirmed using BFS (breadth-first search), a standard pathfinding algorithm for unweighted grids. The maze was modeled as a 15×13 grid, with '#' as walls and all other cells (' ', 'S', 'E') as traversable. BFS from the start position (row 1, column 1) successfully reached the end position (row 13, column 11) via valid up/down/left/right moves.",
+maze_142,reachability,True,48.12005305290222,Yes,"**Yes**
+
+A path exists from 'S' to 'E'. This was confirmed using BFS (Breadth-First Search), a standard pathfinding algorithm for grid-based mazes with orthogonal movement. BFS explores all reachable open cells (' ', 'S', 'E') level by level from the start position at (row 1, column 1), marking visited positions to avoid cycles, until the end position at (row 9, column 9) is reached or all possibilities are exhausted. In this maze, the end is reachable without crossing walls ('#').",
+maze_143,reachability,False,60.5337119102478,Yes,api_error,
+maze_144,reachability,True,34.85517168045044,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from S at position (1,1) to E at (11,11). The maze treats ' ', 'S', and 'E' as passable cells, with movement restricted to up, down, left, and right. The search explores all reachable open cells from the start and successfully reaches the end position.",
+maze_145,reachability,False,60.490957736968994,Yes,api_error,
+maze_146,reachability,True,58.04611873626709,Yes,"**Yes**
+
+The maze is a 13×11 grid with walls ('#') and open spaces (' ', 'S', 'E'). Starting from S at position (1,1), a BFS pathfinding search explores all reachable cells via up/down/left/right moves on non-wall positions. The search reaches E at (11,9), confirming a valid path exists.",
+maze_147,reachability,False,60.53239130973816,Yes,api_error,
+maze_148,reachability,True,45.197142362594604,No,No,
+maze_149,reachability,True,52.2773814201355,No,"**No**
+
+The maze is divided into two completely separate sections by a full row of walls (`###########`) at row 8 (0-indexed). The start 'S' is in the upper section (row 1), and the end 'E' is in the lower section (row 13). No cell in that wall row is passable, so movement between the sections is impossible. A BFS pathfinding search from 'S' confirms it cannot reach 'E', as the upper region is isolated from the lower one.",
+maze_150,reachability,True,48.87347722053528,Yes,"**Yes**
+
+A path exists from S to E. This was confirmed using BFS (breadth-first search), a standard pathfinding algorithm for unweighted grids:
+
+- Model the maze as an 11×11 grid.
+- Treat '#' as walls (impassable) and all other cells (' ', 'S', 'E') as open.
+- Start BFS from S at position (row 1, column 1).
+- Explore neighbors in four directions (up, down, left, right).
+- E at (row 9, column 9) is reachable, so a valid path exists.",
+maze_151,reachability,True,48.34529209136963,No,"**No**
+
+I analyzed the maze as a 15×13 grid using a BFS pathfinding algorithm, starting from S at position (1,1) and searching for E at (13,11). Movement is restricted to up, down, left, and right through open spaces (' ', 'S', or 'E'), avoiding walls ('#') and staying within bounds.
+
+The BFS explored all reachable cells from the start but did not reach the end position, indicating the open areas containing S and E are in disconnected regions of the maze. Therefore, no valid path exists.",
+maze_152,reachability,False,60.534088134765625,No,api_error,
+maze_153,reachability,False,60.614288568496704,No,api_error,
+maze_154,reachability,True,30.03345513343811,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from S to E. Starting at S (row 1, column 1), the search explores all adjacent open cells (' ', 'S', or 'E') in four directions, marking visited positions to avoid cycles. The end position (row 13, column 9) is reachable within the connected open component, as verified through exhaustive traversal of the grid.",
+maze_155,reachability,False,60.53422570228577,Yes,api_error,
+maze_156,reachability,False,60.53211998939514,Yes,api_error,
+maze_157,reachability,False,60.53257346153259,No,api_error,
+maze_158,reachability,True,46.275290727615356,No,"**No**
+
+The maze was modeled as a 15×13 grid with '#' as walls and ' ', 'S', 'E' as passable cells. A BFS pathfinding algorithm was run from the start position at row 1, column 1 to the end at row 13, column 11, allowing only up/down/left/right moves. The search explored all reachable cells from 'S' but did not reach 'E', confirming no valid path exists.",
+maze_159,reachability,True,56.94265055656433,Yes,"**Yes**
+
+I modeled the maze as a 15×11 grid and located the start at (1,1) and end at (13,9). Using BFS (breadth-first search), a standard pathfinding algorithm for grid-based reachability with 4-directional movement, I explored all passable cells (spaces, 'S', 'E') while avoiding walls ('#'). The search successfully reached the end position from the start, confirming a valid path exists.",
+maze_160,reachability,False,60.56960868835449,Yes,api_error,
+maze_161,reachability,True,35.87303590774536,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 9, column 13 is not reachable. The algorithm explores all possible moves (up, down, left, right) through open spaces (' ', 'S', 'E'), avoiding walls ('#'), and exhausts all accessible cells without finding a path to 'E'. The maze structure creates disconnected regions that block connectivity between start and end.",
+maze_162,reachability,True,30.299109935760498,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from 'S' at position (row 1, column 1) to 'E' at (row 11, column 11). The maze is modeled as a grid where '#' are walls and all other cells (' ', 'S', 'E') are traversable, with movement restricted to up, down, left, and right. The search explores reachable open cells and successfully reaches the end position.",
+maze_163,reachability,False,60.529788970947266,Yes,api_error,
+maze_164,reachability,False,60.532471656799316,Yes,api_error,
+maze_165,reachability,True,57.7035026550293,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at (1,1) reaches the end position at (9,9). The grid treats ' ', 'S', and 'E' as walkable cells, with '#' as impassable walls. BFS explores all possible up/down/left/right moves level by level, confirming connectivity between start and end.",
+maze_166,reachability,False,60.37993836402893,Yes,api_error,
+maze_167,reachability,True,51.339372873306274,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from S at position (row 1, column 1) to E at (row 11, column 9). Open spaces (' ', 'S', 'E') are traversable, walls ('#') are not, and movement is restricted to up/down/left/right. The search reaches the end position without violation.",
+maze_168,reachability,False,60.53525352478027,No,api_error,
+maze_169,reachability,True,51.49599623680115,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 reaches the end position at row 11, column 13. The maze grid treats ' ', 'S', and 'E' as passable cells and '#' as impassable walls, with movement allowed only up, down, left, or right. BFS explores all reachable open cells level by level, confirming a valid path exists.",
+maze_170,reachability,True,49.68337368965149,No,No,
+maze_171,reachability,True,41.15849590301514,Yes,"**Yes**
+
+A path exists from 'S' to 'E'. This was confirmed using BFS pathfinding on the grid, treating ' ', 'S', and 'E' as passable cells and '#' as walls, with movement restricted to up, down, left, and right. The algorithm reached the 'E' position from the 'S' position.",
+maze_172,reachability,True,55.745580434799194,No,"**No**
+
+A BFS pathfinding search from the start position 'S' at (row 1, column 1) confirms that the end 'E' at (row 9, column 13) is unreachable. The maze contains disconnected regions separated by walls ('#'), preventing any valid path using only up, down, left, or right moves through open spaces (' ', 'S', or 'E').",
+maze_173,reachability,True,40.46602702140808,Yes,"**Yes**
+
+A path exists from S to E. This was confirmed using BFS (breadth-first search), a standard pathfinding algorithm for grids with 4-directional movement. The search explores all reachable open cells (' ', S, E) from the start position without crossing walls ('#') and successfully reaches the end position.",
+maze_174,reachability,True,38.7439751625061,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 explores all reachable open cells (spaces, 'S', and 'E') while moving only up, down, left, or right and avoiding walls ('#'). The search exhausts all accessible positions without reaching the end at row 13, column 11, confirming that no valid path exists due to disconnected regions in the maze.",
+maze_175,reachability,False,60.53259301185608,No,api_error,
+maze_176,reachability,True,38.57227945327759,No,"**No**
+
+The start position 'S' at row 1, column 1 (0-indexed) is confined to a small isolated area consisting of positions (1,1), (1,2), and (1,3). These are open cells, but all adjacent moves from this region lead to walls('#'):
+
+- Down from this area hits solid walls in row 2 (columns 1–4 are '#').
+- Right is blocked by '#' at (1,4).
+- Up and left are outer walls.
+
+No connection exists to the larger open paths in the maze, including the area leading to 'E' at row 9, column 13. A BFS search confirms 'E' is unreachable from 'S'.",
+maze_177,reachability,True,52.34213423728943,Yes,"**Yes**
+
+A path exists from S to E. I modeled the maze as a grid graph, treating ' ', 'S', and 'E' as traversable cells and '#' as walls. Using BFS (breadth-first search)—an optimal algorithm for unweighted reachability—I explored from the start position (row 1, column 1) in four directions (up, down, left, right). The search reached the end position (row 13, column 9), confirming connectivity.",
+maze_178,reachability,True,36.25729441642761,No,"**No**
+
+The maze is an 11×15 grid with walls marked by '#', open paths by ' ', start 'S' at position (1,1), and end 'E' at (9,13) using 0-indexed rows and columns. A breadth-first search (BFS) pathfinding algorithm was applied, exploring all reachable cells from 'S' by moving only up, down, left, or right into non-'#' cells. The search exhausted all possible paths without reaching 'E', confirming no valid path exists.",
+maze_179,reachability,True,31.3458571434021,Yes,"**Yes**
+
+The maze is a 13x13 grid. 'S' is at position (row 1, column 1), and 'E' is at (row 11, column 11), using 0-indexed coordinates. A BFS pathfinding search confirms connectivity: open cells (' ', 'S', 'E') are traversable, walls ('#') are not, and moves are restricted to up/down/left/right. The search reaches 'E' from 'S', so a valid path exists.",
+maze_180,reachability,True,33.294135332107544,Yes,Yes,
+maze_181,reachability,True,39.105528354644775,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 13, column 11 is not reachable. The algorithm explores all valid adjacent cells (up, down, left, right) on open paths (' ', 'S', 'E'), avoiding walls ('#') and staying within bounds, but no path connects S to E. The maze has disconnected regions separated by walls.",
+maze_182,reachability,False,60.53292798995972,No,api_error,
+maze_183,reachability,False,60.60144805908203,Yes,api_error,
+maze_184,reachability,False,60.532458782196045,Yes,api_error,
+maze_185,reachability,False,60.53572678565979,No,api_error,
+maze_186,reachability,True,60.03787684440613,No,No,
+maze_187,reachability,True,46.8777916431427,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from 'S' at position (1,1) to 'E' at position (11,9) (0-based indexing), moving only up, down, left, or right through open spaces (' ', 'S', 'E') while avoiding walls ('#'). The maze grid is fully bordered and contains no disconnected components blocking reachability between start and end.",
+maze_188,reachability,False,60.419538497924805,Yes,api_error,
+maze_189,reachability,True,56.26531791687012,No,"**No**
+
+The maze was modeled as a 15×11 grid and analyzed using BFS (breadth-first search), a standard pathfinding algorithm for unweighted grids with orthogonal movement.
+
+- Start position: row 1, column 1  
+- End position: row 13, column 9  
+
+BFS explored all reachable cells from the start, treating ' ', 'S', and 'E' as passable and '#' as impassable. The search exhausted all accessible positions without reaching the end position, confirming no valid path exists. The maze has disconnected regions separated by walls, preventing connection from the start area to the end area.",
+maze_190,reachability,False,60.53618788719177,Yes,api_error,
+maze_191,reachability,False,60.53456735610962,No,api_error,
+maze_192,reachability,True,51.81998920440674,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms reachability from S at position (1,1) to E at (11,9). The grid treats ' ', 'S', and 'E' as passable cells, with '#' as walls and only orthogonal moves allowed. The search explores all reachable open cells and successfully reaches the end position.",
+maze_193,reachability,True,40.94240093231201,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 13, column 11 is not reachable. The algorithm explores all valid adjacent cells (up, down, left, right) where the cell is not a wall ('#'), marking visited positions to avoid cycles, but no path connects S to E due to blocking walls in the maze.",
+maze_194,reachability,True,29.358104944229126,No,"**No**
+
+The start position 'S' at row 1, column 1 is completely surrounded by walls ('#') on all four sides: up at row 0 column 1, down at row 2 column 1, left at row 1 column 0, and right at row 1 column 2. No movement is possible from 'S', so there is no path to 'E'. A BFS pathfinding algorithm confirms this by finding no reachable connection.",
+maze_195,reachability,True,38.456193685531616,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 13, column 11 is not reachable. The maze grid treats all non-'#' cells (including 'S', 'E', and spaces) as traversable, with movement allowed only up, down, left, or right. The algorithm explores all possible paths but finds no connection due to blocking walls.",
+maze_196,reachability,True,47.192296266555786,Yes,"Yes
+
+The maze is a 15×15 grid with walls('#'), open spaces(' '), start('S') at position (1,1), and end('E') at (13,13) using 0-based indexing.
+
+A breadth-first search (BFS) from the start position explores all reachable open cells (including 'S' and 'E', moving only up/down/left/right).
+
+BFS reaches the end position, confirming a valid path exists.",
+maze_197,reachability,False,60.499481439590454,Yes,api_error,
+maze_198,reachability,True,33.114760875701904,Yes,"**Yes**
+
+A BFS pathfinding search from S at position (row 1, column 1) reaches E at (row 13, column 13). The maze graph is connected via open spaces (' ', S, E), allowing orthogonal movement without crossing walls ('#').",
+maze_199,reachability,False,60.62016558647156,No,api_error,
+maze_200,reachability,False,60.531280517578125,No,api_error,
+maze_201,reachability,True,42.020024061203,No,"**No**
+
+I modeled the maze as a 21×19 grid and located the start at position (1, 1) and the end at (19, 17). I then applied a breadth-first search (BFS) algorithm, allowing movement only up, down, left, or right through open spaces (' ', 'S', or 'E'), while treating '#' as impassable walls. The BFS explored all reachable cells from the start but did not reach the end, confirming no valid path exists.",
+maze_202,reachability,True,36.15729808807373,No,"**No**
+
+I used BFS pathfinding on the grid (treating ' ', 'S', and 'E' as passable cells, '#' as walls, with 4-directional movement). The search started from S at position (row 1, column 1) and explored all reachable open cells, but it did not reach E at (row 17, column 19). Therefore, no valid path exists.",
+maze_203,reachability,True,26.108299732208252,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 17, column 17 is reachable. The algorithm explores all valid adjacent cells (up, down, left, right) that are not walls('#'), treating 'S', 'E', and spaces as passable, and successfully reaches 'E' without violating movement rules.",
+maze_204,reachability,True,35.84564256668091,Yes,"**Yes**
+
+The maze is modeled as a 19×21 grid, with '#' as walls and ' ', 'S', 'E' as passable cells. The start position is at row 1, column 1, and the end at row 17, column 19.
+
+A BFS pathfinding algorithm explores from the start, moving only up, down, left, or right through passable cells, marking visited positions to avoid cycles. The search successfully reaches the end position, confirming connectivity through open paths.",
+maze_205,reachability,False,60.533003091812134,No,api_error,
+maze_206,reachability,True,38.16122841835022,Yes,"**Yes**
+
+A BFS pathfinding search from the start position at row 1, column 1 confirms that the end position at row 19, column 19 is reachable through open spaces (' ', 'S', or 'E'), moving only up, down, left, or right without crossing walls ('#'). The maze graph is connected between S and E.",
+maze_207,reachability,True,44.76620006561279,No,"**No**
+
+A breadth-first search (BFS) from the start position at (row 1, column 1) confirms that the end position at (row 15, column 15) is not reachable. The maze walls ('#') block all possible paths using only up, down, left, and right moves through open spaces (' ', 'S', 'E').",
+maze_208,reachability,True,56.454134464263916,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from S at position (1, 1) to E at (19, 17) on the 21×19 grid. The search explores all reachable open cells (' ', S, E) from the start using up/down/left/right moves, avoiding walls ('#'), and successfully reaches the end. BFS guarantees that if a path exists in this unweighted grid graph, it will be found.",
+maze_209,reachability,True,40.531479597091675,No,"**No**
+
+I applied a breadth-first search (BFS) pathfinding algorithm to the maze grid, treating '#' as impassable walls and allowing movement only up, down, left, or right through open spaces (including 'S' and 'E'). Starting from 'S' at position (row 1, column 1), the search explored all reachable cells but did not reach 'E' at position (row 19, column 17). This confirms the start and end are in disconnected regions with no valid path connecting them.",
+maze_210,reachability,True,41.891454219818115,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 explores all reachable open cells (spaces, 'S', and 'E') while moving only up, down, left, or right and avoiding walls ('#'). The end position at row 17, column 15 is not reached, confirming no valid path exists.",
+maze_211,reachability,False,60.52252411842346,No,api_error,
+maze_212,reachability,True,39.80017352104187,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from 'S' at position (1,1) to 'E' at (19,19). The maze is treated as a grid where any non-'#' cell is traversable, and movement is restricted to up, down, left, and right. The search explores all reachable open cells from the start and successfully reaches the end position.",
+maze_213,reachability,False,60.5364465713501,Yes,api_error,
+maze_214,reachability,True,35.8751859664917,No,"**No**
+
+I modeled the maze as a 17×19 grid and located the start 'S' at position (1,1) and the end 'E' at (15,17). I treated '#' as impassable walls and all other cells (' ', 'S', 'E') as open paths, allowing movement only up, down, left, or right.
+
+I applied BFS (Breadth-First Search) starting from 'S', exploring all reachable open cells level by level while marking visited positions to avoid cycles. The search exhausted all accessible areas without reaching 'E'.
+
+This confirms no valid path exists from 'S' to 'E'.",
+maze_215,reachability,True,48.17325210571289,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 19, column 17 is not reachable. The algorithm explores all possible up, down, left, and right moves through open spaces (' ', 'S', 'E'), avoiding walls ('#'), and exhausts all accessible cells without finding a path to 'E'. The maze's wall structure creates disconnected regions that block any valid route.",
+maze_216,reachability,True,56.30046033859253,No,"**No**
+
+The maze is modeled as a 19×21 grid, with '#' as impassable walls and ' ', 'S', or 'E' as passable cells. Movement is restricted to up, down, left, and right.
+
+A breadth-first search (BFS) from the start position at (row 1, column 1) explores all reachable cells. BFS is complete for unweighted grids and guarantees finding a path if one exists.
+
+The search exhausts all accessible positions without reaching the end at (row 17, column 19), indicating the start and end are in disconnected regions separated by walls.
+
+Thus, no valid path exists from S to E.",
+maze_217,reachability,True,51.82020163536072,No,"**No**
+
+The maze was modeled as a 19×17 grid, with '#' as impassable walls and any other character (spaces, 'S', 'E') as passable. Positions were identified as start at (1, 1) and end at (17, 15). A BFS search was performed from the start, exploring only up/down/left/right moves to passable cells while tracking visited positions to avoid cycles. The search exhausted all reachable cells without reaching the end, confirming no valid path exists.",
+maze_218,reachability,True,50.934266328811646,Yes,"**Yes**
+
+The maze is a 19×19 grid where '#' are walls and open spaces (including 'S' and 'E') are passable. 'S' is at position (1,1) and 'E' at (17,17) (0-indexed rows/columns).
+
+I modeled the maze as a graph with 4-way movement (up, down, left, right) and applied BFS (breadth-first search), a standard pathfinding algorithm for unweighted grids, starting from 'S'. BFS explores all reachable cells level by level and confirms reachability if 'E' is visited.
+
+The search reached 'E', so a valid path exists.",
+maze_219,reachability,True,25.46431803703308,No,"**No**
+
+A BFS search from the start position ('S' at row 1, column 1) explores all reachable open cells (' ', 'S', or 'E') with up/down/left/right moves. It does not reach the end position ('E' at row 19, column 19), confirming the maze has no valid path due to blocking walls.",
+maze_220,reachability,True,49.12522339820862,No,"**No**
+
+The maze is a 21×21 grid with walls marked by '#', open paths by spaces, 'S' as the start at position (row 1, column 1), and 'E' as the end at (row 19, column 19). Movement is restricted to up, down, left, and right on non-'#' cells.
+
+A breadth-first search (BFS) was performed starting from 'S', exploring all reachable cells. BFS is guaranteed to find a path if one exists in an unweighted grid like this. The search did not reach 'E', indicating the start and end are in disconnected regions separated by walls.
+
+Thus, no valid path exists from 'S' to 'E'.",
+maze_221,reachability,True,31.828032732009888,Yes,"**Yes**
+
+A BFS pathfinding search confirms a valid path exists from S (row 1, column 1) to E (row 15, column 19). The maze treats open spaces (' ', 'S', 'E') as passable cells and '#' as walls, with movement allowed only up, down, left, or right. The search explores all reachable cells from the start and reaches the end position.",
+maze_222,reachability,True,44.85748839378357,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 19, column 19 is unreachable. The maze contains disconnected open regions separated by walls('#'), preventing any valid path using only up, down, left, or right moves through open spaces (' ', 'S', or 'E').",
+maze_223,reachability,True,45.118200063705444,No,"**No**
+
+I modeled the maze as a 17×19 grid and located the start at position (1, 1) and the end at (15, 17), using 0-based indexing. I then applied breadth-first search (BFS), a standard pathfinding algorithm, to explore all reachable cells from the start, moving only up, down, left, or right through open spaces (cells not equal to '#'). BFS exhaustively checks all possible paths level by level, ensuring no reachable cell is missed. The search did not reach the end position, confirming that no valid path exists.",
+maze_224,reachability,False,60.53242039680481,No,api_error,
+maze_225,reachability,True,44.94881343841553,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 reaches only 30 open cells and does not connect to the end position at row 17, column 15. The maze has disconnected regions separated by walls, so no valid path exists from 'S' to 'E' using only up, down, left, or right moves through open spaces.",
+maze_226,reachability,True,36.319772243499756,Yes,"Yes
+
+The maze is a 19×17 grid with walls ('#') and open spaces (' ', 'S', 'E'). Using BFS (breadth-first search), a standard pathfinding algorithm for unweighted grids with orthogonal movement:
+
+- Start position: row 1, column 1 ('S').
+- End position: row 17, column 15 ('E').
+- Treat any non-'#' cell as passable.
+- BFS explores from 'S', marking visited cells to avoid cycles.
+- The search reaches 'E', confirming a valid path exists.",
+maze_227,reachability,True,55.52083086967468,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 15, column 19 is not reachable. The maze's walls ('#') divide the open spaces (' ') into disconnected regions, blocking all possible paths with only up, down, left, and right movements allowed.",
+maze_228,reachability,True,32.316417932510376,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 15, column 19 is unreachable. The maze's walls divide the open spaces into disconnected regions, blocking all possible paths while allowing only up, down, left, and right movement through non-'#' cells.",
+maze_229,reachability,True,36.87508153915405,Yes,Yes,
+maze_230,reachability,False,60.5319619178772,No,api_error,
+maze_231,reachability,True,54.65457534790039,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 15, column 15 is unreachable. The algorithm explores all possible up, down, left, and right moves through open cells (spaces, 'S', or 'E'), but no path connects 'S' to 'E' due to blocking walls ('#').",
+maze_232,reachability,False,60.26901888847351,No,api_error,
+maze_233,reachability,True,26.040006637573242,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from S (row 1, column 1) to E (row 15, column 19). The search explores all reachable open cells (' ', 'S', 'E') moving only up, down, left, or right, avoiding walls ('#') and boundaries, and successfully reaches the end position.",
+maze_234,reachability,True,48.37182140350342,No,"**No**
+
+The maze grid has 'S' at position (row 1, column 1) and 'E' at (row 15, column 17), using 0-based indexing with walls marked by '#'.
+
+'E' is completely isolated: its adjacent cells are:
+- Up (row 14, column 17): '#'
+- Down (row 16, column 17): '#'
+- Left (row 15, column 16): '#'
+- Right (row 15, column 18): '#'
+
+No open path connects to 'E' from any direction. Pathfinding algorithms like BFS or DFS confirm this, as no valid moves (up, down, left, right) through open spaces (' ' or 'S'/'E') can reach it from 'S'.
+
+Thus, no valid path exists from 'S' to 'E'.",
+maze_235,reachability,True,30.92800760269165,Yes,"**Yes**
+
+A path exists from 'S' to 'E'. I confirmed this using BFS (Breadth-First Search), a standard pathfinding algorithm for unweighted grids. It explores all reachable open cells (' ', 'S', 'E') from the start position at row 1, column 1, moving only up, down, left, or right, while avoiding walls ('#'). The search reached the end position at row 15, column 19, proving reachability.",
+maze_236,reachability,True,43.184948205947876,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that no path reaches the end position at row 17, column 15. BFS explores all reachable open cells (' ', 'S', 'E') moving only up, down, left, or right, while avoiding walls ('#'). The search exhausts all possible paths without finding the end, indicating the maze has disconnected regions or blocking walls that prevent reachability.",
+maze_237,reachability,True,43.15612030029297,No,"**No**
+
+I modeled the maze as a 17×17 grid and located the start 'S' at position (row 1, column 1) and the end 'E' at (row 15, column 15). I then performed a breadth-first search (BFS) from the start position, allowing moves only up, down, left, or right through open spaces (' ', 'S', or 'E'), while treating '#' as impassable walls.
+
+BFS explored all reachable cells from 'S', but 'E' was not among them, confirming no valid path exists.",
+maze_238,reachability,True,48.22936654090881,No,"**No**
+
+A breadth-first search (BFS) from the start position 'S' at row 1, column 1 explores all reachable open cells (spaces, 'S', or 'E') while moving only up, down, left, or right and avoiding walls ('#'). The search exhausts all possible paths without reaching the end position 'E' at row 15, column 19, confirming that no valid path exists.",
+maze_239,reachability,False,60.422762870788574,Yes,api_error,
+maze_240,reachability,True,50.35580396652222,No,"**No**
+
+I analyzed the maze using BFS pathfinding, treating ' ', 'S', and 'E' as passable cells and '#' as walls, with movement allowed only up, down, left, and right.
+
+BFS explores all reachable cells from the start position at row 1, column 1. It exhaustively checks neighboring cells level by level, marking them visited to avoid cycles.
+
+The search completes without reaching the end position at row 19, column 19, confirming no path exists.",
+maze_241,reachability,True,37.14788603782654,No,"**No**
+
+A breadth-first search (BFS) from the start position 'S' at row 1, column 1 explores all reachable open cells (spaces, 'S', and 'E'), moving only up, down, left, or right. The search does not reach the end position 'E' at row 15, column 17, indicating the maze has disconnected regions separated by walls('#'). Therefore, no valid path exists.",
+maze_242,reachability,True,33.38481283187866,Yes,"Yes
+
+The maze is a 17×21 grid with walls('#'), open spaces(' '), start('S') at position (row 1, column 1), and end('E') at (row 15, column 19). Movement is restricted to up, down, left, and right through any non-wall cell (including 'S' and 'E').
+
+Using breadth-first search (BFS)—an optimal algorithm for finding shortest paths in unweighted grids—from the start position explores all reachable open cells level by level. The search successfully reaches the end position, confirming connectivity through the open paths. 
+
+No walls block all possible routes between start and end.",
+maze_243,reachability,True,30.55516028404236,Yes,"**Yes**  
+
+A path exists from S to E. This was confirmed using BFS (breadth-first search), a standard pathfinding algorithm that explores all reachable open cells (' ', S, E) from the start position, moving only up/down/left/right and avoiding walls ('#'). The search successfully reached the end position.",
+maze_244,reachability,True,32.19343042373657,Yes,"**Yes**
+
+I modeled the maze as a 21×17 grid and performed a BFS (breadth-first search) from the start position at (row 1, column 1) to check reachability of the end at (row 19, column 15). Movements are restricted to up, down, left, right through open cells (' ', 'S', 'E') while avoiding walls ('#') and staying within bounds. The search successfully reached the end position, confirming a valid path exists.",
+maze_245,reachability,True,57.20327806472778,No,"**No**
+
+A breadth-first search (BFS) from the start position S at (row 1, column 1) explores all reachable open cells (spaces, S, and E) while treating '#' as impassable walls and allowing only up, down, left, and right moves. The search exhaustively checks the grid but does not reach the end position E at (row 15, column 19), confirming no valid path exists.",
+maze_246,reachability,False,60.530707597732544,No,api_error,
+maze_247,reachability,True,33.56991744041443,Yes,"**Yes**
+
+A path exists from 'S' to 'E'. This was confirmed using BFS pathfinding on the grid, treating '#' as impassable walls and allowing movement only up, down, left, or right through open spaces (' ', 'S', 'E'). The algorithm reached the 'E' position from 'S'.",
+maze_248,reachability,True,31.268155813217163,Yes,"Yes
+
+I applied BFS (Breadth-First Search), a standard pathfinding algorithm for unweighted grids, starting from 'S' at position (1,1). The search explores all reachable open cells (' ', 'S', 'E') in four directions (up, down, left, right), marking visited positions to avoid cycles. The algorithm successfully reached 'E' at position (15,14), confirming a valid path exists.",
+maze_249,reachability,True,25.50587487220764,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from 'S' at position (row 1, column 1) to 'E' at position (row 15, column 19). The search explores all reachable open cells (' ', 'S', 'E') using up/down/left/right moves, avoiding walls ('#'), and successfully reaches the end position.",
+maze_250,reachability,True,51.24443173408508,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms reachability to the end position at row 19, column 17. The algorithm explores all adjacent open cells (up, down, left, right) where the cell is not '#', marking visited positions to avoid cycles. The search successfully reaches 'E', indicating a valid path exists through the open spaces.",
+maze_251,reachability,True,58.4867057800293,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms reachability: starting from S at position (row 1, column 1), the search explores all adjacent open cells (spaces, S, or E) in four directions, marking visited positions to avoid cycles. The end position E at (row 15, column 17) is reached, indicating a valid path exists through the open spaces without crossing walls (#).",
+maze_252,reachability,True,40.167916774749756,No,"No
+
+The maze is a 21×21 grid with '#' as impassable walls and open spaces (including 'S' and 'E') as traversable cells. Movement is restricted to up, down, left, right.
+
+I modeled the maze as a graph and performed a BFS (breadth-first search) from the start position at (row 1, column 1) to check reachability of the end at (row 19, column 19). BFS explores all possible paths level by level and is complete for unweighted grids, guaranteeing detection of a path if one exists.
+
+The search exhausted all reachable cells from 'S' without reaching 'E', indicating the regions are disconnected by walls.
+
+Thus, no valid path exists.",
+maze_253,reachability,True,39.93385362625122,No,"**No**
+
+I used BFS (Breadth-First Search), a standard pathfinding algorithm for unweighted grids, to check reachability from S at position (1, 1) to E at (19, 17).
+
+- The maze is a 21×19 grid, with '#' as impassable walls and open spaces (including 'S' and 'E') as traversable.
+- Moves are restricted to up, down, left, right.
+- BFS explores all reachable cells level by level from the start.
+- It exhausted all possible paths without reaching E, meaning the start and end are in disconnected components separated by walls.
+
+No valid path exists.",
+maze_254,reachability,True,35.375929832458496,No,"**No**
+
+The maze is a 19×19 grid with '#' as impassable walls and open spaces (including 'S' and 'E') as walkable cells. I modeled it as a graph where each walkable cell connects to its up, down, left, and right neighbors.
+
+Using BFS (breadth-first search) from the start position at row 1, column 1, the algorithm explores all reachable cells. It did not reach the end position at row 17, column 17, confirming no valid path exists. BFS is complete for unweighted grids and guarantees this result if no path is found.",
+maze_255,reachability,True,49.18050289154053,No,**No**,
+maze_256,reachability,True,60.284955978393555,No,"**No**
+
+A breadth-first search (BFS) from the start position 'S' at (row 1, column 1) explores all reachable open cells (spaces, 'S', and 'E') while moving only up, down, left, or right and avoiding walls ('#'). The search exhausts all accessible areas without reaching the end position 'E' at (row 17, column 15). This confirms that no valid path exists between 'S' and 'E'.",
+maze_257,reachability,True,23.26668119430542,Yes,"**Yes**
+
+A BFS pathfinding search from the start position 'S' (row 1, column 1) confirms that the end position 'E' (row 17, column 14) is reachable. The algorithm explores all valid adjacent cells (up, down, left, right) through open spaces (' ', 'S', 'E'), avoiding walls ('#'), and successfully reaches 'E' without violating the movement rules.",
+maze_258,reachability,True,29.822827339172363,Yes,"**Yes**
+
+I applied BFS (Breadfinding Search), a standard pathfinding algorithm for unweighted grids, starting from 'S' at position (1,1). The search explores all reachable open cells (' ', 'S', 'E') in four directions (up, down, left, right), avoiding walls ('#'). The algorithm successfully reached 'E' at position (15,17), confirming a valid path exists.",
+maze_259,reachability,False,60.53215765953064,No,api_error,
+maze_260,reachability,False,60.53558111190796,No,api_error,
+maze_261,reachability,True,36.6381356716156,No,No,
+maze_262,reachability,True,42.98150897026062,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms a reachable path to the end at row 17, column 15. The algorithm explores all valid up, down, left, and right moves through open spaces (' ', 'S', 'E') while avoiding walls ('#'), and successfully reaches the end.",
+maze_263,reachability,True,45.560099840164185,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 17, column 19 is unreachable. The maze grid treats only '#' as impassable walls, while ' ', 'S', and 'E' are traversable, with movement allowed only up, down, left, and right. BFS exhaustively explores all possible paths and finds no connection between start and end due to blocking walls.",
+maze_264,reachability,True,37.13130569458008,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms reachability to the end position at row 15, column 17. The algorithm explores all valid adjacent cells (up, down, left, right) that are open paths (' ', 'S', or 'E'), avoiding walls ('#'). The search successfully reaches 'E', proving a valid path exists.",
+maze_265,reachability,True,26.899274587631226,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from 'S' to 'E'. The maze is modeled as a 21x21 grid, where '#' are walls and open spaces (including 'S' and 'E') are traversable. Starting from 'S' at position (1,1), BFS explores adjacent cells (up, down, left, right) and reaches 'E' without violating boundaries or walls.",
+maze_266,reachability,True,44.43517327308655,No,"**No**
+
+I modeled the maze as a 21×17 grid and located the start at (row 1, column 1) and the end at (row 19, column 15). I applied BFS (Breadth-First Search), a standard pathfinding algorithm for unweighted grids, allowing moves only up, down, left, and right through open cells (' ', 'S', or 'E') while treating '#' as impassable walls.
+
+BFS explored all reachable cells from the start but did not reach the end, indicating the two positions are in disconnected regions of the maze.",
+maze_267,reachability,True,36.828670501708984,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 19, column 19 is unreachable. The algorithm explores all adjacent open cells (up, down, left, right) where the character is not '#', marking visited positions to avoid cycles, but exhausts all reachable areas without finding the end. This indicates the maze has disconnected regions or blocking walls separating S from E.",
+maze_268,reachability,True,52.20038342475891,Yes,**Yes**,
+maze_269,reachability,True,25.144632577896118,No,"**No**
+
+A BFS pathfinding search was performed on the maze grid, treating '#' as impassable walls and allowing movement only up, down, left, or right through open spaces (including 'S' and 'E'). The search started from 'S' at position (row 1, column 1) and explored all reachable cells, but it did not reach 'E' at position (row 17, column 19). This confirms no valid path exists between the start and end.",
+maze_270,reachability,True,28.597012281417847,Yes,"**Yes**
+
+I modeled the maze as a grid graph where open spaces (' ', 'S', 'E') are traversable nodes and '#' are walls. Using BFS (breadth-first search) from the start position at row 1, column 1, I explored all reachable cells via up/down/left/right moves. The search reached the end position at row 19, column 15, confirming a valid path exists. BFS guarantees finding a path if one is present in an unweighted grid.",
+maze_271,reachability,True,35.415327310562134,No,"**No**
+
+A BFS pathfinding algorithm was applied to the maze grid, treating '#' as impassable walls and allowing movement only up, down, left, or right through open spaces (including 'S' and 'E'). The search started from the 'S' position and explored all reachable cells, but the 'E' position was not reached, confirming no valid path exists.",
+maze_272,reachability,True,43.05575752258301,Yes,"**Yes**
+
+I modeled the maze as a 19×19 grid and located the start at row 1, column 1 ('S') and the end at row 17, column 17 ('E'). I treated ' ', 'S', and 'E' as passable cells and '#' as impassable walls.
+
+I applied BFS (breadth-first search) from the start position, allowing moves only up, down, left, and right. The search explores all reachable open cells level by level.
+
+BFS reached the 'E' position, confirming a valid path exists.",
+maze_273,reachability,True,37.095452070236206,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path exists from 'S' at position (row 1, column 1) to 'E' at position (row 15, column 19). The maze grid treats ' ', 'S', and 'E' as traversable cells, '#' as walls, and allows only up/down/left/right moves. The search reaches 'E' from 'S' without crossing walls.",
+maze_274,reachability,True,36.88831067085266,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms a valid path from S at (row 1, column 1) to E at (row 19, column 17). The search explores all reachable open cells (' ', S, E) using up/down/left/right moves, avoiding walls('#'), and successfully reaches the end position.",
+maze_275,reachability,True,42.26356315612793,Yes,**Yes**,
+maze_276,reachability,False,60.53390645980835,No,api_error,
+maze_277,reachability,True,43.325671672821045,No,"**No**
+
+The maze is a 17×19 grid with walls marked by '#', open paths by spaces, 'S' as the start at position (1,1), and 'E' as the end at (15,17). A breadth-first search (BFS) from the start position explores all reachable cells by moving up, down, left, or right through any non-'#' cell.
+
+BFS exhaustively checks all possible paths and confirms that the end position is not reachable, indicating the open areas form disconnected regions separated by walls.",
+maze_278,reachability,False,60.597965717315674,No,api_error,
+maze_279,reachability,True,33.65086078643799,Yes,Yes,
+maze_280,reachability,True,47.44389200210571,No,"**No**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms that the end position at row 19, column 17 is not reachable. The algorithm explores all possible up, down, left, and right moves through open spaces (' ', 'S', 'E'), while treating walls ('#') as impassable and avoiding revisits to prevent loops. No path connects S to E in this maze.",
+maze_281,reachability,True,51.39748525619507,No,"**No**
+
+I modeled the maze as a 17×17 grid and located the start at position (1,1) and the end at (15,15) using 0-based indexing. I applied BFS, a standard pathfinding algorithm for unweighted grids with orthogonal movement, treating any cell that is not '#' as passable, including 'S' and 'E'.
+
+BFS explores all reachable cells level by level from the start. It did not reach the end position, confirming that no valid path exists. The maze structure has disconnected open regions separated by walls, blocking all routes from S to E.",
+maze_282,reachability,True,44.01084017753601,Yes,Yes,
+maze_283,reachability,True,45.17215871810913,Yes,"**Yes**
+
+A path exists from 'S' to 'E'. This was confirmed using BFS pathfinding on the grid, treating ' ', 'S', and 'E' as passable cells and '#' as walls, with movement restricted to up, down, left, and right. The algorithm reached the 'E' position from 'S'.",
+maze_284,reachability,True,31.113741159439087,Yes,Yes,
+maze_285,reachability,True,37.0615508556366,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position at row 1, column 1 confirms a reachable path to the end at row 17, column 15. The algorithm explores all valid adjacent cells (up, down, left, right) where the cell is not a wall ('#'), marking visited positions to avoid cycles, and successfully reaches 'E'. The maze is connected via open spaces in a way that allows traversal from 'S' to 'E'.",
+maze_286,reachability,True,35.74032688140869,No,"**No**
+
+A BFS pathfinding algorithm was applied to the maze grid, treating '#' as impassable walls and all other cells (including spaces, 'S', and 'E') as traversable. The search started from 'S' at position (row 1, column 1) and explored all reachable cells using up, down, left, and right movements. The end position 'E' at (row 15, column 17) was not reached, confirming no valid path exists.",
+maze_287,reachability,False,60.535738706588745,Yes,api_error,
+maze_288,reachability,False,60.52168893814087,No,api_error,
+maze_289,reachability,True,38.07008361816406,Yes,"**Yes**
+
+A path exists from S to E. This was confirmed using BFS pathfinding on the grid, treating ' ', 'S', and 'E' as passable cells and '#' as walls, with movement restricted to up, down, left, and right. The algorithm reached the end position from the start.",
+maze_290,reachability,True,41.654388189315796,Yes,"**Yes**
+
+A BFS pathfinding algorithm confirms reachability: starting from S at position (row 1, column 1), a valid path exists through open spaces (' ', 'S', 'E') to E at (row 17, column 19), moving only up/down/left/right without crossing walls ('#') or revisiting cells. The maze grid is fully traversable in connected open areas.",
+maze_291,reachability,True,38.43962740898132,No,"**No**
+
+After modeling the maze as a 17×19 grid and running a BFS pathfinding algorithm from the start position at (row 1, column 1) to the end position at (row 15, column 17), treating '#' as impassable walls and allowing movement only up, down, left, or right through open spaces (' ', 'S', 'E'), the search exhausted all reachable cells without reaching 'E'. Therefore, no valid path exists.",
+maze_292,reachability,True,50.27440881729126,Yes,"**Yes**
+
+A BFS pathfinding search on the grid confirms a valid path exists from S at position (1,1) to E at (15,15). Open cells (' ', 'S', 'E') are traversable, walls ('#') are not, and movement is restricted to up/down/left/right. The algorithm explores all reachable cells from the start and successfully reaches the end.",
+maze_293,reachability,True,32.374133586883545,Yes,"**Yes**
+
+I modeled the maze as a grid and used BFS (breadth-first search) to check reachability from the start position at row 1, column 1 to the end at row 19, column 19. The search treats ' ', 'S', and 'E' as passable cells and '#' as walls, with movement allowed only up, down, left, and right.
+
+BFS explored all reachable open cells from 'S' and successfully reached 'E', confirming a valid path exists.",
+maze_294,reachability,True,53.52462935447693,No,"**No**
+
+I analyzed the maze using BFS, a standard pathfinding algorithm for determining reachability in grid-based environments with orthogonal movement.
+
+The grid is 17×19, with start at position (1,1) and end at (15,17). Walls ('#') block passage, while open spaces (' ', 'S', 'E') are traversable.
+
+BFS exploration from the start position exhaustively checks all reachable cells but does not reach the end position, indicating the maze has disconnected regions or impassable barriers separating S from E.",
+maze_295,reachability,True,36.71026802062988,No,"**No**
+
+I analyzed the maze using a BFS pathfinding algorithm, treating ' ', 'S', and 'E' as passable cells and '#' as walls, with movement restricted to up, down, left, and right. The search started from S at position (1, 1) and explored all reachable cells, but it did not reach E at position (17, 17), confirming no valid path exists.",
+maze_296,reachability,True,36.70522165298462,Yes,"**Yes**
+
+A BFS pathfinding search from S at position (1,1) reaches E at (17,19), confirming connectivity through open spaces (' ') with only up/down/left/right moves and no passage through walls ('#').",
+maze_297,reachability,True,33.322343826293945,Yes,"**Yes**
+
+A breadth-first search (BFS) from the start position 'S' (row 1, column 1) reaches the end position 'E' (row 15, column 19). The maze is modeled as a grid where cells with '#' are impassable walls, and all other cells (including 'S', 'E', and spaces) are traversable. Movement is restricted to up, down, left, and right (no diagonals). BFS explores all reachable open cells level by level, confirming that 'E' is accessible from 'S'.",
+maze_298,reachability,True,35.847755670547485,Yes,"**Yes**
+
+A BFS pathfinding search confirms a valid path exists from S at position (row 1, column 1) to E at position (row 19, column 17). The algorithm explores all reachable open cells (' ', 'S', 'E') using up/down/left/right moves while avoiding walls ('#'), and successfully reaches the end position.",
+maze_299,reachability,True,45.450005531311035,Yes,"**Yes**
+
+The maze is a 21×17 grid with '#' as impassable walls and open spaces (including 'S' and 'E') as traversable cells. Using breadth-first search (BFS)—a standard pathfinding algorithm that explores all reachable cells level by level from the start position at (row 1, column 1)—the search reaches the end position at (row 19, column 15). This confirms a valid path exists with only orthogonal moves (up, down, left, right).",
+maze_300,reachability,True,31.114779949188232,No,"**No**
+
+A BFS pathfinding algorithm was applied to the maze, treating '#' as impassable walls and all other characters (including spaces, 'S', and 'E') as open paths. Movement is restricted to up, down, left, and right.
+
+The start position is at row 1, column 1, and the end at row 17, column 19. The search explored all reachable cells from the start but did not reach the end, indicating the two points are in disconnected regions.",

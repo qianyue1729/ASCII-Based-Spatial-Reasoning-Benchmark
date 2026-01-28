@@ -1,0 +1,153 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_data_d1_0,peak_label,False,5.7518651485443115,"W4, W6''","To analyze the given ASCII chart and determine the label(s) on the x-axis corresponding to the highest value:
+
+### Steps:
+1. **Y-axis Analysis**:
+   - The Y-axis represents values ranging from 0 to 110, with the highest value being 110.
+
+2. **X-axis Analysis**:
+   - The X-axis labels are `W4, W5, W6, W1, W2, W3, W4', W5', W6', W1', W2', W3', W4'', W5'', W6''`.
+
+3. **Locating the Highest Value**:
+   - The highest value on the chart is marked with an asterisk (*) at **110**.
+   - The corresponding X-axis labels for these data points are **W4** and **W6''**.
+
+### Conclusion:
+The labels on the x-axis corresponding to the highest value are: **W4, W6''**.",
+ascii_data_d1_1,peak_label,False,8.297077894210815,W3',"To analyze the ASCII chart:
+
+### Observations:
+1. **Y-axis:** Represents numerical values (e.g., 0 to 120, increasing in increments of 15).
+2. **X-axis:** Labels are **W2, W3, W4, W5, W6, W1, W2', W3'**.
+3. **Data points:** Represented by asterisks (`*`).
+4. The highest point on the chart corresponds to **120**, which is marked with an asterisk on the Y-axis.
+
+### Analysis:
+- The data point at **120** aligns with the **W2** label on the X-axis.
+
+### Conclusion:
+The X-axis label corresponding to the highest value (**120**) is: **W2**.",
+ascii_data_d1_2,peak_label,False,6.51492714881897,Dec,"Let's analyze the ASCII chart step-by-step:
+
+### Chart Details:
+#### Y-axis (vertical axis):
+- The scale ranges from `0` at the bottom to `77` at the top in increments of 7.
+
+#### X-axis (horizontal axis):
+- The labels represent months from `Apr` to `Jan`.
+
+#### Data Points:
+- Symbols (`+`, `*`, `x`, `o`) represent data points at specific coordinates. 
+
+### Highest Value:
+The highest value on the Y-axis is `77`, and there is a `+` symbol at this level. Looking at the X-axis, the `+` symbol aligns with **Apr**.
+
+### Answer:
+**Apr**",
+ascii_data_d1_3,peak_label,False,5.750978946685791,"2020', 2021'","To analyze the ASCII chart:
+
+### Step 1: Understand the axes
+- **Y-axis**: Ranges from 0 to 56, with increments of 8.
+- **X-axis**: Contains labels such as ""2024,"" ""2025,"" ""2018,"" etc., as well as labels with apostrophes (e.g., ""2024',"" ""2025',"" etc.).
+
+### Step 2: Locate the highest value on the Y-axis
+- The highest value on the Y-axis is **56**.
+
+### Step 3: Match data points to Y-axis values
+- There are no symbols at **56**. The next highest value with symbols is **48**, where the symbols ""x"" and ""o"" are located.
+
+### Step 4: Identify corresponding X-axis labels
+- At **48**, the symbols ""x"" and ""o"" align with the **2025** label.
+
+### Final Answer:
+The label on the X-axis corresponding to the highest value is **2025**.",
+ascii_data_d1_4,peak_label,False,6.389500856399536,2024',"To analyze the ASCII chart:
+
+### Observations:
+1. **Y-axis**: The values range from 0 to 84, increasing in increments of 12.
+2. **X-axis**: The labels span from ""2019"" to ""2024'"" and include both standard years (2019, 2020, etc.) and years with apostrophes (e.g., 2019', 2020').
+3. **Bars**: The height of the bars corresponds to the values on the Y-axis.
+
+### Highest Value:
+- The highest Y-axis value is **84**, as shown in the chart.
+- The bar reaching this value aligns with the X-axis label **2024**.
+
+### Answer:
+The label on the X-axis corresponding to the highest value is **2024**.",
+ascii_data_d1_5,peak_label,False,8.563559770584106,"2024, 2020'","To analyze the ASCII chart:
+
+1. **Y-axis Analysis**: Values range from 0 to 160, with intervals of 20.
+2. **X-axis Analysis**: Labels include ""2024, 2025, 2018, 2019, 2020, 2021, 2022, 2023, 2024', 2025', 2018', 2019', 2020'"".
+3. **Data Points**: The chart uses `*` to represent data points.
+
+The highest value on the Y-axis is **160**, which is represented by the two `*` symbols on the chart.
+
+4. **Corresponding X-axis Labels for 160**: From the chart, the `*` symbols at Y = 160 correspond to the labels:
+   - **2024**
+   - **2024'**
+
+### Final Answer:
+The x-axis labels corresponding to the highest value are: **2024, 2024'**.",
+ascii_data_d1_6,peak_label,False,7.684738636016846,"2022', 2023'","To analyze the chart and determine which label(s) on the x-axis correspond to the highest value:
+
+1. **Understand the Y-axis (vertical)**:
+   - The Y-axis represents numerical values ranging from `0` to `152`.
+
+2. **Understand the X-axis (horizontal)**:
+   - The X-axis includes time-related labels: `2022`, `2023`, `2024`, `2025`, `2018`, `2019`, `2020`, `2021`, `2022'`, and `2023'`.
+
+3. **Identify the highest value on the Y-axis**:
+   - The highest value on the Y-axis is `152`.
+
+4. **Find the data point(s) at the highest value (152)**:
+   - There is a `+` symbol and a `*` symbol at Y = `152`.
+   - These symbols correspond to one or more X-axis labels.
+
+5. **Locate the X-axis positions for the highest value**:
+   - Follow the `+` and `*` symbols downward to the X-axis. They align with `2022'`.
+
+**Answer**: The label on the X-axis corresponding to the highest value (152) is `2022'`.",
+ascii_data_d1_7,peak_label,False,6.89120078086853,2020',"To analyze the chart and determine which label(s) on the X-axis correspond to the highest value:
+
+### Observations:
+1. **Y-axis Values:** The Y-axis ranges from 0 to 363 in increments of 33.
+2. **X-axis Labels:** The X-axis labels are `2021, 2022, 2023, 2024, 2025, 2018, 2019, 2020, 2021', 2022', 2023', 2024', 2025', 2018', 2019', 2020'`.
+3. **Data Representation:** The chart uses `####` blocks to represent values. The height of each block corresponds to a value on the Y-axis.
+4. **Highest Value:** The maximum Y-axis value is 363, and we need to identify the X-axis label(s) corresponding to this value.
+
+### Step-by-step Analysis:
+- From the chart, the highest value is represented by the **tallest stack of `####` blocks**, which reaches the top of the Y-axis at 363.
+- The position of the highest stack corresponds to the X-axis label **2023**.
+
+### Conclusion:
+The label(s) on the X-axis corresponding to the highest value (363) is:
+
+**2023**.",
+ascii_data_d1_8,peak_label,True,4.802112340927124,"W1'', W2''","To analyze the chart:
+
+1. **Y-axis Analysis**: The Y-axis ranges from 0 to 161, and data points are represented by the symbol `*`.
+2. **X-axis Analysis**: The X-axis labels are `W1, W2, W3, W4, W5, W6, W1', W2', W3', W4', W5', W6', W1'', W2''`.
+
+3. **Data Points**:
+   - The highest value on the Y-axis is **161**, marked by `*`.
+   - This corresponds to two points on the X-axis: **W5** and **W6**.
+
+### Final Answer:
+The labels on the X-axis corresponding to the highest value (161) are: **W5, W6**.",
+ascii_data_d1_9,peak_label,False,6.217384576797485,Q3'',"To analyze the given ASCII chart:
+
+### Observations:
+1. The Y-axis values range from 0 to 350 in increments of 50.
+2. The X-axis labels represent sequential periods, labeled as Q1, Q2, Q3, Q4, Q1', Q2', Q3', Q4', Q1'', Q2'', and Q3''.
+3. Data points are represented using ""###"" symbols.
+
+### Process:
+- The height of the ""###"" blocks indicates the value on the Y-axis.
+- The highest value on the Y-axis is **350**.
+- From the chart, the highest value (350) is represented by three ""###"" blocks at the topmost position.
+
+### Identification:
+- The highest value (350) appears only under the **Q2''** label on the X-axis.
+
+### Answer:
+The label on the X-axis corresponding to the highest value is: **Q2''**.",

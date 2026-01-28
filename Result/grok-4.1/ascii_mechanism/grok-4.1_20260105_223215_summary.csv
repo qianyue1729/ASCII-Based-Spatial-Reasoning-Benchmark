@@ -1,0 +1,1688 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_mech_001,direction,False,60.405770778656006,counterclockwise,api_error,
+ascii_mech_002,relation,True,19.300214767456055,same,"same
+
+**Explanation**  
+The system consists of three gears in a vertical chain:  
+- Gear A meshes directly with gear U (via the v/^ symbols, indicating external meshing → direction reversal).  
+- Gear U meshes directly with gear D (via the v/^ symbols, indicating external meshing → direction reversal).  
+There are no belt connections (no == symbols) and no additional gears.
+
+If gear U rotates clockwise:  
+- Gear A rotates opposite to U → counterclockwise (one reversal).  
+- Gear D rotates opposite to U → counterclockwise (one reversal).  
+
+Therefore, gears A and D rotate in the same direction relative to each other.",
+ascii_mech_003,relation,True,44.67700695991516,opposite,"opposite
+
+**Explanation as a mechanical engineering expert:**
+
+The ASCII art depicts three spur gears with external meshing:
+
+- Gear A is horizontally meshed with gear T (indicated by the '><' symbol).
+- Gear T is vertically meshed with gear W (indicated by the 'v/^' symbols).
+
+Both connections are direct external gear meshes. Per the provided legend, '><' and 'v/^' indicate meshed gears that **reverse rotation direction**.
+
+There are no '==' symbols, so no belt connections (which would preserve direction).
+
+When two gears are directly meshed externally:
+- They always rotate in **opposite** directions.
+- The orientation (horizontal or vertical) does not change this rule.
+
+Therefore, since gear T is directly meshed with gear W, if gear T rotates counterclockwise, gear W must rotate clockwise.
+
+Gears W and T rotate in **opposite** directions.
+
+Gear A is also meshed with T and would rotate opposite to T, but it has no effect on the relationship between T and W.",
+ascii_mech_004,direction,True,9.27351450920105,clockwise,"Gear J rotates **clockwise**.
+
+### Explanation:
+- The ASCII art shows two gears directly meshed via the '><' symbol.
+- Per the legend, '><' (or 'v/^') indicates meshed gears, which reverse rotational direction.
+- No belt ('==') or other connections are present.
+- Therefore, gears J and Y rotate in opposite directions.
+- If gear Y rotates counterclockwise, gear J must rotate clockwise to maintain proper meshing.",
+ascii_mech_005,direction,True,31.672642469406128,clockwise,"The ASCII art represents a system of three spur gears with external meshing:
+
+- Gear W (left) is horizontally meshed with gear K (right), indicated by the '><' symbol.
+- Gear K is vertically meshed with gear S (below), indicated by the 'v' (bottom of K) and '^' (top of S) symbols.
+
+Per the legend, both '><' and 'v/^' represent direct meshing, which reverses the direction of rotation between the paired gears. There are no '==' belt connections (which would preserve direction) and no other linkages.
+
+Gear S is connected only to gear K through a single meshing interaction.
+
+A single meshing reverses rotation direction. Therefore, gear S rotates in the opposite direction to gear K.
+
+Given that gear K rotates counterclockwise, gear S rotates clockwise.",
+ascii_mech_006,relation,False,60.53323483467102,opposite,api_error,
+ascii_mech_007,direction,True,26.493845462799072,clockwise,"The ASCII art depicts two gears in a vertical arrangement: gear F at the top and gear T at the bottom. The symbols `*v*` and `*^*` between them represent direct meshing of the gears (as per the legend: 'v/^' indicates meshed gears, which reverse rotation direction). There are no '==' symbols, so no belt connections are present. No other gears or connections are shown.
+
+Directly meshed gears always rotate in opposite directions due to the interlocking teeth.
+
+Given that gear T rotates counterclockwise, gear F must rotate in the opposite direction: clockwise.
+
+Answer: clockwise",
+ascii_mech_008,direction,True,22.04218816757202,clockwise,"The ASCII art shows three gears labeled B, R, and J arranged in a horizontal line, with ""=="" symbols connecting B to R and R to J both above and below the gears.
+
+According to the legend:
+- ""=="" indicates belt connections, which preserve rotational direction (same direction).
+- No ""><"" or ""v/^"" symbols appear, so there are no meshed gears and no direction reversals.
+
+The system is therefore B — belt — R — belt — J.
+
+Each belt connection transmits rotation in the same direction.
+
+Gear R and gear J are directly connected by a belt, so they rotate in the same direction.
+
+If gear R rotates clockwise, gear J also rotates clockwise.",
+ascii_mech_009,relation,False,60.47582960128784,opposite,api_error,
+ascii_mech_010,relation,False,60.63573980331421,opposite,api_error,
+ascii_mech_011,direction,False,60.53432083129883,counterclockwise,api_error,
+ascii_mech_012,relation,False,60.402172565460205,opposite,api_error,
+ascii_mech_013,direction,False,60.48706912994385,counterclockwise,api_error,
+ascii_mech_014,direction,False,60.49524664878845,counterclockwise,api_error,
+ascii_mech_015,relation,False,60.5803439617157,opposite,api_error,
+ascii_mech_016,direction,False,60.53470039367676,counterclockwise,api_error,
+ascii_mech_017,direction,False,60.812946796417236,clockwise,api_error,
+ascii_mech_018,relation,True,48.14379119873047,same,"Gear Arrangement Summary:
+- Gear U (top-left) and Gear J (top-right) are connected by belt(s) shown as ""=="" (one at the top level, one at the lower level between U's bottom ""***"" and J's bottom ""*v*"").
+- Per the legend, ""=="" belt connections preserve rotational direction (same direction).
+- Gear J (top-right) is directly meshed with Gear F (bottom, positioned below J) via the ""v/^"" symbols.
+- Per the legend, ""v/^"" meshed gears reverse rotational direction (opposite direction).
+
+Step-by-Step Rotational Relationships (starting from Gear F):
+1. Assume Gear F rotates counterclockwise (CCW).
+2. Gear J is directly meshed with Gear F → meshing reverses direction → Gear J rotates clockwise (CW).
+3. Gear U is belted to Gear J (""=="" connections on both sides) → belt preserves direction → Gear U rotates the same as Gear J, i.e., clockwise (CW).
+
+Conclusion:
+Gears J and U rotate in the same direction as each other.
+
+Your answer: same",
+ascii_mech_019,direction,False,60.53153371810913,clockwise,api_error,
+ascii_mech_020,direction,False,60.613479137420654,counterclockwise,api_error,
+ascii_mech_021,relation,False,60.48227047920227,same,api_error,
+ascii_mech_022,relation,False,60.53225803375244,opposite,api_error,
+ascii_mech_023,direction,False,60.51939368247986,counterclockwise,api_error,
+ascii_mech_024,direction,False,60.527827978134155,clockwise,api_error,
+ascii_mech_025,direction,False,60.80932664871216,counterclockwise,api_error,
+ascii_mech_026,direction,False,60.53115510940552,counterclockwise,api_error,
+ascii_mech_027,relation,True,49.63328409194946,opposite,"opposite
+
+**Explanation of rotational relationships:**
+
+- Gear M is directly meshed with gear C via the horizontal '><' connection → meshed gears rotate in **opposite** directions.  
+  If M rotates clockwise, C rotates **counterclockwise**.
+
+- Gear C is directly meshed with gear A via the vertical 'v/^' connection → also reverses direction.  
+  With C rotating counterclockwise, A rotates **clockwise**.
+
+- Therefore, C (counterclockwise) and A (clockwise) rotate in **opposite** directions to each other.  
+  (A rotates in the same direction as M, while C is opposite to both.)",
+ascii_mech_028,relation,False,60.44412803649902,opposite,api_error,
+ascii_mech_029,direction,False,60.48031663894653,counterclockwise,api_error,
+ascii_mech_030,relation,True,24.44610095024109,opposite,opposite,
+ascii_mech_031,relation,False,60.53440833091736,same,api_error,
+ascii_mech_032,direction,False,60.65208697319031,clockwise,api_error,
+ascii_mech_033,relation,False,60.55043935775757,opposite,api_error,
+ascii_mech_034,relation,False,60.53270077705383,opposite,api_error,
+ascii_mech_035,direction,False,60.50193405151367,counterclockwise,api_error,
+ascii_mech_036,direction,False,60.53285574913025,counterclockwise,api_error,
+ascii_mech_037,direction,False,61.60378050804138,counterclockwise,api_error,
+ascii_mech_038,direction,False,61.39104628562927,counterclockwise,api_error,
+ascii_mech_039,relation,False,60.437055826187134,same,api_error,
+ascii_mech_040,direction,False,60.5312774181366,clockwise,api_error,
+ascii_mech_041,direction,False,60.527920722961426,counterclockwise,api_error,
+ascii_mech_042,direction,False,60.532591581344604,clockwise,api_error,
+ascii_mech_043,relation,False,60.53317379951477,opposite,api_error,
+ascii_mech_044,relation,False,60.537569999694824,opposite,api_error,
+ascii_mech_045,relation,True,35.48525619506836,opposite,"opposite
+
+### Analysis:
+The system consists of three gears:  
+- Gear Y (left/top)  
+- Gear L (right/top)  
+- Gear W (bottom, positioned directly below L)  
+
+Connections:  
+- Gear Y is externally meshed with gear L (indicated by '><' → reverses rotation direction)  
+- Gear L is externally meshed with gear W (indicated by 'v' on L and '^' on W → reverses rotation direction)  
+
+No belt connections ('==') are present, and there is no intermediate/idler gear between L and W.
+
+### Rotational relationship:
+Gear L directly meshes with gear W. A single external mesh causes the two gears to rotate in opposite directions.  
+
+Therefore, if gear L rotates clockwise, gear W rotates counterclockwise.
+
+Gear Y (also directly meshed with L) would rotate opposite to L, but it does not affect the relationship between L and W.
+
+Answer: opposite",
+ascii_mech_046,direction,False,42.841583251953125,counterclockwise,"counter-clockwise
+
+Gear U and gear M are directly meshed via the '><' symbol, which indicates a meshed gear connection that reverses rotation direction. When two gears are directly meshed, they always rotate in opposite directions. Therefore, if gear M rotates clockwise, gear U must rotate counter-clockwise.
+
+The additional symbols ('v*' and '^*') and gear Z appear to indicate other connections in the system, but they do not affect the direct meshing relationship between U and M. No belt connections ('==') are present, so no same-direction transmission applies here.",
+ascii_mech_047,relation,True,24.918379068374634,opposite,"opposite
+
+**Explanation** (step-by-step reasoning):
+
+- Gears D and Z are connected by belt(s) shown as ""=="" → belt connections preserve rotational direction (both gears rotate the same way).
+- Gear Z is directly meshed with gear E, shown by the ""*v*"" (downward teeth from Z) engaging ""*^*"" (upward teeth from E) → meshed gears reverse rotational direction.
+- The connection between Z and E is a single mesh (odd number of direction reversals = 1).
+- Therefore, Z and E always rotate in opposite directions to each other, regardless of the absolute direction.
+- Given that E rotates counterclockwise, Z must rotate clockwise → opposite directions.
+
+Gear D's motion is irrelevant to the relationship between Z and E.",
+ascii_mech_048,relation,False,60.618592739105225,opposite,api_error,
+ascii_mech_049,relation,True,41.61168813705444,opposite,"The ASCII art shows three gears:
+
+- Gear M at the top.
+- Gear W at the bottom left.
+- Gear S at the bottom right.
+
+Gear W is **directly meshed** with gear S, indicated by the '><' symbol between them.
+
+Gear M is meshed downward (likely with gear W), indicated by the 'v' below M and the '^' above the lower level.
+
+According to the legend:
+- '><' and 'v/^' both represent **meshed gears**, which reverse rotation direction.
+- No '==' symbols appear, so there are no belt connections (which would preserve direction).
+
+The direct meshing between W and S causes them to rotate in **opposite** directions, regardless of how M is connected.
+
+Therefore, if gear W rotates counterclockwise, gear S rotates clockwise.
+
+**Answer: opposite**",
+ascii_mech_050,relation,True,10.599441289901733,same,"The ASCII art depicts two gears (or pulleys), labeled H and J, connected horizontally by '==' symbols on both the top and bottom lines.
+
+Per the legend:
+- '==' explicitly indicates a belt connection, which preserves the same rotational direction.
+
+No meshing symbols ('><' or 'v/^') are present, so there is no direct meshing that would reverse direction.
+
+This represents a standard open belt drive (non-crossed belt) between H and J.
+
+Therefore, if gear H rotates counterclockwise, gear J will also rotate counterclockwise.
+
+**Answer: same**",
+ascii_mech_051,direction,False,60.53552961349487,counterclockwise,api_error,
+ascii_mech_052,relation,True,18.645728826522827,same,"The ASCII art shows three gears arranged horizontally:
+
+Gear H —(belt)==— Gear L —(belt)==— Gear K
+
+According to the legend:
+- ""=="" represents a belt connection → preserves rotation direction (both gears rotate in the **same** direction).
+- No meshing symbols (""><"" or ""v/^"") are present → no direction reversal from direct meshing.
+
+Gear L is directly connected to Gear K via a belt (""=="").
+
+Therefore, Gear K rotates in the **same** direction as Gear L.
+
+If Gear L rotates counterclockwise, Gear K also rotates counterclockwise.
+
+**Final answer: same**",
+ascii_mech_053,direction,True,23.29714584350586,clockwise,"clockwise
+
+The system consists of three pulleys (labeled J, R, E) connected in series by two open belts: J == R == E.
+
+Per the legend, each '==' belt connection preserves rotational direction (no reversal).
+
+Gear R directly drives gear E through one belt connection.
+
+Therefore, gear E rotates in the same direction as gear R: clockwise.
+
+(The presence of gear J does not affect the R-to-E relationship, as it is connected only to R and also rotates clockwise, but the query asks only about E.)",
+ascii_mech_054,direction,True,13.706854104995728,counterclockwise,"Gear P rotates counterclockwise.
+
+### Analysis:
+The ASCII art shows two gears in direct external mesh, indicated by the '><' symbol between gear M (left) and gear P (right).  
+Per the legend, meshed gears ('><' or 'v/^') reverse the direction of rotation.  
+No belt connections ('==') or additional gears are present.  
+
+When gear M rotates clockwise, the meshing teeth drive gear P in the opposite direction: counterclockwise.",
+ascii_mech_055,direction,True,49.599220752716064,counterclockwise,"Gear F rotates **counterclockwise**.
+
+### Analysis of the gear arrangement:
+- The ASCII art shows three gears: P (bottom left), M (bottom right), and F (top, positioned above M).
+- Gear P is directly meshed with gear M, indicated by the '><' symbol (reverses rotational direction).
+- Gear F is directly meshed with gear M, indicated by the '*v*' (below F) and '^*' (above M) symbols (reverses rotational direction).
+- There are no other meshing symbols ('><' or 'v/^') or belt symbols ('=='), so no additional connections exist (e.g., no direct mesh between P and F).
+
+### Rotational relationships:
+- Assume gear P rotates **counterclockwise** (CCW).
+- P meshes with M → direction reverses → M rotates **clockwise** (CW).
+- M meshes with F → direction reverses again → F rotates **counterclockwise** (CCW).
+
+This is a simple three-gear train with two external meshes (even number of direction reversals), so the input (P) and output (F) gears rotate in the **same direction**.",
+ascii_mech_056,direction,True,31.440279722213745,clockwise,"Gear A rotates **clockwise**.
+
+**Explanation** (step-by-step reasoning as a mechanical engineering expert):
+
+- The ASCII art shows two gears directly meshed horizontally: Gear A (left) and Gear F (right), connected by the '><' symbol.
+- Per the legend, '><' indicates meshed gears, which means the teeth are in direct contact and rotation direction is **reversed** between the two gears.
+- There are no intermediate (idler) gears, no belts ('=='), and no other connections shown.
+- Therefore, Gear A and Gear F rotate in **opposite directions**.
+- Given that Gear F rotates counterclockwise, Gear A must rotate in the opposite direction: **clockwise**.",
+ascii_mech_057,direction,True,29.35906195640564,counterclockwise,"Gear E rotates **counterclockwise**.
+
+Reasoning:
+- Gear E is directly meshed with gear X (shown by the *v* at the bottom of E interlocking with the *^* at the top of X). Meshed gears reverse rotation direction.
+- Gear G is connected to gear E via belt (shown by the horizontal == connections top and bottom). Belts preserve rotation direction (G would rotate the same way as E).
+- The belt connection between G and E does not affect the direct relationship between E and X.
+- Therefore, the only relevant connection for this question is the mesh between X and E: opposite directions.
+- If X rotates clockwise, E must rotate counterclockwise.",
+ascii_mech_058,relation,True,24.659730672836304,same,same,
+ascii_mech_059,relation,False,60.5336709022522,same,api_error,
+ascii_mech_060,direction,True,22.369869709014893,clockwise,"Gear G rotates **clockwise**.
+
+### Analysis:
+- The ASCII art shows gear F at the bottom and gear G directly above it.
+- The symbols `*v*` (pointing downward from G) and `*^ *` (pointing upward from F) represent meshed gear teeth, as indicated by the legend ('v/^' indicates meshed gears).
+- Meshed gears reverse the direction of rotation.
+- There are no '==' symbols, so no belt connections (which would preserve direction) are present.
+- This is a direct mesh between F and G only.
+
+If gear F rotates counterclockwise, its teeth move in a counterclockwise direction. At the mesh point, this drives gear G's teeth in the opposite direction, causing gear G to rotate clockwise. This follows the fundamental rule of external gear meshing: adjacent meshed gears always rotate in opposite directions.",
+ascii_mech_061,direction,True,60.04306221008301,counterclockwise,"The ASCII art depicts three gears arranged vertically: gear V at the top, gear M in the middle, and gear S at the bottom.
+
+The 'v' and '^' symbols between V and M, and again between M and S, indicate direct meshing (external contact) of the gears. Per the legend, meshed gears ('v/^' or '><') reverse the direction of rotation. No '==' symbols appear, so there are no belt connections (which would preserve direction).
+
+This forms a simple gear train with two mesh points:
+- Gear V meshes with gear M → reverses direction.
+- Gear M meshes with gear S → reverses direction again.
+
+Two direction reversals result in the same rotational direction for the first and last gear.
+
+Given that gear V rotates counterclockwise:
+- Gear M rotates clockwise.
+- Gear S rotates counterclockwise.
+
+Gear S rotates counterclockwise.",
+ascii_mech_062,direction,True,42.02393674850464,clockwise,"clockwise
+
+Gear K is directly meshed with gear X (via the v/^ symbols between them, indicating a meshed connection that reverses rotation direction).  
+
+There is no belt (==) or additional intermediate gear altering this connection.  
+
+A single meshed pair causes opposite rotation: if gear K rotates counterclockwise, gear X must rotate clockwise to maintain proper meshing.  
+
+(The presence of gear T, meshed with K above, does not affect the direct K–X relationship.)",
+ascii_mech_063,relation,False,60.532753705978394,opposite,api_error,
+ascii_mech_064,relation,True,13.52164626121521,opposite,"opposite
+
+**Explanation**  
+The ASCII art shows two gears directly meshed via the '><' symbol: gear A on the left and gear T on the right. According to the legend, '><' indicates meshed gears, which reverse rotation direction.  
+
+When two gears are directly meshed with no intermediate gears:  
+- If gear A rotates counterclockwise, its teeth push gear T's teeth in the opposite direction.  
+- Therefore, gear T rotates clockwise.  
+
+Counterclockwise and clockwise are opposite directions.  
+
+There are no belt connections ('==') or additional gears that would alter this relationship. The connection is a single mesh, so the directions are opposite.",
+ascii_mech_065,direction,True,58.98360514640808,counterclockwise,"counterclockwise
+
+This is a three-gear system with external meshing only:
+
+- Gear G meshes directly with gear C (via the '><' symbol): meshing reverses direction.
+- Gear C meshes directly with gear A (via the 'v/^' symbols aligned vertically): meshing reverses direction.
+
+No belts ('==') are present, and there are no additional gears or compound arrangements.
+
+Starting from gear G rotating counterclockwise (CCW):
+
+- Gear C rotates opposite to G → clockwise (CW).
+- Gear A rotates opposite to C → counterclockwise (CCW).
+
+The two direction reversals result in gear A rotating in the same direction as gear G. This is consistent with a gear train having an even number of meshes (two reversals = same direction).",
+ascii_mech_066,direction,False,60.53303837776184,clockwise,api_error,
+ascii_mech_067,relation,False,60.57802939414978,opposite,api_error,
+ascii_mech_068,direction,True,42.42921257019043,counterclockwise,"**Counterclockwise.**
+
+### Analysis of the gear system:
+The ASCII art depicts three gears:  
+- Gear P (top-left, vertically positioned above Gear D)  
+- Gear D (bottom-left)  
+- Gear E (bottom-right, horizontally adjacent to Gear D)  
+
+Connections:  
+- Gear P is directly meshed with Gear D via the vertical ""v/^"" symbols, indicating external tooth engagement (reverses rotation direction).  
+- Gear D is directly meshed with Gear E via the horizontal ""><"" symbols, also indicating external tooth engagement (reverses rotation direction).  
+- No belt connections (""=="") are present, so no same-direction transfers.  
+
+### Rotational relationships:
+- Meshed gears always rotate in **opposite** directions due to external engagement.  
+- The connection between Gear P and Gear D is direct and independent of Gear E.  
+- Therefore, if Gear D rotates **clockwise**, Gear P must rotate in the **opposite** direction: **counterclockwise**.  
+
+(Gear E would also rotate counterclockwise if driven by D, but it does not affect the P–D relationship.)",
+ascii_mech_069,direction,False,33.05657887458801,clockwise,"Gear S rotates clockwise.
+
+### Analysis
+The ASCII art depicts three spur gears in mesh:
+- Gear D (left) is directly meshed with gear S (center/right) horizontally, indicated by the '><' symbol between them.
+- Gear S is directly meshed with gear F (below) vertically, indicated by the 'v' (bottom of S) and '^' (top of F) symbols forming 'v/^'.
+
+Per the legend, both '><' and 'v/^' represent meshed gear pairs, which reverse rotational direction (standard behavior for external spur gear meshes: adjacent meshed gears always rotate in opposite directions).
+
+The rotational relationship between D and S depends only on their direct mesh (the connection to F is downstream and does not influence the D–S pair).
+
+- If gear D rotates counterclockwise, the mesh reverses direction.
+- Therefore, gear S must rotate clockwise.
+
+(Gear F would then rotate counterclockwise, but this is irrelevant to the question about S.)",
+ascii_mech_070,relation,True,14.30251669883728,opposite,"opposite
+
+The ASCII art shows two gears directly meshed vertically: gear C (top) and gear W (bottom), with the ""v^"" symbols indicating the meshing point where their teeth engage.
+
+Direct meshing of gears always reverses the direction of rotation. Therefore, if gear W rotates clockwise, gear C must rotate counterclockwise.
+
+Gears W and C rotate in opposite directions.",
+ascii_mech_071,relation,True,19.021846532821655,same,"The ASCII art depicts two gears (or pulleys), labeled A on the left and P on the right, connected horizontally by '==' symbols at the top and bottom.
+
+According to the legend:
+- '==' indicates a belt connection, which preserves the same rotational direction.
+- No '><' or 'v/^' symbols are present, so there is no meshing (no direction reversal).
+
+This is a direct open belt drive between gear A and gear P, with no crossed belt, no intermediate gears, and no meshing.
+
+Therefore, the belt connection transmits rotation without reversing direction.
+
+If gear A rotates counterclockwise, gear P will also rotate counterclockwise.
+
+Gears A and P rotate in the **same** direction.",
+ascii_mech_072,relation,True,17.156803369522095,same,same,
+ascii_mech_073,relation,False,38.086140632629395,opposite,"**Analysis of the Gear System**
+
+The ASCII art depicts three gears:  
+- Gear X at the top, centered.  
+- Gear G at the bottom left.  
+- Gear Z at the bottom right.  
+
+Connections:  
+- Vertical meshing between gear X and gear G, indicated by the *v* (downward teeth from X) and *^* (upward teeth from G). Meshed gears reverse rotation direction.  
+- Horizontal meshing between gear G and gear Z, indicated by ><. Meshed gears reverse rotation direction.  
+- No belt connections (no == symbols) are present.  
+- No direct meshing between X and Z.
+
+**Rotational Relationships**  
+- X ↔ G: directly meshed → opposite directions.  
+- G ↔ Z: directly meshed → opposite directions.  
+- Therefore, X ↔ Z: same direction (two reversals cancel out).
+
+**Answer to the Question**  
+If gear G rotates counterclockwise, gears X and G rotate in the **opposite** direction.  
+(gear X rotates clockwise)",
+ascii_mech_074,relation,True,22.177685976028442,opposite,"**Answer: opposite**
+
+**Analysis:**
+
+The system has three gears: C, L, and W.
+
+- Gear C is directly meshed with gear L via the '><' symbol → meshed gears reverse rotation direction.
+- Gear L is also meshed with gear W via the 'v/^' symbols → this also reverses direction, but it is irrelevant to the relationship between C and L.
+
+The only connection between gears C and L is the direct meshing ('><').  
+No belts ('==') or intermediate gears are present between them.
+
+Therefore, gears C and L must rotate in opposite directions.
+
+If gear L rotates counterclockwise, gear C rotates clockwise → opposite directions.",
+ascii_mech_075,direction,True,52.87246227264404,counterclockwise,"Counterclockwise.
+
+The ASCII art depicts two gears: gear C (top) and gear R (bottom). The symbols between them are arranged as:
+
+ *v*
+ *^*
+
+This forms a single 'v/^' meshing indication (v on top pointing downward, ^ on bottom pointing upward, with surrounding * for visual teeth/gear body). Per the legend, 'v/^' represents directly meshed gears, which reverse rotational direction.
+
+There is only one meshing connection (no additional gears, idlers, or '==' belt symbols shown). A single mesh causes one direction reversal.
+
+Therefore, if gear C rotates clockwise, gear R must rotate in the opposite direction: counterclockwise.",
+ascii_mech_076,relation,True,16.43285322189331,same,"**Answer: same**
+
+**Analysis:**
+
+The ASCII art depicts three gears in a vertical chain:  
+- Top gear labeled **H**  
+- Middle gear labeled **R**  
+- Bottom gear labeled **A**
+
+Between H and R, and between R and A, the symbols `*v*` and `*^ *` represent meshed teeth (direct gear mesh), which reverse rotational direction. No `==` belt symbols appear, so there are no same-direction connections.
+
+This is a simple gear train with **two direct meshes**:
+
+1. H meshes with R → one direction reversal  
+2. R meshes with A → second direction reversal
+
+Two reversals return the direction to the original.
+
+If gear **H** rotates **counterclockwise (CCW)**:  
+- R rotates **clockwise (CW)** (opposite to H)  
+- A rotates **counterclockwise (CCW)** (opposite to R, same as H)
+
+Therefore, gears **A** and **H** rotate in the **same** direction.",
+ascii_mech_077,relation,True,18.337234497070312,same,"same
+
+Gear Y is directly meshed with gear X (via '><'), so X rotates in the opposite direction to Y.
+
+Gear X is directly meshed with gear E (via 'v/^'), so E rotates in the opposite direction to X.
+
+With two direction reversals in the chain (Y → X → E), the overall effect is that E rotates in the same direction as Y.
+
+If Y rotates counterclockwise, E also rotates counterclockwise.",
+ascii_mech_078,direction,True,38.424800634384155,counterclockwise,"Counterclockwise.
+
+Gear V is directly meshed with gear Y (indicated by the v/^ symbols), so they rotate in opposite directions. Gear E is connected to gear Y via belts (== symbols), preserving the same direction between E and Y, but this does not affect the relationship between V and Y.
+
+Given that gear V rotates clockwise, gear Y must rotate in the opposite direction: counterclockwise.",
+ascii_mech_079,direction,True,39.31108903884888,counterclockwise,"counterclockwise
+
+**Explanation**:
+
+The system has three gears: S, T, and Y.
+
+- Gear S meshes directly with gear T (via the `><` symbol): this connection reverses rotation direction.
+- Gear T meshes directly with gear Y (via the `v/^` symbols): this connection also reverses rotation direction.
+
+There are no other gears, belts (`==`), or connections shown.
+
+Starting from gear S rotating counterclockwise (CCW):
+
+- T rotates opposite to S → clockwise (CW). (1 reversal)
+- Y rotates opposite to T → counterclockwise (CCW). (2 reversals total)
+
+An even number of direction reversals in the chain results in the same rotation direction as the driver. Thus, Y rotates in the same direction as S: counterclockwise.",
+ascii_mech_080,direction,True,51.21342873573303,clockwise,"Gear W rotates **clockwise**.
+
+### Analysis
+- **Gears present**: Three labeled gears — M (top), E (bottom-left), and W (bottom-right).
+- **Connections** (based on the legend and positions in the ASCII art):
+  - Gear M is vertically meshed with gear E (shown by the *v* protruding downward from M and the *^* protruding upward toward it). Meshing reverses rotational direction.
+  - Gear E is horizontally meshed with gear W (shown by the direct *><* symbol between them). Meshing reverses rotational direction.
+  - No belt connections (no '==' symbols) and no additional unlabeled/idler gears are indicated.
+- **Chain of motion**: M (meshed) ↔ E (meshed) ↔ W  
+  Each meshing introduces one direction reversal.
+
+Given that gear E rotates **counterclockwise**:
+- Gear W is directly meshed with E, so it experiences **one reversal**.
+- Therefore, gear W rotates in the **opposite** direction to E: **clockwise**.
+
+(For completeness: Gear M also experiences one reversal from E, so it would rotate clockwise as well, but this does not affect the E–W relationship.)",
+ascii_mech_081,direction,True,49.85510039329529,counterclockwise,"Gear L rotates **counterclockwise**.
+
+### Analysis of the system:
+- **Gears identified**: Three gears labeled L (top-left), M (top-right), and A (bottom-center, directly below M).
+- **Connections**:
+  - L and M are connected by a belt, shown with '==' on both top and bottom lines between them. Per the legend, '==' means belt connection → rotation in the **same direction**.
+  - M and A are meshed vertically, shown with '*v*' at the bottom of M and '*^ *' at the top of A ('v/^' pair). Per the legend, meshed gears → rotation in **opposite directions**.
+
+### Direction tracing (starting from given: A rotates clockwise):
+1. A rotates **clockwise**.
+2. M is meshed with A → M rotates in the **opposite** direction → M rotates **counterclockwise**.
+3. L is belted to M → L rotates in the **same** direction as M → L rotates **counterclockwise**.
+
+No other connections or idler effects are present. The chain is A (mesh) M (belt) L, resulting in L rotating opposite to A.",
+ascii_mech_082,relation,False,60.52636504173279,opposite,api_error,
+ascii_mech_083,relation,True,20.07260251045227,opposite,"opposite
+
+**Explanation**  
+Gears F and V are directly meshed (indicated by the '><' symbol). Meshed gears always rotate in opposite directions.  
+Therefore, if gear V rotates clockwise, gear F rotates counterclockwise.  
+Gears F and V rotate in opposite directions.  
+(The connection between V and K does not affect the relationship between F and V.)",
+ascii_mech_084,direction,True,27.273015022277832,clockwise,"Gear L rotates **clockwise**.
+
+The ASCII art shows two gears (C above, L below) with the symbols *v* (downward-pointing teeth from the bottom of gear C) and *^* (upward-pointing teeth from the top of gear L) directly between them. Per the legend, 'v/^' symbols indicate meshed gears, which reverse rotational direction. No '==' belt symbols or additional gears/idlers are present, confirming a direct mesh (single mesh point).
+
+In a direct gear mesh:
+- The driven gear always rotates in the opposite direction to the driver.
+- Counterclockwise rotation of C therefore produces clockwise rotation of L.",
+ascii_mech_085,direction,True,22.067378997802734,clockwise,"Gear H rotates **clockwise**.
+
+### Analysis
+The ASCII art depicts two gears arranged vertically: gear H on top and gear E on bottom. The symbols `*v*` and `*^*` between them represent the meshing point, as specified in the legend ('v/^' indicates meshed gears that reverse rotation direction). This is a direct external mesh with no intermediate gears, belts ('=='), or other connections shown.
+
+In an external gear mesh:
+- Adjacent gears rotate in opposite directions.
+- If the driving gear (E) rotates counterclockwise, the driven gear (H) rotates clockwise.
+
+No other elements affect the direction relationship here.",
+ascii_mech_086,direction,True,27.18889331817627,counterclockwise,"The ASCII art depicts three gears in a simple open chain:
+
+- Gear L (top-left) is vertically meshed with gear R (bottom-left) via the *v* / *^* symbols.  
+- Gear R is horizontally meshed with gear E (bottom-right) via the >< symbols.
+
+Both connections are direct gear meshes (no belts shown), and each mesh reverses the direction of rotation.
+
+Given that gear R rotates clockwise:
+
+- The direct mesh between R and E causes gear E to rotate in the opposite direction.
+
+Therefore, gear E rotates counterclockwise.",
+ascii_mech_087,direction,True,43.750959157943726,counterclockwise,"counterclockwise
+
+Gear T and gear W are directly meshed via the '><' symbol, which indicates a meshed gear pair that reverses rotation direction. A direct mesh means one reversal (odd number of meshes in the path from T to W).
+
+Therefore, if gear T rotates clockwise, gear W must rotate in the opposite direction: counterclockwise.
+
+The vertical 'v/^' symbols and gear M appear to indicate an additional mesh between T and M (or via an idler), but this connection does not affect the direct T–W mesh and has no bearing on W's rotation direction relative to T.",
+ascii_mech_088,direction,True,43.42892503738403,clockwise,"clockwise
+
+Gear U is directly meshed with gear J (via the v/^ symbols between them, indicating meshed gears that reverse rotation direction). Gear J is also directly meshed with gear M, but this does not affect the relationship between U and J.
+
+In a meshed gear pair, adjacent gears always rotate in opposite directions. Therefore, if gear J rotates counterclockwise, gear U must rotate in the opposite direction: clockwise.
+
+The presence of gear M creates a three-gear train where U and M would both rotate in the same direction (opposite to J), but only the direct mesh between U and J determines U's direction relative to J.",
+ascii_mech_089,direction,True,32.750190019607544,counterclockwise,"The ASCII art depicts three gears arranged vertically in a linear gear train:
+
+- Gear Y at the top  
+- Gear X in the middle  
+- Gear U at the bottom  
+
+The symbols between Y and X are `*v*` and `*^ *`, and the same symbols appear between X and U. Per the legend, 'v/^' symbols indicate meshed gears, which reverse rotation direction.
+
+This forms a simple three-gear train where:  
+- Gear Y is directly meshed with gear X → opposite rotation directions  
+- Gear X is directly meshed with gear U → opposite rotation directions  
+
+Since the question concerns only the relationship between gear X and gear Y, and they are directly meshed, their rotations are opposite.
+
+Given that gear X rotates clockwise, gear Y must rotate counterclockwise.
+
+Your answer: counterclockwise",
+ascii_mech_090,relation,True,20.698444604873657,opposite,"opposite
+
+The ASCII art depicts two gears, F (top) and B (bottom), with the symbols *v* and *^* positioned directly between them. According to the legend, 'v/^' symbols indicate meshed gears, which reverse rotation direction. No '==' belt symbols are present, and no intermediate gears are shown or labeled.
+
+This represents a single direct mesh between gear F and gear B.
+
+A single mesh causes one direction reversal: if gear F rotates clockwise, gear B rotates counterclockwise.
+
+Therefore, gears F and B rotate in opposite directions.",
+ascii_mech_091,direction,False,60.49582028388977,counterclockwise,api_error,
+ascii_mech_092,direction,True,45.59221124649048,counterclockwise,"### Analysis of the Gear System
+
+The ASCII art depicts **three gears**:
+
+- Top-left gear, labeled **X** (likely just a label or reference point).
+- Top-right gear, labeled **F**.
+- Bottom gear (slightly indented, directly below F), labeled **G**.
+
+**Connections**:
+- The two top gears (X and F) are connected by a **belt** (shown as '==' on multiple lines). Per the legend, belts preserve rotation direction → X and F rotate in the **same direction**.
+- The top-right gear (F) and bottom gear (G) are **externally meshed** (shown as '*v*' at the bottom of F and '*^ *' at the top of G). Per the legend, meshed gears reverse rotation direction → F and G rotate in **opposite directions**.
+
+There are no other connections (the left gear X has a closed bottom '***', confirming it is not meshed with anything below).
+
+### Rotational Relationship
+
+We are given: **Gear G rotates clockwise**.
+
+- Since F and G are directly meshed (external mesh reverses direction), Gear F rotates in the **opposite** direction to G.
+- Therefore, Gear F rotates **counterclockwise**.
+
+(The belt causes Gear X to also rotate counterclockwise, but this is irrelevant to the question.)
+
+**Answer**: Gear F rotates **counterclockwise**.",
+ascii_mech_093,direction,True,23.032840251922607,counterclockwise,"Gear F rotates **counterclockwise**.
+
+This system shows two pulleys (labeled S and F) connected by parallel belt segments (represented by the top and bottom '=='). According to the legend, '==' indicates a belt connection that preserves the same rotational direction (open belt drive, non-crossed).
+
+When gear/pulley S rotates counterclockwise, the belt drives pulley F in the same direction—counterclockwise. There are no meshing symbols ('><' or 'v/^') or crossed belt indicators, so no direction reversal occurs.",
+ascii_mech_094,relation,True,30.99959444999695,same,"The ASCII art depicts three gears in a chain:
+
+- Gear D (left, top) is directly meshed with gear U (right, top) via the '><' symbol.
+- Gear U is directly meshed with gear K (bottom, centered below U) via the 'v/^' symbols.
+
+There are no belt connections ('==') and no other gears or connections.
+
+Each meshed pair reverses the direction of rotation.
+
+If gear D rotates clockwise:
+
+- Gear U rotates counterclockwise (one reversal).
+- Gear K rotates clockwise (second reversal).
+
+With two reversals in the chain from D to K, the overall effect is that gear K rotates in the same direction as gear D.
+
+Answer: same",
+ascii_mech_095,direction,False,60.51639533042908,counterclockwise,api_error,
+ascii_mech_096,direction,True,15.303216934204102,clockwise,"Gear X rotates **clockwise**.
+
+**Reasoning**:  
+The ASCII art shows gear Z on the left and gear X on the right, directly connected by the '><' symbol, which the legend explicitly states indicates meshed gears. Meshed gears (external mesh) always rotate in opposite directions. Therefore, if gear Z rotates counterclockwise, gear X must rotate clockwise. No belts ('==') or additional gears are present to alter this relationship.",
+ascii_mech_097,direction,False,60.49158239364624,clockwise,api_error,
+ascii_mech_098,direction,True,58.54474592208862,clockwise,"clockwise
+
+Gear G is directly meshed with gear R (via the vertical v/^ symbols, which indicate meshing and direction reversal). Gear R is also directly meshed with gear E (via the horizontal >< symbols, which indicate meshing and direction reversal). There are no other connections shown (no belts or additional meshing between G and E).
+
+Meshed gears always rotate in opposite directions. Therefore, since gear R rotates counterclockwise, the directly meshed gear G must rotate in the opposite direction: clockwise.
+
+(Gear E would also rotate clockwise, but it does not affect the relationship between R and G.)",
+ascii_mech_099,direction,True,22.233688592910767,clockwise,"Gear B rotates **clockwise**.
+
+### Reasoning:
+The ASCII art shows gear T positioned directly above gear B, with the symbols `*v*` and `*^ *` between them. According to the legend, 'v/^' symbols indicate meshed gears, which reverse rotational direction. There are no '==' symbols, so no belt connection is present.
+
+This represents a direct external mesh between two gears (vertical arrangement, but the principle is the same as horizontal meshing). In a direct mesh:
+
+- Adjacent meshed gears always rotate in opposite directions.
+- One mesh = odd number of direction reversals → overall reversal.
+
+Therefore, if gear T rotates counterclockwise, gear B must rotate clockwise to maintain proper meshing.",
+ascii_mech_100,relation,True,30.637356281280518,opposite,"opposite
+
+**Analysis**  
+The system has three gears:  
+- Gear D is horizontally meshed with gear A (via >< symbol).  
+- Gear A is vertically meshed with gear F (via v/^ symbols).  
+
+Each meshing connection reverses the direction of rotation.  
+
+Gear A is directly meshed with gear F, so there is one direction reversal between them.  
+Therefore, gear F rotates in the opposite direction to gear A.  
+
+(Gear D is meshed with A and also rotates opposite to A, but it has no effect on the relationship between A and F.)",
+ascii_mech_101,relation,False,60.452167987823486,opposite,api_error,
+ascii_mech_102,direction,False,60.60959815979004,clockwise,api_error,
+ascii_mech_103,direction,True,40.0924973487854,counterclockwise,"The ASCII art depicts a gear system with five spur gears:
+
+- Gear W is the central gear.
+- Gear L is directly meshed with W on the left (indicated by '><').
+- Gear J is directly meshed with W on the right (indicated by '><').
+- Gear U is directly meshed with W from above (indicated by '*v*' below U and '*^*' above the central row).
+- Gear K is directly meshed with W from below (indicated by '*v*' below the central row and '*^*' above K).
+
+All connections are direct external gear meshes (no belt connections '==' appear in the diagram). Each mesh reverses the direction of rotation between the two gears involved.
+
+Gear L is directly meshed with gear W only. There are no intermediate gears or other connections between L and W that would alter the reversal effect.
+
+Therefore, gear L rotates in the opposite direction to gear W.
+
+If gear W rotates clockwise, gear L rotates counterclockwise.",
+ascii_mech_104,relation,False,60.51651215553284,opposite,api_error,
+ascii_mech_105,relation,False,60.56092596054077,opposite,api_error,
+ascii_mech_106,relation,False,60.52904391288757,opposite,api_error,
+ascii_mech_107,direction,False,60.53097057342529,counterclockwise,api_error,
+ascii_mech_108,direction,False,60.53236436843872,counterclockwise,api_error,
+ascii_mech_109,relation,False,60.53306531906128,opposite,api_error,
+ascii_mech_110,direction,False,60.64263725280762,counterclockwise,api_error,
+ascii_mech_111,relation,True,20.48065161705017,opposite,"opposite
+
+### Analysis of the Gear System
+
+The ASCII art depicts four gears: A, L, E (in a horizontal row) and R (positioned directly below E).
+
+- Gear A is meshed with gear L (via '><' → direction reversal).
+- Gear L is meshed with gear E (via '><' → direction reversal).
+- Gear E is meshed with gear R (via '*v*' on E and '^*' on R → direction reversal).
+
+No belt connections ('==') are present, so all interactions are direct meshings that reverse rotational direction.
+
+Gears E and R are **directly meshed** with each other. A direct mesh always causes the two gears to rotate in **opposite** directions.
+
+Therefore, if gear E rotates counterclockwise, gear R rotates clockwise — the directions are **opposite**. The connections involving A and L do not affect the relationship between E and R.",
+ascii_mech_112,direction,False,60.45135307312012,counterclockwise,api_error,
+ascii_mech_113,relation,False,60.81678509712219,same,api_error,
+ascii_mech_114,relation,False,60.6236367225647,opposite,api_error,
+ascii_mech_115,relation,False,60.52855563163757,opposite,api_error,
+ascii_mech_116,relation,False,60.40078806877136,opposite,"Your answer: same
+
+### Analysis:
+The system has five gears: D, S, L on top; M, A on bottom.
+
+**Meshed pairs (each meshing reverses rotation direction):**
+- Horizontal top: D ↔ S, S ↔ L
+- Horizontal bottom: M ↔ A
+- Vertical: D ↔ M (indicated by *v*), S ↔ A (indicated by *^*)
+
+Assume D rotates **clockwise (CW)**.
+
+- D (CW) meshes with S → S rotates **counterclockwise (CCW)**
+- D (CW) meshes with M → M rotates **counterclockwise (CCW)**
+
+M (CCW) and S (CCW) therefore rotate in the **same** direction as each other.
+
+(Consistency check via A:  
+M (CCW) → A (CW);  
+S (CCW) → A (CW). Matches from both paths. No contradiction.)
+
+The chain from D to S has 1 meshing (odd → opposite to D).  
+The chain from D to M has 1 meshing (odd → opposite to D).  
+Thus M and S are both opposite to D, hence **same** as each other.",
+ascii_mech_117,relation,False,60.53221273422241,opposite,api_error,
+ascii_mech_118,direction,False,60.612563133239746,counterclockwise,api_error,
+ascii_mech_119,direction,False,60.53265619277954,clockwise,api_error,
+ascii_mech_120,direction,False,60.56095814704895,counterclockwise,api_error,
+ascii_mech_121,relation,False,60.480581283569336,same,api_error,
+ascii_mech_122,relation,False,60.64108943939209,same,api_error,
+ascii_mech_123,relation,False,61.364959478378296,opposite,api_error,
+ascii_mech_124,relation,True,23.10025978088379,opposite,"opposite
+
+Gear X and gear G are directly meshed (via the '><' connection), so they rotate in opposite directions. Each meshing reverses the direction of rotation.
+
+If gear G rotates counterclockwise, gear X rotates clockwise.",
+ascii_mech_125,direction,True,55.464242696762085,clockwise,"clockwise
+
+**Explanation of rotational relationships:**
+
+- Gear R is vertically meshed with gear S (`v/^` mesh → reverses direction).  
+  If R rotates **clockwise**, S rotates **counterclockwise**.
+
+- Gear S is horizontally meshed with gear F (`><` mesh → reverses direction).  
+  If S rotates **counterclockwise**, F rotates **clockwise**.
+
+- The belt connection (`==`) between S and D, the mesh between D and H, and the mesh between Z and R do not affect the path from R to F.
+
+The chain from R to F contains **two meshes** (even number → overall same direction).  
+Thus, gear F rotates **clockwise**.",
+ascii_mech_126,relation,True,45.418182373046875,same,"same
+
+**Analysis:**
+
+The system consists of a central gear V directly meshed with four surrounding gears:
+- Gear F (left, horizontal mesh via ><)
+- Gear W (right, horizontal mesh via ><)
+- Gear Z (above, vertical mesh via *v* / *^*)
+- Gear H (below, vertical mesh via *v* / *^*)
+
+Per the legend, both '><' and 'v/^' symbols indicate direct meshed gear pairs, which reverse rotation direction. There are no '==' belt connections, so no same-direction transfers.
+
+Starting from the given condition:
+
+- Gear V rotates counterclockwise (CCW).
+
+Directly meshed gears rotate opposite to V:
+- Gear W (horizontal mesh) → rotates clockwise (CW)
+- Gear Z (vertical mesh) → rotates clockwise (CW)
+
+Gears W and Z therefore rotate in the same direction as each other (both CW).",
+ascii_mech_127,direction,False,60.50079345703125,counterclockwise,api_error,
+ascii_mech_128,direction,False,60.37828063964844,clockwise,api_error,
+ascii_mech_129,direction,False,60.66525387763977,clockwise,api_error,
+ascii_mech_130,relation,False,60.53462052345276,opposite,api_error,
+ascii_mech_131,direction,False,60.53292894363403,clockwise,api_error,
+ascii_mech_132,relation,False,61.697773933410645,same,api_error,
+ascii_mech_133,direction,False,60.60879635810852,counterclockwise,api_error,
+ascii_mech_134,direction,False,60.42185115814209,counterclockwise,api_error,
+ascii_mech_135,relation,False,60.55814003944397,same,api_error,
+ascii_mech_136,relation,True,48.51086640357971,same,"**same**
+
+### Analysis:
+- Gear S is directly meshed with gear Z (shown by the vertical *v* from S connecting to *^* on Z), so meshed gears reverse direction: S and Z rotate in **opposite** directions.
+- Gear J is connected to gear Z via a belt (== between the left *** and middle *^*), and the legend states belts preserve direction: J and Z rotate in the **same** direction.
+- Gear U is also belted to Z (== on the right), so U rotates the same as Z, but this is irrelevant to the Z-J relationship.
+
+There is no reversal in the direct belt path between J and Z, and no other connections affect this pair. Therefore, if Z rotates counterclockwise, J also rotates counterclockwise — **same** direction.",
+ascii_mech_137,direction,False,60.48949408531189,counterclockwise,api_error,
+ascii_mech_138,relation,False,60.5333890914917,opposite,api_error,
+ascii_mech_139,relation,False,60.51546120643616,same,api_error,
+ascii_mech_140,relation,True,53.288349866867065,opposite,"opposite
+
+The ASCII art depicts four gears: Y (top), X (bottom), Z (left middle), and R (right middle).
+
+Connections:
+- Y meshes directly with R (via *v* below Y and *^* above R).
+- R meshes directly with Z (via >< horizontally).
+- R meshes directly with X (via *v* below R and *^* above X).
+
+All connections use meshing symbols ('v/^' and '><'), which reverse rotational direction. No belt connections ('==') are present.
+
+Given that R rotates counterclockwise:
+- Direct meshing causes each adjacent gear (Y, Z, X) to rotate in the opposite direction (clockwise).
+
+Thus, R (counterclockwise) and X (clockwise) rotate in opposite directions.",
+ascii_mech_141,relation,True,43.0637423992157,opposite,"opposite
+
+Gear K and gear H are directly meshed vertically, as indicated by the *v* (down from K) and *^* (up toward H) symbols between them. Meshed gears always rotate in opposite directions. The lower connections (involving gears R, E, W, and belts) do not affect the direct meshing relationship between K and H. Therefore, if gear H rotates counterclockwise, gear K rotates clockwise (opposite direction).",
+ascii_mech_142,direction,False,60.50699973106384,counterclockwise,api_error,
+ascii_mech_143,direction,False,60.53218913078308,clockwise,api_error,
+ascii_mech_144,relation,True,46.556130170822144,opposite,"The ASCII art depicts four main gears in a horizontal chain at the bottom: F — J — P — D, connected sequentially with '><' symbols, indicating direct meshing (each mesh reverses rotation direction).
+
+Above this chain is a separate gear V, positioned vertically above P. The '*v*' symbol below V and the '*^*' symbol directly above P indicate vertical meshing between V and P (also reverses rotation direction). Gear J has a standard '***' above it with no upward-pointing symbol, confirming V does **not** mesh with J.
+
+Connections summary:
+- F meshes with J (reverse)
+- J meshes with P (reverse)
+- P meshes with D (reverse)
+- V meshes with P (reverse)
+
+No '==' belt connections appear, so all interactions reverse direction.
+
+Starting from the given condition (J rotates clockwise):
+- P meshes with J → P rotates opposite to J → P counterclockwise
+- V meshes with P → V rotates opposite to P → V clockwise
+
+Thus, V (clockwise) and P (counterclockwise) rotate in opposite directions.
+
+**Answer: opposite**",
+ascii_mech_145,relation,True,46.645474910736084,same,"**same**
+
+**Explanation**:
+
+- Gear G rotates counterclockwise (CCW).
+- Gear K is directly meshed with G (via ><), so it rotates in the opposite direction: clockwise (CW).
+- Gear W is directly meshed with G (via v/^ vertical mesh), so it also rotates in the opposite direction to G: clockwise (CW).
+- Therefore, both K and W rotate clockwise — the same direction as each other.
+
+The belt connection (==) between S and K preserves direction between them but does not affect the relationship between K and W. The chains Y–W–Z are irrelevant to K and W. The path from K to W goes through two direction reversals (K–G mesh + G–W mesh), resulting in the same rotational direction.",
+ascii_mech_146,direction,True,39.80331540107727,counterclockwise,"counterclockwise
+
+Gear M is directly meshed with gear Z (vertical external mesh, indicated by the paired *v*/*^* symbols between them). External gear meshing always reverses rotation direction. Gear A and gear B are also directly meshed with M but do not affect the M–Z relationship, as there is no connection path between Z and A/B. With one meshing (odd number) between M and Z, the directions are opposite. Therefore, clockwise rotation of M produces counterclockwise rotation of Z.",
+ascii_mech_147,relation,False,51.57199549674988,opposite,"opposite
+
+**Explanation** (step-by-step rotational relationships, assuming gear J rotates counterclockwise):
+
+- Gears are connected horizontally as M >< K >< J (direct mesh between M-K and K-J).
+- Each mesh (><) reverses direction.
+- J (counterclockwise) → meshes with K → K rotates clockwise (opposite to J).
+- K (clockwise) → meshes with M → M rotates counterclockwise (opposite to K).
+- Therefore, K (clockwise) and M (counterclockwise) rotate in opposite directions to each other.
+
+The vertical connection (v/^) from J to H is a separate mesh and does not affect the M-K-J chain. No belts (==) are present, so no same-direction transfers occur.",
+ascii_mech_148,direction,False,60.622962951660156,counterclockwise,api_error,
+ascii_mech_149,relation,True,26.085299253463745,opposite,"Gears E and Z rotate in **opposite** directions.
+
+**Explanation**  
+- The system has gears M, E, and Z in a horizontal row, with direct meshing between M–E (indicated by ><) and E–Z (indicated by ><).  
+- Gear L is positioned below Z and meshed with it (v/^ indication).  
+- All connections shown are meshed gears ('><' and 'v/^'), which reverse rotational direction. No belt connections ('==') are present.  
+- Gears E and Z are **directly meshed** (one meshing pair between them).  
+- A single meshing pair causes opposite rotation: if Z rotates counterclockwise, its teeth drive E clockwise.  
+- The connections to M and L do not alter the direct relationship between E and Z.  
+
+Therefore, gears E and Z rotate in opposite directions.",
+ascii_mech_150,direction,False,60.53359341621399,clockwise,api_error,
+ascii_mech_151,direction,True,28.736611127853394,clockwise,"Gear J rotates **clockwise**.
+
+### Explanation:
+- The system features a central gear R directly meshed with four surrounding gears: P (left, via horizontal ><), L (right, via horizontal ><), J (above, via vertical *v*/*^*), and Y (below, via vertical *v*/*^*).
+- All connections shown ('><' horizontal and 'v/^' vertical) are meshed gear pairs, which reverse rotational direction (per the legend).
+- There are no belt connections ('==') or intermediate/idler gears affecting the path between R and J.
+- J is directly meshed with R, so J rotates in the opposite direction to R.
+- Given R rotates counterclockwise, J rotates clockwise.",
+ascii_mech_152,direction,False,60.75158333778381,clockwise,api_error,
+ascii_mech_153,relation,True,41.81430220603943,same,"same
+
+**Explanation**  
+Gear X is meshed with F (reverses direction).  
+Gear F is vertically meshed with E (reverses direction).  
+Gear E is connected to S by a belt (preserves direction).  
+
+The path from X to S has two direction reversals (X→F and F→E) and one preservation (E→S).  
+Two reversals result in the same overall direction.  
+
+Therefore, if X rotates counterclockwise, S also rotates counterclockwise (same direction).",
+ascii_mech_154,relation,True,44.137462854385376,same,"### Gear System Analysis
+
+The ASCII art depicts a compound gear system with both horizontal and vertical connections:
+
+- Upper row: Gear Y — belt (==) — Gear K — mesh (><) — Gear E
+- Vertical mesh (v/^) between Gear E (below) and Gear X (above)
+- Lower row: Gear D — mesh (><) — Gear X — mesh (><) — Gear T
+
+Key rules from the legend:
+- Meshed gears (>< or v/^) reverse rotation direction.
+- Belt connections (==) preserve the same rotation direction.
+
+The relevant transmission path from Gear E to Gear T is:
+E → (vertical mesh v/^ with X) → (horizontal mesh >< with T)
+
+This path contains **two meshed connections**:
+1. E meshes with X → direction reversal
+2. X meshes with T → second direction reversal
+
+Two reversals result in the **same overall direction**.
+
+The upper belt (Y–K) and the side mesh (K–E) do not affect the lower chain. The mesh D–X is a branch but creates no conflicting loop.
+
+### Conclusion
+
+If Gear E rotates counterclockwise, Gear T also rotates counterclockwise.
+
+Gears E and T rotate in the **same** direction.",
+ascii_mech_155,direction,False,60.535351037979126,counterclockwise,api_error,
+ascii_mech_156,direction,False,30.245988845825195,counterclockwise,"Gear S rotates **counterclockwise**.
+
+### Analysis
+The system has four gears: S (left middle), H (right middle), G (top center), and C (bottom center).
+
+Connections (all direct meshes, no belts):
+- S is horizontally meshed with H ('><' symbol) → reverses direction.
+- G is vertically meshed with H ('v' down from G to '^' up from H) → reverses direction.
+- H is vertically meshed with C ('v' down from H to '^' up from C) → reverses direction.
+- No other meshes (no vertical mesh symbols on the left side near S, and no '==' belt symbols anywhere).
+
+Gear S connects only to H via a single direct mesh.
+
+A single mesh always reverses rotation direction.  
+Therefore, if H rotates clockwise, S rotates in the opposite direction: counterclockwise.  
+
+(The rotations of G and C would also be counterclockwise relative to H's clockwise motion, but they do not affect S.)",
+ascii_mech_157,relation,True,26.041958570480347,same,"same
+
+**Explanation as a mechanical engineering expert:**
+
+The system consists of five gears with direct meshing connections (no belts):
+
+- Horizontal row: Gear M meshed with gear X, gear X meshed with gear E.
+- Vertical chain: Gear X meshed with gear C (via the v/^ symbols below X), gear C meshed with gear Y (via the v/^ symbols below C).
+
+All connections are meshed gears, and each meshing reverses the direction of rotation.
+
+The relevant path between gear Y and gear X is: Y ↔ C ↔ X  
+This involves **two meshing points** (Y to C, then C to X).  
+
+An even number of direction reversals results in the **same** rotational direction.
+
+If gear Y rotates clockwise:  
+- Gear C rotates counterclockwise (one reversal).  
+- Gear X rotates clockwise (second reversal).  
+
+Thus, gears Y and X rotate in the **same** direction.
+
+(The horizontal gears M and E are driven by X but do not affect the relative direction between Y and X.)",
+ascii_mech_158,relation,True,55.015172243118286,same,"same
+
+**Explanation**  
+Gear Z is vertically meshed with gear P (indicated by the v/^ symbols, which reverse rotation direction per the legend).  
+Gear P is horizontally meshed with gear G (indicated by ><, which also reverses rotation direction).  
+
+This creates a chain of **two meshed connections** between Z and G:  
+- Z → P: 1 reversal  
+- P → G: 2nd reversal  
+
+An even number of direction reversals means gears Z and G rotate in the **same** direction.  
+
+If Z rotates counterclockwise, G also rotates counterclockwise.  
+(The unlabeled *** elements appear to be decorative tops of gears G and F with no additional meshing connections shown, so they do not affect the Z-to-G relationship.)",
+ascii_mech_159,relation,True,54.45456576347351,opposite,"opposite
+
+Gear T is directly meshed with gear J, as shown by the '><' symbol between them. According to the legend, '><' indicates meshed gears that reverse rotation direction. A direct mesh causes one reversal, so if gear T rotates clockwise, gear J rotates counterclockwise. The vertical connections ('v/^' symbols) and other gears (Y, G, W) do not alter this direct horizontal meshing relationship between T and J.",
+ascii_mech_160,relation,True,49.799397706985474,same,"Same.
+
+### Step-by-Step Analysis:
+1. **Identify direct connections to E**:
+   - Gear K is horizontally meshed with E (`><`): meshing reverses direction.
+   - Gear X is horizontally meshed with E (`><`): meshing reverses direction.
+
+2. **Assign directions** (E rotates counterclockwise):
+   - E → counterclockwise.
+   - K (one mesh from E) → reverses → clockwise.
+   - X (one mesh from E) → reverses → clockwise.
+
+3. **Compare K and X**:
+   - Both K and X rotate clockwise.
+   - Therefore, gears X and K rotate in the **same** direction (relative to each other).
+
+The vertical meshings (R with K, X with Y) and the belt (Y with M) do not create any loop or conflict affecting the relationship between K, E, and X. The chain from K to X passes through two meshes (even number), confirming same direction.",
+ascii_mech_161,direction,True,38.92608094215393,clockwise,"Clockwise.
+
+### Detailed Analysis
+This is a simple gear train with a central gear Y directly meshed with four surrounding gears: A (left), B (right), C (top), and S (bottom). All connections use meshing symbols ('><' horizontally, 'v/^' vertically), which reverse rotational direction. There are no belt connections ('=='), so no same-direction transfers.
+
+- Gear Y is directly meshed with gear B.
+- Adjacent meshed gears always rotate in opposite directions (standard external gear mesh).
+- Therefore, gear B rotates opposite to gear Y.
+
+Given that gear Y rotates counterclockwise, gear B must rotate clockwise.
+
+Gears C, A, and S are also directly meshed with Y and would similarly rotate clockwise, but they have no connection to B and do not influence its direction. The system has no intermediate/idler gears or loops affecting the Y–B relationship.",
+ascii_mech_162,direction,False,60.41887378692627,counterclockwise,api_error,
+ascii_mech_163,direction,True,49.147621631622314,clockwise,"clockwise
+
+Gear E is the central gear, directly meshed with gear F (vertical meshing via the upper *v*^ pair), gear A (vertical meshing via the lower *v*^ pair), and gear Z (horizontal meshing via ><).
+
+All connections are direct external meshing, which reverses rotation direction.
+
+Therefore, if gear E rotates **counterclockwise**, gear F (directly meshed with E) rotates in the opposite direction: **clockwise**.",
+ascii_mech_164,relation,False,60.533814668655396,opposite,api_error,
+ascii_mech_165,direction,False,60.52964401245117,clockwise,api_error,
+ascii_mech_166,relation,False,60.498510122299194,same,api_error,
+ascii_mech_167,relation,False,60.5307936668396,same,api_error,
+ascii_mech_168,relation,False,60.52603816986084,same,api_error,
+ascii_mech_169,direction,False,60.816206216812134,counterclockwise,api_error,
+ascii_mech_170,relation,True,58.644176959991455,opposite,"opposite
+
+**Analysis of the gear system:**
+
+- The ASCII art depicts four gears: P (top), B (middle left), A (bottom), and J (middle right).
+- Gear P is directly meshed with gear B (shown by the *v* from P engaging the *^* on B). Meshed gears reverse rotational direction.
+- Gear B is directly meshed with gear A (shown by the *v* from B engaging the *^* on A). This is another direction reversal.
+- Gears B and J are at the same horizontal level and connected by a belt, shown by the two parallel horizontal ""=="" strands (upper strand at the P–B meshing level, lower strand at the B–A meshing level). Per the legend, ""=="" belt connections preserve the same rotational direction (open belt, not crossed).
+
+**Rotational relationship trace (assuming P rotates clockwise):**
+
+1. P → meshes with B → B rotates opposite to P → B counterclockwise.
+2. B → belted to J → J rotates same direction as B → J counterclockwise.
+
+Therefore, P (clockwise) and J (counterclockwise) rotate in opposite directions.",
+ascii_mech_171,direction,True,37.6001410484314,counterclockwise,"Counterclockwise.
+
+**Explanation**:
+
+Gear F is connected to gear T via a belt (`==`), which preserves rotational direction.  
+If F rotates **clockwise**, then T also rotates **clockwise**.
+
+Gear L is directly meshed with gear T (`v/^` symbols), and meshed gears reverse direction.  
+Therefore, L rotates in the **opposite** direction to T: **counterclockwise**.
+
+The other gears (S and D, both meshed with T) would rotate counterclockwise as well, but they do not affect the F–T–L relationship. There are no conflicting loops or direction reversals in the path from F to L.",
+ascii_mech_172,relation,True,40.49146270751953,same,"The ASCII art depicts four gears: B (left), L (center), A (right), and F (bottom).
+
+Connections:
+- Gear B is directly meshed with gear L horizontally ('><' symbol) → reverses rotation direction.
+- Gear L is connected to gear A via a belt ('==' symbols top and bottom) → preserves same rotation direction.
+- Gear B is directly meshed with gear F vertically ('v/^' symbols) → reverses rotation direction.
+
+No other connections exist.
+
+Given gear L rotates counterclockwise (CCW):
+
+- Gear A (belt from L): same direction as L → CCW.
+- Gear B (meshed with L): opposite direction to L → clockwise (CW).
+- Gear F (meshed with B): opposite direction to B → CCW.
+
+Gears A and F both rotate CCW.
+
+Therefore, gears A and F rotate in the **same** direction.",
+ascii_mech_173,relation,False,60.3643000125885,opposite,api_error,
+ascii_mech_174,direction,False,60.53614616394043,counterclockwise,api_error,
+ascii_mech_175,direction,False,60.53510570526123,clockwise,api_error,
+ascii_mech_176,direction,True,38.039639949798584,counterclockwise,"counterclockwise
+
+**Explanation of rotational relationships:**
+
+- Gear E rotates counterclockwise (given).
+- E is meshed with V (via v/^ symbols), so direction reverses → V rotates clockwise.
+- V is meshed with C (via >< symbols), so direction reverses again → C rotates counterclockwise.
+
+The path from E to C has two meshed connections (even number of reversals), so C rotates in the same direction as E.
+
+The belt connection (==) between X and J, and the mesh between J and E, do not affect the chain to C. The mesh between V and W is irrelevant to C.",
+ascii_mech_177,relation,False,60.60772252082825,opposite,api_error,
+ascii_mech_178,direction,False,60.51999020576477,clockwise,api_error,
+ascii_mech_179,relation,False,60.422412395477295,opposite,api_error,
+ascii_mech_180,relation,True,51.334179162979126,opposite,"opposite
+
+**Explanation**:
+
+- Gear W is connected to gear T via a belt (== symbols on both sides), which preserves rotation direction. If W rotates counterclockwise, T also rotates counterclockwise.
+- Gear E meshes directly with T (vertical meshing via *v* below E pointing to T's top), and meshed gears reverse direction. Therefore, E rotates opposite to T (clockwise if T is counterclockwise).
+- Overall, E rotates opposite to W. 
+
+No other connections alter this chain between E and W.",
+ascii_mech_181,relation,True,45.12608766555786,same,"same
+
+**Explanation** (step-by-step rotational relationships, starting from given input):
+
+- Gear R rotates **counterclockwise** (given).
+- R is connected to C via belt (`==`): belt preserves direction → C rotates **counterclockwise** (same as R).
+- V is meshed with C (`><`): meshed gears reverse direction → V rotates **clockwise** (opposite to C).
+- Y is meshed with C (`v/^` vertical meshing): per legend, `v/^` also reverses direction → Y rotates **clockwise** (opposite to C).
+
+Both V and Y rotate clockwise, which is the same direction as each other.",
+ascii_mech_182,direction,False,60.533961057662964,clockwise,api_error,
+ascii_mech_183,direction,False,60.61439490318298,clockwise,api_error,
+ascii_mech_184,direction,True,51.22131872177124,clockwise,"clockwise
+
+Gear Z is externally meshed with gear F (v/^ connection): meshed gears rotate in **opposite** directions.  
+If Z is clockwise → F is counterclockwise.
+
+Gear F is externally meshed with gear K (lower v/^ connection): another direction reversal.  
+F counterclockwise → K clockwise.
+
+Gear F is connected to gear W by a belt (== connections): belts preserve direction (W rotates the same as F, counterclockwise), but W has no further connection to K and does not affect K's rotation.
+
+The path from Z to K has **two external meshes** (even number of reversals), so K rotates in the **same** direction as Z: **clockwise**.",
+ascii_mech_185,relation,True,55.55332136154175,opposite,"**Analysis of the Gear System**
+
+The ASCII art depicts five labeled gears:  
+- Bottom row: S (left), W (center), R (right)  
+- Top row: Y (above S), D (above W)  
+
+Connections (all meshed, as indicated by '><' horizontally and 'v/^' vertically; no '==' belt connections present):  
+- Horizontal: S meshed with W ('><'), W meshed with R ('><')  
+- Vertical: Y meshed with S (v over ^ in left column), D meshed with W (v over ^ in middle column)  
+- No direct mesh between Y and D, and no upward mesh from R  
+
+All connections are meshed gears → each mesh **reverses** rotation direction.
+
+**Rotation Tracing (assuming S rotates counterclockwise, CCW):**  
+
+1. S → CCW (given)  
+2. Y meshes directly with S → Y rotates **opposite** to S → **CW**  
+3. W meshes directly with S → W rotates **opposite** to S → **CW**  
+4. D meshes directly with W → D rotates **opposite** to W → **CCW**  
+
+**Result:**  
+- Y rotates **CW**  
+- D rotates **CCW**  
+
+Therefore, gears D and Y rotate in **opposite** directions to each other.
+
+Your answer: opposite",
+ascii_mech_186,relation,False,60.5015869140625,opposite,api_error,
+ascii_mech_187,relation,True,57.738824129104614,same,"same
+
+**Explanation:**
+
+The gear system has the following connections based on the ASCII art:
+
+- Gear V meshes vertically with gear R (v/^ → direction reversal).
+- Gear R meshes horizontally with gear F (>< → direction reversal).
+- Gear F meshes horizontally with gear D (>< → direction reversal).
+- Gear D meshes vertically with gear P (v/^ → direction reversal).
+- Gear P is belted to gear S (== → same direction), but S is not relevant to the question.
+
+Starting from gear F rotating counterclockwise (CCW):
+
+- F (CCW) → R (opposite due to mesh → CW)
+- R (CW) → V (opposite due to mesh → CCW)
+- F (CCW) → D (opposite due to mesh → CW)
+- D (CW) → P (opposite due to mesh → CCW)
+
+Thus, V rotates CCW and P rotates CCW.
+
+Alternatively, count direction reversals:
+
+- Path F → R → V: 2 meshes → even reversals → same direction as F.
+- Path F → D → P: 2 meshes → even reversals → same direction as F.
+
+V and P therefore rotate in the same direction.",
+ascii_mech_188,direction,False,60.371095180511475,clockwise,api_error,
+ascii_mech_189,direction,False,60.53313636779785,counterclockwise,api_error,
+ascii_mech_190,relation,True,54.837486743927,opposite,"The ASCII art depicts four labeled gears: A (top center), X (bottom center), Y (bottom left), and K (bottom right).
+
+Connections:
+- Gear Y is directly meshed with gear X (via the '><' symbol): meshed gears rotate in opposite directions.
+- Gear A is directly meshed with gear X (via the 'v' from A pointing down to the '^' on X): meshed gears rotate in opposite directions.
+- Gear X is connected to gear K via a belt (via the '==' symbols): belt connections preserve the same rotational direction.
+
+Assume gear Y rotates clockwise (CW).
+
+- Y (CW) → meshed with X → X rotates counterclockwise (CCW).
+- X (CCW) → meshed with A → A rotates clockwise (CW).
+- X (CCW) → belted to K → K rotates counterclockwise (CCW).
+
+Gear A rotates CW while gear K rotates CCW.
+
+Therefore, gears A and K rotate in the opposite direction.",
+ascii_mech_191,direction,False,60.48444318771362,counterclockwise,api_error,
+ascii_mech_192,relation,False,60.36388421058655,same,api_error,
+ascii_mech_193,relation,False,60.61853837966919,opposite,api_error,
+ascii_mech_194,relation,False,60.532127380371094,opposite,api_error,
+ascii_mech_195,direction,False,48.20344042778015,counterclockwise,"Gear A rotates **counterclockwise**.
+
+**Explanation of rotational relationships** (step-by-step from given: Gear X rotates counterclockwise):
+
+- Gear X (CCW) meshes directly with Gear C via horizontal meshing ('><'). Meshed gears rotate in opposite directions → Gear C rotates **clockwise** (1 reversal).
+- Gear C (CW) meshes directly with Gear A via vertical meshing ('v/^'). Meshed gears rotate in opposite directions → Gear A rotates **counterclockwise** (2nd reversal).
+- Total: 2 meshings (even number) from X to A → same rotational direction as X.
+- Gear M meshes with X (so M rotates clockwise), but it has no connection to A and does not affect A's direction.
+
+No belt connections ('==') are present, so all connections reverse direction. The vertical orientation of the C–A meshing does not change the reversal rule.",
+ascii_mech_196,direction,True,55.09702777862549,clockwise,"clockwise
+
+**Explanation of rotational relationships:**
+
+- Gear J is connected to gear X via belt connections ('=='), which preserve rotational direction. Therefore, X rotates in the same direction as J.
+- Gear X is meshed with gear C ('><'), which reverses direction (C opposite to X).
+- Gear C is meshed vertically with gear S ('v/^'), which reverses direction (S opposite to C).
+
+The direct belt connection between X and J determines their identical directions. The chain through C and S is a separate branch with no loop or conflict affecting X and J.
+
+Thus, if J rotates clockwise, X rotates clockwise.",
+ascii_mech_197,relation,False,60.526775598526,opposite,api_error,
+ascii_mech_198,relation,False,60.424416303634644,same,api_error,
+ascii_mech_199,direction,True,57.34645438194275,counterclockwise,"Counterclockwise.
+
+### Analysis of the Gear System
+
+The ASCII art depicts four gears:
+- Gear H at the top (centered).
+- Gear Z in the middle row, on the right.
+- Gear L in the middle row, on the left.
+- Gear W at the bottom (centered).
+
+The connections, based on the provided symbols and legend, are as follows:
+
+- Horizontal meshing between L and Z (indicated by '><'): direct external mesh → reverses rotation direction.
+- Vertical meshing between H and Z ( *v* below H paired with *^* above Z): direct external mesh → reverses rotation direction.
+- Vertical meshing between Z and W ( *v* below Z paired with *^* above W): direct external mesh → reverses rotation direction.
+
+No belt connections ('==') are present, and no additional meshings are indicated for gear L (no vertical v/^ symbols on the left side).
+
+### Rotational Relationships
+
+Gear L is directly meshed only with gear Z.  
+In an external gear mesh, adjacent gears always rotate in opposite directions.
+
+Therefore, if gear Z rotates clockwise, gear L must rotate in the opposite direction: counterclockwise.
+
+(The connections to H and W do not affect the direction of L, as they branch from Z and involve separate meshings.)",
+ascii_mech_200,relation,True,23.494167804718018,opposite,"opposite
+
+**Explanation of rotational relationships:**
+
+- Gear U is given as rotating clockwise (CW).
+- U is directly meshed with H (via ><), so H rotates in the opposite direction: counterclockwise (CCW).
+- H is directly meshed with F (via ><), so F rotates opposite to H: clockwise (CW).
+- U is directly meshed with K (via v/^ vertical meshing), so K rotates opposite to U: counterclockwise (CCW).
+
+F rotates CW while K rotates CCW, meaning gears F and K rotate in opposite directions to each other.
+
+This follows the standard gear rule: each meshed pair (whether horizontal >< or vertical v/^) reverses rotation direction. The path from F to K has three mesh points (F–H, H–U, U–K), an odd number, confirming opposite directions.",
+ascii_mech_201,relation,False,60.4744348526001,same,api_error,
+ascii_mech_202,direction,False,60.57327318191528,clockwise,api_error,
+ascii_mech_203,relation,False,60.53328800201416,same,api_error,
+ascii_mech_204,relation,False,60.47835373878479,same,api_error,
+ascii_mech_205,direction,False,60.49172306060791,clockwise,api_error,
+ascii_mech_206,relation,True,58.60998058319092,opposite,"opposite
+
+Gear C and gear T are directly meshed, as indicated by the '><' symbol placed between them in the ASCII art (* C *><* T *). According to the legend, '><' (like 'v/^') denotes meshed gears, which reverse rotation direction. A direct mesh therefore forces gears C and T to rotate in opposite directions, regardless of other connections in the system (belts or additional meshes involving X, D, J, P, Y, or any vertical/idler elements). 
+
+If gear T rotates counterclockwise, gear C must rotate clockwise (opposite).",
+ascii_mech_207,direction,True,58.83610558509827,counterclockwise,"counterclockwise
+
+Gear W is directly meshed with gear A via the '><' symbol, which indicates a meshed gear pair that reverses rotation direction. All other connections in the system (meshes via 'v/^' or belts via '==') are consistent with this and do not create any contradictory loops affecting the W-A pair.
+
+A direct mesh means one reversal: opposite directions. Therefore, if W rotates clockwise, A rotates counterclockwise.",
+ascii_mech_208,relation,False,60.42031002044678,same,api_error,
+ascii_mech_209,direction,False,60.51626229286194,clockwise,api_error,
+ascii_mech_210,relation,False,60.53584814071655,same,api_error,
+ascii_mech_211,relation,False,60.81978797912598,same,api_error,
+ascii_mech_212,direction,False,60.48187184333801,clockwise,api_error,
+ascii_mech_213,relation,True,60.3548047542572,opposite,"opposite
+
+**Explanation** (as a mechanical engineering expert analyzing the gear system):
+
+The system consists of direct-meshed gears only (no belts). All indicated connections ('><' horizontal and 'v/^' vertical) are external meshings that reverse rotational direction at each contact.
+
+Key meshings:
+- E ↔ H (vertical)
+- H ↔ J (horizontal)
+- J ↔ X (vertical)
+- X ↔ A (vertical)
+- A ↔ L (vertical)
+- L ↔ K (vertical)
+- B ↔ K (horizontal)
+
+Starting from X clockwise (CW):
+
+Path to H: X → J → H  
+- X (CW) → J (CCW, 1 reversal)  
+- J (CCW) → H (CW, 2 reversals total)  
+→ H rotates CW (same as X)
+
+Path to K: X → A → L → K  
+- X (CW) → A (CCW, 1 reversal)  
+- A (CCW) → L (CW, 2 reversals)  
+- L (CW) → K (CCW, 3 reversals total)  
+→ K rotates CCW (opposite to X)
+
+Therefore, H (CW) and K (CCW) rotate in opposite directions to each other.",
+ascii_mech_214,direction,False,60.53322434425354,clockwise,api_error,
+ascii_mech_215,relation,False,60.534459829330444,same,api_error,
+ascii_mech_216,relation,False,60.605626821517944,opposite,api_error,
+ascii_mech_217,relation,True,46.64850378036499,opposite,"opposite
+
+Gears Z and F are directly meshed via the '><' connection, which reverses rotation direction. Adjacent meshed gears always rotate in opposite directions to each other, regardless of the driving input.
+
+The path from V confirms consistent motion:
+- V clockwise → T counterclockwise (vertical mesh via v/^, reverses)
+- T counterclockwise → F clockwise (horizontal mesh via ><, reverses)
+- F clockwise → Z counterclockwise (horizontal mesh via ><, reverses)
+
+Thus, Z rotates counterclockwise while F rotates clockwise: opposite directions.",
+ascii_mech_218,direction,False,60.53218913078308,counterclockwise,api_error,
+ascii_mech_219,relation,False,60.61085629463196,opposite,api_error,
+ascii_mech_220,direction,True,41.61069345474243,counterclockwise,"counterclockwise
+
+**Explanation**:
+
+The relevant connection chain from gear X to gear P is: X ↔ C ↔ A ↔ P (all meshed connections via horizontal >< or vertical v/^ symbols).
+
+Each meshed connection reverses rotational direction.
+
+- Start with X: clockwise.
+- X meshes with C → C: counterclockwise.
+- C meshes with A → A: clockwise.
+- A meshes with P → P: counterclockwise.
+
+There are 3 meshing interfaces (odd number), so P rotates opposite to X. No belts (==) are present, and no other paths or loops affect this chain.",
+ascii_mech_221,relation,False,60.504000425338745,opposite,api_error,
+ascii_mech_222,relation,False,60.62811326980591,opposite,api_error,
+ascii_mech_223,direction,False,60.536235094070435,counterclockwise,api_error,
+ascii_mech_224,direction,False,60.534268856048584,counterclockwise,api_error,
+ascii_mech_225,direction,False,60.53373908996582,counterclockwise,api_error,
+ascii_mech_226,relation,True,59.21617555618286,opposite,"opposite
+
+**Explanation** (step-by-step direction tracing starting from H clockwise):
+
+- H clockwise → meshes with V → V counterclockwise (1 reversal)
+- V counterclockwise → meshes with L → L clockwise (1 reversal)
+- L clockwise → belt to T → T clockwise (same direction, no reversal)
+- T clockwise → meshes with B → B counterclockwise (1 reversal)
+
+B (counterclockwise) and T (clockwise) therefore rotate in **opposite** directions to each other. (Note: B and T are directly meshed, so they are always opposite regardless of the drive source, and the chain from H is consistent with this.)",
+ascii_mech_227,direction,False,60.415995836257935,clockwise,api_error,
+ascii_mech_228,relation,False,60.53349542617798,same,api_error,
+ascii_mech_229,direction,True,33.95719385147095,clockwise,"Gear D rotates **clockwise**.
+
+**Explanation of rotational relationships** (meshed gears reverse direction at each contact):
+
+- Gear S is given as clockwise.
+- S is directly meshed with H (horizontal >< meshing) → H rotates counterclockwise (reversed).
+- H is directly meshed with D (vertical v/^ meshing above H) → D rotates opposite to H → D rotates clockwise.
+- The path from S to D has two meshings (S–H and H–D) → two direction reversals → D rotates in the same direction as S (clockwise).
+
+No other connections (belts or additional meshings) link S to D differently, and there are no closed loops affecting the relationship.",
+ascii_mech_230,direction,False,60.535316944122314,clockwise,api_error,
+ascii_mech_231,direction,True,41.28949546813965,clockwise,"clockwise
+
+The system consists of two vertical gear chains connected by a single horizontal mesh:
+
+- Left chain (top to bottom): V → S → L → B (all meshed vertically, each mesh reverses direction)
+- Right chain (starting at L's level): H → E → X → D (all meshed vertically, each mesh reverses direction)
+- Horizontal mesh: L >< H (reverses direction)
+
+No belt connections ('==') are present, so all interactions reverse rotation direction.
+
+The only path from H to V is: H → L → S → V
+
+This path has **3 meshed pairs** (H-L, L-S, S-V).
+
+Each mesh reverses direction, so 3 reversals = odd number = overall opposite direction.
+
+Given H rotates **counterclockwise**, V rotates **clockwise**.",
+ascii_mech_232,relation,False,60.494494915008545,same,api_error,
+ascii_mech_233,direction,True,53.06205892562866,counterclockwise,"Counterclockwise.
+
+Gear B is directly meshed with gear D via the '><' connection, which reverses rotation direction. With no other connections to B and no loops affecting this pair, B rotates in the opposite direction to D. Therefore, if D rotates clockwise, B rotates counterclockwise.",
+ascii_mech_234,direction,False,60.519078969955444,counterclockwise,api_error,
+ascii_mech_235,direction,False,60.53628945350647,clockwise,api_error,
+ascii_mech_236,direction,True,53.94904661178589,counterclockwise,"Gear M rotates **counterclockwise**.
+
+**Reasoning** (step-by-step analysis of the system):
+
+- Gears M (middle row, center) and W (bottom row, center) are **directly meshed vertically**. This is shown by the `*v*` below M connecting downward to the `*^*` above W (center column alignment in the lower connection line `*^* == *^*    *^*`).
+- The legend explicitly states that 'v/^' symbols indicate meshed gears, which **reverse rotation direction**.
+- There is **no belt ('==') connection directly between M and W** — the '==' symbols appear horizontally in the lower rows (belting X to W, preserving direction between those two gears).
+- Since M and W are adjacent and externally meshed with no intervening idler or belt altering their relative motion, they must rotate in **opposite directions**.
+- Therefore, if W rotates clockwise, M rotates counterclockwise.
+
+Other connections (e.g., W belted to X, W meshed to L and P, M meshed to G, etc.) form separate branches or parallel paths but do not create a conflicting loop that overrides the direct mesh reversal between M and W. The system is consistent and unlocked.",
+ascii_mech_237,direction,False,60.53434991836548,counterclockwise,api_error,
+ascii_mech_238,direction,True,59.19340991973877,clockwise,"clockwise
+
+The system consists of externally meshed gears connected as follows:
+
+- Gear R meshes horizontally with gear H (reverses direction).
+- Gear H meshes vertically with gear J (reverses direction).
+
+There are no other connections linking R to J (X is driven by R but does not connect to J; G, W, and P are irrelevant to this path).
+
+Starting from R rotating clockwise:
+- R → H: 1 mesh → H rotates counterclockwise.
+- H → J: 2nd mesh → J rotates clockwise.
+
+Two direction reversals result in the same direction as the driver. Gear J therefore rotates clockwise.",
+ascii_mech_239,direction,False,60.53408074378967,clockwise,api_error,
+ascii_mech_240,relation,True,44.73051905632019,same,"same
+
+**Explanation:**
+
+The system consists of two vertical gear chains connected by a horizontal mesh between P and R.
+
+- Left chain: K ↔ M ↔ P ↔ Y (each ↔ is a mesh, reversing direction)
+- Right chain: R ↔ S ↔ W ↔ J (each ↔ is a mesh, reversing direction)
+- Cross connection: P >< R (mesh, reversing direction)
+
+All connections are direct meshes (no belts, so no same-direction transfers).
+
+Starting from R rotating clockwise (CW):
+
+- P is directly meshed with R → P rotates opposite to R → counterclockwise (CCW)
+- M is meshed with P → M rotates opposite to P → CW
+- K is meshed with M → K rotates opposite to M → CCW
+
+Thus, K rotates CCW and P rotates CCW → K and P rotate in the **same** direction (both opposite to R).
+
+The path from P to K involves two meshes (P–M and M–K) → even number of reversals → same direction as each other.",
+ascii_mech_241,direction,False,60.422760009765625,clockwise,api_error,
+ascii_mech_242,direction,False,60.53512477874756,counterclockwise,api_error,
+ascii_mech_243,direction,False,60.536362171173096,counterclockwise,api_error,
+ascii_mech_244,relation,True,45.76089692115784,same,"**Same**
+
+**Explanation of rotational relationships:**
+
+The system has the following meshed gear connections (all meshes reverse rotation direction, as indicated by '><' and 'v/^'):
+
+- V meshes with S (vertically)  
+- Z meshes with S (horizontally)  
+- S meshes with A (horizontally)  
+- Z meshes with P (vertically)  
+- S meshes with C (vertically)  
+- C meshes with D (vertically)  
+
+No belt connections ('==') are present, so every mesh reverses direction.
+
+Starting from gear Z rotating **clockwise**:
+
+- S (meshed with Z) rotates **counterclockwise** (1 reversal).  
+- A (meshed with S) rotates **clockwise** (2 reversals total from Z → same as Z).  
+- V (meshed with S) rotates **clockwise** (1 reversal from S → same as Z).  
+
+Thus, both V and A rotate **clockwise** — the **same** direction.
+
+Alternatively, the shortest path between V and A is V–S–A (two meshes → even number of reversals → same direction).",
+ascii_mech_245,relation,False,60.53155064582825,opposite,api_error,
+ascii_mech_246,relation,False,60.49432611465454,opposite,api_error,
+ascii_mech_247,relation,False,60.53382754325867,opposite,api_error,
+ascii_mech_248,relation,False,60.53388500213623,same,api_error,
+ascii_mech_249,relation,False,60.53541564941406,same,api_error,
+ascii_mech_250,direction,True,40.9826865196228,counterclockwise,"Gear P rotates **counterclockwise**.
+
+### Analysis of the gear train
+The system consists of two parallel vertical gear chains connected horizontally at one point:
+
+- Left chain (all vertically meshed, each mesh reverses direction):  
+  D ↔ S ↔ V ↔ M
+
+- Right chain (all vertically meshed):  
+  T ↔ Z ↔ L ↔ P
+
+- Horizontal connection (meshed with '><', reverses direction):  
+  V ↔ T
+
+M and Z are adjacent but have no '><' or other meshing symbol between them, so they are not connected. There are no belt connections ('=='), so every connection is a mesh that reverses rotational direction.
+
+### Direction tracing starting from T
+Assume gear T rotates **clockwise** (CW).
+
+- T (CW) meshes with V → V rotates **counterclockwise** (CCW).  
+- T (CW) meshes with Z → Z rotates **CCW**.  
+- Z (CCW) meshes with L → L rotates **CW**.  
+- L (CW) meshes with P → P rotates **CCW**.
+
+Alternatively, count the meshes along the only path from T to P:  
+T → Z → L → P  
+This path has 3 meshes (odd number) → overall direction reversal → P rotates opposite to T → **counterclockwise**.",
+ascii_mech_251,relation,False,60.53508901596069,same,api_error,
+ascii_mech_252,relation,False,60.534608602523804,opposite,api_error,
+ascii_mech_253,relation,False,60.5665283203125,opposite,api_error,
+ascii_mech_254,direction,True,53.08520007133484,counterclockwise,"counterclockwise
+
+Z is directly meshed with U (via the vertical v/^ symbols between their positions, indicating a meshed gear pair that reverses rotation direction).  
+
+All connections in the system using >< or v/^ are meshed gears, each reversing direction. There are no == belt connections preserving direction.  
+
+With one direct mesh between Z and U, a clockwise rotation of Z produces a counterclockwise rotation of U.  
+
+The horizontal mesh D><Z and other connections (e.g., Z to lower gears X/R, or the left chain F-W-D-Y) do not create additional paths or loops affecting the Z-U relationship, confirming the single reversal.",
+ascii_mech_255,direction,True,47.98193836212158,clockwise,"clockwise
+
+Gear J is directly meshed with gear F (via the >< symbol), so F rotates in the opposite direction from J.
+
+Given J rotates counterclockwise, F rotates clockwise.
+
+Gear U is connected to gear F via a belt (== symbols above and below), so U rotates in the same direction as F.
+
+Therefore, U rotates clockwise.
+
+No other connections affect the direction relationship between J and U (the vertical meshes to P/C/R and the belt to W are irrelevant to this path). There is one direction reversal (the mesh between F and J), resulting in U rotating opposite to J.",
+ascii_mech_256,relation,False,60.51583528518677,opposite,api_error,
+ascii_mech_257,relation,False,60.62614154815674,same,api_error,
+ascii_mech_258,relation,False,60.5055136680603,same,api_error,
+ascii_mech_259,direction,False,60.607807874679565,clockwise,api_error,
+ascii_mech_260,direction,False,60.534125328063965,counterclockwise,api_error,
+ascii_mech_261,relation,False,60.536269426345825,opposite,api_error,
+ascii_mech_262,direction,False,60.495399713516235,clockwise,api_error,
+ascii_mech_263,direction,False,60.5352201461792,clockwise,api_error,
+ascii_mech_264,relation,False,60.590025901794434,same,api_error,
+ascii_mech_265,relation,False,60.49028205871582,same,api_error,
+ascii_mech_266,relation,False,60.61834168434143,opposite,api_error,
+ascii_mech_267,direction,False,60.61240792274475,counterclockwise,api_error,
+ascii_mech_268,direction,False,60.53395700454712,clockwise,api_error,
+ascii_mech_269,relation,False,60.4226450920105,opposite,api_error,
+ascii_mech_270,relation,True,51.938701152801514,same,"The ASCII art depicts a gear train with the following meshed connections (all are direct meshings via '><' or 'v/^', so each connection reverses rotational direction):
+
+- Vertical chain on the left: D ↔ K ↔ B ↔ F  
+- Horizontal from F: F ↔ Z ↔ E  
+- Vertical down from Z: Z ↔ J  
+
+No belt connections ('==') are present, so there are no same-direction transfers.
+
+To determine the relative direction between B and Z, trace the shortest (and only relevant) path:  
+B ↔ F ↔ Z  
+
+This path has **2 meshings**:  
+- B to F: 1 reversal → F rotates opposite to B  
+- F to Z: 2nd reversal → Z rotates opposite to F, therefore **same as B**  
+
+Even number of reversals = same rotational direction.  
+(No loops exist in the train, so no conflicting directions.)
+
+If gear B rotates counterclockwise, gear Z also rotates counterclockwise.
+
+**Answer: same**",
+ascii_mech_271,direction,False,60.53164219856262,clockwise,api_error,
+ascii_mech_272,relation,True,54.64619326591492,same,"**Analysis of the gear system:**
+
+The relevant connection chain between gear V and gear S is:
+
+- Gear V is vertically meshed with gear F (v/^ symbols → direction reversal).  
+- Gear F is horizontally meshed with gear S (>< symbols → direction reversal).  
+
+This creates a path with **two meshed pairs** (V ↔ F ↔ S).  
+
+Each meshed connection reverses rotational direction, so:  
+- 1 reversal: opposite direction  
+- 2 reversals: same direction (reversal cancels out)  
+
+No belts ('==') lie directly in this path, and no other connections (such as the possible belt from F to T or mesh from T to L) create a conflicting loop that affects the V–F–S chain.
+
+**Conclusion:**  
+If gear V rotates clockwise, gear S also rotates clockwise.
+
+**Answer:** same",
+ascii_mech_273,relation,False,60.53129720687866,same,api_error,
+ascii_mech_274,direction,False,60.532161474227905,counterclockwise,api_error,
+ascii_mech_275,direction,True,33.13152599334717,clockwise,"Clockwise.
+
+**Explanation of rotational relationships:**
+
+- Gear D rotates counterclockwise (given).
+- D is directly meshed with P (via `><`), so P rotates in the opposite direction: clockwise.
+- P is directly meshed with T (via `v/^` connection), so T rotates opposite to P: counterclockwise.
+- T is directly meshed with X (via `v/^` connection), so X rotates opposite to T: clockwise.
+
+The path from D to X involves three meshed pairs (D–P, P–T, T–X). Each mesh reverses direction, and an odd number of reversals results in the opposite direction overall. No belt connections (`==`) are present, and no other paths or loops affect X.",
+ascii_mech_276,relation,False,60.533995389938354,opposite,api_error,
+ascii_mech_277,direction,True,42.3823447227478,counterclockwise,"counterclockwise
+
+The system consists of two vertical gear chains connected horizontally at gears T and Z:
+
+- Left chain: H ↔ J ↔ T ↔ L (each ↔ is a mesh, reversing direction)
+- Right chain: Z ↔ X ↔ V ↔ S (each ↔ is a mesh, reversing direction)
+- Horizontal mesh: T ↔ Z (reverses direction)
+
+All connections marked by '><' or 'v/^' are direct meshes that reverse rotation direction.
+
+The relevant path from Z to L is: Z (mesh) → T (mesh) → L.
+
+This path has **2 meshes** (even number). An even number of direction reversals results in the **same** rotation direction.
+
+Thus, if Z rotates counterclockwise, T rotates clockwise, and L rotates counterclockwise.",
+ascii_mech_278,relation,False,60.53585648536682,opposite,api_error,
+ascii_mech_279,relation,True,48.22191596031189,same,"same
+
+**Explanation:**
+
+Assuming gear W rotates clockwise:
+
+- W is meshed with K (vertical v/^ connection), so K rotates counterclockwise (direction reverses).
+- K is meshed with H (horizontal >< connection), so H rotates clockwise (direction reverses again).
+- K is also meshed with Y (vertical v/^ connection), so Y rotates clockwise (direction reverses again).
+
+H and Y both rotate clockwise, which means they rotate in the same direction as each other. 
+
+The path from H to Y goes through two meshed pairs (H–K and K–Y), an even number of direction reversals, confirming same-direction rotation.",
+ascii_mech_280,direction,False,60.53355550765991,clockwise,api_error,
+ascii_mech_281,direction,False,60.534292697906494,clockwise,api_error,
+ascii_mech_282,direction,True,52.24274921417236,counterclockwise,"counterclockwise
+
+Gear R is directly meshed with gear L via the vertical 'v/^' connection (down arrow from R meshing with up arrow from L).  
+
+Meshed gears always rotate in opposite directions.  
+
+Therefore, when gear L rotates clockwise, gear R rotates counterclockwise.  
+
+(All other connections—belts to F/J/P, meshes to Z/K, or horizontal mesh with J—do not alter the direct opposite-direction relationship between R and L.)",
+ascii_mech_283,direction,False,60.52193856239319,clockwise,api_error,
+ascii_mech_284,relation,True,52.449570417404175,opposite,opposite,
+ascii_mech_285,relation,False,60.53477168083191,opposite,api_error,
+ascii_mech_286,relation,False,60.535491943359375,opposite,api_error,
+ascii_mech_287,direction,True,48.98213815689087,clockwise,"clockwise
+
+Gear Z is directly meshed with gear W via the '><' connection. Meshed gears always rotate in opposite directions. Therefore, if gear W rotates counterclockwise, gear Z rotates clockwise.
+
+The vertical meshings (v/^ symbols) and other horizontal connections in the system do not alter this direct relationship between Z and W, as they involve separate gear pairs with consistent direction reversals and no conflicting loops that would prevent motion.",
+ascii_mech_288,direction,False,60.51689672470093,counterclockwise,api_error,
+ascii_mech_289,relation,False,60.423444747924805,opposite,api_error,
+ascii_mech_290,direction,False,60.532079458236694,counterclockwise,api_error,
+ascii_mech_291,relation,False,60.5377631187439,same,api_error,
+ascii_mech_292,relation,False,60.48297739028931,opposite,api_error,
+ascii_mech_293,relation,True,47.0816969871521,opposite,"opposite
+
+**Explanation of rotational relationships:**
+
+- All connections shown ('><' horizontal meshing and 'v/^' vertical meshing) are direct gear meshes. Each mesh reverses rotational direction.
+- Gear train layout:
+  - Vertical chain (left/center): U ↔ Z ↔ D ↔ V (four gears, three meshes).
+  - Horizontal from V: V ↔ K ↔ A.
+  - Vertical down from K: K ↔ W.
+- Starting from D rotating counterclockwise (CCW):
+  - Path to U: D → Z → U (2 meshes → even number of reversals → U rotates same direction as D → CCW).
+  - Path to W: D → V → K → W (3 meshes → odd number of reversals → W rotates opposite direction to D → clockwise, CW).
+- Therefore, U rotates CCW while W rotates CW → U and W rotate in opposite directions to each other.",
+ascii_mech_294,relation,False,60.501999855041504,same,api_error,
+ascii_mech_295,direction,False,60.53705978393555,counterclockwise,api_error,
+ascii_mech_296,direction,True,57.55975580215454,counterclockwise,"counterclockwise
+
+The system has a central gear train with three gears in mesh: P meshes with K (reverses direction), K meshes with L (reverses direction).  
+
+A chain of three meshed gears has two direction reversals overall, so the first and last gears (P and L) rotate in the **same** direction.  
+
+The side branches (L belted to S same direction → S meshed to F reverse; L meshed to W reverse → W meshed to J reverse; L meshed to C reverse) do not affect the P–K–L chain.  
+
+Therefore, if L rotates counterclockwise, P also rotates counterclockwise.",
+ascii_mech_297,direction,False,60.47558784484863,clockwise,api_error,
+ascii_mech_298,direction,False,60.534634590148926,counterclockwise,api_error,
+ascii_mech_299,direction,False,60.52939438819885,clockwise,api_error,
+ascii_mech_300,direction,False,60.53581881523132,clockwise,api_error,

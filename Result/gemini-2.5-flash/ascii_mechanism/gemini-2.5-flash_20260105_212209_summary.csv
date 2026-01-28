@@ -1,0 +1,1406 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_mech_001,direction,False,5.771296977996826,counterclockwise,"Gear R rotates clockwise.
+Gear X and Gear R are meshed, indicated by `><`. Meshed gears reverse the direction of rotation.
+Therefore, if Gear R rotates clockwise, Gear X rotates counter-clockwise.
+
+Gear X rotates counter-clockwise.",
+ascii_mech_002,relation,True,2.6511995792388916,same,Same,
+ascii_mech_003,relation,True,2.753967761993408,opposite,"Gear T rotates counterclockwise.
+Gear T and Gear W are meshed using the 'v/^' connection. Meshed gears reverse the direction of rotation.
+Therefore, if Gear T rotates counterclockwise, Gear W rotates clockwise.
+
+Comparing the rotation of Gear W (clockwise) and Gear T (counterclockwise), they rotate in 'opposite' directions.
+
+W and T rotate in the 'opposite' direction.",
+ascii_mech_004,direction,True,2.1263954639434814,clockwise,Gear J rotates clockwise.,
+ascii_mech_005,direction,True,5.154342174530029,clockwise,"Gear K rotates counterclockwise (CCW).
+Gear K is meshed with Gear S via the 'v/^' connection. Meshed gears reverse the direction of rotation.
+Therefore, if Gear K rotates counterclockwise, Gear S will rotate clockwise.
+
+Gear S rotates clockwise.",
+ascii_mech_006,relation,False,3.4812569618225098,opposite,Same,
+ascii_mech_007,direction,True,4.686041593551636,clockwise,"If gear T rotates counterclockwise, and it is directly meshed with gear F (indicated by the `*^*` and `*v*` symbols representing a meshed connection between them), then gear F will rotate in the opposite direction.
+
+Therefore, gear F rotates clockwise.",
+ascii_mech_008,direction,True,2.8919055461883545,clockwise,"If gear R rotates clockwise, the connection between R and J is a belt ('=='). A belt connection maintains the same direction of rotation. Therefore, gear J rotates clockwise.",
+ascii_mech_009,relation,True,2.8888604640960693,opposite,Opposite,
+ascii_mech_010,relation,True,2.14807391166687,opposite,Opposite,
+ascii_mech_011,direction,False,2.084771156311035,counterclockwise,Gear K rotates counter-clockwise.,
+ascii_mech_012,relation,False,3.0579469203948975,opposite,"Gear F rotates counterclockwise.
+
+1.  **F** rotates **Counterclockwise (CCW)**.
+2.  Gear F is meshed with Gear H (indicated by '><'). Meshed gears reverse direction.
+    Therefore, **H** rotates **Clockwise (CW)**.
+3.  Gear H is meshed with Gear A (indicated by 'v/^'). Meshed gears reverse direction.
+    Therefore, **A** rotates **Counterclockwise (CCW)**.
+
+Comparing the rotation of F (CCW) and A (CCW), they rotate in the same direction.
+
+same",
+ascii_mech_013,direction,False,3.277517795562744,counterclockwise,"Gear X rotates Clockwise (CW).
+Gear T and Gear X are meshed via the 'v^' symbol. Meshed gears reverse the direction of rotation.
+Therefore, if Gear X rotates Clockwise, Gear T rotates Counter-Clockwise.
+
+Gear T rotates Counter-Clockwise.",
+ascii_mech_014,direction,False,4.173156261444092,counterclockwise,"Gear Z rotates clockwise.
+The '><' symbol indicates that gear Z and gear L are meshed. Meshed gears reverse the direction of rotation.
+
+Therefore, if gear Z rotates clockwise, gear L will rotate counter-clockwise.
+
+Counter-clockwise",
+ascii_mech_015,relation,True,2.035639762878418,opposite,opposite,
+ascii_mech_016,direction,True,3.425931692123413,counterclockwise,Gear A rotates counterclockwise.,
+ascii_mech_017,direction,False,3.3786375522613525,clockwise,Counterclockwise,
+ascii_mech_018,relation,False,6.907763719558716,same,"Let's analyze the rotation step-by-step:
+
+1.  **Gear F** rotates **counterclockwise (CCW)**.
+2.  **Gear F**",
+ascii_mech_019,direction,True,2.199259042739868,clockwise,Gear P rotates clockwise.,
+ascii_mech_020,direction,False,2.7088663578033447,counterclockwise,Clockwise,
+ascii_mech_021,relation,True,2.664285898208618,same,Same,
+ascii_mech_022,relation,True,2.380011558532715,opposite,opposite,
+ascii_mech_023,direction,False,2.6889147758483887,counterclockwise,Gear R rotates counter-clockwise.,
+ascii_mech_024,direction,True,2.447080135345459,clockwise,"Gear D is meshed with gear V. Meshed gears reverse the direction of rotation.
+If gear D rotates counterclockwise, then gear V rotates clockwise.
+
+Gear V rotates clockwise.",
+ascii_mech_025,direction,False,4.1392152309417725,counterclockwise,"If gear V rotates clockwise, it is meshed with gear D via the `*v*` and `*^*` symbols. Meshed gears reverse the direction of rotation.
+
+Therefore, if V rotates clockwise, D will rotate counter-clockwise.
+
+**Counter-clockwise**",
+ascii_mech_026,direction,False,2.2258355617523193,counterclockwise,"Gear Y rotates Clockwise (CW).
+Gear Y is meshed with Gear E ('v/^' indicates meshed gears, reversing direction).
+Therefore, Gear E rotates Counter-Clockwise (CCW).
+Gear E is meshed with Gear P ('>' indicates meshed gears, reversing direction).
+Therefore, Gear P rotates Clockwise (CW).
+
+Gear P rotates Clockwise.",
+ascii_mech_027,relation,True,3.9432811737060547,opposite,C and A rotate in the 'opposite' direction.,
+ascii_mech_028,relation,True,2.1234686374664307,opposite,opposite,
+ascii_mech_029,direction,False,6.093533277511597,counterclockwise,"If gear C rotates clockwise:
+
+1.  Gear C is meshed with gear K (`* C *><* K *`). Meshed gears reverse direction.
+    If C is Clockwise, then K rotates Counter-Clockwise.
+
+2.  Gear K is meshed with gear W (indicated by the `*v*` and `*^*` meshing symbols between them). Meshed gears reverse direction.
+    If K is Counter-Clockwise, then W rotates Clockwise.
+
+Gear W rotates clockwise.",
+ascii_mech_030,relation,True,1.7578480243682861,opposite,opposite,
+ascii_mech_031,relation,True,2.9705703258514404,same,"If gear C rotates counterclockwise:
+
+1.  **C and J:** `* C *><* J *`
+    The `><` symbol indicates meshed gears. If C rotates counterclockwise, J rotates in the opposite direction (clockwise).
+
+2.  **C and M:**
+    ` *v*`
+    ` *^*`
+    These symbols indicate meshed gears. If C rotates counterclockwise, M rotates in the opposite direction (clockwise).
+
+Both J and M rotate clockwise. Therefore, they rotate in the 'same' direction.
+
+same",
+ascii_mech_032,direction,True,4.447264194488525,clockwise,"If gear M rotates counterclockwise, then:
+
+1.  Gear M `><` Gear R: These gears are meshed. Meshed gears reverse the direction of rotation.
+2.  Since M rotates counterclockwise, gear R will rotate clockwise.",
+ascii_mech_033,relation,True,2.685373306274414,opposite,"Gears W and F are connected by '><', which indicates meshed gears. Meshed gears always rotate in opposite directions.
+If gear W rotates counterclockwise, gear F will rotate clockwise.
+
+Therefore, gears F and W rotate in the **opposite** direction.",
+ascii_mech_034,relation,True,3.767975330352783,opposite,B and R rotate in the 'opposite' direction.,
+ascii_mech_035,direction,True,4.789457082748413,counterclockwise,"Gear V is connected to gear M by a '==' symbol, which indicates a belt connection. A belt connection maintains the same direction of rotation.
+
+If gear V rotates counterclockwise, then gear M, being connected by a belt, will also rotate counterclockwise.
+
+Counterclockwise",
+ascii_mech_036,direction,False,2.7301080226898193,counterclockwise,"Gear T rotates clockwise.
+Gear T is meshed with gear W (indicated by `v/^`). Meshed gears reverse direction. So, gear W rotates counter-clockwise.
+Gear W is meshed with gear K (indicated by `v/^`). Meshed gears reverse direction. So, gear K rotates clockwise.
+
+Gear K rotates clockwise.",
+ascii_mech_037,direction,False,4.156595230102539,counterclockwise,Gear S rotates clockwise.,
+ascii_mech_038,direction,False,2.4822750091552734,counterclockwise,"Gear E rotates clockwise.
+Gear E and Gear Y are connected by '><', which indicates meshed gears. Meshed gears reverse the direction of rotation.
+Therefore, if Gear E rotates clockwise, Gear Y will rotate counter-clockwise.
+
+Gear Y rotates counter-clockwise.",
+ascii_mech_039,relation,True,2.21328067779541,same,same,
+ascii_mech_040,direction,True,2.399392604827881,clockwise,"Gear B rotates clockwise (CW).
+Gear B is meshed with Gear K (`><`). Meshed gears reverse direction. So, Gear K rotates counter-clockwise (CCW).
+Gear K is meshed with Gear L (`*v*` / `*^*`). Meshed gears reverse direction. So, Gear L rotates clockwise (CW).
+
+Gear L rotates clockwise.",
+ascii_mech_041,direction,False,2.417039632797241,counterclockwise,"Gear M rotates clockwise.
+M and A are meshed (M >< A), so A rotates counter-clockwise.
+A and S are meshed (A *v*^ S), so S rotates clockwise.
+
+Gear S rotates clockwise.",
+ascii_mech_042,direction,True,4.885962724685669,clockwise,Clockwise,
+ascii_mech_043,relation,False,6.3151795864105225,opposite,"Let's analyze the rotational directions step-by-step:
+
+1.  **Gear G** rotates **Clockwise (CW)** (given).
+2.  **Gear G**",
+ascii_mech_044,relation,False,6.732860088348389,opposite,"Let's analyze the rotation directions:
+
+1.  **Gear T rotation:** Counterclockwise (CCW)
+2.  **Gear T and Gear Z connection:** `T *><*",
+ascii_mech_045,relation,True,3.1241555213928223,opposite,Opposite,
+ascii_mech_046,direction,False,6.249336004257202,counterclockwise,"Gear M rotates clockwise.
+Gear U and Gear M are meshed, indicated by `><`. Meshed gears reverse the direction of rotation.
+
+Therefore, if Gear M rotates clockwise, Gear U rotates counter-clockwise.
+
+Your answer:
+Counter-clockwise",
+ascii_mech_047,relation,True,3.494079113006592,opposite,"Let's trace the rotation:
+
+1.  **Gear E** rotates **counterclockwise** (given).
+2.  Gear E is meshed with Gear D (indicated by `v/^`). Meshed gears rotate in opposite directions.
+    Therefore, **Gear D** rotates **clockwise**.
+3.  Gear D is connected to Gear Z by a belt (indicated by `==`). Belt connections maintain the same direction of rotation.
+    Therefore, **Gear Z** rotates **clockwise**.
+
+Comparing Gear Z (clockwise) and Gear E (counterclockwise), they rotate in **opposite** directions.",
+ascii_mech_048,relation,True,2.541060209274292,opposite,Opposite,
+ascii_mech_049,relation,True,2.6823184490203857,opposite,Gears S and W rotate in the 'opposite' direction.,
+ascii_mech_050,relation,True,3.993368148803711,same,Same,
+ascii_mech_051,direction,True,1.9890635013580322,counterclockwise,Gear C rotates counterclockwise.,
+ascii_mech_052,relation,True,3.722105026245117,same,Same,
+ascii_mech_053,direction,True,4.147576570510864,clockwise,Clockwise,
+ascii_mech_054,direction,False,2.6716434955596924,counterclockwise,Gear P rotates counter-clockwise.,
+ascii_mech_055,direction,True,6.454993724822998,counterclockwise,"1.  **Gear P:** Rotates Counterclockwise (CCW).
+2.  **P and M:** Gear P is meshed with Gear M (indicated by `><`). Meshed",
+ascii_mech_056,direction,True,2.275529384613037,clockwise,"Gear F rotates counterclockwise.
+Gears A and F are connected by '><', which signifies meshed gears. Meshed gears reverse the direction of rotation.
+Therefore, if gear F rotates counterclockwise, gear A will rotate in the opposite direction.
+
+Gear A rotates clockwise.",
+ascii_mech_057,direction,False,3.2235829830169678,counterclockwise,Counter-clockwise,
+ascii_mech_058,relation,True,2.208754539489746,same,same,
+ascii_mech_059,relation,True,2.346791982650757,same,Same,
+ascii_mech_060,direction,True,2.38211989402771,clockwise,"Gear F rotates counterclockwise.
+The connection between F and G is indicated by `v^`, which signifies meshed gears.
+When two gears mesh, they rotate in opposite directions.
+
+Therefore, if F rotates counterclockwise, G rotates clockwise.
+
+G rotates clockwise.",
+ascii_mech_061,direction,True,2.798992395401001,counterclockwise,"Gear V rotates counterclockwise.
+The connection between V and M is a meshed gear connection (`*^*` and `*v*`), which reverses the direction. So, if V is counterclockwise, M rotates clockwise.
+The connection between M and S is also a meshed gear connection (`*^*` and `*v*`), which reverses the direction. So, if M is clockwise, S rotates counterclockwise.
+
+Gear S rotates counterclockwise.",
+ascii_mech_062,direction,True,3.5413296222686768,clockwise,"Gear K and gear X are meshed (indicated by `*v*` and `*^*`). Meshed gears reverse the direction of rotation.
+
+If gear K rotates counterclockwise, then gear X will rotate in the opposite direction.
+
+Therefore, gear X rotates clockwise.",
+ascii_mech_063,relation,False,3.1157889366149902,opposite,"W: Counterclockwise (given)
+W >< A: Meshed gears. If W is counterclockwise, A is clockwise.
+A v/^ L: Meshed gears. If A is clockwise, L is counterclockwise.
+
+W: Counterclockwise
+L: Counterclockwise
+
+W and L rotate in the same direction.",
+ascii_mech_064,relation,True,2.768556594848633,opposite,"Gear A and Gear T are connected by a meshed gear symbol '><'. Meshed gears always rotate in opposite directions.
+If A rotates counterclockwise, T will rotate clockwise.
+Therefore, gears T and A rotate in the **opposite** direction.",
+ascii_mech_065,direction,True,3.429791212081909,counterclockwise,Gear A rotates counterclockwise.,
+ascii_mech_066,direction,True,3.330425500869751,clockwise,"Gear U rotates clockwise.
+Gear U and Gear D are meshed (`><`). Meshed gears reverse direction. So, Gear D rotates counter-clockwise.
+Gear D and Gear R are meshed (`v/^`). Meshed gears reverse direction. So, Gear R rotates opposite to Gear D. Gear R rotates clockwise.
+
+Clockwise",
+ascii_mech_067,relation,True,4.509571552276611,opposite,Opposite,
+ascii_mech_068,direction,False,3.837448835372925,counterclockwise,"Gear D rotates clockwise (CW).
+Gear D and Gear E are meshed ('><'), so their directions are opposite. If D is CW, E is counter-clockwise (CCW).
+Gear E and Gear P are meshed ('v/^'), so their directions are opposite. If E is CCW, P is clockwise (CW).
+
+Gear P rotates clockwise.",
+ascii_mech_069,direction,True,3.0992212295532227,clockwise,Gear S rotates clockwise.,
+ascii_mech_070,relation,True,1.9182400703430176,opposite,Gears W and C rotate in the 'opposite' direction.,
+ascii_mech_071,relation,True,2.0340957641601562,same,Same,
+ascii_mech_072,relation,True,2.176109790802002,same,Same,
+ascii_mech_073,relation,False,2.490405797958374,opposite,"Gear G rotates Counterclockwise (CCW).
+Gear G is meshed with Gear Z ('><'), so Gear Z rotates Clockwise (CW).
+Gear Z is meshed with Gear X ('v/^'), so Gear X rotates Counterclockwise (CCW).
+
+Therefore, gears X and G rotate in the 'same' direction.",
+ascii_mech_074,relation,True,2.074145555496216,opposite,Opposite,
+ascii_mech_075,direction,False,2.2413830757141113,counterclockwise,"If gear C rotates clockwise, gear R rotates counter-clockwise.",
+ascii_mech_076,relation,True,4.060244083404541,same,same,
+ascii_mech_077,relation,True,2.1596100330352783,same,Same,
+ascii_mech_078,direction,False,2.4086291790008545,counterclockwise,"Gear V rotates clockwise.
+Gear V is meshed with Gear Y (indicated by the 'v/^' connection). Meshed gears reverse the direction of rotation.
+Therefore, Gear Y rotates counter-clockwise.",
+ascii_mech_079,direction,True,3.967914342880249,counterclockwise,Counterclockwise,
+ascii_mech_080,direction,True,3.3248584270477295,clockwise,"If gear E rotates counterclockwise, gear W rotates clockwise.",
+ascii_mech_081,direction,False,2.7178754806518555,counterclockwise,Counter-Clockwise,
+ascii_mech_082,relation,False,5.870721340179443,opposite,"1.  Gear Z rotates counterclockwise (CCW).
+2.  Gear Z and Gear R are meshed (`><`). When two gears are meshed, their rotation directions",
+ascii_mech_083,relation,True,4.169426918029785,opposite,opposite,
+ascii_mech_084,direction,True,3.540440559387207,clockwise,"If gear C rotates counterclockwise, its bottom tooth (represented by 'v') moves to the right.
+This tooth meshes with the top tooth of gear L (represented by '^').
+Since they are meshed, the rightward movement of C's bottom tooth will push L's top tooth to the left.
+For L's top tooth to move to the left, gear L must rotate clockwise.
+
+Gear L rotates clockwise.",
+ascii_mech_085,direction,True,3.24267315864563,clockwise,"Gear E rotates counterclockwise.
+The connection between E and H is indicated by `*^*` and `*v*`, which signifies a meshed gear connection. Meshed gears reverse the direction of rotation.
+Therefore, if gear E rotates counterclockwise, gear H will rotate clockwise.
+
+Gear H rotates clockwise.",
+ascii_mech_086,direction,False,5.535699844360352,counterclockwise,"If gear R rotates clockwise:
+1.  Gear R is meshed with gear E, indicated by `><`.
+2.  Meshed gears reverse the direction of rotation.
+
+Therefore, gear E rotates counter-clockwise.",
+ascii_mech_087,direction,False,3.302993059158325,counterclockwise,Gear W rotates Counter-Clockwise.,
+ascii_mech_088,direction,False,6.7276530265808105,clockwise,"Gear J rotates Counterclockwise.
+
+The connection between Gear J and Gear U is indicated by the `*v*` and `*^*` symbols, which signify meshed gears. Meshed gears",
+ascii_mech_089,direction,False,3.2571287155151367,counterclockwise,"If gear X rotates clockwise, then gear Y rotates counter-clockwise.",
+ascii_mech_090,relation,False,2.9166667461395264,opposite,same,
+ascii_mech_091,direction,False,2.0522665977478027,counterclockwise,Gear P rotates clockwise.,
+ascii_mech_092,direction,False,5.218798637390137,counterclockwise,"Gear G rotates clockwise.
+The connection between gear G and gear F is indicated by `*v*` and `*^*`, which signifies meshed gears.
+Meshed gears reverse the direction of rotation.
+Therefore, if gear G rotates clockwise, gear F will rotate in the opposite direction.
+
+Gear F rotates counter-clockwise.",
+ascii_mech_093,direction,True,3.4865458011627197,counterclockwise,"Gear S rotates counterclockwise.
+The connection between Gear S and Gear F is a '==' (belt connection).
+According to the legend, '==' (belt connection) maintains the same rotation direction.
+Therefore, Gear F rotates counterclockwise.",
+ascii_mech_094,relation,True,2.2699084281921387,same,Same,
+ascii_mech_095,direction,False,2.6550889015197754,counterclockwise,"Gear Y rotates clockwise.
+The connection `><` between gear Y and gear F indicates meshed gears, which reverse the direction of rotation.
+Therefore, if gear Y rotates clockwise, gear F rotates counter-clockwise.
+
+Gear F rotates counter-clockwise.",
+ascii_mech_096,direction,True,2.320129632949829,clockwise,"Gear Z is meshed with gear X (indicated by '><'). Meshed gears reverse the direction of rotation.
+If gear Z rotates counterclockwise, then gear X will rotate in the opposite direction.
+
+Gear X rotates clockwise.",
+ascii_mech_097,direction,True,2.361487627029419,clockwise,"Gear G rotates clockwise.
+G and J are meshed ('><'), so J rotates counter-clockwise.
+J and M are meshed ('v/^'), so M rotates clockwise.
+
+Gear M rotates clockwise.",
+ascii_mech_098,direction,False,5.701900243759155,clockwise,"Gear R rotates counterclockwise.
+
+1.  **R to E connection:** `R *><* E` indicates meshed gears. Meshed gears reverse the direction of rotation.
+    *   If R is Counterclockwise, then E rotates Clockwise.
+2.  **E to G connection:** `*v*` indicates meshed gears. Meshed gears reverse the direction of rotation.
+    *   If E is Clockwise, then G rotates Counterclockwise.
+
+Therefore, gear G rotates counterclockwise.",
+ascii_mech_099,direction,True,3.1634397506713867,clockwise,"Gear T rotates counterclockwise.
+The connection between gear T and gear B is indicated by `*v*` and `*^*`, which signifies meshed gears according to the legend ('v/^' indicates meshed gears, reversing direction).
+Since gear T is meshed with gear B, their directions of rotation will be opposite.
+
+If gear T rotates counterclockwise, then gear B will rotate clockwise.",
+ascii_mech_100,relation,True,3.14882755279541,opposite,Opposite,
+ascii_mech_101,relation,False,3.8640782833099365,opposite,Same,
+ascii_mech_102,direction,True,3.9540398120880127,clockwise,"Gear E rotates Clockwise (CW).
+Gear E meshes with Gear W (`*v*` / `*^*`), so Gear W rotates Counter-Clockwise (CCW).
+Gear W is connected to Gear Z by a belt (`==`), so Gear Z rotates Counter-Clockwise (CCW).
+Gear Z meshes with Gear C (`*v*` / `*^*`), so Gear C rotates Clockwise (CW).
+
+Gear C rotates Clockwise.",
+ascii_mech_103,direction,False,2.3385567665100098,counterclockwise,"Gear W rotates Clockwise.
+Gear W and Gear L are connected by meshed gears ('><'). Meshed gears reverse the direction of rotation.
+Therefore, if Gear W rotates Clockwise, Gear L will rotate Counter-Clockwise.
+
+Answer: Counter-Clockwise",
+ascii_mech_104,relation,False,4.750325441360474,opposite,"J (CCW)
+J `><` E (Meshed gears reverse direction)
+E (CW)
+
+E `v/^` A (Meshed gears reverse direction)
+A (CCW)
+
+A `==` R (Belt connection maintains direction)
+R (CCW)
+
+Both J and R rotate counterclockwise. Therefore, they rotate in the same direction.
+
+same",
+ascii_mech_105,relation,True,2.434887647628784,opposite,E and F rotate in the 'opposite' direction.,
+ascii_mech_106,relation,True,3.496600389480591,opposite,"If gear G rotates clockwise:
+
+1.  **G (CW)** meshes with **M** via 'v/^'. Meshed gears reverse direction. So, **M rotates counter-clockwise (CCW)**.
+2.  **M (CCW)** meshes with **D** via '><'. Meshed gears reverse direction. So, **D rotates clockwise (CW)**.
+
+Comparing M (CCW) and D (CW), they rotate in **opposite** directions.",
+ascii_mech_107,direction,False,4.885616779327393,counterclockwise,"If gear G rotates clockwise:
+1.  Gear G (clockwise) meshes with gear K via the 'v'/'^' connection. Meshed gears reverse direction.
+    Therefore, gear K rotates counter-clockwise.
+2.  Gear K (counter-clockwise) is connected to gear R via a belt ('=='). Belt connections maintain the same direction.
+    Therefore, gear R rotates counter-clockwise.
+
+Gear R rotates counter-clockwise.",
+ascii_mech_108,direction,False,5.960491180419922,counterclockwise,"Let's trace the rotation starting from Gear V.
+
+1.  **Gear V rotates Clockwise (CW).**
+
+2.  **V meshed with the gear above it (let",
+ascii_mech_109,relation,True,3.37760066986084,opposite,"Gear H rotates clockwise (CW).
+
+1.  **H to K:** H and K are meshed (`K*><*H`). If H is CW, K rotates Counter-Clockwise (CCW).
+2.  **K to E:** K and E are belt-connected (`E*==*K`). If K is CCW, E rotates CCW.
+    *   **Gear E rotates CCW.**
+
+3.  **H to M:** H and M are vertically meshed (`H *v*` and `*^* M`). If H is CW, M rotates Counter-Clockwise (CCW).
+4.  **M to B:** M and B are meshed (`B*><*M`). If M is CCW, B rotates Clockwise (CW).
+    *   **Gear B rotates CW.**
+
+Gear E rotates CCW and Gear B rotates CW. Therefore, they rotate in opposite directions.
+
+opposite",
+ascii_mech_110,direction,True,2.708754777908325,counterclockwise,"Gear G rotates Counterclockwise (CCW).
+Gear G is meshed with Gear W ('G >< W'). Meshed gears reverse direction.
+Therefore, Gear W rotates Clockwise (CW).
+Gear W is meshed with Gear T ('W >< T'). Meshed gears reverse direction.
+Therefore, Gear T rotates Counterclockwise (CCW).
+
+Gear T rotates counterclockwise.",
+ascii_mech_111,relation,True,2.346867799758911,opposite,Opposite,
+ascii_mech_112,direction,False,6.271785497665405,counterclockwise,"Let's trace the rotation from gear R to gear T:
+
+1.  **R to E:** Gear R is horizontally meshed with gear E (`><`). Meshed gears reverse direction",
+ascii_mech_113,relation,True,3.7744534015655518,same,Same,
+ascii_mech_114,relation,True,3.44490647315979,opposite,Opposite,
+ascii_mech_115,relation,False,5.863417148590088,opposite,"If gear X rotates counterclockwise, then:
+
+1.  **X to P connection:** Gear X's top `*^*` is connected by a belt (`==`) to gear P",
+ascii_mech_116,relation,True,4.752073049545288,opposite,"Let's trace the rotation:
+
+1.  **Gear D** rotates Clockwise (CW) as given.
+
+2.  **Connection D to A:** The `v/^` symbol indicates meshed gears.
+    If D (top gear) rotates CW, then A (bottom gear) will rotate Counter-Clockwise (CCW).
+
+3.  **Connection A to M:** The `><` symbol indicates meshed gears.
+    If A rotates CCW, then M will rotate Clockwise (CW).
+
+4.  **Connection D to S:** The `><` symbol indicates meshed gears.
+    If D rotates CW, then S will rotate Counter-Clockwise (CCW).
+
+Comparing M and S:
+*   Gear M rotates Clockwise (CW).
+*   Gear S rotates Counter-Clockwise (CCW).
+
+Therefore, gears M and S rotate in the **opposite** direction.",
+ascii_mech_117,relation,False,5.3776633739471436,opposite,"If gear R rotates clockwise:
+
+1.  **R >< Y**: R and Y are meshed gears. If R is clockwise, Y rotates counter-clockwise.
+2.  **Y == G**: Y and G are connected by a belt. If Y is counter-clockwise, G rotates counter-clockwise.
+
+Now for S:
+
+1.  **R >< Y**: R and Y are meshed gears. If R is clockwise, Y rotates counter-clockwise.
+2.  **Y v T**: Y and T are meshed gears. If Y is counter-clockwise, T rotates clockwise.
+3.  **T == V**: T and V are connected by a belt. If T is clockwise, V rotates clockwise.
+4.  **V v S**: V and S are meshed gears. If V is clockwise, S rotates counter-clockwise.
+
+Both gear G and gear S rotate counter-clockwise. Therefore, they rotate in the 'same' direction.
+
+same",
+ascii_mech_118,direction,False,3.6771116256713867,counterclockwise,"If gear C rotates clockwise, and it is meshed with gear F (indicated by `v^`), then gear F will rotate **Counter-Clockwise**.",
+ascii_mech_119,direction,True,4.750022649765015,clockwise,"Gear H rotates Clockwise (CW).
+
+1.  **Gear H** is meshed with **Gear M** (indicated by `v/^`). Meshed gears reverse direction.
+    If H is CW, then M rotates Counter-Clockwise (CCW).
+
+2.  **Gear M** is meshed with **Gear Y** (indicated by `><`). Meshed gears reverse direction.
+    If M is CCW, then Y rotates Clockwise (CW).
+
+Therefore, gear Y rotates clockwise.",
+ascii_mech_120,direction,False,3.020336627960205,counterclockwise,"Gear W (clockwise) is meshed with gear L ('><').
+Meshed gears reverse the direction of rotation.
+Therefore, if gear W rotates clockwise, gear L rotates **counter-clockwise**.",
+ascii_mech_121,relation,True,4.830945014953613,same,"Gears V and S are meshed (`><`), so if S rotates counterclockwise, V rotates clockwise.
+Gears S and A are meshed (`><`), so if S rotates counterclockwise, A rotates clockwise.
+
+Since both V and A rotate clockwise, they rotate in the same direction.
+
+Your answer: same",
+ascii_mech_122,relation,True,2.9729247093200684,same,Both gears Z and K rotate in the **same** direction.,
+ascii_mech_123,relation,False,6.051681280136108,opposite,"Let's analyze the rotational directions:
+
+1.  **Gear K** rotates **Counterclockwise (CCW)**.
+2.  **Gear K** is meshed with **Gear B",
+ascii_mech_124,relation,True,2.4451112747192383,opposite,Opposite,
+ascii_mech_125,direction,True,5.511303186416626,clockwise,"Let's trace the rotational relationships step by step:
+
+1.  **Gear R rotates clockwise (CW).**
+
+2.  **R >< Z:** Gear R is meshed with",
+ascii_mech_126,relation,True,4.698634386062622,same,"If gear V rotates counterclockwise (CCW):
+
+1.  **V to W**: `V >< W` indicates meshed gears. Meshed gears reverse direction.
+    *   If V is CCW, then W rotates clockwise (CW).
+
+2.  **V to Z**: `V *^* Z` indicates meshed gears. Meshed gears reverse direction.
+    *   If V is CCW, then Z rotates clockwise (CW).
+
+Both W and Z rotate clockwise. Therefore, gears W and Z rotate in the **same** direction.",
+ascii_mech_127,direction,False,2.9436135292053223,counterclockwise,"If gear M rotates clockwise:
+1.  **M >< Z:** M and Z are meshed gears ('><'). Meshed gears reverse direction.
+    *   If M is Clockwise (CW), then Z is Counter-Clockwise (CCW).
+2.  **Z == F:** Z and F are connected by a belt ('=='). Belt connections maintain the same direction.
+    *   If Z is CCW, then F is CCW.
+3.  **F == K:** F and K are connected by a belt ('=='). Belt connections maintain the same direction.
+    *   If F is CCW, then K is CCW.
+
+Therefore, gear K rotates counter-clockwise.",
+ascii_mech_128,direction,True,2.361398220062256,clockwise,"Gear J rotates counterclockwise.
+Gear J and Gear Z are connected by '><', which indicates meshed gears.
+Meshed gears reverse the direction of rotation.
+
+Therefore, if gear J rotates counterclockwise, gear Z rotates clockwise.",
+ascii_mech_129,direction,False,5.920463562011719,clockwise,"Let's analyze the rotational relationships step by step:
+
+1.  **Gear T** rotates **counterclockwise (CCW)**.
+
+2.  **Gear T** is connected",
+ascii_mech_130,relation,True,4.120618581771851,opposite,Gears S and B rotate in 'opposite' directions.,
+ascii_mech_131,direction,True,2.1000418663024902,clockwise,"Gear B (CCW) >< Gear T (CW)
+
+Gear T rotates clockwise.",
+ascii_mech_132,relation,True,3.678680896759033,same,"If gear X rotates clockwise:
+
+1.  **X** (CW) '><' **S** (Meshed: reverses direction) -> **S** is **CCW**
+2.  **S** (CCW) '><' **T** (Meshed: reverses direction) -> **T** is **CW**
+
+3.  **X** (CW) 'v/^' **U** (Meshed: reverses direction) -> **U** is **CCW**
+4.  **U** (CCW) 'v/^' **P** (Meshed: reverses direction) -> **P** is **CW**
+
+Both gear T and gear P rotate clockwise, which is the same direction as gear X.
+
+same",
+ascii_mech_133,direction,True,3.3715708255767822,counterclockwise,"Gear V rotates Counterclockwise (CCW).
+
+1.  **V and Y are meshed** (indicated by 'v/^'). Meshed gears reverse direction.
+    If V is CCW, then Y rotates Clockwise (CW).
+
+2.  **Y and C are meshed** (indicated by '><'). Meshed gears reverse direction.
+    If Y is CW, then C rotates Counterclockwise (CCW).
+
+Therefore, gear C rotates Counterclockwise.",
+ascii_mech_134,direction,False,2.9642579555511475,counterclockwise,"If gear V rotates clockwise, it is meshed with gear M (indicated by '><'). Meshed gears reverse the direction of rotation.
+Therefore, if gear V rotates clockwise, gear M rotates counter-clockwise.
+
+Answer: Counter-clockwise",
+ascii_mech_135,relation,False,6.087483644485474,same,"If gear P rotates counterclockwise (CCW):
+
+1.  **P to C connection:**
+    Gear P and Gear C are meshed ('v/^*' symbols). Meshed gears reverse the direction of rotation.
+    If P rotates CCW, then C rotates **clockwise (CW)**.
+
+2.  **P to Y to M to U connection:**
+    *   **P to Y:** Gears P and Y are meshed ('v/^*' symbols).
+        If P rotates CCW, then Y rotates **CW**.
+    *   **Y",
+ascii_mech_136,relation,True,2.1433184146881104,same,Same,
+ascii_mech_137,direction,False,5.532495021820068,counterclockwise,"If gear C rotates clockwise:
+1.  Gear C meshes with the gear directly above it (let's call it G_intermediate). Meshed gears reverse direction.
+    *   C (Clockwise) -> G_intermediate (Counter-Clockwise)
+2.  Gear G_intermediate meshes with gear D. Meshed gears reverse direction.
+    *   G_intermediate (Counter-Clockwise) -> D (Clockwise)
+
+Therefore, if gear C rotates clockwise, gear D rotates clockwise.",
+ascii_mech_138,relation,True,5.9845404624938965,opposite,"U rotates Counterclockwise (CCW).
+
+1.  **U and S:** Gear U is connected to gear S by `><`, which indicates meshed gears. Meshed gears rotate in opposite directions.
+    *   If U is CCW, then S rotates Clockwise (CW).
+
+2.  **S and C:** Gear S is connected to gear C by `v/^`, which also indicates meshed gears. Meshed gears rotate in opposite directions.
+    *   If S is CW, then C rotates Counterclockwise (CCW).
+
+Comparing the rotation of S and C:
+*   S rotates CW.
+*",
+ascii_mech_139,relation,True,2.238783359527588,same,Same,
+ascii_mech_140,relation,True,3.437990427017212,opposite,opposite,
+ascii_mech_141,relation,True,3.0933544635772705,opposite,"H (CCW)
+H `v/^` (meshed) -> next gear (CW)
+next gear `v/^` (meshed) -> next gear (CCW)
+next gear `v/^` (meshed) -> K (CW)
+
+Therefore, if H rotates counterclockwise, K rotates clockwise.
+H and K rotate in opposite directions.",
+ascii_mech_142,direction,False,3.8522515296936035,counterclockwise,"If gear W rotates clockwise:
+1.  W `><` T (meshed gears): T rotates counter-clockwise.
+2.  T `v/^` L (meshed gears): L rotates clockwise.
+3.  L `v/^` Y (meshed gears): Y rotates counter-clockwise.
+4.  Y `==` K (belt connection): K rotates counter-clockwise.
+5.  K `==` H (belt connection): H rotates counter-clockwise.
+
+Gear H rotates counter-clockwise.",
+ascii_mech_143,direction,True,4.103769779205322,clockwise,"Gear V rotates counterclockwise.
+Gear V is meshed with Gear C (indicated by `*v*` and `*^*`). Meshed gears reverse rotation direction.
+Therefore, Gear C rotates clockwise.
+Gear C is connected to Gear G by a belt (indicated by `==`). Belt connections maintain the same rotation direction.
+Therefore, Gear G rotates clockwise.",
+ascii_mech_144,relation,False,6.297911643981934,opposite,"Gear J rotates clockwise (CW).
+
+1.  **J to P:** Gears J and P are meshed (`><`). Meshed gears reverse direction.
+    If J is",
+ascii_mech_145,relation,False,2.8726770877838135,same,"If gear G rotates counterclockwise:
+
+1.  **G >< K**: G and K are meshed. If G is CCW, then K rotates Clockwise (CW).
+2.  **K == Y**: K and Y are belt-connected. If K is CW, then Y rotates Clockwise (CW).
+3.  **Y >< W**: Y and W are meshed. If Y is CW, then W rotates Counterclockwise (CCW).
+
+Comparing K (CW) and W (CCW), they rotate in opposite directions.
+
+opposite",
+ascii_mech_146,direction,False,2.450514316558838,counterclockwise,"Gear M (clockwise) -> meshed with A ('><') -> A (counter-clockwise)
+Gear A (counter-clockwise) -> meshed with B ('v/^') -> B (clockwise)
+Gear B (clockwise) -> meshed with Z ('v/^') -> Z (counter-clockwise)
+
+Gear Z rotates counter-clockwise.",
+ascii_mech_147,relation,False,5.890029430389404,opposite,"If gear J rotates counterclockwise:
+
+1.  **Gear J** (Counterclockwise) `><` **Gear K**: Meshed gears reverse direction.
+    Therefore, **Gear K",
+ascii_mech_148,direction,False,2.004798412322998,counterclockwise,"If gear X rotates clockwise, gear L rotates counter-clockwise.",
+ascii_mech_149,relation,True,2.6209678649902344,opposite,Opposite,
+ascii_mech_150,direction,True,5.877915859222412,clockwise,"Let's trace the rotation from gear Y to gear F:
+
+1.  **Gear Y to Gear Z:**
+    The connection between Y and Z is `*^* == *^*`, which represents a belt connection.
+    If gear Y rotates Counterclockwise (CCW), then gear Z also rotates Counterclockwise (CCW).
+
+2.  **Gear Z to Gear V:**
+    The connection between Z and V is indicated by `*^*` from Z meeting `*v*` from V. This represents meshed gears.
+    If gear Z rotates CCW, then gear V rotates Clockwise (CW).
+
+3.  **Gear V to Gear D:**
+    The connection between V and D is indicated by `*v*` from V meeting `",
+ascii_mech_151,direction,True,3.3506860733032227,clockwise,"Gear R rotates Counterclockwise (CCW).
+Gear J is meshed with Gear R (indicated by the `*v*` on R and `*^*` on J).
+When two gears mesh, their rotation direction is reversed.
+
+Therefore, if Gear R rotates Counterclockwise, Gear J rotates Clockwise.",
+ascii_mech_152,direction,True,5.337690591812134,clockwise,"Gear P rotates clockwise.
+Gear P is connected to Gear X by a belt (indicated by '==').
+Belt connections maintain the same direction of rotation.
+
+Therefore, if Gear P rotates clockwise, Gear X also rotates clockwise.
+
+Gear X rotates clockwise.",
+ascii_mech_153,relation,False,6.117493391036987,same,"If gear X rotates counterclockwise:
+
+1.  **X >< Z**: X and Z are meshed gears ('><' indicates meshing).
+    If X is Counterclockwise (CC",
+ascii_mech_154,relation,True,2.842818260192871,same,Same,
+ascii_mech_155,direction,False,3.6751058101654053,counterclockwise,"Gear J rotates Clockwise (CW).
+
+1.  J and K are meshed (`><`). If J is CW, K rotates Counter-Clockwise (CCW).
+2.  K and C are meshed (`v/^*`). If K is CCW, C rotates Clockwise (CW).
+3.  C and H are meshed (`v/^*`). If C is CW, H rotates Counter-Clockwise (CCW).
+
+Therefore, gear H rotates Counter-Clockwise.",
+ascii_mech_156,direction,False,2.879905939102173,counterclockwise,"If gear H rotates clockwise:
+
+1.  H and C are meshed ('v^'). Meshed gears reverse direction.
+    If H is Clockwise, then C is Counter-clockwise.
+
+2.  C and G are meshed ('v^'). Meshed gears reverse direction.
+    If C is Counter-clockwise, then G is Clockwise.
+
+3.  G and S are meshed ('>'). Meshed gears reverse direction.
+    If G is Clockwise, then S is Counter-clockwise.
+
+Gear S rotates counter-clockwise.",
+ascii_mech_157,relation,True,1.837890625,same,same,
+ascii_mech_158,relation,True,2.039881467819214,same,Same,
+ascii_mech_159,relation,True,1.9259331226348877,opposite,Opposite,
+ascii_mech_160,relation,True,3.574606418609619,same,Gears X and K rotate in the same direction.,
+ascii_mech_161,direction,True,1.8350305557250977,clockwise,"Gear Y rotates counterclockwise.
+Gear Y is meshed with gear B (`Y >< B`).
+Meshed gears reverse the direction of rotation.
+Therefore, if gear Y rotates counterclockwise, gear B rotates clockwise.
+
+Gear B rotates clockwise.",
+ascii_mech_162,direction,True,3.2760565280914307,counterclockwise,"Gear F rotates Counterclockwise (CCW).
+
+1.  Gear F is meshed with Gear V ('><'). Meshed gears reverse direction.
+    If F is CCW, then V is Clockwise (CW).
+
+2.  Gear V is meshed with Gear B ('v/^'). Meshed gears reverse direction.
+    If V is CW, then B is Counterclockwise (CCW).
+
+3.  Gear B is connected to Gear M by a belt ('=='). Belt connections maintain the same direction.
+    If B is CCW, then M is Counterclockwise (CCW).
+
+Therefore, gear M rotates Counterclockwise.",
+ascii_mech_163,direction,False,8.52825665473938,clockwise,"Gear E rotates counterclockwise.
+Gear E is meshed with Gear F via the `*^*` and `*v*` symbols. Meshed gears reverse the direction of rotation.",
+ascii_mech_164,relation,True,2.6324946880340576,opposite,Opposite,
+ascii_mech_165,direction,True,1.9257538318634033,clockwise,Gear U rotates Clockwise.,
+ascii_mech_166,relation,True,2.4227843284606934,same,Same,
+ascii_mech_167,relation,True,4.24509334564209,same,"G rotates counterclockwise (CCW).
+G is meshed with Z (G >< Z). Meshed gears reverse direction. So, Z rotates clockwise (CW).
+Z is meshed with R (Z >< R). Meshed gears reverse direction. So, R rotates counterclockwise (CCW).
+
+Therefore, G (CCW) and R (CCW) rotate in the same direction.
+
+same",
+ascii_mech_168,relation,True,4.913955926895142,same,"Gears L and B rotate in the **same** direction.
+
+Explanation:
+1.  **F (Clockwise)** meshes with B. Gear meshes reverse direction.
+    *   F (CW) -> B (Counter-Clockwise)
+2.  **B (Counter-Clockwise)** is connected to L via a belt ('=='). Belt connections maintain the same direction.
+    *   B (Counter-Clockwise) -> L (Counter-Clockwise)
+
+Therefore, both L and B rotate Counter-Clockwise, which means they rotate in the **same** direction.",
+ascii_mech_169,direction,False,4.764444828033447,counterclockwise,"Gear S rotates Clockwise (CW).
+
+1.  Gear S is connected to Gear J by a belt ('=='). Belt connections transmit rotation in the **same direction**.
+    Therefore, Gear J rotates Clockwise (CW).
+
+2.  Gear J is meshed with Gear B ('>'). Meshed gears transmit rotation in the **opposite direction**.
+    Therefore, Gear B rotates Counter-Clockwise (CCW).
+
+Gear B rotates Counter-Clockwise.",
+ascii_mech_170,relation,False,2.6048595905303955,opposite,Same,
+ascii_mech_171,direction,False,3.168800115585327,counterclockwise,"Gear F rotates clockwise (CW).
+F == T: Belt connection, so T rotates CW.
+T ^ L: Meshed gears, so L rotates in the opposite direction to T.
+Therefore, L rotates counter-clockwise.
+
+Gear L rotates counter-clockwise.",
+ascii_mech_172,relation,False,2.9082484245300293,same,Opposite,
+ascii_mech_173,relation,True,4.6346211433410645,opposite,opposite,
+ascii_mech_174,direction,False,6.222213506698608,counterclockwise,"1.  **Gear H** rotates Counterclockwise (given).
+2.  **Gear H** is meshed with **Gear F** (indicated by `><`). Meshed gears reverse the direction of rotation.
+    Therefore, **Gear F** rotates Clockwise.
+3.  **Gear F** is meshed with **",
+ascii_mech_175,direction,True,3.0322985649108887,clockwise,"Gear V rotates clockwise.
+Gear V meshes with Gear C (symbol 'v/^'). Meshed gears reverse direction.
+Therefore, Gear C rotates counter-clockwise.
+Gear C meshes with Gear D (symbol '><'). Meshed gears reverse direction.
+Therefore, Gear D rotates clockwise.",
+ascii_mech_176,direction,False,5.684077262878418,counterclockwise,"Gear E rotates Counterclockwise (CCW).
+
+1.  **E to W**: E and W are meshed gears (`v/^`). Meshed gears reverse direction.
+    If E is CCW, W rotates Clockwise (CW).
+2.  **W to V**: W and V are meshed gears (`><`). Meshed gears reverse direction.
+    If W is CW, V rotates Counterclockwise (CCW).
+3.  **V to C**: V and C are meshed gears (`><`). Meshed gears reverse direction.
+    If V is CCW, C rotates Clockwise (CW).
+
+Gear C rotates Clockwise.",
+ascii_mech_177,relation,False,6.075589179992676,opposite,"Let's trace the rotation:
+
+1.  **Gear D to Gear Z:**
+    *   The connection `*v*` from D to `*^*` to Z indicates mes",
+ascii_mech_178,direction,True,1.9228100776672363,clockwise,"Gear R (counterclockwise) `><` Gear D (meshed connection, reverses direction).
+
+Therefore, Gear D rotates clockwise.",
+ascii_mech_179,relation,False,7.083016633987427,opposite,"Let's analyze the connections step-by-step:
+
+1.  **Gear G to Gear P:**
+    *   The ASCII art shows `* G *` directly",
+ascii_mech_180,relation,False,3.086449146270752,opposite,Same,
+ascii_mech_181,relation,False,3.1527814865112305,same,Opposite,
+ascii_mech_182,direction,False,6.066942453384399,clockwise,"Let's trace the rotation starting from gear H:
+
+1.  **H and S connection**:
+    The line `*^* == ***    ***` connects the bottom of gear S (",
+ascii_mech_183,direction,True,3.4965555667877197,clockwise,"Gear S rotates Clockwise (CW).
+
+1.  **S >< W**: S is meshed with W. Meshed gears reverse direction.
+    If S is CW, then W is Counter-Clockwise (CCW).
+
+2.  **W v/ J**: W is meshed with J. Meshed gears reverse direction.
+    If W is CCW, then J is Clockwise (CW).
+
+3.  **J >< G**: J is meshed with G. Meshed gears reverse direction.
+    If J is CW, then G is Counter-Clockwise (CCW).
+
+Gear G rotates Counter-Clockwise.",
+ascii_mech_184,direction,True,3.344867467880249,clockwise,"Gear Z (Clockwise) -> Meshed ('v/^') -> Gear F (Counter-Clockwise)
+Gear F (Counter-Clockwise) -> Belt ('==') -> Gear W (Counter-Clockwise)
+Gear W (Counter-Clockwise) -> Meshed ('v/^') -> Gear K (Clockwise)
+
+Gear K rotates clockwise.",
+ascii_mech_185,relation,False,6.744935750961304,opposite,"Let's trace the rotation:
+
+1.  **Gear S** rotates Counterclockwise (CCW) (Given).
+2.  **S >< W**: S is mes",
+ascii_mech_186,relation,False,3.1439967155456543,opposite,"If gear F rotates counterclockwise:
+
+1.  **F >< C**: F is meshed with C. If F is CCW, C rotates in the **opposite** direction (CW).
+2.  **C v^ J**: C is meshed with J. If C is CW, J rotates in the **opposite** direction (CCW).
+3.  **J v^ H**: J is meshed with H. If J is CCW, H rotates in the **opposite** direction (CW).
+
+Therefore:
+Gear C rotates Clockwise (CW).
+Gear H rotates Clockwise (CW).
+
+Gears H and C rotate in the **same** direction.",
+ascii_mech_187,relation,True,4.444766044616699,same,"If gear F rotates counterclockwise:
+
+1.  **F to R:** F (CCW) is meshed with R (`><`). R rotates **clockwise**.
+2.  **R to V:** R (CW) is meshed with V (`v^*`). V rotates **counterclockwise**.
+
+3.  **F to D:** F (CCW) is meshed with D (`><`). D rotates **clockwise**.
+4.  **D to P:** D (CW) is meshed with P (`v^*`). P rotates **counterclockwise**.
+
+Both gear P and gear V rotate counterclockwise. Therefore, they rotate in the **same** direction.",
+ascii_mech_188,direction,True,4.418025255203247,clockwise,"Gear J rotates Clockwise (CW).
+
+1.  **J and H**: The `==` symbol indicates a belt connection between gear J and gear H. Belt connections maintain the same direction of rotation.
+    Therefore, gear H rotates Clockwise (CW).
+
+2.  **H and G**: The `v/^` symbols indicate a meshed gear connection between gear H and gear G. Meshed gears reverse the direction of rotation.
+    Since gear H rotates CW, gear G rotates Counter-Clockwise (CCW).
+
+3.  **G and F**: The `v/^` symbols indicate a meshed gear connection between gear G and gear F. Meshed gears reverse the direction of rotation.
+    Since gear G rotates CCW, gear F rotates Clockwise (CW).
+
+Gear F rotates Clockwise.",
+ascii_mech_189,direction,False,2.1300814151763916,counterclockwise,"Gear F (Clockwise) == Gear W (Clockwise) == Gear G (Clockwise)
+
+Gear G rotates Clockwise.",
+ascii_mech_190,relation,True,2.6807734966278076,opposite,opposite,
+ascii_mech_191,direction,False,3.0678484439849854,counterclockwise,"Gear Z (CW) --meshed--> Gear L (CCW) --belt--> Gear M (CCW)
+
+Gear M rotates Counter-Clockwise.",
+ascii_mech_192,relation,False,3.280364990234375,same,opposite,
+ascii_mech_193,relation,True,2.792958974838257,opposite,Gears L and K rotate in the 'opposite' direction.,
+ascii_mech_194,relation,True,3.5608930587768555,opposite,"Gear C rotates counterclockwise.
+
+1.  C is meshed with U (`* C *><* U *`). Meshed gears reverse direction.
+    If C is Counterclockwise, then U is Clockwise.
+2.  C is meshed with G (`* G *><* C *`). Meshed gears reverse direction.
+    If C is Counterclockwise, then G is Clockwise.
+3.  G is meshed with E (`* G *><* E *`). Meshed gears reverse direction.
+    If G is Clockwise, then E is Counterclockwise.
+
+Comparing U (Clockwise) and E (Counterclockwise), they rotate in opposite directions.
+
+opposite",
+ascii_mech_195,direction,True,2.5457849502563477,counterclockwise,"Gear X (CCW) >< Gear C (CW) v/^ Gear A (CCW)
+
+Gear A rotates counterclockwise.",
+ascii_mech_196,direction,True,2.9654345512390137,clockwise,"Gear J rotates clockwise.
+The connection between gear J and gear X is a belt ('=='), which means they rotate in the same direction.
+Therefore, gear X rotates clockwise.",
+ascii_mech_197,relation,True,4.0685412883758545,opposite,Gears F and Z rotate in the 'opposite' direction.,
+ascii_mech_198,relation,True,3.2731759548187256,same,Same,
+ascii_mech_199,direction,False,4.3770592212677,counterclockwise,"If gear Z rotates clockwise:
+
+1.  Gear L is meshed with gear Z (indicated by `><`).
+2.  Meshed gears reverse the direction of rotation.
+
+Therefore, if Z rotates clockwise, L will rotate **Counter-Clockwise**.",
+ascii_mech_200,relation,True,2.5824496746063232,opposite,Opposite,
+ascii_mech_201,relation,False,6.583476781845093,same,"If gear D rotates clockwise:
+
+1.  **D to H**:
+    *   Gear D (Clockwise) is connected by a belt (`==`) to gear M. Belt",
+ascii_mech_202,direction,True,5.060956001281738,clockwise,"If gear A rotates counterclockwise:
+
+1.  **Gear A** rotates **Counterclockwise (CCW)**.
+2.  **A >< S**: Gear A is meshed with gear S. Meshed gears reverse the direction of rotation.
+    *   If A is CCW, then S rotates **Clockwise (CW)**.
+3.  **S == Z**: Gear S is connected to gear Z by a belt. Belt connections maintain the same direction of rotation.
+    *   If S is CW, then Z rotates **Clockwise (CW)**.
+
+Therefore, gear Z rotates **Clockwise**.",
+ascii_mech_203,relation,False,5.769156455993652,same,"Here's the analysis:
+
+1.  **Gear L** rotates Counterclockwise (CCW).
+
+2.  **Path from L to H:**
+    *   L (CCW",
+ascii_mech_204,relation,False,4.3870720863342285,same,"Gear J rotates counterclockwise (CCW).
+
+**Path J to X:**
+1.  J (CCW) `==` B (belt connection) => B rotates **CCW**.
+2.  B (CCW) `==` A (belt connection) => A rotates **CCW**.
+3.  A (CCW) `*^*` `*v*` X (meshed gears) => X rotates **CW**.
+
+**Path J to H:**
+1.  J (CCW) `><` S (meshed gears) => S rotates **CW**.
+2.  S (CW) `==` E (belt connection) => E rotates **CW**.
+3.  E (CW) `*^*` `*v*` H (meshed gears) => H rotates **CCW**.
+
+Gear X rotates CW.
+Gear H rotates CCW.
+
+Therefore, gears X and H rotate in the 'opposite' direction.",
+ascii_mech_205,direction,True,4.597994089126587,clockwise,"If gear A rotates counterclockwise (CCW):
+
+1.  Gear A is meshed with Gear V ('><'). Meshed gears reverse direction.
+    Therefore, Gear V rotates clockwise (CW).
+2.  Gear V is connected to Gear H by a belt ('=='). Belt connections maintain the same direction.
+    Therefore, Gear H rotates clockwise (CW).
+
+Gear H rotates Clockwise.",
+ascii_mech_206,relation,True,2.24381160736084,opposite,Opposite,
+ascii_mech_207,direction,False,2.612048864364624,counterclockwise,"If gear W rotates clockwise, and it is meshed with gear A (indicated by `><`), then gear A will rotate in the opposite direction.
+
+Therefore, gear A rotates counter-clockwise.",
+ascii_mech_208,relation,True,3.7954800128936768,same,"If gear L rotates clockwise:
+
+1.  L (clockwise) is meshed with P ('><'). Therefore, P rotates counter-clockwise.
+2.  P (counter-clockwise) is meshed with W ('v^'). Therefore, W rotates clockwise.
+3.  P (counter-clockwise) is meshed with S ('v^'). Therefore, S rotates clockwise.
+
+Both W and S rotate clockwise.
+
+same",
+ascii_mech_209,direction,False,4.027321815490723,clockwise,Counterclockwise,
+ascii_mech_210,relation,False,2.900470018386841,same,Opposite,
+ascii_mech_211,relation,True,4.711606025695801,same,"If gear U rotates clockwise:
+
+1.  **U to Z**: U == Z (belt connection)
+    If U is Clockwise (CW), then Z is CW.
+2.  **Z to D**: Z and D are meshed gears (indicated by 'v/^').
+    If Z is CW, then D is Counter-Clockwise (CCW).
+3.  **D to K**: D >< K (meshed gears)
+    If D is CCW, then K is CW.
+4.  **K to H**: K and H are meshed gears (indicated by 'v/^').
+    If K is CW, then H is CCW.
+
+So, if U is CW:
+- D is CCW.
+- H is CCW.
+
+Comparing D and H: Both D and H rotate CCW.
+
+Therefore, gears D and H rotate in the 'same' direction.",
+ascii_mech_212,direction,True,3.5282294750213623,clockwise,Clockwise,
+ascii_mech_213,relation,False,6.1400465965271,opposite,"Let's trace the rotation starting from gear X.
+
+1.  **X to A**: X and A are connected by 'v/^', indicating meshed gears.
+    If X",
+ascii_mech_214,direction,True,3.6111371517181396,clockwise,"Gear J rotates Counterclockwise (CCW).
+
+1.  **J** and **M** are meshed (`J >< M`). Meshed gears reverse direction.
+    If J is CCW, then M rotates Clockwise (CW).
+
+2.  **M** and **X** are connected by a belt (`M == X`). Belt connections maintain the same direction.
+    If M is CW, then X rotates Clockwise (CW).
+
+Therefore, gear X rotates Clockwise.",
+ascii_mech_215,relation,False,4.096468210220337,same,Gears K and E rotate in the 'opposite' direction.,
+ascii_mech_216,relation,False,4.2366251945495605,opposite,"Gear R rotates counterclockwise.
+
+1.  **R to T:** Gear R is meshed with Gear T ('><'). Meshed gears reverse direction.
+    If R is Counterclockwise, then T is Clockwise.
+
+2.  **R to W:** Gear R is meshed with Gear W ('><'). Meshed gears reverse direction.
+    If R is Counterclockwise, then W is Clockwise.
+
+3.  **W to L:** Gear W is connected to Gear L by a belt ('=='). Belt connections maintain the same direction.
+    If W is Clockwise, then L is Clockwise.
+
+4.  **L to X:** Gear L is connected to Gear X by a belt ('=='). Belt connections maintain the same direction.
+    If L is Clockwise, then X is Clockwise.
+
+Comparing T and X:
+T rotates Clockwise.
+X rotates Clockwise.
+
+Therefore, gears T and X rotate in the 'same' direction.",
+ascii_mech_217,relation,False,6.713137149810791,opposite,"Let's trace the rotation starting with gear V rotating clockwise (CW).
+
+1.  **V and T:** Gear V is meshed with gear T ('v^* and *",
+ascii_mech_218,direction,False,6.051048755645752,counterclockwise,"The mechanical system shown consists of two independent subsystems.
+
+1.  **Subsystem 1:** Gears V, K, and D.
+    *   V is meshed with K (`",
+ascii_mech_219,relation,True,2.4640073776245117,opposite,Opposite,
+ascii_mech_220,direction,False,3.8469600677490234,counterclockwise,Counter-Clockwise,
+ascii_mech_221,relation,False,5.903106451034546,opposite,"Gear B rotates Counterclockwise (CCW).
+
+1.  **B and R:** Gears B and R are meshed (indicated by `v^`). Meshed gears reverse the direction of",
+ascii_mech_222,relation,True,4.346320867538452,opposite,opposite,
+ascii_mech_223,direction,False,6.292998790740967,counterclockwise,"Gear Y rotates Clockwise (CW).
+
+1.  **Y** is connected to **S** by a belt (`*** == *v*`).
+    Belt connections maintain the same direction",
+ascii_mech_224,direction,False,2.367504119873047,counterclockwise,"Gear Z rotates clockwise (CW).
+
+1.  **Z >< M**: Meshed gears. Since Z is CW, M rotates counter-clockwise (CCW).
+2.  **M == U**: Belt connection. Since M is CCW, U rotates counter-clockwise (CCW).
+
+Gear U rotates counter-clockwise.",
+ascii_mech_225,direction,False,3.9183294773101807,counterclockwise,"If gear C rotates clockwise:
+
+1.  **C >< B**: C and B are meshed gears. Meshed gears reverse direction.
+    *   If C is Clockwise, B is Counter-Clockwise.
+2.  **B >< K**: B and K are meshed gears. Meshed gears reverse direction.
+    *   If B is Counter-Clockwise, K is Clockwise.
+
+Gear K rotates Clockwise.",
+ascii_mech_226,relation,True,3.8480026721954346,opposite,opposite,
+ascii_mech_227,direction,True,6.177943468093872,clockwise,"If gear E rotates clockwise:
+
+1.  **E and Z are meshed (><).**
+    Since E is rotating clockwise, Z will rotate in the opposite direction.
+    Therefore",
+ascii_mech_228,relation,False,6.281582593917847,same,"If gear D rotates counterclockwise (CCW):
+
+1.  **Relationship between D and Y:**
+    *   D `><` Y (Meshed gears)
+    *   Mes",
+ascii_mech_229,direction,True,3.698296308517456,clockwise,"Gear S rotates Clockwise.
+S is meshed with H (`><`), so H rotates Counter-Clockwise.
+H is meshed with D (`v/^`), so D rotates Clockwise.
+
+Gear D rotates Clockwise.",
+ascii_mech_230,direction,True,2.7025339603424072,clockwise,"Gear G (CCW) meshed with Gear J (CW)
+Gear J (CW) meshed with Gear K (CCW)
+Gear K (CCW) meshed with Gear H (CW)
+
+Gear H rotates Clockwise.",
+ascii_mech_231,direction,True,3.2931478023529053,clockwise,"Gear H rotates counterclockwise (CCW).
+H '><' L: L rotates clockwise (CW).
+L 'v/^' S: S rotates counterclockwise (CCW).
+S 'v/^' V: V rotates clockwise (CW).
+
+Gear V rotates clockwise.",
+ascii_mech_232,relation,False,6.153935432434082,same,"Let's trace the rotation from gear V to gear R, and then from gear R to gear Z.
+
+1.  **Gear V to Gear R:**
+    *   Gear",
+ascii_mech_233,direction,False,2.0912022590637207,counterclockwise,"Gear D rotates clockwise.
+Gear D and Gear B are meshed ('D *><* B'). Meshed gears reverse the direction of rotation.
+Therefore, if Gear D rotates clockwise, Gear B rotates counter-clockwise.
+
+Gear B rotates counter-clockwise.",
+ascii_mech_234,direction,True,3.4062118530273438,counterclockwise,"Gear Z rotates counterclockwise.
+Z `==` H (belt connection, same direction) => H rotates counterclockwise.
+H `==` F (belt connection, same direction) => F rotates counterclockwise.
+F `==` A (belt connection, same direction) => A rotates counterclockwise.
+
+Gear A rotates counterclockwise.",
+ascii_mech_235,direction,True,6.5032799243927,clockwise,"Let's trace the rotation from gear F to gear M:
+
+1.  **Gear F rotates Clockwise (CW).**
+
+2.  **F `><` B",
+ascii_mech_236,direction,False,6.320534706115723,counterclockwise,"To determine the rotation direction of gear M when gear W rotates clockwise, we need to trace the connections between them.
+
+1.  **Gear W rotates Clockwise (CW).**",
+ascii_mech_237,direction,False,5.605008602142334,counterclockwise,"Let's trace the rotation direction step-by-step:
+
+1.  **Gear Z rotates Clockwise (CW)** (Given)
+
+2.  **Z and P:**",
+ascii_mech_238,direction,True,4.949743747711182,clockwise,Gear J rotates clockwise.,
+ascii_mech_239,direction,True,5.150902986526489,clockwise,"Gear J rotates Clockwise.
+Gear J is meshed with Gear R (`* J *` ` *v*` ` *^*` `* R *`). Meshed gears reverse direction.
+Therefore, Gear R rotates Counter-Clockwise.
+Gear R is meshed with Gear W (`* R *` ` *v*` ` *^*` `* W *`). Meshed gears reverse direction.
+Therefore, Gear W rotates Clockwise.
+
+Clockwise",
+ascii_mech_240,relation,False,5.76701545715332,same,"Let's trace the rotation directions:
+
+1.  **Gear R** is given to rotate **Clockwise (CW)**.
+
+2.  **R and P connection**:",
+ascii_mech_241,direction,True,4.005350589752197,clockwise,"Gear R rotates Counterclockwise (CCW).
+
+1.  **R and A**: R is meshed with A (`v/^`). Meshed gears reverse direction.
+    *   If R is CCW, then A is Clockwise (CW).
+2.  **A and J**: A is meshed with J (`v/^`). Meshed gears reverse direction.
+    *   If A is CW, then J is Counterclockwise (CCW).
+3.  **J and T**: J is meshed with T (`v/^`). Meshed gears reverse direction.
+    *   If J is CCW, then T is Clockwise (CW).
+
+Gear T rotates Clockwise.",
+ascii_mech_242,direction,False,5.081862688064575,counterclockwise,"Gear L rotates Clockwise (CW).
+
+1.  **L >< K**: These gears are meshed.
+    If L is CW, then K rotates Counter-Clockwise (CCW).
+
+2.  **K v/^ E**: These gears are meshed.
+    If K is CCW, then E rotates Clockwise (CW).
+
+3.  **E v/^ B**: These gears are meshed.
+    If E is CW, then B rotates Counter-Clockwise (CCW).
+
+Therefore, gear B rotates Counter-Clockwise.",
+ascii_mech_243,direction,False,4.433928728103638,counterclockwise,"If gear U rotates clockwise, then gear X, being directly meshed with gear U via the 'v' connection, will rotate in the opposite direction.
+
+Therefore, gear X rotates **counter-clockwise**.",
+ascii_mech_244,relation,True,3.8236582279205322,same,"Gear Z rotates Clockwise (CW).
+
+1.  **Z *><* S**: Meshed gears. If Z is CW, S is Counter-Clockwise (CCW).
+2.  **S *><* A**: Meshed gears. If S is CCW, A is CW.
+    *   **Gear A rotates Clockwise.**
+3.  **S *^* V**: Meshed gears. If S is CCW, V is CW.
+    *   **Gear V rotates Clockwise.**
+
+Both Gear V and Gear A rotate Clockwise. Therefore, they rotate in the **same** direction.
+
+same",
+ascii_mech_245,relation,False,5.334834814071655,opposite,"Let's trace the rotational direction starting from Gear E.
+
+1.  **Gear E (CCW)**
+
+2.  **E to C:**
+    *   `* C",
+ascii_mech_246,relation,False,4.570114850997925,opposite,same,
+ascii_mech_247,relation,True,3.160609006881714,opposite,"If gear H rotates clockwise:
+
+1.  H (CW) meshes with P ('><'). Therefore, P rotates Counter-Clockwise (CCW).
+2.  P (CCW) meshes with G ('><'). Therefore, G rotates Clockwise (CW).
+3.  G (CW) meshes with K ('v^*'). Therefore, K rotates Counter-Clockwise (CCW).
+4.  P (CCW) meshes with B ('v^*'). Therefore, B rotates Clockwise (CW).
+
+Comparing K (CCW) and B (CW), they rotate in **opposite** directions.",
+ascii_mech_248,relation,True,2.3501648902893066,same,Same,
+ascii_mech_249,relation,True,4.059015512466431,same,"If gear M rotates clockwise:
+
+1.  **M to F**: M is meshed with F (`v/^`). If M is Clockwise (CW), F is Counter-Clockwise (CCW).
+2.  **F to C**: F is meshed with C (`v/^`). If F is CCW, C is CW.
+    *   Comparing M (CW) and C (CW): C rotates in the **same** direction as M.
+3.  **F to W**: F is meshed with W (`><`). If F is CCW, W is CW.
+    *   Comparing M (CW) and W (CW): W rotates in the **same** direction as M.
+
+Both gears C and W rotate in the same direction as gear M.
+
+same",
+ascii_mech_250,direction,False,4.818330526351929,counterclockwise,"Gear T rotates Clockwise.
+
+1.  **T and Z:** Gear T is meshed with Gear Z (indicated by the `*v*` / `*^*` symbols between them). Meshed gears reverse the direction of rotation.
+    *   If T is Clockwise, then Z is Counter-clockwise.
+
+2.  **Z and L:** Gear Z is meshed with Gear L (indicated by the `*v*` / `*^*` symbols between them). Meshed gears reverse the direction of rotation.
+    *   If Z is Counter-clockwise, then L is Clockwise.
+
+3.  **L and P:** Gear L is meshed with Gear P (indicated by the `*v*` / `*^*` symbols between them). Meshed gears reverse the direction of rotation.
+    *   If L is Clockwise, then P is Counter-clockwise.
+
+Gear P rotates Counter-clockwise.",
+ascii_mech_251,relation,True,5.8501152992248535,same,"Gear V rotates clockwise (CW).
+
+1.  **V and G:** Gear V is meshed with Gear G (`* G *><* V *`).
+    *   Meshed gears reverse direction.
+    *   If V is CW, then G rotates Counter-Clockwise (CCW).
+
+2.  **G and Y:** Gear G is meshed with Gear Y (indicated by the `*v*` and `*^*` symbols between them, connecting the `* G *` block to the `* Y *` block).
+    *   Meshed gears reverse direction.
+    *   If G is CCW, then Y rotates Clockwise (CW).
+
+Comparing the rotation of Y to V:
+*   V rotates Clockwise (CW).
+*   Y rotates Clockwise (CW).
+
+Therefore, gears Y and V rotate in the 'same' direction.",
+ascii_mech_252,relation,False,3.025406837463379,opposite,"Gear W rotates Counterclockwise (CCW).
+
+1.  **W >< L**: Since W (CCW) is meshed with L, L rotates Clockwise (CW).
+2.  **L >< Y**: Since L (CW) is meshed with Y, Y rotates Counterclockwise (CCW).
+
+1.  **W >< E**: Since W (CCW) is meshed with E, E rotates Clockwise (CW).
+2.  **E >< B**: Since E (CW) is meshed with B, B rotates Counterclockwise (CCW).
+
+Both gear Y and gear B rotate Counterclockwise. Therefore, they rotate in the **same** direction.",
+ascii_mech_253,relation,True,2.7608587741851807,opposite,"Gear S rotates counterclockwise (CCW).
+
+1.  **S to J:** S is meshed with J (indicated by 'v/^'). Meshed gears rotate in opposite directions.
+    If S (CCW), then J rotates clockwise (CW).
+
+2.  **J to E:** J is meshed with E (indicated by '><'). Meshed gears rotate in opposite directions.
+    If J (CW), then E rotates counterclockwise (CCW).
+
+Therefore, J rotates clockwise and E rotates counterclockwise. These are opposite directions.
+
+J and E rotate in the 'opposite' direction.",
+ascii_mech_254,direction,False,6.057611703872681,counterclockwise,"Gear Z rotates Clockwise (CW).
+
+Gear Z is directly meshed with Gear U via the `*v*` and `*^*` symbols in the vertical stack. Meshed gears",
+ascii_mech_255,direction,True,3.333752393722534,clockwise,"Gear J rotates Counterclockwise (CCW).
+
+1.  **J >< F**: This is a meshed gear connection. Meshed gears reverse the direction of rotation.
+    If J rotates CCW, then F rotates Clockwise (CW).
+
+2.  **F == U**: This is a belt connection. Belt connections maintain the same direction of rotation.
+    If F rotates CW, then U rotates Clockwise (CW).
+
+Gear U rotates Clockwise.",
+ascii_mech_256,relation,False,3.288919687271118,opposite,Both Z and T rotate in the same direction.,
+ascii_mech_257,relation,True,4.231584072113037,same,"If gear F rotates clockwise:
+Gear S rotates in the **opposite** direction.
+Gear E rotates in the **same** direction.",
+ascii_mech_258,relation,False,5.762729167938232,same,"If gear E rotates clockwise (CW):
+
+1.  **E to B:** Gear E is connected to gear B by a belt ('=='). Belt connections maintain the direction of rotation",
+ascii_mech_259,direction,True,4.2103188037872314,clockwise,"Gear F rotates Counterclockwise (CCW).
+
+1.  **F to S**: F is meshed with S (`><`).
+    If F is CCW, S is Clockwise (CW).
+
+2.  **S to C**: S is meshed with C (`v/^`).
+    If S is CW, C is Counterclockwise (CCW).
+
+3.  **C to A**: C is belt-connected to A (`==`).
+    If C is CCW, A is Counterclockwise (CCW).
+
+4.  **A to M**: A is meshed with M (`v/^`).
+    If A is CCW, M is Clockwise (CW).
+
+5.  **M to G**: M is belt-connected to G (`==`).
+    If M is CW, G is Clockwise (CW).
+
+Gear G rotates Clockwise.",
+ascii_mech_260,direction,False,2.773055076599121,counterclockwise,"Gear E rotates clockwise.
+Gear E and Gear D are meshed (`><`). Meshed gears reverse the direction of rotation.
+Therefore, if Gear E rotates clockwise, Gear D rotates counter-clockwise.
+
+Gear D rotates counter-clockwise.",
+ascii_mech_261,relation,True,4.905729532241821,opposite,"If gear T rotates counterclockwise:
+
+1.  **T** (CCW) is meshed with **A** (`><`). Therefore, **A** rotates **Clockwise (CW)**.
+2.  **A** (CW) is meshed with **S** (`v^`). Therefore, **S** rotates **Counterclockwise (CCW)**.
+3.  **S** (CCW) is meshed with **Y** (`><`). Therefore, **Y** rotates **Clockwise (CW)**.
+
+Gear S rotates Counterclockwise.
+Gear Y rotates Clockwise.
+
+Since S rotates CCW and Y rotates CW, they rotate in opposite directions.
+
+opposite",
+ascii_mech_262,direction,True,3.1349539756774902,clockwise,"Gear Y rotates Clockwise (CW).
+Gear Y and Gear M are meshed ('v/^'), so their rotation directions are opposite. If Y is CW, M is Counter-Clockwise (CCW).
+Gear M and Gear F are meshed ('v/^'), so their rotation directions are opposite. If M is CCW, F is Clockwise (CW).
+
+Gear F rotates Clockwise.",
+ascii_mech_263,direction,True,2.1836743354797363,clockwise,Gear F rotates clockwise.,
+ascii_mech_264,relation,True,3.2866477966308594,same,"Gear V rotates Clockwise (CW).
+
+1.  **V and D**: `* D *><* V *`
+    *   The `><` symbol indicates meshed gears, which reverse the direction of rotation.
+    *   If V is CW, then D rotates Counter-Clockwise (CCW).
+
+2.  **V and S**: `* V *><* S *`
+    *   The `><` symbol indicates meshed gears, which reverse the direction of rotation.
+    *   If V is CW, then S rotates Counter-Clockwise (CCW).
+
+Both gear D and gear S rotate Counter-Clockwise. Therefore, they rotate in the **same** direction.",
+ascii_mech_265,relation,True,3.4093728065490723,same,"Z and U are meshed. If Z rotates counterclockwise, U rotates clockwise.
+U and X are meshed. If U rotates clockwise, X rotates counterclockwise.
+
+Therefore, gears X and Z rotate in the same direction.",
+ascii_mech_266,relation,False,6.0897486209869385,opposite,"Gear L rotates counterclockwise (CCW).
+
+1.  **L (CCW)** is connected to Y via a belt ('=='). Belt connections maintain the same direction.
+    *",
+ascii_mech_267,direction,True,4.2706310749053955,counterclockwise,"Gear W rotates counterclockwise.
+
+1.  Gear W (Counterclockwise) meshes with Gear K ('><'). Meshed gears reverse direction.
+    Therefore, Gear K rotates clockwise.
+2.  Gear K (Clockwise) meshes with Gear Z ('v/^'). Meshed gears reverse direction.
+    Therefore, Gear Z rotates counterclockwise.
+
+Gear Z rotates counterclockwise.",
+ascii_mech_268,direction,True,2.811727523803711,clockwise,"Gear Y (CW)
+Y *v* *^* X (meshed) -> X (CCW)
+X *v* *^* S (meshed) -> S (CW)
+S *><* K (meshed) -> K (CCW)
+
+Gear K rotates Counter-Clockwise.",
+ascii_mech_269,relation,True,5.740149259567261,opposite,Gears R and Z rotate in the 'opposite' direction.,
+ascii_mech_270,relation,True,2.5496644973754883,same,"Gear B rotates counterclockwise.
+Gear B meshes with Gear F (via `*v* / *^*`). Meshed gears reverse direction. So, Gear F rotates clockwise.
+Gear F meshes with Gear Z (via `><`). Meshed gears reverse direction. So, Gear Z rotates counterclockwise.
+
+Both Gear B and Gear Z rotate counterclockwise.
+
+same",
+ascii_mech_271,direction,True,2.9126057624816895,clockwise,"Gear Y rotates Counterclockwise (CCW).
+
+1.  Y == D (Belt connection): If Y is CCW, then D is also CCW.
+2.  D v/^ K (Meshed gears): If D is CCW, then K rotates in the opposite direction.
+
+Therefore, gear K rotates Clockwise.",
+ascii_mech_272,relation,True,3.188681125640869,same,Same,
+ascii_mech_273,relation,True,2.732154369354248,same,Same,
+ascii_mech_274,direction,False,3.0783636569976807,counterclockwise,"If gear F rotates clockwise, and it is meshed with gear T (indicated by '><'), then gear T will rotate in the opposite direction.
+
+Therefore, gear T rotates **Counter-Clockwise**.",
+ascii_mech_275,direction,True,3.074413299560547,clockwise,"Gear D (CCW)
+D >< P: P rotates Clockwise (CW)
+P v/^ T: T rotates Counterclockwise (CCW)
+T v/^ X: X rotates Clockwise (CW)
+
+Gear X rotates Clockwise.",
+ascii_mech_276,relation,False,2.5581305027008057,opposite,SAME,
+ascii_mech_277,direction,True,4.190720796585083,counterclockwise,"Gear Z rotates counterclockwise (CCW).
+
+1.  **Z to T**: The gears Z and T are meshed (`T *><* Z`). Meshed gears reverse the direction of rotation.
+    If Z rotates CCW, then T rotates clockwise (CW).
+
+2.  **T to L**: The gears T and L are meshed (`*v*` and `*^*` between T and L). Meshed gears reverse the direction of rotation.
+    If T rotates CW, then L rotates counterclockwise (CCW).
+
+Gear L rotates counterclockwise.",
+ascii_mech_278,relation,False,3.2946019172668457,opposite,"Gear U rotates counterclockwise (CCW).
+
+1.  **U to H**: `U >< H` (meshed gears)
+    If U is CCW, H is CW.
+2.  **H to R**: `H >< R` (meshed gears)
+    If H is CW, R is CCW.
+
+3.  **U to E**: `U == E` (belt connection)
+    If U is CCW, E is CCW.
+4.  **E to W**: `E == W` (belt connection)
+    If E is CCW, W is CCW.
+
+Both R and W rotate counterclockwise. Therefore, they rotate in the **same** direction.",
+ascii_mech_279,relation,False,5.920286655426025,same,"If gear W rotates clockwise:
+
+1.  **W to K:** Gear W is meshed with gear K (indicated by `*v*` / `*^*`). Meshed gears",
+ascii_mech_280,direction,True,3.1845686435699463,clockwise,"Gear T (Clockwise)
+T >< M (Meshed gears: M rotates Counter-Clockwise)
+M == X (Belt connection: X rotates Counter-Clockwise)
+X == E (Belt connection: E rotates Counter-Clockwise)
+E v^ G (Meshed gears: G rotates Clockwise)
+G v^ V (Meshed gears: V rotates Counter-Clockwise)
+
+Gear V rotates Counter-Clockwise.",
+ascii_mech_281,direction,False,5.597853183746338,clockwise,"Let's trace the rotation step by step:
+
+1.  **Gear J rotates Counterclockwise (CCW).**
+
+2.  **Gear J and Gear G:**",
+ascii_mech_282,direction,False,3.7759315967559814,counterclockwise,"If gear L rotates clockwise:
+
+1.  L is meshed with Z (`v/^`). Meshed gears reverse direction.
+    Therefore, Z rotates Counter-Clockwise.
+2.  Z is meshed with R (`v/^`). Meshed gears reverse direction.
+    Therefore, R rotates Clockwise.
+
+Gear R rotates clockwise.",
+ascii_mech_283,direction,True,3.1321446895599365,clockwise,"Gear J rotates counterclockwise (CCW).
+
+1.  J and G are meshed ('><'). Meshed gears reverse direction.
+    If J is CCW, then G rotates clockwise (CW).
+
+2.  G and F are belt-connected ('=='). Belt connections maintain the same direction.
+    If G is CW, then F rotates clockwise (CW).
+
+Gear F rotates clockwise.",
+ascii_mech_284,relation,True,3.929582357406616,opposite,"Gear G rotates counterclockwise (CCW).
+
+1.  **G** (CCW) `><` **R**
+    *   R rotates clockwise (CW).
+2.  **R** (CW) `><` **E**
+    *   E rotates counterclockwise (CCW).
+
+1.  **G** (CCW) `><` **F**
+    *   F rotates clockwise (CW).
+2.  **F** (CW) `><` **B**
+    *   B rotates counterclockwise (CCW).
+3.  **B** (CCW) `><` **C**
+    *   C rotates clockwise (CW).
+
+Gear E rotates counterclockwise.
+Gear C rotates clockwise.
+
+Therefore, gears E and C rotate in the **opposite** direction.",
+ascii_mech_285,relation,False,6.057341814041138,opposite,"Let's trace the rotation starting from gear K, which rotates counterclockwise (CCW).
+
+1.  **K to M:**
+    *   Gear K is connected via a belt",
+ascii_mech_286,relation,False,6.162087917327881,opposite,"Let's analyze the rotational relationships step-by-step:
+
+1.  **Gear K rotates Counterclockwise (CCW).**
+
+2.  **K >< R**: Gears K and",
+ascii_mech_287,direction,True,2.037242889404297,clockwise,Gear Z rotates clockwise.,
+ascii_mech_288,direction,False,8.296599864959717,counterclockwise,"Let's trace the rotation from gear U to gear X:
+
+1.  **Gear U to Gear J**:
+    *   The connection between the bottom of U (`*v*`)",
+ascii_mech_289,relation,True,5.813929080963135,opposite,"M rotates in the opposite direction to Y.
+
+Detailed analysis:
+1.  **W to C:** Gear W is meshed with gear C ('v/^'). If W rotates counterclockwise, C will rotate in the opposite direction, which is clockwise.
+2.  **C to M:** Gear C is meshed with gear M ('v/^'). If C rotates clockwise, M will rotate in the opposite direction, which is counterclockwise.
+3.  **C to Y:** Gear C is connected to gear Y by a belt ('=='). If C rotates clockwise, Y will rotate in the same direction, which is clockwise.
+
+Therefore:
+*   Gear M rotates Counterclockwise (CCW).
+*   Gear Y rotates Clockwise (CW).
+
+Gears M and Y rotate in 'opposite' directions.",
+ascii_mech_290,direction,False,4.238077163696289,counterclockwise,"Gear L rotates Counterclockwise (CCW).
+
+1.  L is connected by belt ('==') to A.
+    Therefore, A rotates CCW.
+2.  A is connected by belt ('==') to H.
+    Therefore, H rotates CCW.
+3.  H is meshed ('><') with U.
+    Therefore, U rotates Clockwise (CW).
+4.  U is meshed ('><') with P.
+    Therefore, P rotates Counterclockwise (CCW).
+5.  P is meshed ('v^*') with G.
+    Therefore, G rotates Clockwise (CW).
+
+Gear G rotates Clockwise.",
+ascii_mech_291,relation,True,2.208822727203369,same,Same,
+ascii_mech_292,relation,False,2.7278101444244385,opposite,"Gear D (CCW) >< Gear J (CW)
+Gear J (CW) == Gear K (CW)
+So, K rotates CW.
+
+Gear D (CCW) >< Gear E (CW)
+So, E rotates CW.
+
+Both K and E rotate CW. Therefore, they rotate in the 'same' direction.
+
+same",
+ascii_mech_293,relation,True,3.44301700592041,opposite,Opposite,
+ascii_mech_294,relation,False,3.181629180908203,same,H and Y rotate in the 'opposite' direction.,
+ascii_mech_295,direction,False,3.595323324203491,counterclockwise,"Gear W (CW)
+W == V (belt connection, same direction) -> V (CW)
+V >< E (meshed gears, opposite direction) -> E (CCW)
+E ^ R (meshed gears, opposite direction) -> R (CW)
+R >< U (meshed gears, opposite direction) -> U (CCW)
+U ^ M (meshed gears, opposite direction) -> M (CW)
+
+Gear M rotates Clockwise.",
+ascii_mech_296,direction,False,6.194032430648804,counterclockwise,"Let's trace the rotation direction step-by-step from gear L to gear P:
+
+1.  **Gear L to Gear W**:
+    *   Connection: `L ><",
+ascii_mech_297,direction,True,3.7678704261779785,clockwise,"If gear Z rotates clockwise:
+1.  Gear Z is meshed with gear V (indicated by `*v*` and `*^*`). Meshed gears reverse direction.
+    *   Therefore, V rotates Counter-Clockwise.
+2.  Gear V is meshed with gear W (indicated by `*v*` and `*^*`). Meshed gears reverse direction.
+    *   Therefore, W rotates Clockwise.
+
+Gear W rotates Clockwise.",
+ascii_mech_298,direction,True,2.724656581878662,counterclockwise,"Gear H rotates counterclockwise.
+H and L are meshed gears (`><`), so their directions are opposite. If H is counterclockwise, L is clockwise.
+L and M are meshed gears (`><`), so their directions are opposite. If L is clockwise, M is counterclockwise.
+
+Therefore, gear M rotates counterclockwise.",
+ascii_mech_299,direction,True,4.20766019821167,clockwise,"Gear U rotates Clockwise (CW).
+
+1.  **U and B** are meshed gears (`*v*` `*^*`). If U is CW, B rotates **Counter-Clockwise (CCW)**.
+2.  **B and G** are meshed gears (`*v*` `*^*`). If B is CCW, G rotates **Clockwise (CW)**.
+3.  **G and R** are connected by a belt (`==`). If G is CW, R rotates **Clockwise (CW)**.
+4.  **R and V** are connected by a belt (`==`). If R is CW, V rotates **Clockwise (CW)**.
+
+Therefore, gear V rotates Clockwise.",
+ascii_mech_300,direction,True,5.444990158081055,clockwise,"If gear T rotates clockwise, it is connected to gear W by a belt ('=='). Belt connections transmit rotation in the same direction.
+
+Therefore, gear W rotates **clockwise**.",

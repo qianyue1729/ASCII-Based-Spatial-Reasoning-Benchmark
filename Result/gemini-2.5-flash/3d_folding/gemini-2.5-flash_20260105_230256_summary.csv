@@ -1,0 +1,508 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+3d_folding_001,validity_check,True,6.519092559814453,No,No,
+3d_folding_002,validity_check,False,6.257095098495483,Yes,No,
+3d_folding_003,validity_check,True,6.485867023468018,No,No,
+3d_folding_004,validity_check,True,6.157139539718628,No,No,
+3d_folding_005,validity_check,True,6.3387322425842285,No,No,
+3d_folding_006,validity_check,False,5.9341418743133545,Yes,No,
+3d_folding_007,validity_check,False,5.732768774032593,Yes,No,
+3d_folding_008,validity_check,False,6.2684221267700195,Yes,No,
+3d_folding_009,validity_check,False,6.419629335403442,Yes,No,
+3d_folding_010,validity_check,True,5.990947484970093,No,No,
+3d_folding_011,validity_check,True,6.358820676803589,No,No,
+3d_folding_012,validity_check,False,6.108987092971802,Yes,No,
+3d_folding_013,validity_check,True,6.1355462074279785,No,No,
+3d_folding_014,validity_check,True,5.846661806106567,No,No,
+3d_folding_015,validity_check,True,6.387457609176636,No,No,
+3d_folding_016,validity_check,True,6.866203784942627,No,No,
+3d_folding_017,validity_check,True,5.809647798538208,No,No,
+3d_folding_018,validity_check,False,6.104763507843018,Yes,No,
+3d_folding_019,validity_check,False,6.087648630142212,Yes,No,
+3d_folding_020,validity_check,True,5.861701488494873,No,No,
+3d_folding_021,validity_check,False,6.781511545181274,Yes,No,
+3d_folding_022,validity_check,False,6.569250106811523,Yes,No,
+3d_folding_023,validity_check,True,6.353074073791504,No,No,
+3d_folding_024,validity_check,True,6.538402557373047,Yes,Yes,
+3d_folding_025,validity_check,True,6.17122483253479,No,No,
+3d_folding_026,validity_check,True,6.302922010421753,Yes,Yes,
+3d_folding_027,validity_check,False,5.907912254333496,Yes,No,
+3d_folding_028,validity_check,False,4.073945045471191,No,Yes,
+3d_folding_029,validity_check,True,6.716821193695068,Yes,Yes,
+3d_folding_030,validity_check,False,6.015041828155518,Yes,No,
+3d_folding_031,validity_check,True,5.964037656784058,Yes,Yes,
+3d_folding_032,validity_check,True,5.688175201416016,No,No,
+3d_folding_033,validity_check,True,6.926548957824707,Yes,Yes,
+3d_folding_034,validity_check,True,6.36323881149292,No,No,
+3d_folding_035,validity_check,True,6.253690004348755,No,No,
+3d_folding_036,validity_check,True,6.268078804016113,No,No,
+3d_folding_037,validity_check,False,5.90121603012085,Yes,No,
+3d_folding_038,validity_check,False,4.257177352905273,No,Yes,
+3d_folding_039,validity_check,False,6.595670938491821,Yes,No,
+3d_folding_040,validity_check,True,6.281728744506836,No,No,
+3d_folding_041,validity_check,True,6.025348424911499,No,No,
+3d_folding_042,validity_check,True,6.262577772140503,No,No,
+3d_folding_043,validity_check,True,5.80898904800415,Yes,Yes,
+3d_folding_044,validity_check,False,6.259758234024048,Yes,No,
+3d_folding_045,validity_check,True,6.4248948097229,No,No,
+3d_folding_046,validity_check,True,6.316272258758545,No,No,
+3d_folding_047,validity_check,False,7.376523017883301,Yes,No,
+3d_folding_048,validity_check,True,6.160249710083008,No,No,
+3d_folding_049,validity_check,True,6.279088497161865,No,No,
+3d_folding_050,validity_check,False,6.377783536911011,Yes,No,
+3d_folding_051,validity_check,False,5.912143707275391,No,Yes,
+3d_folding_052,validity_check,False,6.046253681182861,Yes,No,
+3d_folding_053,validity_check,False,6.3530519008636475,Yes,No,
+3d_folding_054,validity_check,False,5.9879066944122314,Yes,No,
+3d_folding_055,validity_check,False,6.298736572265625,Yes,No,
+3d_folding_056,validity_check,False,6.239892244338989,Yes,No,
+3d_folding_057,validity_check,False,6.154303789138794,Yes,No,
+3d_folding_058,validity_check,True,6.560907363891602,No,No,
+3d_folding_059,validity_check,True,6.115902900695801,No,No,
+3d_folding_060,validity_check,True,6.184265613555908,No,No,
+3d_folding_061,validity_check,False,5.552985668182373,Yes,No,
+3d_folding_062,validity_check,False,6.5740790367126465,No,Yes,
+3d_folding_063,validity_check,False,5.938659191131592,Yes,No,
+3d_folding_064,validity_check,False,6.116544008255005,No,Yes,
+3d_folding_065,validity_check,False,5.5756995677948,Yes,No,
+3d_folding_066,validity_check,False,6.155801057815552,Yes,No,
+3d_folding_067,validity_check,False,5.829437017440796,Yes,No,
+3d_folding_068,validity_check,False,7.545023679733276,No,Yes,
+3d_folding_069,validity_check,False,6.1120734214782715,Yes,No,
+3d_folding_070,validity_check,True,6.258111953735352,Yes,Yes,
+3d_folding_071,validity_check,False,6.7685227394104,Yes,No,
+3d_folding_072,validity_check,True,5.886054039001465,No,No,
+3d_folding_073,validity_check,False,6.61810564994812,Yes,No,
+3d_folding_074,validity_check,False,6.317873001098633,Yes,No,
+3d_folding_075,validity_check,False,6.365228891372681,Yes,No,
+3d_folding_076,validity_check,False,5.784441947937012,No,Yes,
+3d_folding_077,validity_check,True,6.128650903701782,No,No,
+3d_folding_078,validity_check,False,5.813802242279053,Yes,No,
+3d_folding_079,validity_check,True,5.842296600341797,Yes,Yes,
+3d_folding_080,validity_check,False,6.2308831214904785,No,Yes,
+3d_folding_081,validity_check,False,6.668673038482666,Yes,No,
+3d_folding_082,validity_check,True,6.090287923812866,Yes,Yes,
+3d_folding_083,validity_check,True,6.470909833908081,No,No,
+3d_folding_084,validity_check,True,6.397160291671753,No,No,
+3d_folding_085,validity_check,True,5.468830823898315,No,No,
+3d_folding_086,validity_check,True,5.7469611167907715,Yes,Yes,
+3d_folding_087,validity_check,True,6.355316877365112,No,No,
+3d_folding_088,validity_check,False,5.856902360916138,No,Yes,
+3d_folding_089,validity_check,True,6.195635557174683,No,No,
+3d_folding_090,validity_check,False,5.947984457015991,Yes,No,
+3d_folding_091,validity_check,True,5.976366996765137,Yes,Yes,
+3d_folding_092,validity_check,False,6.1246936321258545,Yes,No,
+3d_folding_093,validity_check,True,6.530731916427612,No,No,
+3d_folding_094,validity_check,True,6.210939407348633,No,No,
+3d_folding_095,validity_check,False,6.408023834228516,Yes,No,
+3d_folding_096,validity_check,True,5.95799708366394,No,No,
+3d_folding_097,validity_check,True,6.102466583251953,No,No,
+3d_folding_098,validity_check,False,6.19820761680603,Yes,No,
+3d_folding_099,validity_check,True,6.193295001983643,Yes,Yes,
+3d_folding_100,validity_check,False,6.276922941207886,Yes,No,
+3d_folding_101,validity_check,True,5.621856451034546,No,No,
+3d_folding_102,reasoning_opposite,False,5.756499290466309,Q,No,
+3d_folding_103,reasoning_side_identification,False,6.360368490219116,"&, D, N",Yes,
+3d_folding_104,reasoning_adjacency,False,6.11046290397644,"@, C, R, ^","The provided net forms a cube.
+Let's assign 'Q' as the front face.
+- 'R' folds up to become the top face.
+- '^' folds",
+3d_folding_105,validity_check,False,6.132916212081909,Yes,No,
+3d_folding_106,reasoning_side_identification,False,6.208697319030762,"B, R, Z",No,
+3d_folding_107,reasoning_opposite,False,6.437575817108154,=,Yes,
+3d_folding_108,reasoning_side_identification,False,6.025846719741821,"*, ?, Z","The 2D net provided represents a **triangular bipyramid**.
+
+Let's analyze the net by labeling the faces and their connections:
+
+1.  **Central Face (Base",
+3d_folding_109,validity_check,False,6.1377716064453125,Yes,No,
+3d_folding_110,reasoning_opposite,False,7.196752071380615,!,"Let's analyze the net by assigning positions based on '#' being the Bottom.
+
+1.  **Identify the Bottom face:** #
+
+2.  **Identify faces adjacent to #",
+3d_folding_111,validity_check,True,6.279000759124756,No,No,
+3d_folding_112,reasoning_adjacency,False,7.105472803115845,"=, P, W, ~","The net can be folded into a cube.
+
+Let's designate the faces:
+1.  **P** can be the **Front** face.
+2.  **R**",
+3d_folding_113,validity_check,True,6.462873935699463,No,No,
+3d_folding_114,reasoning_orientation_right,False,6.507182598114014,=,Yes,
+3d_folding_115,reasoning_adjacency,False,6.168169260025024,"%, ?, M, ~","Let's analyze the net by assigning faces:
+- Let the central face '%' be the front face of the cube.
+- Then '?' will fold up to become the right face",
+3d_folding_116,validity_check,False,6.412060737609863,Yes,No,
+3d_folding_117,validity_check,False,6.239533185958862,Yes,No,
+3d_folding_118,validity_check,True,6.481521368026733,No,No,
+3d_folding_119,reasoning_opposite,False,5.95693302154541,C,Yes,
+3d_folding_120,validity_check,False,5.837242603302002,Yes,No,
+3d_folding_121,validity_check,True,6.602586269378662,No,No,
+3d_folding_122,validity_check,True,6.3737733364105225,No,No,
+3d_folding_123,reasoning_side_identification,False,6.3112077713012695,"$, Q, Y","The net provided consists of a series of connected triangles. Let's analyze its structure:
+
+1.  **Top Triangle:** Contains the symbol '\*'. It has a base that connects to the",
+3d_folding_124,reasoning_adjacency,False,6.347804069519043,"$, D, X, Z","Let's analyze the net by assigning positions in the folded cube, assuming 'Z' is the front face.
+
+1.  **Z** is the **Front** face.
+2",
+3d_folding_125,reasoning_opposite,False,6.360379219055176,R,Yes,
+3d_folding_126,reasoning_orientation_right,False,5.826227426528931,R,Yes,
+3d_folding_127,validity_check,False,6.253866672515869,Yes,No,
+3d_folding_128,reasoning_adjacency,False,6.5245442390441895,"&, *, H, R","The symbols directly adjacent to 'C' in the folded shape are '&', 'R', 'H', and '*'.
+
+Yes",
+3d_folding_129,reasoning_side_identification,False,7.447779893875122,"*, Q, Z",No,
+3d_folding_130,validity_check,False,6.44894552230835,Yes,No,
+3d_folding_131,reasoning_adjacency,False,6.1324169635772705,"?, A, G, ~","The symbols directly adjacent to 'W' in the folded shape are:
+
+*   `~` (to its right)
+*   `G` (from above, its left",
+3d_folding_132,validity_check,False,6.4958319664001465,Yes,No,
+3d_folding_133,reasoning_side_identification,False,5.970224380493164,"!, %, G",Yes,
+3d_folding_134,reasoning_side_identification,False,5.91202187538147,"?, A, M",No,
+3d_folding_135,reasoning_side_identification,False,6.660202980041504,"$, A, ~",No,
+3d_folding_136,validity_check,True,5.78084397315979,Yes,Yes,
+3d_folding_137,reasoning_side_identification,False,6.309525012969971,"H, ^, ~",Yes,
+3d_folding_138,reasoning_orientation_right,False,6.4130003452301025,D,"The net is a standard cube net.
+
+1.  **Assign 'E' as Front:**
+    Imagine 'E' is the face directly in front of you.
+
+2.",
+3d_folding_139,reasoning_orientation_right,False,6.516963243484497,B,"The net provided is a standard net for a cube.
+
+Let's assign the given orientations:
+1.  **H is Front.**
+2.  **@ is Top.**
+
+Now",
+3d_folding_140,validity_check,False,5.613495111465454,Yes,No,
+3d_folding_141,reasoning_side_identification,False,5.891560792922974,"$, *, P",No,
+3d_folding_142,validity_check,False,5.596520185470581,Yes,No,
+3d_folding_143,validity_check,True,6.199915885925293,No,No,
+3d_folding_144,validity_check,False,6.2176055908203125,Yes,No,
+3d_folding_145,reasoning_side_identification,False,6.0265114307403564,"A, B, Z",Yes,
+3d_folding_146,validity_check,False,5.959251642227173,Yes,No,
+3d_folding_147,validity_check,True,7.090321779251099,No,No,
+3d_folding_148,reasoning_orientation_right,False,7.278501510620117,N,No,
+3d_folding_149,reasoning_side_identification,False,6.078711748123169,"?, C, M",No,
+3d_folding_150,reasoning_opposite,False,6.455252170562744,E,No,
+3d_folding_151,reasoning_adjacency,False,5.851282119750977,"$, C, H, R","The symbols directly adjacent to 'N' in the folded shape are R, C, H, and $.",
+3d_folding_152,validity_check,True,5.721883773803711,No,No,
+3d_folding_153,reasoning_opposite,False,5.84027624130249,H,No,
+3d_folding_154,reasoning_orientation_right,False,6.452328681945801,M,The problem asks to identify the face on the Right given that '#' is Front and 'Z' is Top. Let's analyze the net step-by-step by imagining the folding process.,
+3d_folding_155,reasoning_opposite,False,6.025604724884033,C,"Let's analyze the folding process step-by-step, assuming the face with '~' is the Bottom.
+
+1.  **Bottom Face:** '~' is the Bottom.
+
+2",
+3d_folding_156,reasoning_side_identification,False,6.768328428268433,"#, E, Q","The provided 2D net, with its specific ASCII art representation, is ambiguous for standard net interpretation. The slashes `\` and `/` typically denote edges in a net diagram. However",
+3d_folding_157,reasoning_orientation_right,False,6.586601972579956,N,"Let's analyze the 2D net and the given conditions:
+1.  **C is Front**
+2.  **H is Top**
+
+We need to determine which",
+3d_folding_158,validity_check,True,6.701771259307861,No,No,
+3d_folding_159,reasoning_side_identification,False,6.142916679382324,"*, G, N",No,
+3d_folding_160,validity_check,True,6.183020830154419,No,No,
+3d_folding_161,reasoning_side_identification,False,7.681139230728149,"#, $, A","This net **cannot** form a closed 3D shape.
+
+Here's why:
+1.  **Face Identification:** The net shows three distinct triangular faces labeled 'B', '$',",
+3d_folding_162,reasoning_side_identification,False,6.080223083496094,"=, K, Y",Yes,
+3d_folding_163,reasoning_orientation_right,False,6.119903564453125,B,"Let's analyze the 2D net and how it folds into a 3D cube.
+
+1.  **Identify the faces:** The net has six faces: `M`, `",
+3d_folding_164,reasoning_side_identification,False,6.244308710098267,"$, A, B","Let's analyze the given 2D net assuming the common interpretation of such diagrams for polyhedra.
+
+The net shows a sequence of four rectangular/square faces ($ , B, A",
+3d_folding_165,reasoning_side_identification,False,6.508479833602905,"B, W, Z",Yes,
+3d_folding_166,validity_check,False,6.362262725830078,Yes,No,
+3d_folding_167,validity_check,True,5.864261865615845,No,No,
+3d_folding_168,validity_check,True,6.0100812911987305,No,No,
+3d_folding_169,validity_check,True,6.969365119934082,No,No,
+3d_folding_170,reasoning_side_identification,False,6.233178615570068,"K, Q, Y",No,
+3d_folding_171,validity_check,True,5.67868185043335,Yes,Yes,
+3d_folding_172,validity_check,False,6.16260027885437,Yes,No,
+3d_folding_173,validity_check,False,6.627100706100464,Yes,No,
+3d_folding_174,reasoning_side_identification,False,6.070267677307129,"#, Z, ^",No,
+3d_folding_175,reasoning_orientation_right,False,6.310998439788818,N,"The net forms a standard cube. Let's assign the faces based on the given information:
+
+1.  **Z is Front**. Place Z in front of you.
+2.",
+3d_folding_176,validity_check,False,3.318057060241699,Yes,No,
+3d_folding_177,validity_check,True,6.373114109039307,No,No,
+3d_folding_178,reasoning_side_identification,False,6.2187180519104,"C, D, E",Yes,
+3d_folding_179,reasoning_side_identification,False,6.123864650726318,"K, N, P",No,
+3d_folding_180,reasoning_side_identification,False,6.0285656452178955,"%, C, R",No,
+3d_folding_181,validity_check,True,5.859132289886475,No,No,
+3d_folding_182,reasoning_orientation_right,False,6.657180309295654,!,"Let's analyze the 2D net and the given information:
+
+The net is a standard cross-shaped net for a cube.
+The faces are:
+
+        +---+
+        |",
+3d_folding_183,reasoning_side_identification,False,6.227423906326294,"A, ^, ~",No,
+3d_folding_184,validity_check,True,6.5201075077056885,No,No,
+3d_folding_185,reasoning_adjacency,False,5.789524078369141,"!, #, =, H","Let's analyze the net by considering one face as the ""front"" and folding the others around it.
+
+1.  **Designate a Front Face:** Let's choose `#`",
+3d_folding_186,reasoning_side_identification,False,6.199795246124268,"!, *, W","The provided 2D net cannot form a closed 3D shape.
+
+Here's why:
+
+1.  **Face Count and Shape:** The net consists of 7 equilateral triangles",
+3d_folding_187,reasoning_opposite,False,6.40932822227478,=,No,
+3d_folding_188,validity_check,True,6.745836973190308,No,No,
+3d_folding_189,validity_check,True,6.212781190872192,No,No,
+3d_folding_190,reasoning_side_identification,False,5.8758039474487305,"&, C, K",Yes,
+3d_folding_191,validity_check,True,6.2187018394470215,No,No,
+3d_folding_192,reasoning_adjacency,False,6.281881332397461,"$, =, R, Z","The 2D net can be folded into a cube. Let's assign faces:
+
+1.  Let 'Z' be the **Front** face.
+2.  'N'",
+3d_folding_193,reasoning_side_identification,False,6.2719645500183105,"=, ?, C",No,
+3d_folding_194,reasoning_adjacency,False,6.0466837882995605,"$, *, =, G","The given net is a standard net for a cube. Let's visualize the folding process to determine the adjacent faces to 'P'.
+
+1.  **Identify a base face:** Let 'D",
+3d_folding_195,reasoning_adjacency,False,6.882275104522705,"#, *, G, ^","To determine which symbols are directly adjacent to 'M' in the folded shape, let's visualize the folding process for this net, which forms a cuboid.
+
+1.  **Identify the",
+3d_folding_196,reasoning_opposite,False,6.625939130783081,K,Yes,
+3d_folding_197,validity_check,True,5.890537977218628,No,No,
+3d_folding_198,reasoning_opposite,False,5.915525436401367,%,Yes,
+3d_folding_199,reasoning_orientation_right,False,6.120216131210327,Q,No,
+3d_folding_200,validity_check,False,6.577001571655273,Yes,No,
+3d_folding_201,reasoning_adjacency,False,5.988575458526611,"&, =, A",No,
+3d_folding_202,reasoning_side_identification,False,6.275883197784424,"=, @, M, ~",No,
+3d_folding_203,reasoning_side_identification,False,5.92015814781189,"#, ?, A, Z",No,
+3d_folding_204,reasoning_opposite,False,6.112368583679199,&,Yes,
+3d_folding_205,reasoning_side_identification,False,6.403396129608154,"!, =, P, Y",No,
+3d_folding_206,reasoning_opposite,False,6.290615558624268,*,Yes,
+3d_folding_207,reasoning_adjacency,False,6.591607570648193,"&, A, N, P","To determine which symbols are directly adjacent to '^' in the folded shape, let's analyze the net:
+
+1.  **Identify the shape:** The net consists of two triangles ('A'",
+3d_folding_208,reasoning_opposite,False,5.3952271938323975,G,Yes,
+3d_folding_209,reasoning_adjacency,False,5.870471477508545,"%, &, N",Yes,
+3d_folding_210,reasoning_side_identification,False,6.586438894271851,"B, M, N, Y","Let's analyze the net and the properties of a triangular prism.
+
+1.  **Identify the components:**
+    *   `Y`, `M`, `D` are rectangular",
+3d_folding_211,reasoning_opposite,False,6.294090747833252,$,No,
+3d_folding_212,reasoning_adjacency,False,6.976271867752075,"#, ?, A, M","The provided net is ambiguous and cannot form a standard closed 3D shape without overlaps or gaps if interpreted literally as squares and triangles connected as drawn.
+
+Here's why:
+1",
+3d_folding_213,reasoning_opposite,False,5.950420618057251,R,No,
+3d_folding_214,reasoning_side_identification,False,6.244738578796387,"%, C, W",No,
+3d_folding_215,reasoning_opposite,False,6.453367710113525,P,"The provided 2D net cannot form a closed 3D shape without overlaps or gaps, particularly not a standard prism or pyramid where 'W' could be a defined 'Bottom' with a",
+3d_folding_216,reasoning_adjacency,False,6.613012790679932,"!, C, K, R","Let's analyze the 2D net and determine the adjacencies in the folded 3D shape.
+
+First, let's identify the faces and their symbols:
+
+1",
+3d_folding_217,reasoning_adjacency,False,6.364360570907593,"&, ?, H, W",Yes,
+3d_folding_218,reasoning_side_identification,False,6.530959606170654,"C, M, N, R",No,
+3d_folding_219,reasoning_adjacency,False,6.155832052230835,"?, A, C, K","The 2D net describes a triangular prism.
+The square faces K, ?, and ! form the lateral faces of the prism.
+The triangular faces C and A form the bases of the prism",
+3d_folding_220,reasoning_adjacency,False,6.935002326965332,"&, D, X","The 2D net provided is a standard ""cross"" net for a cube. Let's label the faces and visualize the folding process.
+
+The net is:
+      D",
+3d_folding_221,reasoning_adjacency,False,6.055569887161255,"%, *, D, H","Let's analyze the net to determine which symbols are directly adjacent to 'A' in the folded shape.
+
+1.  **Identify the faces:** The net consists of three square",
+3d_folding_222,reasoning_adjacency,False,6.03153395652771,"E, X, Z","Let's analyze the folding of the 2D net to determine the faces adjacent to 'Q'.
+
+1.  **Identify the faces:**
+    *   X, E, Z",
+3d_folding_223,reasoning_side_identification,False,7.672358751296997,"%, A, X, ~","Let's analyze the given 2D net assuming 'C' is the base.
+
+The net structure is:
+
+      + - - - +  (Face 1:",
+3d_folding_224,reasoning_side_identification,False,6.037050008773804,"=, K, ~","The net consists of a central rectangular face (~) with two triangular faces (H, !) attached to its top and bottom edges, respectively. Two other rectangular faces (K, =) are",
+3d_folding_225,reasoning_side_identification,False,6.059027433395386,"*, ?, G, W",No,
+3d_folding_226,reasoning_opposite,False,6.25429368019104,M,"The 2D net provided consists of two triangular faces (K and M) and three rectangular/square faces (W, $, ^). This is the standard net for a triangular prism",
+3d_folding_227,reasoning_adjacency,False,6.026660680770874,"*, D, N, X","Given the prompt structure ""Which symbols are directly adjacent to 'C' in the folded shape?"" followed by the instruction to ""Answer with exactly 'Yes' or 'No'"", it indicates",
+3d_folding_228,reasoning_side_identification,False,6.053523302078247,"&, G, Y, ^",No,
+3d_folding_229,reasoning_adjacency,False,6.742740631103516,"*, W, Z","To determine which symbols are directly adjacent to '@' in the folded shape, let's analyze the net:
+
+1.  **Identify the faces:**
+    *   The triangle containing '@",
+3d_folding_230,reasoning_side_identification,False,7.241689682006836,"&, Q, X, Y",No,
+3d_folding_231,reasoning_opposite,False,6.229499816894531,%,No,
+3d_folding_232,reasoning_side_identification,False,6.900754690170288,"%, =, @, A",No,
+3d_folding_233,reasoning_adjacency,False,6.488929748535156,"$, =, B, Q",No,
+3d_folding_234,reasoning_side_identification,False,5.892650127410889,"B, E, X",No,
+3d_folding_235,reasoning_opposite,False,6.332049369812012,Y,"This net cannot form a closed 3D shape without overlaps or gaps.
+
+Here's why:
+
+1.  **Analyze the faces:** The net consists of three square faces (~, B",
+3d_folding_236,reasoning_opposite,False,5.9660773277282715,=,No,
+3d_folding_237,reasoning_opposite,False,6.897457599639893,X,No,
+3d_folding_238,reasoning_opposite,False,6.111868858337402,N,"The provided 2D net has only four labeled faces (M, D, C, G) and cannot form a closed 3D shape like a rectangular prism (which requires 6 faces).",
+3d_folding_239,reasoning_adjacency,False,6.245310068130493,"$, %, E, Q","To determine which symbols are directly adjacent to '~' in the folded shape, let's analyze the net:
+
+1.  **Identify the faces:**
+    *   `Q`, `%`,",
+3d_folding_240,reasoning_adjacency,False,5.792732238769531,"&, B, H, M","Let's analyze the folding of the 2D net to determine the adjacencies of 'Q'.
+
+1.  **Identify the faces:**
+    *   'B' is",
+3d_folding_241,reasoning_adjacency,False,5.915260314941406,"*, =, ?, A","Let's analyze the net to determine which symbols are adjacent to 'K' when folded.
+
+The net consists of:
+1.  A central row of three squares: K,",
+3d_folding_242,reasoning_adjacency,False,6.986680746078491,"!, H, K, Z","This net represents a triangular prism.
+- H is one triangular base.
+- Z is the other triangular base.
+- K, !, and ~ are the three rectangular lateral faces.
+
+When",
+3d_folding_243,reasoning_adjacency,False,7.114396810531616,"#, G, R, W","Let's analyze the 2D net and determine the adjacent faces to 'A' in the folded 3D shape.
+
+1.  **Identify the faces:**
+    *",
+3d_folding_244,reasoning_opposite,False,6.290050745010376,A,No,
+3d_folding_245,reasoning_adjacency,False,6.45094108581543,"*, N, R","To determine which symbols are directly adjacent to 'G' in the folded shape, let's analyze the net:
+
+1.  **Identify the shape:** This net forms a triangular prism. The",
+3d_folding_246,reasoning_side_identification,False,5.77077579498291,"!, ?, G, N",No,
+3d_folding_247,reasoning_side_identification,False,5.896273374557495,"?, @, G, Q",No,
+3d_folding_248,reasoning_adjacency,False,6.073701620101929,"%, *, N, Z","Let's analyze the net step by step to determine which symbols are adjacent to '?'.
+
+The net consists of three square faces (Z, %, ?) in a row, and two triangular",
+3d_folding_249,reasoning_side_identification,False,5.8213722705841064,"#, K, R, ^","The net provided is a ""cross"" type net, which is a common net for a cube.
+
+Let's visualize the folding process if 'E' is designated as the Base:
+
+1",
+3d_folding_250,reasoning_side_identification,False,6.303135633468628,"=, H, R, W","This net represents a **triangular prism**.
+
+Here's how it folds:
+
+1.  Imagine the square **%** as the central rectangular face.
+2.  Fold the",
+3d_folding_251,reasoning_side_identification,False,6.523316860198975,"!, $, &, A",No,
+3d_folding_252,reasoning_adjacency,False,6.438737154006958,"B, E, M, R","This net has 5 faces, which means it will form an open cube (a box without a lid).
+Let's designate '%' as the bottom face of the box.
+
+1.",
+3d_folding_253,reasoning_side_identification,False,5.756555080413818,"@, A, M",No,
+3d_folding_254,reasoning_adjacency,False,6.172119855880737,"$, W, Y","The net provided represents a series of connected faces, forming a strip. Let's analyze the connections and the placement of the `~` symbol.
+
+1.  **Identify the faces:**",
+3d_folding_255,reasoning_side_identification,False,6.020158529281616,"=, G, Q",No,
+3d_folding_256,reasoning_side_identification,False,6.067605018615723,"*, D, K",Yes,
+3d_folding_257,reasoning_side_identification,False,5.912318468093872,"C, G, H","The net describes a triangular prism. In a triangular prism, there are two triangular faces (the bases) and three rectangular faces (the sides).
+
+If 'Y' is the Base, then '",
+3d_folding_258,reasoning_adjacency,False,6.787374019622803,"=, R, Z","The provided 2D net is a bit unconventional with the '+' symbols representing vertices rather than faces. Let's analyze its structure and how it folds:
+
+1.  **Identify Faces:**",
+3d_folding_259,reasoning_adjacency,False,6.374209880828857,"*, A, W, ~","Let's analyze the 2D net and how it folds into a 3D shape.
+
+1.  **Identify the main faces:**
+    *   `K` is a",
+3d_folding_260,reasoning_opposite,False,7.106248617172241,R,No,
+3d_folding_261,reasoning_opposite,False,6.261799097061157,%,The provided diagram is ambiguous and does not represent a standard 2D net that can be unambiguously folded into a closed 3D shape. The symbols are placed in a way that makes it,
+3d_folding_262,reasoning_opposite,False,6.37994384765625,P,No,
+3d_folding_263,reasoning_side_identification,False,6.384348630905151,"#, %, K","This 2D net is incomplete and cannot form a closed 3D shape.
+
+Here's why:
+1.  **Missing Faces:** The net shows three rectangular faces (K,",
+3d_folding_264,reasoning_opposite,False,6.130679607391357,A,Yes,
+3d_folding_265,reasoning_opposite,False,5.581408262252808,=,No,
+3d_folding_266,reasoning_side_identification,False,5.8531529903411865,"?, Q, Y, ^",No,
+3d_folding_267,reasoning_side_identification,False,6.250338315963745,"K, R, Z","The given 2D net cannot form a closed 3D shape if 'N' is designated as the base.
+
+Here's why:
+
+1.  **Shape of Faces",
+3d_folding_268,reasoning_adjacency,False,6.5267932415008545,"$, ?, Y, Z","The provided 2D net cannot be folded into a closed 3D shape without overlaps or gaps. The connectivity of the faces is inconsistent with standard polyhedra nets.
+
+Specifically:",
+3d_folding_269,reasoning_side_identification,False,7.302935361862183,"%, P, Q, Y",No,
+3d_folding_270,reasoning_adjacency,False,5.98668098449707,"%, @, D, Y","This net represents a shape that is not a standard prism or pyramid, but rather a combination of faces. Let's analyze the connections around 'M' when folded:
+
+1.  **'",
+3d_folding_271,reasoning_opposite,False,6.700253248214722,Y,No,
+3d_folding_272,reasoning_opposite,False,5.7870213985443115,B,Yes,
+3d_folding_273,reasoning_adjacency,False,5.991798162460327,"$, G, K, Y","Let's analyze the net and how it folds:
+
+1.  **Faces:**
+    *   'Q', 'G', 'K' are three rectangular faces.",
+3d_folding_274,reasoning_adjacency,False,6.4007227420806885,"G, H, ~","To determine which symbols are directly adjacent to '&' in the folded shape, let's analyze the net:
+
+1.  **Identify the faces:**
+    *   One triangular face",
+3d_folding_275,reasoning_opposite,False,6.281468152999878,M,"The net provided consists of three squares (G, R, C) in a row and two triangles (Q, M).
+
+Let's analyze the structure:
+1.  The three",
+3d_folding_276,reasoning_side_identification,False,5.760596752166748,"H, X, Y, ~",No,
+3d_folding_277,reasoning_opposite,False,5.843615293502808,C,No,
+3d_folding_278,reasoning_side_identification,False,5.855296611785889,"#, A, Q",No,
+3d_folding_279,reasoning_opposite,False,6.464284181594849,W,"The net provided consists of three squares (`*`, `X`, `G`) and two triangles (`@`, `W`). This configuration is typical for a triangular prism, where the two triangles would",
+3d_folding_280,reasoning_opposite,False,5.714836835861206,Z,Yes,
+3d_folding_281,reasoning_opposite,False,6.632190227508545,#,No,
+3d_folding_282,reasoning_adjacency,False,5.990379810333252,"!, C, D, Q","The 2D net provided is for a triangular prism.
+Let's analyze the faces adjacent to '~':
+
+1.  **Top edge of '~':** This edge is shared with",
+3d_folding_283,reasoning_adjacency,False,5.9869372844696045,"$, %, N","Let's analyze the net to determine which symbols are directly adjacent to 'Q' in the folded shape.
+
+1.  **Identify the faces:**
+    *   'Q'",
+3d_folding_284,reasoning_opposite,False,6.372927904129028,M,"The 2D net provided is a standard net for a triangular prism.
+A triangular prism has two triangular bases and three rectangular lateral faces.
+
+1.  **Identify the bases",
+3d_folding_285,reasoning_side_identification,False,5.950363397598267,"=, @, Z, ^",No**,
+3d_folding_286,reasoning_adjacency,False,6.99265193939209,"$, E, G","Let's analyze the net and mentally fold it:
+
+1.  **Identify the faces:**
+    *   Three rectangular faces: $, E, G
+    *   Two triangular faces",
+3d_folding_287,reasoning_adjacency,False,5.914252281188965,"#, A, Q","The net consists of two triangular faces ('$' and '&') and three rectangular faces ('#', 'Q', 'A'). This is the standard net for a triangular prism.
+
+Let'",
+3d_folding_288,reasoning_side_identification,False,7.268428802490234,"Q, Y, ~",No,
+3d_folding_289,reasoning_opposite,False,6.61470890045166,M,No,
+3d_folding_290,reasoning_adjacency,False,6.657763481140137,"!, B, K, Y","Let's analyze the given 2D net and how it folds.
+
+The net consists of four rectangular faces: K, Y, B, and A.
+- Y, B, and",
+3d_folding_291,reasoning_adjacency,False,6.2728822231292725,"B, G, K, X","Let's analyze the net and determine the adjacencies for 'P' in the folded shape.
+
+1.  **Identify the shape:** The net consists of three rectangular faces (X,",
+3d_folding_292,reasoning_adjacency,False,6.564233779907227,"#, B, Z","To analyze the net, let's visualize the folding process.
+
+1.  **Identify the main strip:** The faces Z, #, and B are arranged in a vertical column. Let",
+3d_folding_293,reasoning_side_identification,False,5.664766550064087,"!, #, %, *",No,
+3d_folding_294,reasoning_opposite,False,6.920900106430054,Q,"This net cannot form a closed 3D shape without overlaps or gaps.
+
+Here's why:
+1.  **Face Types:** The net consists of three squares (P, X",
+3d_folding_295,reasoning_opposite,False,6.361591815948486,K,"The 2D net provided shows five distinct faces: K, B, A, D, and %. A standard cube or rectangular prism requires six faces. The diagram, as drawn, only explicitly",
+3d_folding_296,reasoning_adjacency,False,6.181966543197632,"!, E, Q, Y","Let's analyze the net and visualize the folding process.
+
+1.  **Identify the central face:** The square 'P' is central. It has four faces directly attached to its edges in",
+3d_folding_297,reasoning_opposite,False,5.9737067222595215,%,"This net cannot form a closed 3D shape.
+
+Here's why:
+1.  **Number of Faces:** A standard cube net requires exactly 6 faces. This net",
+3d_folding_298,reasoning_opposite,False,6.434155464172363,W,"This net does not form a closed 3D shape without overlaps or gaps.
+
+Here's why:
+1.  **Face Shapes and Connections:** The net shows three square/rectangular faces",
+3d_folding_299,reasoning_opposite,False,6.46754002571106,K,"The net provided is ambiguous for forming a standard closed 3D shape without further assumptions or clarification on how the faces connect.
+
+Here's why:
+
+1.  **Face Shapes:** The",
+3d_folding_300,reasoning_opposite,False,6.159389019012451,R,Yes,

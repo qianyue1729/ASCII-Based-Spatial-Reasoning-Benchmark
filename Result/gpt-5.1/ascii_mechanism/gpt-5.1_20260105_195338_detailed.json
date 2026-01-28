@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "yunwu",
+    "model": "gpt-5.1",
+    "timestamp": "20260105_195338",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "ascii_mech_001",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear X rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5571320056915283,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_002",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.429286241531372,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_003",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 11.124544382095337,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_004",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 2.004631519317627,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_005",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear S rotates **counterclockwise**.",
+      "is_correct": false,
+      "response_time": 1.5051357746124268,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_006",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.4162039756774902,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_007",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.5256404876708984,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_008",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear J rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.5477399826049805,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_009",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear D: opposite  \nGear V: opposite",
+      "is_correct": true,
+      "response_time": 1.7125310897827148,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_010",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "S: opposite  \nP: same",
+      "is_correct": false,
+      "response_time": 1.6534490585327148,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_011",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear T rotates clockwise, gear K rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.9330782890319824,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_012",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 70.57277369499207,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_013",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.49738621711731,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_014",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.574169874191284,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_015",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.233702659606934,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_016",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 16.716718912124634,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_017",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 10.626522064208984,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_018",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear F (CCW) → meshes with J (reverses) → J rotates clockwise.  \nJ (CW) is belt-connected (==) to U → U rotates clockwise (same as J).\n\nSo, relative to F (which is CCW), both J and U rotate in the **opposite** direction.",
+      "is_correct": false,
+      "response_time": 4.957390308380127,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_019",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 3.1220717430114746,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_020",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear H rotates clockwise, then gear S rotates **counterclockwise**.",
+      "is_correct": true,
+      "response_time": 2.162447929382324,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_021",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.7189252376556396,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_022",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.504899501800537,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_023",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear R rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.819465160369873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_024",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear V rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.4373753070831299,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_025",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear D rotates **clockwise**.",
+      "is_correct": false,
+      "response_time": 1.8344030380249023,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_026",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear P rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.404301404953003,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_027",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear C: opposite  \nGear A: same",
+      "is_correct": false,
+      "response_time": 1.3614792823791504,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_028",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.4433774948120117,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_029",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear C rotates clockwise, gear W rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.3952515125274658,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_030",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.4624180793762207,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_031",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear J: opposite  \nGear M: opposite",
+      "is_correct": false,
+      "response_time": 1.3948705196380615,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_032",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 3.7129905223846436,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_033",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.3682115077972412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_034",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.6405279636383057,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_035",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear M rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.6617696285247803,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_036",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear K rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.535862922668457,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_037",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear S rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5968830585479736,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_038",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear Y rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.7855522632598877,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_039",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.6271369457244873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_040",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear L rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.4405901432037354,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_041",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear S rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5018982887268066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_042",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.461756706237793,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_043",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "V: opposite  \nT: same",
+      "is_correct": false,
+      "response_time": 1.6797230243682861,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_044",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear Z: opposite  \nGear G: same",
+      "is_correct": false,
+      "response_time": 1.526254415512085,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_045",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.473588466644287,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_046",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 1.7388617992401123,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_047",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.7543964385986328,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_048",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Y: opposite  \nF: opposite",
+      "is_correct": true,
+      "response_time": 1.789799690246582,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_049",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.2751579284667969,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_050",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.3418865203857422,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_051",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 1.402519941329956,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_052",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.9635603427886963,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_053",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear E rotates clockwise.",
+      "is_correct": true,
+      "response_time": 2.2158639430999756,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_054",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 1.5354664325714111,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_055",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 1.9647915363311768,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_056",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear F rotates counterclockwise, gear A rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.341939926147461,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_057",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear E rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.5380465984344482,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_058",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.5462098121643066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_059",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.5847406387329102,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_060",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear G rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.750103235244751,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_061",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear S rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.5212116241455078,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_062",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear X rotates **counterclockwise**.",
+      "is_correct": false,
+      "response_time": 1.5894770622253418,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_063",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.345590353012085,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_064",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.526024580001831,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_065",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear A rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.335474967956543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_066",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear U rotates clockwise, gear R rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 1.3274564743041992,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_067",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.492574691772461,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_068",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 2.0131359100341797,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_069",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.553539514541626,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_070",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.479997158050537,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_071",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.574310541152954,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_072",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.2359142303466797,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_073",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 2.515730619430542,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_074",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.114814281463623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_075",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear C rotates clockwise, gear R rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.4983210563659668,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_076",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.968637228012085,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_077",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.1902134418487549,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_078",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear Y rotates clockwise.",
+      "is_correct": false,
+      "response_time": 2.0507800579071045,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_079",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "clockwise",
+      "is_correct": false,
+      "response_time": 1.3589799404144287,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_080",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear W rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.702751874923706,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_081",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear L rotates **clockwise**.",
+      "is_correct": false,
+      "response_time": 1.380627155303955,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_082",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.3424453735351562,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_083",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 14.115837574005127,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_084",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.263869524002075,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_085",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 3.501110315322876,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_086",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.641173601150513,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_087",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.970299482345581,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_088",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.086071968078613,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_089",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.82487440109253,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_090",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.505688667297363,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_091",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.292808532714844,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_092",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear F rotates clockwise.",
+      "is_correct": false,
+      "response_time": 3.8898468017578125,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_093",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear F rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.4612679481506348,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_094",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.718980312347412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_095",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 1.4740562438964844,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_096",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 2.281198024749756,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_097",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear G rotates clockwise, gear M rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 1.4721674919128418,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_098",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.4182116985321045,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_099",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear B rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.6091837882995605,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_100",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 2.4732959270477295,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_101",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.5941824913024902,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_102",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear C rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 1.483557939529419,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_103",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear L rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.8069205284118652,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_104",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.5049428939819336,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_105",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "E: opposite  \nF: same",
+      "is_correct": false,
+      "response_time": 1.6078970432281494,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_106",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.2162482738494873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_107",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear R rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5527265071868896,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_108",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear T rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.4986913204193115,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_109",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "E: same  \nB: opposite",
+      "is_correct": true,
+      "response_time": 1.621659278869629,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_110",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 1.6601536273956299,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_111",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.610027551651001,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_112",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear T rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.2739577293395996,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_113",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.2546825408935547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_114",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.4588069915771484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_115",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.313694953918457,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_116",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear M: opposite  \nGear S: opposite",
+      "is_correct": true,
+      "response_time": 1.8071298599243164,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_117",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "G: opposite  \nS: same",
+      "is_correct": false,
+      "response_time": 1.5268125534057617,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_118",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear F rotates **clockwise**.",
+      "is_correct": false,
+      "response_time": 1.7958173751831055,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_119",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear Y rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 1.6282124519348145,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_120",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 2.2483057975769043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_121",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear V: opposite  \nGear A: opposite",
+      "is_correct": false,
+      "response_time": 2.210141897201538,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_122",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear Z: opposite  \nGear K: same",
+      "is_correct": true,
+      "response_time": 1.3379709720611572,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_123",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear K rotates counterclockwise.\n\n- K meshes with B (`><`), so B rotates clockwise (opposite K).\n- B meshes with F (`><`), so F rotates counterclockwise (opposite B).\n\nTherefore, gears B and F rotate in the **opposite** direction.",
+      "is_correct": true,
+      "response_time": 2.1845531463623047,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_124",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.3043088912963867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_125",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear F rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.4945790767669678,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_126",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear W: opposite  \nGear Z: same",
+      "is_correct": true,
+      "response_time": 1.643568754196167,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_127",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear K rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5635950565338135,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_128",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear Z rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.296055555343628,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_129",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear V rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.5021281242370605,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_130",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Same",
+      "is_correct": false,
+      "response_time": 2.290041446685791,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_131",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.2300727367401123,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_132",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear X (CW) → Gear S (CCW) → Gear T (CW)  \nGear X (CW) → Gear U (CCW) → Gear P (CW)\n\nSo gears T and P rotate in the **same** direction.",
+      "is_correct": true,
+      "response_time": 1.7249665260314941,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_133",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear C rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.5417418479919434,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_134",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear M rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5139544010162354,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_135",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear U rotates in the **same** direction as P (counterclockwise), and gear C rotates in the **opposite** direction to P (clockwise).",
+      "is_correct": false,
+      "response_time": 1.7698564529418945,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_136",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.4031908512115479,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_137",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 1.4046556949615479,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_138",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "S: opposite  \nC: same",
+      "is_correct": false,
+      "response_time": 2.5739595890045166,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_139",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "S: opposite  \nJ: same",
+      "is_correct": true,
+      "response_time": 1.725633144378662,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_140",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.4757306575775146,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_141",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.4865009784698486,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_142",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear H rotates **clockwise**.",
+      "is_correct": false,
+      "response_time": 1.5979416370391846,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_143",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear G rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.462864637374878,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_144",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear V: opposite  \nGear P: same",
+      "is_correct": false,
+      "response_time": 1.305546760559082,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_145",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "K: opposite  \nW: same",
+      "is_correct": true,
+      "response_time": 1.5338802337646484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_146",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 1.3477344512939453,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_147",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear K: opposite  \nGear M: same",
+      "is_correct": false,
+      "response_time": 1.382901906967163,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_148",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear L rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.455963134765625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_149",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.8737680912017822,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_150",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 2.1784541606903076,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_151",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear R rotates counterclockwise, then gear J rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.3076450824737549,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_152",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear X rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.7077295780181885,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_153",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 5.8305504322052,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_154",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.35537075996399,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_155",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.172959089279175,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_156",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.665122032165527,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_157",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.417019605636597,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_158",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.6601264476776123,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_159",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.188510417938232,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_160",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear X: opposite  \nGear K: opposite",
+      "is_correct": false,
+      "response_time": 3.1040172576904297,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_161",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear Y rotates counterclockwise, gear B rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.4301846027374268,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_162",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear M rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.560668706893921,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_163",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 2.2733356952667236,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_164",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.3724524974822998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_165",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.3855154514312744,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_166",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.328385591506958,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_167",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "R: opposite  \nT: opposite",
+      "is_correct": false,
+      "response_time": 1.5249977111816406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_168",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "L: same  \nB: opposite",
+      "is_correct": false,
+      "response_time": 1.5296194553375244,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_169",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear B rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.5217092037200928,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_170",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.4688794612884521,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_171",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear F rotates clockwise, then gear L also rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.5406906604766846,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_172",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear A: opposite  \nGear F: opposite",
+      "is_correct": false,
+      "response_time": 1.4866242408752441,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_173",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.2184650897979736,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_174",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear S rotates **counterclockwise**.",
+      "is_correct": true,
+      "response_time": 1.5202505588531494,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_175",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear D rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 2.103898525238037,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_176",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 1.323460340499878,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_177",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear B: opposite  \nGear E: same",
+      "is_correct": false,
+      "response_time": 1.5664329528808594,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_178",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.945976734161377,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_179",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 17.63697338104248,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_180",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.781508207321167,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_181",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Y: opposite  \nV: same",
+      "is_correct": true,
+      "response_time": 1.5749566555023193,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_182",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear K rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 1.5835657119750977,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_183",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear S meshes with gear Z and gear W, both reversing S’s direction. W then meshes upward with gear J (reversing direction again), and J meshes with gear G (reversing once more).\n\nClockwise (S)  \n→ Z: counterclockwise  \n→ J: counterclockwise  \n→ G: clockwise  \n\nGear G rotates clockwise.",
+      "is_correct": true,
+      "response_time": 2.3818435668945312,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_184",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear K rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 2.1515886783599854,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_185",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "D: opposite  \nY: opposite",
+      "is_correct": true,
+      "response_time": 1.7323250770568848,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_186",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear H: opposite  \nGear C: same",
+      "is_correct": false,
+      "response_time": 1.6004743576049805,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_187",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "P: opposite  \nV: opposite",
+      "is_correct": false,
+      "response_time": 1.5914435386657715,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_188",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear F rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.5170600414276123,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_189",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear G rotates **clockwise**.",
+      "is_correct": false,
+      "response_time": 1.4642560482025146,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_190",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear A: opposite  \nGear K: same",
+      "is_correct": false,
+      "response_time": 1.8447425365447998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_191",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear M rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.51627516746521,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_192",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.3346731662750244,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_193",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "L: opposite  \nK: same",
+      "is_correct": false,
+      "response_time": 1.4794456958770752,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_194",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "U: opposite  \nE: opposite",
+      "is_correct": true,
+      "response_time": 1.4841556549072266,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_195",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear A rotates **counterclockwise**.",
+      "is_correct": true,
+      "response_time": 1.7608997821807861,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_196",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 1.4201278686523438,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_197",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear F: same  \nGear Z: opposite",
+      "is_correct": true,
+      "response_time": 1.3908135890960693,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_198",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "T: opposite  \nV: same",
+      "is_correct": true,
+      "response_time": 1.4937114715576172,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_199",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear L rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.6325595378875732,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_200",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear U → K:\n\n- U meshes vertically with K using `v/^`  \n- Meshed gears reverse direction  \n\nSo K rotates in the **opposite** direction to U.\n\nGear U → H → F:\n\n- U meshes horizontally with H using `><` → reverse  \n- H meshes horizontally with F using `><` → reverse again  \n\nTwo reversals → F rotates in the **same** direction as U.\n\nTherefore:\n- Gear K: **opposite**\n- Gear F: **same**",
+      "is_correct": false,
+      "response_time": 2.3416895866394043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_201",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "H: same  \nB: opposite",
+      "is_correct": false,
+      "response_time": 1.4553871154785156,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_202",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.3728256225585938,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_203",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "H: opposite  \nP: opposite",
+      "is_correct": false,
+      "response_time": 1.5404472351074219,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_204",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear X: opposite  \nGear H: same",
+      "is_correct": true,
+      "response_time": 1.6400301456451416,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_205",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.3373291492462158,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_206",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.3503777980804443,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_207",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear W rotates clockwise, gear A rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5388500690460205,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_208",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "W: opposite  \nS: same",
+      "is_correct": true,
+      "response_time": 1.6177361011505127,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_209",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear U rotates counterclockwise, then gear W rotates clockwise.",
+      "is_correct": true,
+      "response_time": 2.0918850898742676,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_210",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.390773057937622,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_211",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear D: opposite  \nGear H: same",
+      "is_correct": true,
+      "response_time": 1.3740527629852295,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_212",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear C rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.500751256942749,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_213",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear K: opposite  \nGear H: same",
+      "is_correct": false,
+      "response_time": 1.5287063121795654,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_214",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear X rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.7004566192626953,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_215",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear K: opposite  \nGear E: same",
+      "is_correct": true,
+      "response_time": 1.470088005065918,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_216",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "T: opposite  \nX: same",
+      "is_correct": false,
+      "response_time": 1.4829738140106201,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_217",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Z: opposite  \nF: same",
+      "is_correct": false,
+      "response_time": 1.4615941047668457,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_218",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear Z rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.527435541152954,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_219",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "R: opposite  \nP: same",
+      "is_correct": false,
+      "response_time": 1.408590316772461,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_220",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear P rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.4394395351409912,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_221",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "D: opposite  \nR: same",
+      "is_correct": false,
+      "response_time": 2.4637038707733154,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_222",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.5871288776397705,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_223",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear L rotates **counterclockwise**.",
+      "is_correct": true,
+      "response_time": 1.8682689666748047,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_224",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear U rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.4758801460266113,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_225",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear K rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.6775810718536377,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_226",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.4821429252624512,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_227",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 1.3464157581329346,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_228",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 2.383988857269287,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_229",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 1.5253098011016846,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_230",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 1.2757019996643066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_231",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear V rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.303236722946167,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_232",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear V meshes with Z (via v/^), so Z rotates opposite V.\n\nZ meshes with R (via v/^), so R rotates opposite Z and therefore the same as V.\n\nAnswer:\n- R: same  \n- Z: opposite",
+      "is_correct": false,
+      "response_time": 1.9089438915252686,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_233",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear D rotates clockwise, then gear B rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5846374034881592,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_234",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear A rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.9231226444244385,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_235",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear M rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 1.4620723724365234,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_236",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear W rotates clockwise, gear M rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.4983859062194824,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_237",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 1.4742321968078613,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_238",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear R rotates clockwise, gear J rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.852393627166748,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_239",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 1.4225945472717285,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_240",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.1703581809997559,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_241",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear R rotates counterclockwise.\n\nChain of connections:\n- R meshes with X (via v/^): X rotates clockwise  \n- X meshes with B (via ><): B rotates counterclockwise  \n- B meshes with Z (via v/^): Z rotates clockwise  \n- R also drives A, J, Y, then T similarly through meshed pairs (each mesh reverses direction an additional time).\n\nCounting the number of meshed connections from R to T gives an even number of reversals, so T ends up rotating in the same direction as R.\n\nTherefore, gear T rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 3.816502809524536,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_242",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear L rotates clockwise, then gear B rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.5864841938018799,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_243",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear X rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.6538455486297607,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_244",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "V: opposite  \nA: opposite",
+      "is_correct": false,
+      "response_time": 1.5419576168060303,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_245",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "L: opposite  \nB: same",
+      "is_correct": false,
+      "response_time": 1.4759860038757324,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_246",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 1.3448965549468994,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_247",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "- Gear H → Gear G (meshed “><”): opposite  \n- Gear G → Gear K (meshed “v/^”): opposite relative to G  \n\nSo from H to K: opposite of opposite → **same** direction as H.\n\n- Gear H → Gear Y (meshed “><”): opposite  \n- Gear Y → Gear B (meshed “v/^”): opposite relative to Y  \n\nSo from H to B: opposite of opposite → **same** direction as H.\n\nTherefore:\n- Gear K rotates in the **same** direction as H  \n- Gear B rotates in the **same** direction as H",
+      "is_correct": false,
+      "response_time": 3.437324047088623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_248",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.3822569847106934,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_249",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Gear C: opposite  \nGear W: same",
+      "is_correct": true,
+      "response_time": 1.834068775177002,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_250",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear P rotates **counterclockwise**.",
+      "is_correct": true,
+      "response_time": 1.4441862106323242,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_251",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.3829634189605713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_252",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Y: same  \nB: opposite",
+      "is_correct": true,
+      "response_time": 1.411125898361206,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_253",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear J: opposite  \nGear E: same",
+      "is_correct": false,
+      "response_time": 2.3507235050201416,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_254",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear U rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.7949509620666504,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_255",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear U rotates **counterclockwise**.",
+      "is_correct": false,
+      "response_time": 1.3090298175811768,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_256",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Z: opposite  \nT: same",
+      "is_correct": false,
+      "response_time": 1.6454598903656006,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_257",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "S: opposite  \nE: opposite",
+      "is_correct": false,
+      "response_time": 2.299564838409424,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_258",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "P: opposite  \nR: same",
+      "is_correct": true,
+      "response_time": 1.4377484321594238,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_259",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear F (CCW)\n→ meshed with T (`><`) ⇒ T rotates CW  \n→ T belt to G (`==`) ⇒ G rotates CW  \n\n**Answer: Gear G rotates clockwise.**",
+      "is_correct": true,
+      "response_time": 2.136777639389038,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_260",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "If gear E rotates clockwise, then gear D rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 1.523813009262085,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_261",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "S: same  \nY: opposite",
+      "is_correct": true,
+      "response_time": 1.4351227283477783,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_262",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear F rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 1.4516637325286865,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_263",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear F rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.5459153652191162,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_264",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "D: opposite  \nS: opposite",
+      "is_correct": false,
+      "response_time": 1.3469812870025635,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_265",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.358821153640747,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_266",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear D: opposite  \nGear V: same",
+      "is_correct": false,
+      "response_time": 1.4003965854644775,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_267",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear Z rotates clockwise.",
+      "is_correct": false,
+      "response_time": 2.2047157287597656,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_268",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear K rotates **counter-clockwise**.",
+      "is_correct": true,
+      "response_time": 1.740096092224121,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_269",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "R: opposite  \nZ: same",
+      "is_correct": false,
+      "response_time": 1.699026346206665,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_270",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 1.2924509048461914,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_271",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear K rotates **counterclockwise**.",
+      "is_correct": false,
+      "response_time": 1.407712697982788,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_272",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 2.0312283039093018,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_273",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 1.5160655975341797,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_274",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear T rotates **counterclockwise**.",
+      "is_correct": true,
+      "response_time": 1.663771152496338,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_275",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear X rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.5744922161102295,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_276",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 1.6271586418151855,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_277",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear L rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.5177807807922363,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_278",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "R: opposite  \nW: same",
+      "is_correct": false,
+      "response_time": 1.4641938209533691,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_279",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "- Gear W → Gear G (meshed, `><`): opposite  \n- Gear G → Gear X (meshed, `><`): opposite  \n- Gear X → Gear H (meshed, `><`): opposite  \n  - So H rotates **same** direction as W.\n\n- Gear W → Gear K (meshed, `*v*` / `*^*`): opposite  \n- Gear K → Gear J (belt, `==`): same  \n- Gear J → Gear Y (vertical mesh, `*v*` / `*^*`): opposite  \n  - So Y rotates **same** direction as W.\n\nTherefore:\n- Gear H: **same**  \n- Gear Y: **same**",
+      "is_correct": true,
+      "response_time": 2.4489376544952393,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_280",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear T rotates clockwise, gear V rotates counterclockwise.",
+      "is_correct": false,
+      "response_time": 1.688328742980957,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_281",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 2.022662878036499,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_282",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 1.6535687446594238,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_283",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear F rotates clockwise.",
+      "is_correct": true,
+      "response_time": 1.5557434558868408,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_284",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.437656164169312,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_285",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.076131582260132,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_286",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 12.657403469085693,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_287",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "If gear W rotates counterclockwise, then gear Z rotates **clockwise**.",
+      "is_correct": true,
+      "response_time": 6.017470598220825,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_288",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear X rotates **clockwise**.",
+      "is_correct": false,
+      "response_time": 6.6111438274383545,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_289",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "M: opposite  \nY: same",
+      "is_correct": false,
+      "response_time": 4.0935962200164795,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_290",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 1.5019736289978027,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_291",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 2.351210594177246,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_292",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "Gear K: opposite  \nGear E: same",
+      "is_correct": false,
+      "response_time": 6.643101692199707,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_293",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "U: same  \nW: opposite",
+      "is_correct": true,
+      "response_time": 1.763728141784668,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_294",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "H: opposite  \nY: opposite",
+      "is_correct": false,
+      "response_time": 1.647458553314209,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_295",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 2.462843418121338,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_296",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear L rotates counterclockwise.\n\nChain of connections:\n- L is belted (==) to S → S rotates counterclockwise (same direction).\n- S is meshed (v/^ contact) with F → F rotates clockwise (reverse direction).\n- F is meshed (v/^ contact) with P → P rotates counterclockwise (reverse direction again).\n\nTherefore, gear P rotates counterclockwise.",
+      "is_correct": true,
+      "response_time": 2.763500213623047,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_297",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Gear W rotates clockwise.",
+      "is_correct": true,
+      "response_time": 2.080061912536621,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_298",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Gear M rotates clockwise.",
+      "is_correct": false,
+      "response_time": 1.7353665828704834,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_299",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 1.5856022834777832,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_300",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 1.1626863479614258,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,7465 @@
+[
+  {
+    "id": "ascii_balance_001",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   EEEEEE DDDDD",
+      "Level 1:   BBBBCCCCAAAAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_002",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   CCCCCDDDDD",
+      "Level 1:    BBBBAAAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_003",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       CCCC",
+      "Level 1:   BBBBBBBB  AAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_004",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBBB",
+      "Level 1:       AAAAA",
+      "Ground: --------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_005",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:              CCC",
+      "Level 1:      BBBBBAAAAAADDDDDDD",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_006",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   DDDDDDDD",
+      "Level 1:    AAA   BBBB   CCCCC",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_007",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       CCCCDDDDDD",
+      "Level 1:   BBBBAAAAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_008",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:      DDDDDD",
+      "Level 1:   BBBBBBAAA CCCCCCC",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_009",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:          CCCCCC  DDDDD",
+      "Level 1:   AAAAAAA BBBBBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_010",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   CCCCCCCC  BBBBBB",
+      "Level 1:         AAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_011",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:           DDDD",
+      "Level 1:   CCCBBBBBAAAAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_012",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:             EEEEEEDDDDDDD",
+      "Level 1:   BBBB    AAAA CCCC",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_013",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:    EEEE   DDDDDDDD",
+      "Level 1:   AAABBBBBBCCCCCC",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_014",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBBBB",
+      "Level 1:      AAAAAACCCCCC",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_015",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:              CCC",
+      "Level 1:   AAAA        BBB",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_016",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:        DDDD",
+      "Level 1:   BBBBBBBCCCAAA",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_017",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   CCCCCCCC",
+      "Level 1:   BBBBBB         AAAAAA",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_018",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     CCCCCCCEEEEEEEE",
+      "Level 1:   AAAAAA  BBBBBDDD",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_019",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     DDDDD",
+      "Level 1:   AAAAABBBBCCCC",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_020",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     CCC",
+      "Level 1:    BBBBBBAAA",
+      "Ground: ---------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_021",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:          EEEEE  DDDDDD",
+      "Level 1:   BBBB AAAAAAACCC",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_022",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:          DDDCCCCCC",
+      "Level 1:     BBBBAAAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_023",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:                    FFFDDD",
+      "Level 1:   EEEEEBBBBBB AAAAAAACCCCCCCC",
+      "Ground: --------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_024",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:          CCCCC",
+      "Level 1:   BBBBBBBAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_025",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:            CCCCCCCC",
+      "Level 1:   AAA   BBBBBBB",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_026",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     BBBBBBBBCCCCC",
+      "Level 1:          AAAAA",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_027",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBB",
+      "Level 1:   AAAAAAA",
+      "Ground: ------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_028",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:        CCCC",
+      "Level 1:   AAA    BBBBBB",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_029",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:     BBBBAAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_030",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:    CCCCCC      EEEEEEEE",
+      "Level 1:   BBBBBAAADDDDDDD",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_031",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBB",
+      "Level 1:    AAAAAAA",
+      "Ground: -------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_032",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       CCCCCCCC DDD",
+      "Level 1:   EEEEAAAA  BBBBBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_033",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:             BBBBBB",
+      "Level 1:          AAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_034",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   DDDDDDD   EEEEE",
+      "Level 1:   CCCAAAAAAA   BBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_035",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   EEEEEEE        FFFFFFF",
+      "Level 1:    AAAACCCC    BBBBBDDDD",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_036",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:    EEEEEEEEDDDD",
+      "Level 1:   CCC  AAA   BBB",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_037",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     DDDDD    EEEEEEEE",
+      "Level 1:   CCC AAAA  BBBBBBB",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_038",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBBBB",
+      "Level 1:         AAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_039",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBB",
+      "Level 1:      AAAA",
+      "Ground: ------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_040",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   AAAAAAABBBBBBBB",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_041",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:    BBBBB",
+      "Level 1:   AAAAAAAA",
+      "Ground: -------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_042",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     BBBBBB",
+      "Level 1:     AAAAAAA",
+      "Ground: --------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_043",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   BBBBBBB  AAACCCDDDDDDDD",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_044",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:          BBB",
+      "Level 1:   AAAAAAAA",
+      "Ground: ---------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_045",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     BBBB",
+      "Level 1:   AAA",
+      "Ground: -----------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_046",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 3:   CCCCC",
+      "Level 2:   BBBBBBBB",
+      "Level 1:      AAAAAAA",
+      "Ground: ---------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_047",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   AAAAACCCCBBBBB",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_048",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 3:            EEEEEE",
+      "Level 2:        DDDDCCCCCCC",
+      "Level 1:   AAAAAAAABBBBBBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_049",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   BBBBBBB      AAAACCCCCCC",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_050",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       DDDDDD EEEE",
+      "Level 1:   FFFCCCCCAAAA  BBBBBBBB",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_051",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:    BBBBBBBB",
+      "Level 1:       AAAAAACCCCCCCC",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_052",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       BBB",
+      "Level 1:   AAAAAA",
+      "Ground: ------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_053",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:      BBBBB",
+      "Level 1:   AAAAAA",
+      "Ground: -------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_054",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:         BBBBBBBB",
+      "Level 1:     CCCAAAAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_055",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:           BBBBB",
+      "Level 1:   CCCCCCCAAAA",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_056",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:    BBB",
+      "Level 1:   AAAAAA",
+      "Ground: -----------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_057",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:    CCCCC    DDDDDDDD",
+      "Level 1:   AAAAAA BBBBBBB",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_058",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBBB",
+      "Level 1:      AAAAACCC",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_059",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   CCCC",
+      "Level 1:     BBBBBB   AAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_060",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 3:    CCCCCC",
+      "Level 2:     BBBBB",
+      "Level 1:    AAAAAA",
+      "Ground: ------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_061",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:      CCC DDD",
+      "Level 1:   AAAAAAA BBB",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_062",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   EEEEEE",
+      "Level 1:      DDDDDDDCCCCCCCCBBBBAAA",
+      "Ground: ------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_063",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:           CCCCC",
+      "Level 1:   DDDDDDAAAAAA    BBB",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_064",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       CCCCCC",
+      "Level 1:   AAAABBBBBBBB",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_065",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:                  DDDDDD",
+      "Level 1:   BBBBB  AAA    CCCCCC",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_066",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:        DDDDDDDD",
+      "Level 1:   AAA BBBBBCCC",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_067",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   DDD",
+      "Level 1:    CCCCC   AAAAABBBBB",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_068",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     BBB",
+      "Level 1:    AAAAACCCCCCC",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_069",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:         DDDDD",
+      "Level 1:   CCCCAAAAAAABBBBBBBB",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_070",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       BBBBBBBB",
+      "Level 1:   CCCCAAAAAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_071",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   CCCCCCCC",
+      "Level 1:   BBBBBBB  AAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_072",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:            DDDDD",
+      "Level 1:   BBBBBBBBCCCCCAAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_073",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:      BBB",
+      "Level 1:      AAAA",
+      "Ground: ------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_074",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       CCCCC",
+      "Level 1:    BBBBAAAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_075",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:           DDDDDDDD",
+      "Level 1:   CCCCCAAAA  BBBBBBB",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_076",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   DDDDDDDD",
+      "Level 1:       CCCC BBBBBBBB AAAAA",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_077",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 3:       CCC",
+      "Level 2:   BBBBBBBB",
+      "Level 1:      AAA",
+      "Ground: -------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_078",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     EEEEE DDDD",
+      "Level 1:   CCCCCC AAAAA BBBB",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_079",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBBBB",
+      "Level 1:     AAAAAA",
+      "Ground: -------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_080",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:           EEE  DDD",
+      "Level 1:   CCC   AAAAA  BBBB",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_081",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   BBBBBB CCCCCCCAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_082",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   EEEEEEE DDDDDDD",
+      "Level 1:    BBBBBBBAAAAAACCCC",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block E a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "E",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_083",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:             BBBBBBB",
+      "Level 1:           AAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_084",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:         DDDD",
+      "Level 1:   EEEBBBBB  AAAA CCC",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_085",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   BBBBAAAA",
+      "Ground: -------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_086",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   CCCCAAABBB",
+      "Ground: ---------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_087",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   AAAACCCCBBB",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_088",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   BBBAAA  CCCCDDD",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_089",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:            CCCCCEEEEEE",
+      "Level 1:   DDDDDDDDBBBBBBBBAAAAAAA",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_090",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:        AAAAAABBB",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_091",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   BBBCCCCCCCAAAAAAAADDDDD",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_092",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:     DDDDDD   EEEEEE",
+      "Level 1:   AAAAACCCCC BBBBBBB",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_093",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:            DDDDD",
+      "Level 1:   EEEEEBBBBBBBBCCCCCAAAAA",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_094",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBBBBB",
+      "Level 1:      AAA",
+      "Ground: -------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_095",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:   BBBBBBB",
+      "Level 1:     AAAAAAA",
+      "Ground: --------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_096",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   DDDDDDDCCCAAAA  BBBBBBB",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_097",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   CCCAAAAABBBBBBBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_098",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:    DDDDDD EEEE",
+      "Level 1:   BBBBBBCCCCAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_099",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 1:   BBBBBAAAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 1
+    }
+  },
+  {
+    "id": "ascii_balance_100",
+    "difficulty": 1,
+    "tower_ascii": [
+      "Level 2:       DDDDEEEEE",
+      "Level 1:   CCCCAAAABBBBBBBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_101",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:     CCC",
+      "Level 1:   BBBB AAAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_102",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:   IIIIIII",
+      "Level 3:      EEEEHHHHHGGGG",
+      "Level 2:       DDDFFFFFFFF",
+      "Level 1:      BBBBB AAAAAAAACCCCCC",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_103",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:    CCCCC DDD",
+      "Level 1:   AAAAAAABBB",
+      "Ground: ---------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_104",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:   FFFFF   GGGGG        HHHHHH",
+      "Level 2:      EEEEEEEE           DDDDD",
+      "Level 1:          BBBBBBBBCCCCAAAAAAAA",
+      "Ground: --------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_105",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:         DDDDDDDD",
+      "Level 2:         CCCCCC BBBBB",
+      "Level 1:   EEEEEE   AAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_106",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:                 HHHHHHHH",
+      "Level 3:           FFFFDDDDDDD",
+      "Level 2:           EEEECCCC",
+      "Level 1:   GGGGGGGG AAAAAAABBBBBBBB",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_107",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:   IIIIIIIIHHHHHHHH",
+      "Level 3:         FFFFFFFGGGGGGG",
+      "Level 2:            EEEEEEEE DDD",
+      "Level 1:           AAAAA   CCCCBBBB",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_108",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:                     EEEEE",
+      "Level 2:                     DDDDD",
+      "Level 1:   BBBBB     CCC AAAAAAA  FFFF",
+      "Ground: --------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_109",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   BBBBB   CCCCCCCC",
+      "Level 1:      AAAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_110",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:          DDD  CCC",
+      "Level 1:   EEEEEAAABBBBBB",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_111",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:        GGGGG   FFFFFFFF",
+      "Level 2:     EEEEEEEE  DDD",
+      "Level 1:   BBB  AAA  CCCC",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_112",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:         GGGGG",
+      "Level 3:           DDDDIII",
+      "Level 2:    HHHHH BBBBBBBEEEEEE",
+      "Level 1:       FFF AAAAAACCCC",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_113",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:          CCCCCCCC",
+      "Level 1:   BBBBBBBB  AAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_114",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:    GGGGEEEE",
+      "Level 2:       DDDDDDDFFFFF",
+      "Level 1:   CCCC  AAAAABBBBBBB",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_115",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   DDDDDDD",
+      "Level 1:     BBBBBBAAAAAAAACCCCCCCC",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_116",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   BBBBBBCCCCC",
+      "Level 1:     AAAAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_117",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   BBBDDDCCC",
+      "Level 1:     AAAAAA",
+      "Ground: --------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_118",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:    GGGG",
+      "Level 3:   FFFFFFFFEEEEEEEE",
+      "Level 2:          DDDDDD",
+      "Level 1:             CCCCCAAAAAAA   BBB",
+      "Ground: ---------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_119",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:         EEEEE",
+      "Level 2:   DDDDDD   CCCCC",
+      "Level 1:       BBBBBB   AAAAAAAA",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_120",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:         EEEEEE",
+      "Level 3:            CCCCCC",
+      "Level 2:            BBBBB",
+      "Level 1:   FFFFFFDDD AAAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_121",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   DDDDD",
+      "Level 1:     CCC EEEBBBAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_122",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   CCCCCCCC",
+      "Level 1:   BBB     AAAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_123",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:    GGGGGGG FFF",
+      "Level 3:          EEEEEEEHHHHHHH",
+      "Level 2:   DDDDDDD     CCCCC",
+      "Level 1:        BBBB      AAAAA",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_124",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:             FFFFEEE",
+      "Level 2:               DDDD",
+      "Level 1:   AAAAAAA BBBCCCC",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_125",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:      GGGG",
+      "Level 2:   DDDDDD EEE       FFF",
+      "Level 1:   CCCBBBBBB  AAAAAAAA",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_126",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:   DDDDDDDDEEEEEEE",
+      "Level 2:      CCCCCC           FFFFF",
+      "Level 1:          AAAAAABBBBBBBB",
+      "Ground: ------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_127",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   DDDDEEEEEEEE FFFFFF",
+      "Level 1:     AAA CCCBBBBBBBB",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_128",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:        DDDDDD    EEEEE",
+      "Level 1:   CCCCCAAAAAA  BBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_129",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:                         FFFFF",
+      "Level 2:   GGGGGGG       CCCC     DDDDDD",
+      "Level 1:         EEEEEEEE   BBBBBBBB AAAAAA",
+      "Ground: -------------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_130",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   DDDDD  CCCCEEEEEEEE",
+      "Level 1:       BBBBBBB  AAAAA",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_131",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:        DDDBBBBB",
+      "Level 1:   CCCCCAAAAAAA",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_132",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:       CCCC",
+      "Level 1:   AAAAAAAA BBBBB",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_133",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:         FFFFF",
+      "Level 3:       EEEEEEEHHHHHHH",
+      "Level 2:         BBBBBBBDDD",
+      "Level 1:   GGGG        AAAACCCCCCC",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_134",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:   IIIIIIII GGGGGG     HHHH",
+      "Level 2:       FFFDDDDD   EEEEEEEE",
+      "Level 1:      CCCCC  AAA  BBBB",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_135",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:         FFFFFFF",
+      "Level 3:        DDDDDDD",
+      "Level 2:   EEEEE   CCC",
+      "Level 1:      AAAAAAAA  BBBBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_136",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:          EEEDDDDDD",
+      "Level 1:   CCCCCCBBBBAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_137",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:        BBBBBBDDDDDD",
+      "Level 1:   CCCCCAAAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_138",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   EEEEEEE      DDD",
+      "Level 1:     CCC AAAAAAAA BBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_139",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:       CCCCC  EEEE",
+      "Level 1:   DDDBBBB     AAAAAAAA",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_140",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:                     DDD",
+      "Level 1:   BBBBBBAAAAAAAACCCCCCC",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_141",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:         EEEEE   DDDDDDDD",
+      "Level 2:         CCCCCCC  BBB",
+      "Level 1:   FFFFFF      AAAA",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_142",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:    CCC      DDDDD",
+      "Level 1:   BBBBBB    AAAA",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_143",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:   III",
+      "Level 3:   GGGGG  FFFFFFFHHHHHHHH",
+      "Level 2:       EEEEEEEE   DDDD",
+      "Level 1:          BBB CCCCAAA",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_144",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   FFFFFF  DDDDEEEEEE",
+      "Level 1:     AAA    BBBCCC",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_145",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:                   HHHJJJJJJ",
+      "Level 3:                 GGGGGG",
+      "Level 2:   IIIIIII DDDDDD     EEEEEE",
+      "Level 1:     FFFFFF   CCCC  BBBBAAAAAAAA",
+      "Ground: ----------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 10,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_146",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   EEEEEEE DDDDDD",
+      "Level 1:   CCCCCAAAAA  BBBBBBB",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_147",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:   GGGG",
+      "Level 3:    FFFFFFFF",
+      "Level 2:        DDDEEEEEEE",
+      "Level 1:       BBBCCCAAAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_148",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   BBBBBB",
+      "Level 1:     AAAAAAAACCCC",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_149",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:   EEEEEEE",
+      "Level 2:      DDDD",
+      "Level 1:       CCC BBBBBB AAAA",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_150",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:   DDDDDDD EEEE",
+      "Level 3:      CCCCCCC",
+      "Level 2:          BBBBB",
+      "Level 1:    AAAAAAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_151",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:        FFFFFFF",
+      "Level 2:      CCCCCC DDDHHHH",
+      "Level 1:   GGG BBBBBB AAAAAEEEEE",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block H a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "H",
+          "all_critical_blocks": [
+            "A",
+            "B",
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_152",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:    DDDDDDD",
+      "Level 1:   BBBBCCC AAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_153",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:     DDDDDDD",
+      "Level 1:   BBBBBBBBCCC  AAAAAAAEEEEEEE",
+      "Ground: --------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_154",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:           FFFFFFF",
+      "Level 2:      GGGGDDDDDD",
+      "Level 1:   BBBBBBBB AAAACCCEEEEEEEE",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block F a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "F",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_155",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:          GGGGGGGG  HHHH",
+      "Level 2:   FFFFF  DDDDDDEEEEEEE",
+      "Level 1:     AAAAAACCCBBBBBB",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [
+            "D"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_156",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:            DDDDDDDEEEE",
+      "Level 1:   BBBBBB   CCCCAAAAAAA",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_157",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:        CCCC BBBBBB",
+      "Level 1:          AAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_158",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:               FFFFFFFF",
+      "Level 2:               CCCCCCCC  EEE",
+      "Level 1:   BBB     AAAAAAAA    DDDDD",
+      "Ground: ------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block F a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "F",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_159",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   EEE        DDDDDD",
+      "Level 1:   BBB CCC AAAAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_160",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   BBBBBB",
+      "Level 1:     AAA",
+      "Ground: -----------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_161",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   EEEEEEE  DDDDD",
+      "Level 1:     BBBBBBB  AAA   CCCCCC",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_162",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:              DDD",
+      "Level 1:   BBB    AAACCCC",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_163",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:          DDDDDDD",
+      "Level 1:   AAAAA     CCC BBBBBBBB",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_164",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:            CCC",
+      "Level 1:        BBBAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_165",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   BBBBBB",
+      "Level 1:      AAACCC",
+      "Ground: --------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_166",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:        CCCCCCCC",
+      "Level 1:   DDDDAAAABBBBB",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_167",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:    CCCCCC",
+      "Level 1:   AAAAAA  BBBBBB",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_168",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   DDDDDD",
+      "Level 1:      AAAA BBBBBBBBCCCCCCCC",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_169",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:      EEEEEEEE  DDDDD",
+      "Level 1:   CCCAAAAAA     BBBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_170",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:   DDD",
+      "Level 2:    CCCC",
+      "Level 1:     AAAA     BBBBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_171",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:                EEEEDDD",
+      "Level 1:   BBB CCC      AAAAAAA",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_172",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:    IIIIIII    HHHHHHH",
+      "Level 3:     EEEEE        FFFF",
+      "Level 2:      CCC    DDDDDDD",
+      "Level 1:   BBBBBBAAAAAAAA     GGGGG",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_173",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:       BBBB",
+      "Level 1:   DDDDAAAACCC",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_174",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:                DDDDDD",
+      "Level 2:   FFFFEEEEE  BBBBB",
+      "Level 1:    CCCCCCCCAAAAAAA",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_175",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:        BBB",
+      "Level 1:   DDDDDAAACCC",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_176",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 4:              HHHHHHH",
+      "Level 3:   FFFFFFFF     EEEEE",
+      "Level 2:     CCCCCC      DDDD IIIIII",
+      "Level 1:       AAA  BBBBBBB  GGGGG",
+      "Ground: ------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_177",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:      BBBB",
+      "Level 1:      AAAAAAA",
+      "Ground: ---------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_178",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   BBBBBBBBCCCCC",
+      "Level 1:       AAAAAAAA",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_179",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:          CCCC  DDDD",
+      "Level 1:   BBBBBB  AAAAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_180",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:               FFFF",
+      "Level 2:           GGGGDDDDEEEE",
+      "Level 1:    BBB AAAAAAACCCCCCC",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_181",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:          EEEEDDDDDDD",
+      "Level 2:          BBBBBB CCC",
+      "Level 1:   FFFFFFF  AAAAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_182",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:    HHHHHHH        FFFFFFF GGGG",
+      "Level 1:   EEEEEEBBB   AAAA CCCCCDDDD",
+      "Ground: ---------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block H a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "H",
+          "all_critical_blocks": [
+            "C",
+            "E"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_183",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:       CCC",
+      "Level 1:       AAAABBBBBBBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_184",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:      GGGGGGG",
+      "Level 2:      DDDDFFFF",
+      "Level 1:   EEECCCAAAAAAA  BBBBBBBB",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "C",
+            "D"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_185",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:         DDDDDDEEEEEE",
+      "Level 1:   BBBBBBBB CCC AAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_186",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:    EEEE           DDDDD",
+      "Level 1:   CCC AAAAAAAA  BBBBB",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_187",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:   CCCC",
+      "Level 2:    BBBBDDDDDDDD",
+      "Level 1:     AAAAAAA",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_188",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:          FFFFFFF",
+      "Level 2:   EEEEEEEECCCC  DDDDDD",
+      "Level 1:     AAAAAAA BBBBBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "B",
+            "C"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_189",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   CCCCC     DDDDDDD",
+      "Level 1:     BBBBBBB    AAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_190",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:           DDDD",
+      "Level 1:   AAA  BBBBBBCCC",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_191",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:          FFFFFFF   HHH",
+      "Level 2:       DDDD   EEEGGGGGGG",
+      "Level 1:   BBBBBBBBCCCCCCAAAAA",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_192",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:   DDDDDFFFF",
+      "Level 2:    CCCCCCCCEEEEEEEE",
+      "Level 1:       AAA   BBBBB",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block F a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "F",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_193",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:     DDDDDDDD",
+      "Level 2:         CCCCCCCC",
+      "Level 1:   AAAAAAAA   BBBB",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [
+            "A",
+            "B"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_194",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:     BBBBBBB",
+      "Level 1:     AAAAAAA",
+      "Ground: --------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_195",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:                     DDD",
+      "Level 1:   AAAAAABBBBBBB CCCCCCCCEEE",
+      "Ground: ------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_196",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:    CCCC",
+      "Level 1:   BBBBBBB     AAAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_197",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:                  EEEEDDDDD",
+      "Level 1:   AAAAAAAA  BBBBBBBBCCCCCC",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_198",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   CCCCCCC",
+      "Level 1:    AAAAAABBBBBB",
+      "Ground: ------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_199",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 3:           DDDD",
+      "Level 2:        BBBBBB",
+      "Level 1:   CCCCAAAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_200",
+    "difficulty": 2,
+    "tower_ascii": [
+      "Level 2:   CCCCCCC",
+      "Level 1:     AAAAABBBBBBB",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_201",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:   GGGGG    HHHHHHH",
+      "Level 3:      FFFFFFF",
+      "Level 2:            EEEEE  DDDD    CCCCCCC",
+      "Level 1:              BBBBBBB  AAAAAA",
+      "Ground: ------------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_202",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   EEEEFFFFFF DDDDDD",
+      "Level 1:     AAAA   BBBCCCCCCCC",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_203",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:      EEEEEE",
+      "Level 3:       CCCCCCCC",
+      "Level 2:         BBBBBB",
+      "Level 1:          AAAA DDDDDD",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_204",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:              DDDCCCCCCCC",
+      "Level 2:               BBB",
+      "Level 1:           AAAAAA",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_205",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:          FFFFEEEEE",
+      "Level 2:   GGG  BBBB  DDDDDDD",
+      "Level 1:     CCCAAAAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_206",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:       GGGGGGGGFFFFFF",
+      "Level 3:    DDDDDDDD   EEEE",
+      "Level 2:   CCCCCCBBBBBBB",
+      "Level 1:       AAAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_207",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:   GGGGHHHH FFFFFFFF",
+      "Level 3:     EEEEDDDDDDD",
+      "Level 2:       CCCCCC",
+      "Level 1:            AAAAAAA     BBBBBBBB",
+      "Ground: ----------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_208",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:     JJJJJ    IIII",
+      "Level 3:         GGGHHHHHH FFF",
+      "Level 2:      EEEEEEEE DDDDDD",
+      "Level 1:   CCCCCCBBBBBB   AAAAAAAA",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 10,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_209",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:         HHHHH    IIIIIJJJJ",
+      "Level 2:    EEEEEEECCCGGGGFFFFFF",
+      "Level 1:    BBBB  AAAADDDDDDD",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 10,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_210",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:     EEEE     CCC",
+      "Level 1:   AAAAAAA   BBBBDDDDDDDD",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_211",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   FFFFFFF     EEEE  DDDDDD",
+      "Level 1:      AAAAABBBBB  CCCCCCCC",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_212",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:         CCCCCC",
+      "Level 1:   BBBBBBAAAAAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_213",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:    CCCCCCCC",
+      "Level 1:   BBBBBBBB  AAAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_214",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:       EEE",
+      "Level 2:    DDDDDDDD",
+      "Level 1:   AAAA CCCC BBBBBBBB",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_215",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:               FFF",
+      "Level 2:   CCCC     DDDDD EEEEE",
+      "Level 1:     AAA   BBBBBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_216",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:             DDDDDDD",
+      "Level 1:   EEEEEEEECCC AAA BBBBBBBB",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_217",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:          DDD",
+      "Level 1:   CCCC   BBB   AAAAAAAA",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_218",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:             HHHHH  JJJJJJ",
+      "Level 3:           EEEEEEEEFFFFFFF",
+      "Level 2:                CCCCC DDDD   IIIIIIII",
+      "Level 1:   AAA         BBBBBBBB   GGGGGGG",
+      "Ground: ---------------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 10,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_219",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:       EEEEE CCC",
+      "Level 1:   DDDBBBBBBBB  AAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_220",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:                   DDDDDDD",
+      "Level 2:   FFF EEEEEEEBBBBBB",
+      "Level 1:    CCCCCCCCAAA",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_221",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:           HHHFFF",
+      "Level 2:   GGGGGGGGEEE  DDDDDBBBBBB",
+      "Level 1:          CCCCCAAAAAAA",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_222",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:               EEEEHHHHHHHH",
+      "Level 2:        IIIII  CCCCFFFFFFF",
+      "Level 1:   GGGGGDDDDDDDAAAAA  BBBBBBBB",
+      "Ground: --------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_223",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:         BBBBBBBB",
+      "Level 1:   DDDDDDAAAAAAAACCCC",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_224",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:                      HHHHH",
+      "Level 3:        GGG     FFFFFFF",
+      "Level 2:   CCCCCCCC          EEE",
+      "Level 1:       BBBBBDDDD   AAAAAAAA",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_225",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:            GGGGG EEEEEEEE",
+      "Level 2:         DDDDDDDD     CCCC",
+      "Level 1:   AAAAAAAA     BBBBBBB   FFFFF",
+      "Ground: ---------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_226",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:      FFFFF",
+      "Level 2:       DDDDEEEE",
+      "Level 1:   BBBBB  CCC AAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_227",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:    EEE",
+      "Level 2:     DDDFFFF",
+      "Level 1:   CCCCBBBBBBB  AAAAAA",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_228",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:        BBBBBBB",
+      "Level 1:   CCCCCAAAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_229",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:   FFFFF GGGGGGG",
+      "Level 2:     CCCC DDD  EEEEEEEE",
+      "Level 1:        AAAABBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_230",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:      DDDDDEEEE",
+      "Level 1:   AAA BBBB  CCCCCCC",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_231",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:           EEECCCCCCC",
+      "Level 1:   DDDBBBBBBAAAAAAA",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_232",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:         DDDDDDD",
+      "Level 1:   CCCCC BBBB  AAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_233",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:   FFFFFFFF           GGGGGGG",
+      "Level 2:          EEEEE  DDDDDDD",
+      "Level 1:       CCCCCBBBBBB AAAAAA",
+      "Ground: -------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_234",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:       FFFF",
+      "Level 2:         DDD EEEEEEE",
+      "Level 1:   BBBBBBB  CCCAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_235",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:        FFFFFFF",
+      "Level 2:   EEEEEE   DDDDDDD",
+      "Level 1:    CCCC AAAAAAABBBBBBBB",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_236",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:     EEE  DDDDDD",
+      "Level 2:      CCCCCC",
+      "Level 1:   AAAAAA       BBBBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_237",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   CCCCCC",
+      "Level 1:   AAAAAABBBB",
+      "Ground: ---------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_238",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:             DDDDDDD",
+      "Level 1:   AAAAAAAABBBBB CCC",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_239",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:        GGGGGGG    HHHHHH",
+      "Level 2:   EEEEEE   DDDDDDDDFFFFFFFF",
+      "Level 1:     AAACCCCCCBBBBBBBB",
+      "Ground: ------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_240",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:               EEEEEEE",
+      "Level 2:    CCCCCCDDDDDD",
+      "Level 1:   AAA  BBBB",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_241",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:             JJJJJ",
+      "Level 3:      GGGGGGGG     HHH",
+      "Level 2:       DDDFFF    EEE",
+      "Level 1:   BBBBB  CCCC AAA    IIIIIIII",
+      "Ground: --------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 10,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_242",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:     DDDDDFFFFFFF EEEEEEE",
+      "Level 1:   AAAAACCCBBBBBBBB",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_243",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   CCCCCCC    DDDDDDD",
+      "Level 1:       AAAAAAAA  BBBBBBEEEEEEEE",
+      "Ground: ---------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_244",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:   FFFFFF",
+      "Level 3:   DDDDDD EEEEE",
+      "Level 2:    BBBBCCC",
+      "Level 1:    AAAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_245",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:                     JJJ",
+      "Level 3:    IIIIGGGGGGGG     HHH",
+      "Level 2:     DDDD FFFF  EEEEEE",
+      "Level 1:   BBBBBBB CCCCC AAAAA",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 10,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_246",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:   CCCCCCCC DDDDD",
+      "Level 2:      BBBBBBB",
+      "Level 1:         AAAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_247",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:              FFFFFFF HHHH",
+      "Level 2:                CCCC EEEE",
+      "Level 1:   GGGGGGGDDDDAAABBBBBBBB",
+      "Ground: ----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_248",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:             GGGGGGGG",
+      "Level 3:                EEEEE",
+      "Level 2:                   CCCCCCC",
+      "Level 1:   HHHHHHHFFFFFFDDDAAABBBBB",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_249",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:       CCCCCCC",
+      "Level 1:   BBBBBBB AAAAAAADDDDD",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "stable",
+        "meta": {
+          "is_stable": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_250",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:           CCCCCCC",
+      "Level 2:   DDDDDDDDBBB",
+      "Level 1:       AAAAA",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "stability_prediction",
+        "question": "Is this tower of blocks stable or unstable? Answer with 'stable' or 'unstable'.",
+        "answer": "unstable",
+        "meta": {
+          "is_stable": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_251",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   EEEEEEEE     FFFFFFFF",
+      "Level 1:     BBBBBBBBCCCC AAAAAADDD",
+      "Ground: -----------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_252",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   DDDDDDD",
+      "Level 1:     AAAAAAA BBBCCCCCC",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_253",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:          EEEEDDDD",
+      "Level 1:   CCCCCCCC BBBB AAAAAAAA",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block E a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "E",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_254",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:       DDDD",
+      "Level 2:         CCCEEEEE",
+      "Level 1:   BBBBBBBAAAAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_255",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:     HHHGGG",
+      "Level 3:   EEEEFFFF",
+      "Level 2:    DDDDDDD",
+      "Level 1:      BBB  IIIAAACCCCCC",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block I a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "I",
+          "all_critical_blocks": [
+            "D",
+            "E"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_256",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:                        FFFFFF",
+      "Level 3:                        EEEE",
+      "Level 2:                    DDDDDD",
+      "Level 1:   CCCCCCCAAAA    BBBBBBB",
+      "Ground: --------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block E a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "E",
+          "all_critical_blocks": [
+            "D",
+            "E"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_257",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:                 EEEEE",
+      "Level 2:        DDDDDD   BBBB",
+      "Level 1:   FFFFFCCCCCCCCAAA",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block F a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "F",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_258",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   BBBBBB",
+      "Level 1:      AAAAA",
+      "Ground: -------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 2,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_259",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:           IIIIII",
+      "Level 3:             GGGG HHHHHH",
+      "Level 2:       EEEEDDDDDDDDFFFF",
+      "Level 1:   BBBBBBBAAAAAAACCCCCC",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block E a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "E",
+          "all_critical_blocks": [
+            "A",
+            "B",
+            "C",
+            "F"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_260",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:   EEEEEEEE",
+      "Level 2:     DDDDD",
+      "Level 1:       CCCCCBBBBBB AAAAAA",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_261",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:       CCC     DDD",
+      "Level 1:    AAAAABBBBBBBB",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_262",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:    FFFFFFFF",
+      "Level 2:      BBBBBB EEEEEEEE",
+      "Level 1:   CCCAAAA  DDDDDDD",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block F a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "F",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_263",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:        FFFFFFGGG",
+      "Level 2:        EEEEEEDDD",
+      "Level 1:   BBBBB CCCC AAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_264",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:                DDDD",
+      "Level 1:   AAAA    EEEEEBBBBBBBCCCCCCCC",
+      "Ground: ---------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_265",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   CCCCCCC",
+      "Level 1:     AAAAAAA BBBBBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_266",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:              GGGG",
+      "Level 3:           FFFFFF",
+      "Level 2:       HHHHDDDDDDDD",
+      "Level 1:   EEEEEEEEBBBBBBBCCC  AAAAAAAA",
+      "Ground: ---------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_267",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:      GGGGGGGHHHFFFFFF",
+      "Level 2:        DDDDDEEEEEEEE",
+      "Level 1:   BBB  AAAAACCCCCCC",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block G a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "G",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_268",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   FFFFFF EEEEEEDDDDGGGGG",
+      "Level 1:     BBBBBBBB AAA CCCCCC",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "B",
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_269",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:            DDDDD",
+      "Level 1:   CCC AAAAAAAA BBBBB",
+      "Ground: -----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_270",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:        HHHHH",
+      "Level 2:   GGGFFFFFDDDDDD",
+      "Level 1:   AAAAAAAACCC BBBBBBBBEEEEE",
+      "Ground: ------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A",
+            "C",
+            "F"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 8,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_271",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:            CCCCCC",
+      "Level 1:   BBBB        AAAAAAA",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_272",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:      CCCCCCC",
+      "Level 2:        BBBB",
+      "Level 1:       AAAAA",
+      "Ground: ---------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_273",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:           CCCC",
+      "Level 1:   BBBDDDD  AAAAA",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_274",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:              CCCCC",
+      "Level 2:              BBB",
+      "Level 1:           AAAAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_275",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:           CCCCC",
+      "Level 1:    AAAAAAABBBBBB",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_276",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   CCCC",
+      "Level 1:   AAABBBBBB",
+      "Ground: --------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_277",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   CCCC BBBB",
+      "Level 1:   AAAAAAA",
+      "Ground: --------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_278",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   CCCCCC",
+      "Level 1:   AAAABBBBBBBDDD",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_279",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   DDDDDDDCCCCC",
+      "Level 1:   AAAAAABBBB",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_280",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   DDDDDD",
+      "Level 1:    CCC AAAAAA BBBBB",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_281",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:    GGGGGG    FFFFFFFF",
+      "Level 2:   EEEEDDDDDDDDCCC",
+      "Level 1:     AAA     BBBBB",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block E a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "E",
+          "all_critical_blocks": [
+            "A",
+            "B",
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_282",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:         BBBBB",
+      "Level 1:   CCCCAAAAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_283",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:            CCCCCC",
+      "Level 1:         AAAAAAABBBBBBB",
+      "Ground: -------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_284",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:        FFFFFFFF",
+      "Level 2:        DDDCCC",
+      "Level 1:    BBBBBBBAAAEEEGGG",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A",
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_285",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:    EEEEEEEE",
+      "Level 2:   DDDDDDDD",
+      "Level 1:      CCCBBBBBB AAA",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_286",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:   CCCCCCCC  DDDDDD",
+      "Level 1:       AAA  BBBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_287",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:      CCC",
+      "Level 1:   AAAAAAABBBBBBB",
+      "Ground: -------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_288",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:       EEEEEEEE",
+      "Level 3:       CCCCC",
+      "Level 2:   DDDDBBB",
+      "Level 1:    AAAAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block E a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "E",
+          "all_critical_blocks": [
+            "C"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_289",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:   CCCCCCC",
+      "Level 2:    BBBBBBDDDD",
+      "Level 1:       AAAAAAAA",
+      "Ground: -----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "B"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_290",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:   CCCCCCCC",
+      "Level 2:       BBBBDDD",
+      "Level 1:      AAAAAAA",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_291",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:       CCCCCCC",
+      "Level 1:   AAAABBBB",
+      "Ground: ----------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 3,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_292",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:                  FFFFFFF",
+      "Level 3:               EEEEEEEE",
+      "Level 2:            DDDDDDD",
+      "Level 1:   CCC AAAAAABBBBBB",
+      "Ground: ---------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block E a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "E",
+          "all_critical_blocks": [
+            "B",
+            "E"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_293",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:     EEEE  DDDDDDD",
+      "Level 1:   CCC AAAAAAAA   BBBBBB",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 5,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_294",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:              EEEEE",
+      "Level 2:   FFFFFFFFDDDDDDDD",
+      "Level 1:     BBBBBBB CCCAAAAAA",
+      "Ground: ------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block A a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "A",
+          "all_critical_blocks": [],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_295",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:    FFF",
+      "Level 2:   EEEE      DDDDD",
+      "Level 1:   AAACCC BBBBBBB",
+      "Ground: --------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_296",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:             DDDDDD",
+      "Level 1:   CCCAAAAAAAA   BBBBBBB",
+      "Ground: --------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "true",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A",
+            "B"
+          ],
+          "is_critical": true
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_297",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:     GGGGGG",
+      "Level 2:   EEEFFF      DDD",
+      "Level 1:   BBBCCCC  AAAAAAAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block E a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "E",
+          "all_critical_blocks": [
+            "C",
+            "F"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 7,
+      "max_level": 3
+    }
+  },
+  {
+    "id": "ascii_balance_298",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 4:                IIII",
+      "Level 3:              GGGGGEEEE",
+      "Level 2:     FFFFFFFFDDDDDDDD",
+      "Level 1:   BBBBAAAAA    CCCCC  HHHHH",
+      "Ground: ------------------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block B a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "B",
+          "all_critical_blocks": [
+            "A",
+            "G"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 9,
+      "max_level": 4
+    }
+  },
+  {
+    "id": "ascii_balance_299",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 2:            CCCCCC",
+      "Level 1:   DDDDDDDDBBB   AAA",
+      "Ground: ----------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block D a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "D",
+          "all_critical_blocks": [
+            "A",
+            "B"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 4,
+      "max_level": 2
+    }
+  },
+  {
+    "id": "ascii_balance_300",
+    "difficulty": 3,
+    "tower_ascii": [
+      "Level 3:              EEEEE",
+      "Level 2:      FFFFFFFFDDD",
+      "Level 1:   CCCC  AAAAABBB",
+      "Ground: ---------------------"
+    ],
+    "questions": [
+      {
+        "type": "critical_block",
+        "question": "Is block C a critical block? A critical block is one that, if removed (and all blocks fall down), makes the tower unstable. Answer with 'true' or 'false'.",
+        "answer": "false",
+        "meta": {
+          "asked_block": "C",
+          "all_critical_blocks": [
+            "A"
+          ],
+          "is_critical": false
+        }
+      }
+    ],
+    "meta": {
+      "num_blocks": 6,
+      "max_level": 3
+    }
+  }
+]

@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "siliconflow",
+    "model": "Qwen/Qwen2.5-32B-Instruct",
+    "timestamp": "20260105_214413",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "ascii_circuit_d1_0",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "19",
+      "model_answer": "154",
+      "is_correct": false,
+      "response_time": 0.35434746742248535,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_1",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "15",
+      "model_answer": "15",
+      "is_correct": true,
+      "response_time": 0.4695703983306885,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_2",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "20",
+      "model_answer": "20",
+      "is_correct": true,
+      "response_time": 0.2749519348144531,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_3",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "20",
+      "is_correct": false,
+      "response_time": 0.2864060401916504,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_4",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.31352686882019043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_5",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "24",
+      "model_answer": "21",
+      "is_correct": false,
+      "response_time": 0.3043074607849121,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_6",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "1",
+      "model_answer": "1",
+      "is_correct": true,
+      "response_time": 0.25977659225463867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_7",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.27663421630859375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_8",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 0.27943873405456543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_9",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Case3",
+      "is_correct": true,
+      "response_time": 0.3173046112060547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_10",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "Case2",
+      "is_correct": true,
+      "response_time": 0.2931487560272217,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_11",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "38",
+      "model_answer": "152",
+      "is_correct": false,
+      "response_time": 0.3452303409576416,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_12",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "23",
+      "model_answer": "23",
+      "is_correct": true,
+      "response_time": 0.3170454502105713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_13",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 0.31798410415649414,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_14",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "8",
+      "model_answer": "8",
+      "is_correct": true,
+      "response_time": 0.31716275215148926,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_15",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "18",
+      "model_answer": "25",
+      "is_correct": false,
+      "response_time": 0.30278992652893066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_16",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "1",
+      "is_correct": true,
+      "response_time": 0.3136160373687744,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_17",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.2808504104614258,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_18",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-1",
+      "model_answer": "-1",
+      "is_correct": true,
+      "response_time": 0.29764485359191895,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_19",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "11",
+      "model_answer": "35",
+      "is_correct": false,
+      "response_time": 0.27756476402282715,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_20",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 0.2689201831817627,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_21",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.32737112045288086,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_22",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 0.3009507656097412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_23",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "6",
+      "is_correct": false,
+      "response_time": 0.29715514183044434,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_24",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "189",
+      "model_answer": "21",
+      "is_correct": false,
+      "response_time": 0.29929208755493164,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_25",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "12",
+      "model_answer": "12",
+      "is_correct": true,
+      "response_time": 0.27825355529785156,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_26",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "15",
+      "is_correct": false,
+      "response_time": 0.33241987228393555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_27",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "16",
+      "is_correct": false,
+      "response_time": 0.25835084915161133,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_28",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "21",
+      "model_answer": "13",
+      "is_correct": false,
+      "response_time": 0.28495121002197266,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_29",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "27",
+      "model_answer": "27",
+      "is_correct": true,
+      "response_time": 0.29416751861572266,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_30",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.265472412109375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_31",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "44",
+      "is_correct": false,
+      "response_time": 0.2923872470855713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_32",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 0.2846047878265381,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_33",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "6",
+      "is_correct": false,
+      "response_time": 0.32855224609375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_34",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "288",
+      "model_answer": "288",
+      "is_correct": true,
+      "response_time": 0.29909563064575195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_35",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "14",
+      "model_answer": "14",
+      "is_correct": true,
+      "response_time": 0.2874157428741455,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_36",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 0.30219602584838867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_37",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "54",
+      "model_answer": "54",
+      "is_correct": true,
+      "response_time": 0.2911195755004883,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_38",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.32504940032958984,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_39",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "17",
+      "model_answer": "17",
+      "is_correct": true,
+      "response_time": 0.33659887313842773,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_40",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "18",
+      "model_answer": "9",
+      "is_correct": false,
+      "response_time": 0.24688005447387695,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_41",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "0",
+      "model_answer": "18",
+      "is_correct": false,
+      "response_time": 0.4783141613006592,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_42",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "15",
+      "is_correct": false,
+      "response_time": 0.3057985305786133,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_43",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "19",
+      "model_answer": "19",
+      "is_correct": true,
+      "response_time": 0.29265689849853516,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_44",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "Case1",
+      "is_correct": true,
+      "response_time": 0.5911979675292969,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_45",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Case3",
+      "is_correct": true,
+      "response_time": 0.5625464916229248,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_46",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "42",
+      "model_answer": "7",
+      "is_correct": false,
+      "response_time": 0.27856969833374023,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_47",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "21",
+      "is_correct": false,
+      "response_time": 0.2814908027648926,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_48",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "11",
+      "is_correct": false,
+      "response_time": 0.29994797706604004,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_49",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "48",
+      "model_answer": "48",
+      "is_correct": true,
+      "response_time": 0.31155824661254883,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_50",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "12",
+      "model_answer": "12",
+      "is_correct": true,
+      "response_time": 0.2734181880950928,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_51",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 0.25313878059387207,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_52",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Case3",
+      "is_correct": true,
+      "response_time": 0.2918546199798584,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_53",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "10",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.29569053649902344,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_54",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "16",
+      "is_correct": false,
+      "response_time": 0.2872586250305176,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_55",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 0.2844407558441162,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_56",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.27217984199523926,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_57",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 0.49824953079223633,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_58",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.3390340805053711,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_59",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "138",
+      "model_answer": "23",
+      "is_correct": false,
+      "response_time": 0.2989513874053955,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_60",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "6",
+      "is_correct": false,
+      "response_time": 0.2605321407318115,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_61",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "152",
+      "is_correct": false,
+      "response_time": 0.3414311408996582,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_62",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "17",
+      "is_correct": false,
+      "response_time": 0.2957141399383545,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_63",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "8",
+      "is_correct": false,
+      "response_time": 0.27999281883239746,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_64",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.30216431617736816,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_65",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "15",
+      "is_correct": false,
+      "response_time": 0.289456844329834,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_66",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 0.2631111145019531,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_67",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "13",
+      "model_answer": "13",
+      "is_correct": true,
+      "response_time": 0.2838559150695801,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_68",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "11",
+      "is_correct": false,
+      "response_time": 0.2919642925262451,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_69",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 0.2845189571380615,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_70",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-1",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.2752399444580078,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_71",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "12",
+      "model_answer": "2",
+      "is_correct": false,
+      "response_time": 0.2625861167907715,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_72",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 0.3057594299316406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_73",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 0.35364437103271484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_74",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "54",
+      "is_correct": false,
+      "response_time": 0.28121232986450195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_75",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "23",
+      "is_correct": false,
+      "response_time": 0.34869933128356934,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_76",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-3",
+      "model_answer": "-9",
+      "is_correct": false,
+      "response_time": 0.2994420528411865,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_77",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "48",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.24644017219543457,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_78",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "13",
+      "model_answer": "13",
+      "is_correct": true,
+      "response_time": 0.2763552665710449,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_79",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "Case1",
+      "is_correct": true,
+      "response_time": 0.28121495246887207,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_80",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "Case3",
+      "is_correct": true,
+      "response_time": 0.29874205589294434,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_81",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.29347872734069824,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_82",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "23",
+      "model_answer": "23",
+      "is_correct": true,
+      "response_time": 0.2717597484588623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_83",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "20",
+      "model_answer": "20",
+      "is_correct": true,
+      "response_time": 0.3031580448150635,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_84",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-4",
+      "model_answer": "-4",
+      "is_correct": true,
+      "response_time": 0.353515625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_85",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 0.360302209854126,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_86",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "Case3",
+      "is_correct": false,
+      "response_time": 0.31850123405456543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_87",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "1",
+      "is_correct": true,
+      "response_time": 0.24452543258666992,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_88",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "34",
+      "is_correct": false,
+      "response_time": 0.31851887702941895,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_89",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "18",
+      "model_answer": "18",
+      "is_correct": true,
+      "response_time": 0.2997477054595947,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_90",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-2",
+      "model_answer": "-2",
+      "is_correct": true,
+      "response_time": 0.3505229949951172,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_91",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.28233861923217773,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_92",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.36122751235961914,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_93",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "11",
+      "is_correct": false,
+      "response_time": 0.32419514656066895,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_94",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "63",
+      "model_answer": "21",
+      "is_correct": false,
+      "response_time": 0.31035709381103516,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_95",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "8",
+      "is_correct": false,
+      "response_time": 0.2834305763244629,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_96",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "16",
+      "is_correct": true,
+      "response_time": 0.31795239448547363,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_97",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.3597218990325928,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_98",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "22",
+      "model_answer": "22",
+      "is_correct": true,
+      "response_time": 0.2728714942932129,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d1_99",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "-1",
+      "is_correct": false,
+      "response_time": 0.3298203945159912,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_0",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 0.31131744384765625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_1",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 0.298412561416626,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_2",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 0.2631063461303711,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_3",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "8",
+      "model_answer": "16",
+      "is_correct": false,
+      "response_time": 0.36341333389282227,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_4",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "Case2",
+      "is_correct": true,
+      "response_time": 0.291168212890625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_5",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "2",
+      "is_correct": false,
+      "response_time": 0.27669310569763184,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_6",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "4",
+      "is_correct": false,
+      "response_time": 0.26840710639953613,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_7",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 0.3043363094329834,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_8",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 0.28224658966064453,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_9",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 0.3394639492034912,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_10",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 0.28052377700805664,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_11",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "20",
+      "model_answer": "20",
+      "is_correct": true,
+      "response_time": 0.28750038146972656,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_12",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EndA",
+      "is_correct": true,
+      "response_time": 0.35950541496276855,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_13",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 0.3986530303955078,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_14",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.2637178897857666,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_15",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.30525660514831543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_16",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EA",
+      "is_correct": false,
+      "response_time": 0.30090999603271484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_17",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "2",
+      "is_correct": false,
+      "response_time": 0.3000915050506592,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_18",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "138",
+      "is_correct": false,
+      "response_time": 0.3432505130767822,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_19",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "20",
+      "model_answer": "20",
+      "is_correct": true,
+      "response_time": 0.3369913101196289,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_20",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 0.7331585884094238,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_21",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 0.3262460231781006,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_22",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.2787487506866455,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_23",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.2620425224304199,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_24",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "88",
+      "model_answer": "66",
+      "is_correct": false,
+      "response_time": 0.28897881507873535,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_25",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "1",
+      "model_answer": "9",
+      "is_correct": false,
+      "response_time": 0.2789490222930908,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_26",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 0.304842472076416,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_27",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-1",
+      "model_answer": "-1",
+      "is_correct": true,
+      "response_time": 0.26572728157043457,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_28",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EA",
+      "is_correct": false,
+      "response_time": 0.28419065475463867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_29",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "11",
+      "is_correct": false,
+      "response_time": 0.3267242908477783,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_30",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 0.30596399307250977,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_31",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-2",
+      "model_answer": "-2",
+      "is_correct": true,
+      "response_time": 0.29398155212402344,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_32",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EndA",
+      "is_correct": true,
+      "response_time": 0.31220436096191406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_33",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.2938864231109619,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_34",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "14",
+      "model_answer": "14",
+      "is_correct": true,
+      "response_time": 0.2834610939025879,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_35",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 0.31339168548583984,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_36",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndB",
+      "is_correct": false,
+      "response_time": 0.3146238327026367,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_37",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "2",
+      "is_correct": false,
+      "response_time": 0.268582820892334,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_38",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "115",
+      "model_answer": "116",
+      "is_correct": false,
+      "response_time": 0.7073123455047607,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_39",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case1",
+      "model_answer": "1",
+      "is_correct": true,
+      "response_time": 0.33781933784484863,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_40",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.26905393600463867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_41",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "40",
+      "model_answer": "40",
+      "is_correct": true,
+      "response_time": 0.27741336822509766,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_42",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "15",
+      "is_correct": false,
+      "response_time": 0.3003079891204834,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_43",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.3086738586425781,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_44",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.2999427318572998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_45",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.3218376636505127,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_46",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "50",
+      "model_answer": "50",
+      "is_correct": true,
+      "response_time": 0.2984628677368164,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_47",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.24895691871643066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_48",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 0.2611420154571533,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_49",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "16",
+      "is_correct": false,
+      "response_time": 0.2894163131713867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_50",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 0.30809736251831055,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_51",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EA",
+      "is_correct": false,
+      "response_time": 0.41855382919311523,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_52",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.3089897632598877,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_53",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "56",
+      "model_answer": "56",
+      "is_correct": true,
+      "response_time": 0.3054366111755371,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_54",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "40",
+      "model_answer": "20",
+      "is_correct": false,
+      "response_time": 0.289654016494751,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_55",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.36260366439819336,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_56",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EndA",
+      "is_correct": true,
+      "response_time": 0.3556325435638428,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_57",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "13",
+      "model_answer": "13",
+      "is_correct": true,
+      "response_time": 0.2845296859741211,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_58",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "2",
+      "is_correct": false,
+      "response_time": 0.2860097885131836,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_59",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "9",
+      "model_answer": "9",
+      "is_correct": true,
+      "response_time": 0.49770331382751465,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_60",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "2",
+      "is_correct": false,
+      "response_time": 0.28800249099731445,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_61",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 0.3230259418487549,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_62",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "17",
+      "model_answer": "17",
+      "is_correct": true,
+      "response_time": 0.28824472427368164,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_63",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EA",
+      "is_correct": false,
+      "response_time": 0.28200721740722656,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_64",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "160",
+      "model_answer": "160",
+      "is_correct": true,
+      "response_time": 0.2858998775482178,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_65",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 0.2954287528991699,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_66",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "14",
+      "model_answer": "14",
+      "is_correct": true,
+      "response_time": 0.46062421798706055,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_67",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EndA",
+      "is_correct": true,
+      "response_time": 0.27933335304260254,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_68",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.2810220718383789,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_69",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 0.2699911594390869,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_70",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 0.274324893951416,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_71",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndB",
+      "is_correct": true,
+      "response_time": 0.3462493419647217,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_72",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 0.32483339309692383,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_73",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "-2",
+      "model_answer": "-2",
+      "is_correct": true,
+      "response_time": 0.2957029342651367,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_74",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.5585248470306396,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_75",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 0.3363518714904785,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_76",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "19",
+      "model_answer": "15",
+      "is_correct": false,
+      "response_time": 0.35086655616760254,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_77",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "13",
+      "model_answer": "13",
+      "is_correct": true,
+      "response_time": 0.31844377517700195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_78",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 0.38844847679138184,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_79",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.2635786533355713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_80",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.5023367404937744,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_81",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "17",
+      "model_answer": "27",
+      "is_correct": false,
+      "response_time": 0.3157780170440674,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_82",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "2",
+      "is_correct": false,
+      "response_time": 0.2725687026977539,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_83",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.26813673973083496,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_84",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 0.4833681583404541,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_85",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "3",
+      "is_correct": false,
+      "response_time": 0.2851541042327881,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_86",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EC",
+      "is_correct": false,
+      "response_time": 0.3203606605529785,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_87",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndA",
+      "model_answer": "EA",
+      "is_correct": false,
+      "response_time": 0.31342625617980957,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_88",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "16",
+      "model_answer": "13",
+      "is_correct": false,
+      "response_time": 0.3163151741027832,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_89",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "64",
+      "model_answer": "64",
+      "is_correct": true,
+      "response_time": 0.2974109649658203,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_90",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "2",
+      "is_correct": false,
+      "response_time": 0.3055717945098877,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_91",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "EndC",
+      "is_correct": true,
+      "response_time": 0.3155548572540283,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_92",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "0",
+      "model_answer": "0",
+      "is_correct": true,
+      "response_time": 0.2720062732696533,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_93",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "Case2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 0.25861287117004395,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_94",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "26",
+      "model_answer": "26",
+      "is_correct": true,
+      "response_time": 0.3080306053161621,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_95",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "0",
+      "model_answer": "0",
+      "is_correct": true,
+      "response_time": 0.32030534744262695,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_96",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "1",
+      "model_answer": "1",
+      "is_correct": true,
+      "response_time": 0.3736557960510254,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_97",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndC",
+      "model_answer": "9",
+      "is_correct": false,
+      "response_time": 0.3082430362701416,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_98",
+      "question_type": "eval",
+      "question": null,
+      "expected_answer": "25",
+      "model_answer": "25",
+      "is_correct": true,
+      "response_time": 0.340160608291626,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d2_99",
+      "question_type": "path",
+      "question": null,
+      "expected_answer": "EndB",
+      "model_answer": "EndC",
+      "is_correct": false,
+      "response_time": 0.3191537857055664,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_0",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.27623963356018066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_1",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "7",
+      "model_answer": "7",
+      "is_correct": true,
+      "response_time": 0.3364708423614502,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_2",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 0.33164477348327637,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_3",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "2",
+      "model_answer": "2",
+      "is_correct": true,
+      "response_time": 0.2782919406890869,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_4",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 0.2668907642364502,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_5",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "14",
+      "is_correct": false,
+      "response_time": 0.26772356033325195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_6",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.2543506622314453,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_7",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart contains a logical error that results in an infinite loop. Starting with `a = 0`, when the condition `a < 0` is checked, since `a` is not less than 0, it would normally go to the \"No\" path and end. However, the \"Yes\" path modifies `a` by incrementing it by 1, which does not affect the condition since `a` is already non-negative. There's no mechanism to exit the loop once it reaches the \"Yes\" path because `a` will always be non-negative after the first increment. Thus, it creates an infinite loop. This makes the flowchart invalid according to the given instructions, as it cannot reach [End] under the specified conditions.",
+      "is_correct": false,
+      "response_time": 2.5446760654449463,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_8",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 0.25643014907836914,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_9",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "14",
+      "is_correct": false,
+      "response_time": 0.48969578742980957,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_10",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "This flowchart describes an infinite loop because there is no condition or operation that allows the flow to exit the loop and reach the [End] state. The condition `val < 0` is checked, and if `val` is not less than 0, the flow goes back to the start of the loop without any modification to `val` that would eventually make `val < 0` true. Since the flow cannot reach the [End], the flowchart is not valid for terminating execution.\n\nTherefore, there is no final numerical answer as the process does not terminate.",
+      "is_correct": false,
+      "response_time": 1.9547698497772217,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_11",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.2675457000732422,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_12",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.2855494022369385,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_13",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "6",
+      "model_answer": "6",
+      "is_correct": true,
+      "response_time": 0.3190741539001465,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_14",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.3413503170013428,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_15",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.3389430046081543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_16",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2697463035583496,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_17",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.35560011863708496,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_18",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.30241894721984863,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_19",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 0.28636670112609863,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_20",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "3",
+      "model_answer": "3",
+      "is_correct": true,
+      "response_time": 0.3184549808502197,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_21",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.27539730072021484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_22",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "4",
+      "model_answer": "4",
+      "is_correct": true,
+      "response_time": 0.34834766387939453,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_23",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "11",
+      "is_correct": false,
+      "response_time": 0.27657151222229004,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_24",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart is not valid because it creates an infinite loop. When `z` is set to 0, the condition `z < 0` is false, so it goes to the end. However, if the condition were to be true, it would increment `z` by 1 and loop back to the condition check, creating a loop if `z` were ever less than 0. Since `z` starts at 0 and is only increased, the condition `z < 0` will never be true after the initialization, thus the flowchart does not actually lead to an infinite loop but is logically flawed for the scenario it seems to intend. \n\nSince the question asks for a numerical answer and the process does not yield a numerical result due to the logical flaw, no numerical answer can be provided.",
+      "is_correct": false,
+      "response_time": 2.6840336322784424,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_25",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2849693298339844,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_26",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart is not valid because it creates an infinite loop. When the flowchart starts, `val` is set to 0. Then it checks if `val` is less than 0. Since `val` is 0, the condition is false, leading to the \"N\" path, which should end the flowchart. However, there is no direct path to [End] from the \"N\" branch; instead, the control flow attempts to go to [End] but the arrow is not properly connected, leading to ambiguity. Moreover, if we consider the loop back to the condition check after incrementing `val`, it will never satisfy the condition `<0` after the first increment, causing an infinite loop. Therefore, the flowchart does not provide a definitive end condition, making it invalid. \n\nGiven the instructions to provide only the final numerical answer and considering the nature of the question, it's not applicable to provide a numerical answer as the flowchart does not terminate with a specific value due to its invalid structure.",
+      "is_correct": false,
+      "response_time": 3.3369393348693848,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_27",
+      "question_type": "loop",
+      "question": null,
+      "expected_answer": "5",
+      "model_answer": "5",
+      "is_correct": true,
+      "response_time": 0.5778136253356934,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_28",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.27204108238220215,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_29",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.25282907485961914,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_30",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.28856372833251953,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_31",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.3143961429595947,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_32",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "17",
+      "is_correct": false,
+      "response_time": 0.2967207431793213,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_33",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "This flowchart is not valid because it creates an infinite loop. When `z` is set to 0, the condition `< z < 0` is never met (since 0 is not less than 0), so the flowchart will not move to the \"No\" branch and thus will not reach the [End]. Instead, it will continuously loop back to the condition check without any way to change the value of `z` or exit the loop.",
+      "is_correct": false,
+      "response_time": 1.7645678520202637,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_34",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.37749767303466797,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_35",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "This flowchart is not valid because it creates an infinite loop. The variable `res` starts at 0 and is incremented by 1 in the loop. However, the condition to exit the loop is `res < 0`, which will never be true after the first iteration since `res` is incremented and will always be positive or zero. Therefore, the flowchart will loop indefinitely and never reach the [End] state.\n\nSince the question asks for a final numerical answer and the flowchart does not terminate, no final numerical value can be provided. The correct response should indicate the flaw in the logic, but following the instruction to provide only the final numerical answer, this is not applicable.",
+      "is_correct": false,
+      "response_time": 2.306790351867676,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_36",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.2800633907318115,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_37",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.29987525939941406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_38",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.29142189025878906,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_39",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.2562744617462158,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_40",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "6",
+      "is_correct": false,
+      "response_time": 0.2843177318572998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_41",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Invalid\n\nExplanation:\nThe flowchart provided is not valid because it creates an infinite loop. Here's why:\n\n1. Start from the initial state: `y = 0`.\n2. Check the condition `< y < 0 ?>`. Since `y` is `0`, the condition is false (No branch).\n3. Follow the No branch to the End.\n\nHowever, there's a critical error in the condition `< y < 0 ?>`. It should be checking if `y` is less than `0`, but it incorrectly uses `<` twice, which doesn't make logical sense in programming context.\n\nIf we assume the intended condition was `y < 0`:\n- When `y` is `0`, the condition `y < 0` is false, so it should go to the No branch and end.\n- But if the condition was intended to be `y >= 0` and the flowchart had a loop back to the condition from `[ y += 1 ]`, it would create an infinite loop because `y` starts at `0`, becomes `1`, and then continues to increment without an exit condition.\n\nThus, the flowchart as presented is invalid due to the incorrect condition and potential infinite loop.",
+      "is_correct": false,
+      "response_time": 4.005788087844849,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_42",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.26308727264404297,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_43",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.252821683883667,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_44",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.3626832962036133,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_45",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2810332775115967,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_46",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.2746913433074951,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_47",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "6",
+      "is_correct": false,
+      "response_time": 0.3416581153869629,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_48",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart contains a logical infinite loop and is not valid for reaching the end state with the given conditions.\n\nExplanation:\n1. The flowchart initializes `z` to 0.\n2. It then checks if `z < 0`.\n3. Since `z` is 0, the condition `z < 0` results in No, and thus it should go to the end.\n4. However, the flowchart incorrectly directs the Yes path back to increment `z` by 1, which would never be taken because `z` starts at 0 and the condition `z < 0` is never true.\n5. There's no mechanism shown for `z` to become less than 0, thus the Yes path is never taken and the loop is incorrectly represented.\n\nThe flowchart's structure implies an intended loop but does not correctly represent how to reach the end based on the condition provided. Therefore, it does not terminate under the given conditions and is not valid in its current form.",
+      "is_correct": false,
+      "response_time": 3.7043309211730957,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_49",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "12",
+      "is_correct": false,
+      "response_time": 0.3014647960662842,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_50",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.2563917636871338,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_51",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.3374760150909424,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_52",
+      "question_type": "termination",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.2980616092681885,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_53",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.25722765922546387,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_54",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.3452110290527344,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_55",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "12",
+      "is_correct": false,
+      "response_time": 0.3527202606201172,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_56",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "This flowchart is not valid because it creates an infinite loop. The variable `b` starts at 0, and if it is less than 0, it increments by 1, but since `b` can never be less than 0 based on the initial condition and the increment operation, the condition `b < 0` will never be true, and there is no other way to exit the loop. Therefore, the flowchart does not reach [End] under any circumstances.",
+      "is_correct": false,
+      "response_time": 1.712555170059204,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_57",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "14",
+      "is_correct": false,
+      "response_time": 0.28325414657592773,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_58",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.3011152744293213,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_59",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.28746914863586426,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_60",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2602667808532715,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_61",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.2960801124572754,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_62",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "17",
+      "is_correct": false,
+      "response_time": 0.2860381603240967,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_63",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.2583444118499756,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_64",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.3268096446990967,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_65",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.44286108016967773,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_66",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.3472757339477539,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_67",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2759511470794678,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_68",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.26107025146484375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_69",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "16",
+      "is_correct": false,
+      "response_time": 0.5190894603729248,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_70",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart contains a logical issue that results in an infinite loop. Here's the step-by-step analysis:\n\n1. Start\n2. Initialize `z = 0`\n3. Check condition `z < 0`:\n   - Since `z` is `0`, the condition `z < 0` is `False` (No branch).\n4. The No branch leads directly to [End], but the Yes branch leads to incrementing `z` by 1 and then loops back to the start of the conditional check, creating a cycle if `z` becomes negative, but since it starts at 0 and only increases, it will never go negative.\n\nHowever, the condition as written does not allow any scenario where `z` would become less than 0, given the operations shown. Therefore, the flowchart will never follow the Yes branch and thus will never increment `z`. It will always take the No branch and end immediately after initialization.\n\nSince the question asks for a final numerical answer and the flowchart does not alter `z` before ending, the final value of `z` is:\n\n0",
+      "is_correct": false,
+      "response_time": 4.119467496871948,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_71",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2946498394012451,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_72",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2850637435913086,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_73",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.38214612007141113,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_74",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.3284595012664795,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_75",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.3289172649383545,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_76",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "16",
+      "is_correct": false,
+      "response_time": 0.4394557476043701,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_77",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "This flowchart is not valid because it creates an infinite loop. The variable `b` starts at `0`, and if `b < 0` is false, it goes to the end. However, if the condition is true, `b` is incremented by `1`, making `b` non-negative, but the flow returns to the condition check, which will never again be true if it was initially false. Since the initial value of `b` is `0`, the condition `b < 0` is false from the start, and the flow should go directly to the end without looping. Therefore, the flowchart logic doesn't make sense in its current form because it suggests a branch that cannot be reached.",
+      "is_correct": false,
+      "response_time": 2.4013824462890625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_78",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "This flowchart does not have a valid structure as it creates an infinite loop. The variable `y` is initialized to 10 and decreases by 1 each time it goes through the loop, but since the condition `y > 0` is always true until `y` becomes 0, it will never reach 0 because it ends the loop when `y` is no longer greater than 0, leading to an infinite loop. Thus, this flowchart does not terminate under the given conditions. \n\nHowever, if we were to follow the logic until just before it would loop infinitely, `y` would be 0. But since the question asks for a final numerical answer and the flowchart does not terminate properly, this situation highlights a logical flaw rather than yielding a valid final state.",
+      "is_correct": false,
+      "response_time": 2.6882452964782715,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_79",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No\n\nExplanation:\nThe flowchart is not valid because it creates an infinite loop. After starting, the variable `b` is set to 0. The condition `b < 0` is checked, which is false, so the flowchart would follow the \"N\" path to the [End]. However, because the flowchart has a loop back to the condition check from the operation `[ b +=1 ]`, and this operation is executed regardless of the condition check result due to the connection back to the condition, it will continuously increment `b` by 1 without ever reaching the [End] under the current structure. The condition will never be true (since `b` starts at 0 and is incremented), leading to an infinite loop.",
+      "is_correct": false,
+      "response_time": 4.122692346572876,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_80",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.31108903884887695,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_81",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.28490495681762695,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_82",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.2693908214569092,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_83",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "8",
+      "is_correct": false,
+      "response_time": 0.29503917694091797,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_84",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart is not valid because it creates an infinite loop. The variable `cnt` starts at 0 and is incremented by 1 whenever `cnt < 0` is true. However, since `cnt` starts at 0 and can never be less than 0, the condition `cnt < 0` will never be true, and the flowchart will loop indefinitely between `[cnt=0]` and the condition check without ever reaching `[End]`.",
+      "is_correct": false,
+      "response_time": 1.761183261871338,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_85",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2692427635192871,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_86",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "This flowchart contains a logical error that creates an infinite loop. The variable `a` is initialized to 0 and then incremented by 1 if `a < 0`, which is never true since `a` starts at 0 and only increases. Therefore, the condition `a < 0` can never be met, and the flowchart loops infinitely on the path `[ a +=1] -> [ a < 0 ?]`.\n\nGiven the instructions to provide only the final numerical answer, and the fact that this flowchart does not terminate, no final numerical value for `a` can be provided as it would be undefined due to the infinite loop.\n\nTherefore, the answer is that no final numerical value can be determined.",
+      "is_correct": false,
+      "response_time": 2.7119574546813965,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_87",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.32219791412353516,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_88",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.2706165313720703,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_89",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.2740800380706787,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_90",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "17",
+      "is_correct": false,
+      "response_time": 0.33209228515625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_91",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.2621161937713623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_92",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.3416142463684082,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_93",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.26206016540527344,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_94",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "10",
+      "is_correct": false,
+      "response_time": 0.31339550018310547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_95",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "0",
+      "is_correct": false,
+      "response_time": 0.3792297840118408,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_96",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "5",
+      "is_correct": false,
+      "response_time": 0.26122331619262695,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_97",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "14",
+      "is_correct": false,
+      "response_time": 0.28986120223999023,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_98",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "1",
+      "is_correct": false,
+      "response_time": 0.2683827877044678,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_circuit_d3_99",
+      "question_type": "validity",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "The flowchart describes an infinite loop because once `x` is set to 15, the condition `x > 0` will always be true until `x` is no longer greater than 0. However, the loop structure provided does not allow `x` to reach 0 or below because there's no exit from the loop except through the condition `x > 0`, which continuously decreases `x` by 1 but never explicitly exits the loop when `x` becomes 0 or negative.\n\nTherefore, the flowchart is not valid because it results in an infinite loop without a proper exit condition based on the structure provided.",
+      "is_correct": false,
+      "response_time": 2.3006908893585205,
+      "error": null
+    }
+  ]
+}

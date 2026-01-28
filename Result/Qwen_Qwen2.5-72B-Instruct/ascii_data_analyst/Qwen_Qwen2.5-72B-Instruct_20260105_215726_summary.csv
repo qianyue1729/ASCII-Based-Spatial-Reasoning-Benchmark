@@ -1,0 +1,1096 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_data_d1_0,peak_label,False,5.933485507965088,"W4, W6''","The highest value on the Y-axis is 110, and the corresponding labels on the x-axis for this value are W4 and W6''. Therefore, the labels that correspond to the highest value are:
+
+W4, W6''",
+ascii_data_d1_1,peak_label,False,4.365243673324585,W3',"The highest value on the Y-axis is 120, and the corresponding label on the X-axis is W2. However, there is another instance of W2' at a lower value. The label that corresponds to the highest value (120) is:
+
+W2",
+ascii_data_d1_2,peak_label,False,6.622302293777466,Dec,"The highest value on the Y-axis that is marked by a data point is 77. The data point at this value is marked by a '+' symbol, which corresponds to the month of April (Apr) on the X-axis. 
+
+Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Apr",
+ascii_data_d1_3,peak_label,False,8.494918823242188,"2020', 2021'","The highest value on the Y-axis that is represented by a data point is 48. The data points at this level are marked with 'x' and 'o'. On the X-axis, these points correspond to the labels '2025' and '2025'. Therefore, the label(s) on the x-axis that correspond to the highest value are:
+
+2025, 2025'",
+ascii_data_d1_4,peak_label,False,6.091394424438477,2024',"The highest value on the Y-axis is 84, but there are no data points (marked by ""####"") that reach this height. The highest data points are at 72, which correspond to the labels 2020 and 2023 on the x-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2020, 2023",
+ascii_data_d1_5,peak_label,False,4.167890310287476,"2024, 2020'","The highest value on the Y-axis is 160, and the data points that reach this value are located above the years 2024 and 2024'. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2024, 2024'",
+ascii_data_d1_6,peak_label,False,3.7870116233825684,"2022', 2023'","The highest value on the Y-axis is 152, and the corresponding data point is marked with a '+' and '*' symbol. This point aligns with the year 2022 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2022",
+ascii_data_d1_7,peak_label,False,5.1723127365112305,2020',"The highest value in the chart is 363, and there are no data points (####) that reach this value. The highest data points reach up to 330, which corresponds to the years 2023 and 2023'. Therefore, the labels on the x-axis that correspond to the highest value (330) are 2023, 2023'.",
+ascii_data_d1_8,peak_label,False,5.137126445770264,"W1'', W2''","The highest value on the Y-axis is 161, and the data points that correspond to this value are marked with stars (*) at positions W1 and W6 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+W1, W6",
+ascii_data_d1_9,peak_label,False,5.868260622024536,Q3'',"The highest value on the Y-axis is 350, and it corresponds to the data points marked with '###' at the very top of the chart. These data points are located above the Q1, Q2, and Q3 labels on the x-axis. However, the highest continuous value (350) is only observed at the Q1 label.
+
+Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1",
+ascii_data_d1_10,peak_label,False,6.820270299911499,W3,"The highest value on the Y-axis is 32, and the corresponding label on the X-axis is W2. However, the highest value actually marked on the chart is at 28, which corresponds to W1 and W2. Since no data point reaches 32, the correct answer based on the marked data points is:
+
+W1, W2",
+ascii_data_d1_11,peak_label,False,5.138115406036377,Q3,"The highest value in the chart is represented by the asterisk (*) at the top of the chart, which corresponds to a Y-axis value of 152. This point is aligned with the ""Q3"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q3",
+ascii_data_d1_12,peak_label,False,7.153590440750122,"Jan, Feb, Mar, Sep, Oct","The highest value on the Y-axis is 81, and at this level, the symbols 'o', '+', and '*' are present. Matching these symbols to their corresponding X-axis labels:
+
+- 'o' is in January (Jan)
+- '+' is in April (Apr) and December (Dec)
+- '*' is in January (Jan)
+
+Therefore, the labels on the x-axis that correspond to the highest value (81) are January (Jan), April (Apr), and December (Dec). 
+
+Your answer: Jan, Apr, Dec",
+ascii_data_d1_13,peak_label,False,3.5001397132873535,Mar,"The highest value on the Y-axis that corresponds to a data point is 60, which is marked by a star (*) above the label ""Feb"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Feb",
+ascii_data_d1_14,peak_label,False,3.2574269771575928,2024',"The highest value on the Y-axis is 207, and it corresponds to the year 2024 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2024",
+ascii_data_d1_15,peak_label,False,5.828140020370483,"W6'', W1''","The highest value on the Y-axis is 105, but there are no data points (###) at that level. The next highest value with data points is 90, which corresponds to the labels W6 and W1'' on the x-axis. Therefore, the labels that correspond to the highest value with data points are:
+
+W6, W1''",
+ascii_data_d1_16,peak_label,False,11.872552871704102,2025,"The highest value on the Y-axis is 280, and all the columns labeled with ""####"" reach this height. However, since the question asks for the x-axis label(s) corresponding to the highest value, we need to identify which of these columns are at the highest point.
+
+Looking at the chart, the columns for the years 2025, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025', 2018', 2019', 2020', 2021', and 2022' all reach the top of the chart at 280.
+
+Therefore, the x-axis labels corresponding to the highest value are:
+2025, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025', 2018', 2019', 2020', 2021', 2022'",
+ascii_data_d1_17,peak_label,False,5.265440940856934,"Q4, Q4'''","The highest value on the Y-axis is 171, and the data point corresponding to this value is marked with an 'x'. This point aligns with the label ""Q4"" on the X-axis.
+
+Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d1_18,peak_label,False,13.046664237976074,2024',"The highest value on the Y-axis is 330, and the corresponding label(s) on the x-axis is 2022. However, there seems to be a misalignment or an anomaly in the x-axis labels as they are not in chronological order (2022, 2023, 2024, 2025, 2018, 2019, 2020, 2021, 2022', 2023', 2024', 2025'). The highest point marked by * is aligned with the first 2022 label. If the labels are intended to be in chronological order, this might need to be clarified or corrected. Based on the provided chart, the answer is:
+
+2022",
+ascii_data_d1_19,peak_label,False,13.813165426254272,Q3,"The highest value on the Y-axis is 117, but there are no data points (###) that reach this value. The next highest value is 104, which corresponds to the label Q4 on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d1_20,peak_label,False,6.237171411514282,Q3''',"The highest value on the Y-axis is 220, but there are no data points (####) reaching this height. The highest data points are at 198, which corresponds to the label Q3''' on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q3'''",
+ascii_data_d1_21,peak_label,False,6.170564889907837,Q3,"The highest value on the Y-axis is 72, and the corresponding data point is marked with a '*'. This point aligns with the label ""Q4"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d1_22,peak_label,False,2.7041919231414795,"Tue, Wed', Thu'","The highest value on the Y-axis is 91. The data point corresponding to this value is marked with an 'x' and it is aligned with ""Wed"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Wed",
+ascii_data_d1_23,peak_label,False,3.4609668254852295,"Apr, Nov, Dec",The highest value on the Y-axis that is represented by the chart is 35. The labels on the X-axis that correspond to this highest value are March (Mar) and December (Dec). These months have the top of their data points (##) reaching the 35 mark on the Y-axis.,
+ascii_data_d1_24,peak_label,False,10.023435115814209,"Q3, Q3''","The highest value on the Y-axis is 91. At this value, there is a data point marked with an 'x' which corresponds to the Q2 label on the X-axis. Additionally, there is a data point marked with an '*' which corresponds to the Q4''' label on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Q2, Q4'''",
+ascii_data_d1_25,peak_label,False,4.454922914505005,"Q1, Q4'', Q1''","The highest value on the Y-axis is 104, but there are no data points (###) corresponding to this value. The next highest value with data points is 91, which corresponds to the labels Q4, Q3', and Q1'' on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value with data points are:
+
+Q4, Q3', Q1''",
+ascii_data_d1_26,peak_label,False,4.583782196044922,"2021, 2022, 2023, 2021'","The highest value on the Y-axis that is represented by a data point in the chart is 32. The symbols that reach this height are a '+' and a '*' located between the years 2018 and 2019. Therefore, the x-axis label corresponding to the highest value is:
+
+2018, 2019",
+ascii_data_d1_27,peak_label,False,5.173463821411133,W3',"The highest value on the Y-axis is 72, which corresponds to the data point marked with an 'x' on the X-axis. The label for this point is W5. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W5",
+ascii_data_d1_28,peak_label,False,2.7499935626983643,"Jan, Feb","The highest value on the chart is 140, which corresponds to the months of May and February. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+May, Feb",
+ascii_data_d1_29,peak_label,False,3.9432907104492188,Feb,"The highest value on the Y-axis is 144, and the corresponding symbol on the chart is a plus sign (+). This symbol is aligned with the ""Jul"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Jul",
+ascii_data_d1_30,peak_label,False,11.38681697845459,Jun,"The highest value in the chart is represented by the topmost '##' symbol, which corresponds to the Y-axis value of 176 to 198. However, since the highest exact value that can be clearly identified from the chart is 176, we will consider this for the analysis.
+
+Looking at the X-axis, the month that reaches up to the 176 mark is November (Nov). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Nov",
+ascii_data_d1_31,peak_label,False,7.813561201095581,"2019', 2020', 2021', 2022'","The highest value on the Y-axis is 54, and the corresponding data points are marked with stars (*) at the positions labeled 2023, 2024, 2025, 2023', 2024', and 2025'. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2023, 2024, 2025, 2023', 2024', 2025'",
+ascii_data_d1_32,peak_label,False,3.202876329421997,Feb,"The highest value on the Y-axis is 170, which corresponds to the point marked with an 'x' in February (Feb). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Feb",
+ascii_data_d1_33,peak_label,False,5.9929540157318115,"W3', W4'","The highest value on the Y-axis is 96, and at this value, there are data points marked with 'x' and '*'. These points correspond to the labels 'W3' and 'W4' on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+W3, W4",
+ascii_data_d1_34,peak_label,False,2.516113519668579,"Feb, Mar, Apr","The highest values on the chart are at 60, which corresponds to the points marked with * in July (Jul) and August (Aug). Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Jul, Aug",
+ascii_data_d1_35,peak_label,False,3.805851459503174,Wed',"The highest value in the chart is 363, which corresponds to the point marked with a single asterisk (*) at the very top of the chart. The x-axis label that aligns with this point is ""Sun"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sun",
+ascii_data_d1_36,peak_label,False,2.7091128826141357,"Tue, Tue'","The highest value on the Y-axis is 60, and the corresponding data point (*) is located above the ""Sun"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sun",
+ascii_data_d1_37,peak_label,False,3.553575277328491,Sun',"The highest value in the chart is 32, which corresponds to the label ""Sat'"" on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sat'",
+ascii_data_d1_38,peak_label,False,5.408832311630249,"Q3, Q3''","The highest value on the Y-axis is 64, and the corresponding data points on the X-axis are Q1 and Q4. However, since the question asks for the label(s) corresponding to the highest value, and both Q1 and Q4 have a point at the 64 level, the answer is:
+
+Q1, Q4",
+ascii_data_d1_39,peak_label,False,3.665536642074585,Tue',"The highest value on the Y-axis is 91, and the corresponding data point is marked with an 'o'. This point aligns with ""Wed"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Wed",
+ascii_data_d1_40,peak_label,False,6.397980213165283,"Mon, Sun'","The highest value on the Y-axis is 49, but there are no data points at this level. The next highest value with data points is 42, which corresponds to the ""Sat"" (Saturday) label on the x-axis, marked by an 'x'. There is also a point at the same height (42) corresponding to the ""Sun'"" (Sunday') label, marked by an 'o'. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Sat, Sun'",
+ascii_data_d1_41,peak_label,False,6.438570499420166,"2020, 2020'","The highest value on the Y-axis is 54, and the corresponding data points are located at 2019 and 2023 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2019, 2023",
+ascii_data_d1_42,peak_label,False,5.086114168167114,Jun,"The highest value in the chart is 54, which corresponds to the month of July (Jul). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Jul",
+ascii_data_d1_43,peak_label,False,60.19588613510132,"2020', 2021'",api_error,
+ascii_data_d1_44,peak_label,False,4.8161845207214355,W3',"The highest value on the Y-axis is 117, and the corresponding data point is located above the label ""W4"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W4",
+ascii_data_d1_45,peak_label,False,4.0262157917022705,W3,"The highest value on the Y-axis is 77, but there are no data points reaching this value. The highest data points are at the 66 level, which correspond to the labels W3 and W4 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+W3, W4",
+ascii_data_d1_46,peak_label,False,5.112117290496826,Jan,"The highest value in the chart is represented by the '*' symbol at the 152 mark on the Y-axis. This point corresponds to the month of June (Jun) on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Jun",
+ascii_data_d1_47,peak_label,False,6.12983512878418,"W6, W1","The highest value on the Y-axis is 54, and the label on the x-axis that corresponds to this value is W5. However, there is no data point at the 54 level. The highest actual data points are at 48, which correspond to the labels W6 and W1'. Therefore, the labels that correspond to the highest value are W6, W1'.",
+ascii_data_d1_48,peak_label,False,3.1816396713256836,"Wed, Thu'","The highest value on the Y-axis is 96, and the data point that corresponds to this value is marked with an 'x' on the chart. This point aligns with ""Sun"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sun",
+ascii_data_d1_49,peak_label,False,4.103252172470093,"2023, 2024","The highest value on the Y-axis is 99, but there are no data points (*, x, +, etc.) that reach this value. The highest data point on the chart is at the 81 mark on the Y-axis, which corresponds to the years 2024 and 2022.
+
+Therefore, the labels on the x-axis that correspond to the highest value are 2024, 2022.",
+ascii_data_d1_50,peak_label,False,5.17075777053833,W3,"The highest value on the Y-axis is 187, and the data point that corresponds to this value is marked with a '*' on the chart. This point aligns with the label ""W3"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W3",
+ascii_data_d1_51,peak_label,False,5.280179738998413,"Sep, Oct","The highest value in the chart is at 90 on the Y-axis, and the corresponding labels on the x-axis are April (Apr) and October (Oct). These months have the topmost data points reaching up to the 90 mark.",
+ascii_data_d1_52,peak_label,False,7.3529579639434814,"Q4'', Q1'', Q2''","The highest value on the Y-axis is 117, but there are no data points (###) at this level. The next highest visible value is 104, where data points are present. The labels on the x-axis that correspond to the highest visible data points at 104 are Q3, Q4, and Q1. However, since the question asks for the highest value and there are no data points at 117, the correct answer based on the data points visible is:
+
+Q3, Q4, Q1",
+ascii_data_d1_53,peak_label,False,5.656604766845703,"Tue, Wed', Thu'","The highest value in the chart is 80, and it corresponds to the labels ""Wed"", ""Thu"", and ""Fri"" on the x-axis. These labels are associated with the highest data points marked by ""###"" at the top of the chart. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Wed, Thu, Fri",
+ascii_data_d1_54,peak_label,False,2.3311150074005127,Sun,"The highest value in the chart is at 224, and it corresponds to the label ""Sun"" on the x-axis.",
+ascii_data_d1_55,peak_label,False,3.745084285736084,"Wed', Thu', Fri'","The highest values on the chart, corresponding to the 90 mark on the Y-axis, are associated with the labels ""Tue"", ""Wed"", and ""Thu"" on the X-axis. Therefore, the labels that correspond to the highest value are:
+
+Tue, Wed, Thu",
+ascii_data_d1_56,peak_label,False,3.6782968044281006,Sat',"The highest value on the chart is 230, which corresponds to the 'x' symbol. This symbol is located above the label ""Tue"" on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Tue",
+ascii_data_d1_57,peak_label,False,3.6043641567230225,"Thu', Fri'","The highest values on the Y-axis, as marked by the stars (*), are at 90. These correspond to the labels ""Wed"" and ""Fri"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Wed, Fri",
+ascii_data_d1_58,peak_label,False,3.5443918704986572,W5',"The highest value on the Y-axis is 112, and the corresponding data point is marked with an 'o'. This point aligns with the label 'W4' on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W4",
+ascii_data_d1_59,peak_label,False,3.9077632427215576,"2018, 2019'","The highest value on the Y-axis is 42, and the corresponding data point on the chart is marked with a '+'. This data point aligns with the year 2022 on the X-axis.
+
+Therefore, the label on the x-axis that corresponds to the highest value is **2022**.",
+ascii_data_d1_60,peak_label,False,4.198061227798462,"Wed, Thu, Wed''","The highest value on the Y-axis is 126, and at this value, there are two data points marked by 'x' and 'o'. These correspond to the labels ""Wed"" and ""Tue''"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Wed, Tue''",
+ascii_data_d1_61,peak_label,False,2.5477499961853027,W4,"The highest value on the Y-axis is 70, and the corresponding label on the x-axis is W2. Therefore, the label that corresponds to the highest value is:
+
+W2",
+ascii_data_d1_62,peak_label,False,5.081052780151367,"Q4''', Q1'''","The highest value on the Y-axis is 187, but there are no data points at that level. The highest data points are at the 170 level, which are marked by '*' and are located above the labels ""Q4"" and ""Q1'"". Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Q4, Q1'",
+ascii_data_d1_63,peak_label,False,5.034699440002441,"Q1'', Q2'', Q3'''","The highest value on the Y-axis is 121, but there are no data points (####) that reach this value. The highest data points are at 110, which correspond to the labels Q4, Q1', and Q2''. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Q4, Q1', Q2''",
+ascii_data_d1_64,peak_label,False,6.85186505317688,Aug,"The highest value in the chart is at 110, and it corresponds to the labels ""Aug"" and ""Mar"" on the x-axis. However, since the question asks for the label(s) corresponding to the highest value and considering the chart's representation, the highest value is actually at 121, but there are no data points at that level. The next highest visible data points are at 110, which are present in August and March. Therefore, the correct answer is:
+
+Aug, Mar",
+ascii_data_d1_65,peak_label,False,7.215790271759033,2024,"The highest value on the Y-axis is 70, but there are no data points (####) that reach this height in the chart. The highest data points reach up to 60, which corresponds to the years 2024 and 2025 at the beginning of the chart. Therefore, the labels on the x-axis that correspond to the highest value (60) are:
+
+2024, 2025",
+ascii_data_d1_66,peak_label,False,4.016500234603882,Sep,"The highest value on the Y-axis is 63, and there is a '+' symbol at the top of the chart corresponding to September (Sep) on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sep",
+ascii_data_d1_67,peak_label,False,13.505090475082397,"W3'', W5''","The highest value on the Y-axis is 184, but there are no data points corresponding to this value. The highest data points visible on the chart are at the Y-axis value of 161, which are marked by ""###"" and are located above the labels W4, W5, W6, W1, W2, W3', W4', W5', W6', W1', W2', W3'', W4'', and W5''. However, since the question asks for the label(s) corresponding to the highest value and these are all at the same Y-axis value (161), the labels are:
+
+W4, W5, W6, W1, W2, W3', W4', W5', W6', W1', W2', W3'', W4'', W5''",
+ascii_data_d1_68,peak_label,False,5.972937345504761,2023',"The highest value on the Y-axis is 162, and it corresponds to a single data point marked with an 'x'. This data point is aligned with the year 2022 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2022",
+ascii_data_d1_69,peak_label,False,3.6028800010681152,2025,"The highest value on the Y-axis is 189, which corresponds to the data point marked with 'x'. On the X-axis, this data point aligns with the year 2025. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2025",
+ascii_data_d1_70,peak_label,False,6.49504280090332,"Thu, Sun'","The highest value on the Y-axis that is represented by the chart is 120. However, there are no data points (###) reaching up to 120, so we need to look at the next highest level, which is 108. At 108, there are data points corresponding to ""Thu"" and ""Sun'"". Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Thu, Sun'",
+ascii_data_d1_71,peak_label,False,2.892874002456665,"Sep, Oct","The highest value on the Y-axis that is marked by a data point is 63, which corresponds to the symbols '+' and 'o' in June (Jun). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Jun",
+ascii_data_d1_72,peak_label,False,3.941007375717163,Q4'',"The highest value on the Y-axis is 230, and the data point that corresponds to this value is marked with an 'o'. This point aligns with the label 'Q1' on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1",
+ascii_data_d1_73,peak_label,False,14.166436195373535,Q3'',"The highest value on the Y-axis is 45, and it corresponds to the label Q3 on the X-axis. The symbol representing this point is a star (*). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q3",
+ascii_data_d1_74,peak_label,False,9.246289491653442,Mon,"The highest value in the chart is represented by the lowest row of ""###"" symbols, which corresponds to the 0 value on the Y-axis. However, since we are looking for the highest value (the topmost ""###"" symbols), we need to identify the points at the 152 mark on the Y-axis. The only day that reaches up to the 152 mark is Friday (Fri).
+
+Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Fri",
+ascii_data_d1_75,peak_label,False,6.927258014678955,"Thu', Fri'","The highest value on the Y-axis that corresponds to any data point is 128. This value is reached on the days labeled ""Fri"" and ""Sat"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Fri, Sat",
+ascii_data_d1_76,peak_label,False,5.7044830322265625,"Apr, May","The highest value on the Y-axis that is represented by the chart is 30. This value corresponds to the months labeled as ""Nov"" and ""Aug"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Nov, Aug",
+ascii_data_d1_77,peak_label,False,4.1555962562561035,Q3'',"The highest value on the Y-axis is 105, and the corresponding data point is marked with a '*' on the X-axis. This point aligns with the label ""Q2"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q2",
+ascii_data_d1_78,peak_label,False,2.4310450553894043,Q4'',"The highest value on the Y-axis is 126, and the corresponding point on the X-axis is labeled Q3. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q3",
+ascii_data_d1_79,peak_label,False,2.835869789123535,Q1''',"The highest value on the Y-axis is 84, and it corresponds to the label Q2 on the X-axis.",
+ascii_data_d1_80,peak_label,False,8.987617254257202,W1'',"The highest value on the y-axis is 198, but there are no data points (###) reaching this value. The highest data points are at the 180 mark on the y-axis, which correspond to the labels W2', W3', W4', W5', and W6' on the x-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+W2', W3', W4', W5', W6'",
+ascii_data_d1_81,peak_label,False,8.39792513847351,"Sun, Tue, Wed","The highest value on the Y-axis is 70, and the corresponding data points are marked with '*' on the X-axis at ""Thu"" and ""Sat"". Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Thu, Sat",
+ascii_data_d1_82,peak_label,True,3.645698070526123,"W1', W2', W3'","The highest value on the Y-axis that is represented by the chart is 48. The labels on the x-axis that correspond to this value are W1, W2, and W3. These are the points where the bars reach up to the 48 mark on the Y-axis.
+
+Your answer: W1, W2, W3",
+ascii_data_d1_83,peak_label,False,4.8300957679748535,W1',"The highest value on the Y-axis is 64, and it corresponds to the label W3 on the X-axis. However, since the question asks for the labels corresponding to the highest value and the chart shows that the highest value of 64 is only reached at W3, the answer is:
+
+W3",
+ascii_data_d1_84,peak_label,False,3.8663461208343506,2023',"The highest value on the Y-axis is 120, and the corresponding X-axis labels are 2024 and 2025. These labels are associated with the highest point on the chart where the bars reach up to the 120 mark. Therefore, the answer is:
+
+2024, 2025",
+ascii_data_d1_85,peak_label,False,3.806607961654663,Jul,"The highest value on the Y-axis is 126, and there is a data point (*) corresponding to this value in October (Oct). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Oct",
+ascii_data_d1_86,peak_label,False,12.490498304367065,"W2, W3''","The highest value on the Y-axis is 28, but there are no data points (###) that reach this value. The highest data points reach up to 24 on the Y-axis. These points correspond to the labels W2, W3, W4, W5, W6, and W1' on the X-axis. However, since the question asks for the label(s) corresponding to the highest value and all these labels reach the same highest value (24), the answer is:
+
+W2, W3, W4, W5, W6, W1'",
+ascii_data_d1_87,peak_label,False,4.871185064315796,2020,"The highest value on the Y-axis is 56, and it corresponds to the year 2025 on the X-axis. Therefore, the year 2025 has the highest value. 
+
+Your answer: 2025",
+ascii_data_d1_88,peak_label,False,3.02487850189209,Q1'',"The highest value on the Y-axis is 126, and the corresponding data point (*) is located above the label ""Q1"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1",
+ascii_data_d1_89,peak_label,False,4.544832229614258,Sep,"The highest value on the Y-axis is 200, and the corresponding data point is marked with a '*' above the label ""Dec"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Dec",
+ascii_data_d1_90,peak_label,False,7.200028896331787,"W5', W3''","The highest value on the Y-axis is 161, and the data points that reach this value are marked with 'o' on the X-axis labels W3 and W6. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+W3, W6",
+ascii_data_d1_91,peak_label,False,5.539162874221802,Thu',"The highest value on the Y-axis is 84, but there are no data points (###) that reach this value. The highest data points reach up to 72, which are seen on Wednesday (Wed) and Thursday (Thu'). Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Wed, Thu'",
+ascii_data_d1_92,peak_label,False,8.672722101211548,"Mon', Tue'","The highest value in the chart is 165, and it does not correspond to any specific day marked with a data point (###). However, the highest data points (###) that are visible are at 150. These data points correspond to the labels ""Mon"" and ""Wed'"". Therefore, the labels on the x-axis that correspond to the highest visible value (150) are:
+
+Mon, Wed'",
+ascii_data_d1_93,peak_label,False,8.172696352005005,"Wed', Thu', Fri'","The highest values in the chart are at 110, but there are no data points (###) at this level. The next highest value where data points are present is 100, and the labels corresponding to this value on the x-axis are:
+
+Tue, Wed, Thu, Fri, Sat, Sun, Mon, Tue', Wed', Thu', Fri' 
+
+However, since the question asks for the label(s) corresponding to the highest value and there are no specific peaks at 110, the answer based on the visible data points is:
+
+None
+
+If the question is to be interpreted as asking for the highest visible data points, then the answer would be:
+
+Tue, Wed, Thu, Fri, Sat, Sun, Mon, Tue', Wed', Thu', Fri'",
+ascii_data_d1_94,peak_label,False,7.81110143661499,"Sun'', Mon''","The highest value on the Y-axis is 275, but there are no data points (####) reaching that height in the chart. The highest data points reach up to 200 on the Y-axis. These data points correspond to the following labels on the X-axis: Sun, Mon, Tue, Wed, Thu, Fri, Sat, Sun', Mon', Tue', Wed', Thu', Fri', Sat', Sun'', Mon''. 
+
+However, if we are looking for the label(s) where the data points are the highest (at 200), they are:
+
+Sun, Mon, Tue, Wed, Thu, Fri, Sat, Sun', Mon', Tue', Wed', Thu', Fri', Sat', Sun'', Mon''
+
+Since all these labels have data points reaching the same highest value of 200, they are all listed.",
+ascii_data_d1_95,peak_label,False,2.500223398208618,Tue',"The highest value in the chart is 72, which corresponds to the second Tuesday (the last day on the x-axis). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Tue'",
+ascii_data_d1_96,peak_label,False,4.606082201004028,"Mon', Tue''","The highest value in the chart is 81, and it corresponds to the label ""Tue"" on the x-axis. However, since the chart does not show any data points (####) reaching the 81 mark, the highest visible value is 72, which corresponds to the labels ""Wed"" and ""Sun'"". Therefore, the labels on the x-axis that correspond to the highest visible value are:
+
+Wed, Sun'",
+ascii_data_d1_97,peak_label,False,3.932711601257324,"Thu, Fri","The highest value in the chart is represented by the blocks reaching up to the 54 mark on the Y-axis. However, no data points reach this height. The highest visible data points reach up to 48 on the Y-axis. These points correspond to the following days on the X-axis: Wednesday (Wed), Thursday (Thu), and Friday (Fri). Therefore, the labels on the x-axis that correspond to the highest value (48) are:
+
+Wed, Thu, Fri",
+ascii_data_d1_98,peak_label,False,9.810999870300293,W3'',"The highest value on the Y-axis is 351, but there is no data point at this level. The next highest value with a data point is 234, which corresponds to the label W4. However, the highest actual data point on the chart is at the Y-axis value of 39, marked by 'o', which corresponds to the label W2.
+
+Therefore, the label on the x-axis that corresponds to the highest value (based on the data points present) is W2.",
+ascii_data_d1_99,peak_label,False,8.715237140655518,"W6, W1, W2, W2', W3', W4'","The highest value on the Y-axis is 72, and at this level, we see the following data points:
+
+- W1 (marked with 'o')
+- W2 (marked with 'x')
+- W3 (marked with 'x')
+- W5' (marked with '+')
+- W6' (marked with 'x')
+- W1' (marked with '+')
+- W2' (marked with 'x')
+
+However, the question asks for the label(s) corresponding to the highest value, which is 72. From the chart, the labels that have data points at this level are:
+
+W1, W2, W3, W5', W6', W1', W2'",
+ascii_data_d2_0,peak_label,False,14.353732824325562,Jul,"The highest value on the Y-axis is 170, but there are no data points marked at this level. The next highest visible data points are at the 153 level, which are marked with ""//"" and correspond to December (Dec). However, the highest data points marked with ""XX"" reach up to 136 and are found in January (Jan) and February (Feb). Since the question asks for the label(s) on the x-axis that correspond to the highest value, and considering the data points marked, the labels are:
+
+January (Jan), February (Feb)",
+ascii_data_d2_1,peak_label,False,4.724732398986816,"Fri', Mon'","The highest value on the Y-axis is 154, but there are no data points at this level. The highest data point visible on the chart is at the 140 mark, which is represented by the symbols 'o' and '+' on the Y-axis. These points are located above the ""Wed'"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Wed'",
+ascii_data_d2_2,peak_label,False,5.844201564788818,Aug',"The highest value in the chart is 721, which corresponds to the data point marked with 'x' in the first column of the chart. The x-axis label for this column is ""Jun"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Jun",
+ascii_data_d2_3,peak_label,False,5.259859323501587,Jul,"The highest value on the Y-axis is 165, but there are no data points that reach this value. The next highest value is 150, which corresponds to the month of August (Aug). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Aug",
+ascii_data_d2_4,peak_label,False,6.739905118942261,Q2',"The highest value on the Y-axis is 48, but there are no data points that reach this value. The next highest value with data points is 44, which corresponds to the label Q4' on the x-axis. Therefore, the label corresponding to the highest value with a data point is:
+
+Q4'",
+ascii_data_d2_5,peak_label,False,5.233600378036499,2022',"The highest value on the chart is marked by the 'o' symbol at a Y-axis value of 160. This point corresponds to the year 2023 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2023",
+ascii_data_d2_6,peak_label,False,3.82712984085083,2025,"The highest value on the Y-axis is 118, and the corresponding data point is marked with an 'x'. This point aligns with the year 2025 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2025",
+ascii_data_d2_7,peak_label,True,6.18090295791626,W1'',"The highest value on the Y-axis that corresponds to a data point is 173, and the label on the x-axis that corresponds to this highest value is W1. There are no other labels that share this highest value.
+
+Your answer: W1",
+ascii_data_d2_8,peak_label,False,5.4575841426849365,"W5'', W6''","The highest value on the Y-axis is 99, and the corresponding data points on the chart are located above the labels W5 and W6 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+W5, W6",
+ascii_data_d2_9,peak_label,False,6.864232301712036,Fri,"The highest value on the Y-axis is 212, and the corresponding data point is marked with a '+' symbol. This point aligns with the label ""Fri"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Fri",
+ascii_data_d2_10,peak_label,False,8.346542835235596,Q2',"The highest value on the Y-axis is 101, but there are no data points at that level. The next highest value is 87, and the data point at this level is marked with ""XX"". This data point corresponds to the Q4 label on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d2_11,peak_label,False,4.894222736358643,Sat,"The highest value in the chart is at 169, and the label on the x-axis that corresponds to this value is ""Sat"". Therefore, the answer is:
+
+Sat",
+ascii_data_d2_12,peak_label,False,5.781929969787598,Q1'',"The highest value on the Y-axis is 275, and the corresponding data point is marked with an 'o'. This point aligns with the label 'Q3' on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q3",
+ascii_data_d2_13,peak_label,False,9.78636360168457,"W6', W1'","The highest value on the Y-axis is 210, but there are no data points reaching that height in the chart. The highest data points are at the 180 level, marked by ""XX"" and ""//"". These points correspond to the labels ""W1"" and ""W6"" on the x-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+W1, W6",
+ascii_data_d2_14,peak_label,False,7.16360068321228,2025,"The highest value on the Y-axis is 42, but there are no data points at that level. The next highest value is 36, which corresponds to a data point marked with 'o' above the year 2018 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2018",
+ascii_data_d2_15,peak_label,False,15.282506942749023,Q2,"The highest value on the Y-axis is 141, but there are no data points at this level. The highest data points are at 131, marked by ""###"" in the chart. These points correspond to the labels Q3 and Q4 on the x-axis. However, upon closer inspection, the highest consistent data points that appear across multiple segments are at 61, which includes a combination of ""XXX"", ""|||"", and ""###"". The labels at 61 that have the most significant presence (as indicated by the density of symbols) are Q3, Q4, Q1', Q2', Q3'', and Q4''. 
+
+Given the specific request for the label(s) corresponding to the highest value, and considering the highest consistent data points, the answer is:
+
+Q3, Q4, Q1', Q2', Q3'', Q4''",
+ascii_data_d2_16,peak_label,False,10.59859585762024,Mon,"The highest value on the Y-axis is 143, but no data points are marked at this level. The highest visible data points are at 131, marked with 'XXX'. These points correspond to the labels 'Mon', 'Tue', and 'Wed' on the X-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value are: Mon, Tue, Wed.",
+ascii_data_d2_17,peak_label,False,5.677545785903931,Sun',"The highest value on the chart is marked by the symbol 'o' at a Y-axis value of 196. This point corresponds to the label ""Mon"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mon",
+ascii_data_d2_18,peak_label,False,4.025018930435181,W4',"The highest value on the Y-axis that is marked with a data point is 32. The corresponding label on the X-axis for this value is W1. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W1",
+ascii_data_d2_19,peak_label,False,9.080754518508911,2019,"The highest value on the Y-axis is 128, but there are no data points (marked by *, x, +, or o) that reach this value. The next highest value where data points are present is 96. At this level, the data points are located above the years 2020 and 2020'. Therefore, the labels on the x-axis that correspond to the highest value with data points are:
+
+2020, 2020'",
+ascii_data_d2_20,peak_label,False,8.367030382156372,Tue',"The highest value on the Y-axis is 93, and there are no data points that reach this value. The next highest value is 85, which is marked by the symbol '###' and corresponds to the label ""Wed"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value shown on the chart is:
+
+Wed",
+ascii_data_d2_21,peak_label,False,4.837141990661621,"Sat, Sat'","The highest value on the Y-axis is 304, but there are no data points reaching that value. The highest data points visible are at the 266 mark, which are represented by 'XXX'. These points correspond to the labels ""Fri"" and ""Sun'"" on the X-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value are: Fri, Sun'",
+ascii_data_d2_22,peak_label,False,13.979872226715088,"W3', W4', W1''","The highest value on the Y-axis is 158, but there are no data points at this level. The next highest visible data points are at the 143 level, which are marked with '///' and '|||'. These symbols appear above the W6 and W5 labels on the x-axis. However, the highest continuous data points (considering the density and height) seem to be around the 143 level for W6.
+
+Given that the question asks for the label(s) corresponding to the highest value and considering the data points' presence, the answer is:
+
+W6",
+ascii_data_d2_23,peak_label,False,5.08804726600647,Tue',"The highest value on the Y-axis is 206, and the corresponding data point on the chart is marked with a single asterisk (*) directly above the label ""Thu"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Thu",
+ascii_data_d2_24,peak_label,False,6.041520595550537,W6,"The highest value on the Y-axis is 219, but there is no data point at that level. The highest data point is at the 162 level, which corresponds to W5'. Therefore, the label on the x-axis that corresponds to the highest value is W5'.",
+ascii_data_d2_25,peak_label,False,6.003016710281372,Jun,"The highest value on the Y-axis is 243, and the corresponding data point is marked with an asterisk (*) directly above the ""Sep"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sep",
+ascii_data_d2_26,peak_label,False,3.9453487396240234,"Apr, May","The highest value on the Y-axis that is represented by a data point is 102, which corresponds to the symbols * in November and May. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Nov, May",
+ascii_data_d2_27,peak_label,False,4.105506896972656,"W3, W5'","The highest value on the Y-axis is 45. The label on the x-axis that corresponds to this value is W1''. This is determined by observing the peak of the data points which is marked by 'XXX' at the 45 level, directly above the W1'' label on the x-axis.",
+ascii_data_d2_28,peak_label,False,6.877811670303345,"2021, 2022, 2023","The highest value on the Y-axis is 56, and the corresponding data points are marked with stars (*) above the labels ""2021"", ""2022"", and ""2023"". Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2021, 2022, 2023",
+ascii_data_d2_29,peak_label,False,8.52643609046936,"2018, 2019', 2021', 2022'","The highest value on the Y-axis is 112, but there are no data points that reach this value. The highest data points are at the 97 mark, which are represented by the symbol 'XXXX'. These data points correspond to the years 2020 and 2022' on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2020, 2022'",
+ascii_data_d2_30,peak_label,False,7.0211100578308105,Q3,"The highest value on the Y-axis is 74, and the corresponding label on the x-axis is Q2. However, there is no data point at 74 on the chart. The highest value with a data point is 66, which corresponds to Q1 and Q2. Therefore, the labels on the x-axis that correspond to the highest value are Q1, Q2.",
+ascii_data_d2_31,peak_label,False,5.053766965866089,"W3', W4'","The highest value on the Y-axis is 114. On this line, there are two data points marked by 'o' and 'x'. These points correspond to the labels 'W6' and 'W6'' on the X-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value are W6, W6'.",
+ascii_data_d2_32,peak_label,False,11.318333625793457,"2024, 2025, 2018, 2024'","The highest value on the Y-axis is 65, but there are no data points at this level. The next highest value with a data point is 57, which corresponds to the symbols '*     *     o' and another '*' on the far right. The x-axis labels corresponding to these symbols are 2024, 2025, and 2024'. 
+
+Therefore, the labels on the x-axis that correspond to the highest value (57) are 2024, 2025, 2024'.",
+ascii_data_d2_33,peak_label,False,11.177354097366333,Q2,"The highest value on the Y-axis is 317, but there are no data points marked at this level. The next highest value with a data point is 282, which corresponds to Q1. However, since the question asks for the highest value and there are no data points at 317, we need to consider the actual highest data points visible.
+
+The highest data points visible are at 282, marked by 'XXX' for Q1. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1",
+ascii_data_d2_34,peak_label,False,8.711505651473999,W2',"The highest value on the Y-axis is 289, but there are no data points that reach this value. The highest data points are marked with ""XX"" and they reach up to 256 on the Y-axis. These ""XX"" symbols are aligned with the labels W1, W2, and W3 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value (256) are:
+
+W1, W2, W3",
+ascii_data_d2_35,peak_label,False,5.986903190612793,2021,"The highest value on the Y-axis is 64, and the corresponding data point (*) on the X-axis is aligned with the year 2025. Therefore, the year that corresponds to the highest value is:
+
+2025",
+ascii_data_d2_36,peak_label,False,4.370609998703003,Thu',"The highest value on the Y-axis is 80, and the corresponding data point (*) is directly above the label ""Thu"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Thu",
+ascii_data_d2_37,peak_label,False,6.644734859466553,"W5, W1''","The highest value on the Y-axis is 200, and it corresponds to the data points marked with '*' at the very top of the chart. These points are located above the labels ""W5"" and ""W6''"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+W5, W6''",
+ascii_data_d2_38,peak_label,False,9.291936874389648,2019,"The highest value on the Y-axis is 56, but there are no data points that reach this value. The highest visible data points are at 48, marked by 'XXXX'. These points correspond to the years 2019 and 2019' on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2019, 2019'",
+ascii_data_d2_39,peak_label,False,15.8008451461792,Q4',"The highest value on the Y-axis that is marked by a symbol is at 152, which is indicated by a '+' symbol. This symbol corresponds to the label ""Q2"" on the x-axis.
+
+However, the question asks for the label(s) corresponding to the highest value, not the highest marked point. The highest value on the Y-axis is 163, but there are no symbols marking this value on the chart. The highest marked value is 152, which corresponds to ""Q2"".
+
+Since no data points are marked at 163, and the highest marked value is 152, the label corresponding to the highest marked value is:
+
+Q2",
+ascii_data_d2_40,peak_label,False,5.428178787231445,"Q1, Q1', Q1'''","The highest value on the Y-axis is 203, and the corresponding data point (*) is located above the label ""Q1"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1",
+ascii_data_d2_41,peak_label,False,2.6563222408294678,Wed,"The highest value in the chart is 110, which corresponds to the label ""Mon"" on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mon",
+ascii_data_d2_42,peak_label,False,5.530325889587402,"Q2''', Q3''', Q4'''","The highest values on the Y-axis are represented by the points at or near the 119 mark. The labels on the x-axis that correspond to these highest values are Q2, Q3, and Q4. However, upon closer inspection, the points at the 119 mark are specifically aligned with Q2, Q3, and Q4 of the first cycle (Q2, Q3, Q4 before any primes). Therefore, the labels corresponding to the highest value are:
+
+Q2, Q3, Q4",
+ascii_data_d2_43,peak_label,False,13.685970306396484,"Sat, Sun', Mon', Tue', Wed'","The highest value on the Y-axis is 113, but there are no data points at this level. The next highest value is 99, and the data points at this level are marked with symbols (###, XXX, |||). These symbols correspond to the following days on the X-axis:
+
+- Monday (Mon)
+- Tuesday (Tue)
+- Wednesday (Wed)
+- Thursday (Thu)
+- Friday (Fri)
+
+Therefore, the labels on the x-axis that correspond to the highest value (99) are: Mon, Tue, Wed, Thu, Fri.",
+ascii_data_d2_44,peak_label,False,21.40061330795288,Wed',"The highest value on the Y-axis is 190, and the corresponding data point is marked with a single star (*) directly above the label ""Sun"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sun",
+ascii_data_d2_45,peak_label,False,5.989686727523804,"Mar, Nov","The highest value on the Y-axis is 93, which corresponds to the data point marked by an asterisk (*) in January (Jan) and a circle (o) in June (Jun). Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Jan, Jun",
+ascii_data_d2_46,peak_label,False,3.764214038848877,Q2''',"The highest value on the Y-axis is 357, and the corresponding data point is marked with a '*' directly above the label ""Q4"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d2_47,peak_label,False,5.748594045639038,2024',"The highest value on the Y-axis is 330, and the corresponding data point is marked with a '*'. This point aligns with the year 2018 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2018",
+ascii_data_d2_48,peak_label,False,8.363248109817505,"Aug, Apr'","The highest value on the Y-axis is 114, but there are no data points (symbols like ###, XXX, ///, |||) reaching this value. The highest data points visible are at the 100 mark, which are represented by ###. These points correspond to the months of March (Mar) and December (Dec) on the X-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value are: Mar, Dec.",
+ascii_data_d2_49,peak_label,False,4.4951863288879395,Sep,"The highest value on the chart is 289, which corresponds to the data point marked with a '*' in February (Feb). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Feb",
+ascii_data_d2_50,peak_label,False,11.600692987442017,2021',"The highest value on the Y-axis is 186, but there is no data point (*) at this level. The highest data point (*) is at the 171 level, which corresponds to the year 2020 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2020",
+ascii_data_d2_51,peak_label,False,5.034992456436157,"Dec', Jan', Feb'","The highest value on the Y-axis is 140, and the data points corresponding to this value are marked by stars (*) in December and January of the following year. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Dec, Jan'",
+ascii_data_d2_52,peak_label,False,5.452053785324097,2023,"The highest value on the Y-axis is 139, but there are no data points reaching this value. The highest data points are marked with 'XXXX' and reach up to the 124 level. These data points correspond to the years 2024 and 2025 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are 2024, 2025.",
+ascii_data_d2_53,peak_label,False,11.803980350494385,"2022, 2022'","The highest value in the chart is represented by the topmost occurrence of any symbol. In this case, the highest value is 86, and it does not correspond to any specific year on the x-axis as no symbols are present at the 86 level.
+
+However, if we look at the next highest level, which is 79, we can see that the symbols '////' and '####' are present. The '////' symbols correspond to the year 2021, and the '####' symbols correspond to the year 2022.
+
+Since the question asks for the label(s) on the x-axis that correspond to the highest value, and considering that the highest value with data points is 79, the answer is:
+
+2021, 2022",
+ascii_data_d2_54,peak_label,False,4.572794198989868,Fri',"The highest value on the chart is 144, which corresponds to the data point marked with a '*' on the far left of the chart. According to the x-axis, this point corresponds to ""Sun"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sun",
+ascii_data_d2_55,peak_label,False,4.089348316192627,Q3'',"The highest value on the Y-axis is 320, and the corresponding label on the x-axis is Q4. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d2_56,peak_label,False,8.88103461265564,"May, Dec, Jan","The highest value in the chart is 99, but there are no data points (symbols like X, /, #) that reach this value. The highest data points are at 94, which are found in April and March'. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+April, March'",
+ascii_data_d2_57,peak_label,False,6.833146333694458,"2023', 2024', 2025'","The highest value on the Y-axis is 155, and the corresponding data points are marked with stars (*) directly above the years 2019, 2020, and 2021 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2019, 2020, 2021",
+ascii_data_d2_58,peak_label,False,14.163927793502808,"Thu, Sat'","The highest value on the Y-axis is 116, but there are no data points (symbols) that reach this value. The highest data points are at the 100 mark, which are represented by 'XXX' for Thursday (Thu) and '///' for Friday (Fri). Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Thu, Fri",
+ascii_data_d2_59,peak_label,False,4.569634199142456,Jun,"The highest value on the Y-axis is 87, and the corresponding data point is marked with a '*' on the chart. This point aligns with the ""Sep"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sep",
+ascii_data_d2_60,peak_label,False,3.969849109649658,Q3''',"The highest value on the Y-axis is 148, which corresponds to the '+' symbol. The '+' symbol is aligned with the ""Q1"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1",
+ascii_data_d2_61,peak_label,False,13.430641174316406,W4'',"The highest value on the Y-axis is 349, but there are no data points at this level. The highest data points are at the 317 level, marked by 'XXX'. These data points correspond to the x-axis labels W3, W4, W5, W6, W1', W2', W3', W4', W5', W6', W1'', W2'', W3'', W4'', and W5''.
+
+Therefore, the labels on the x-axis that correspond to the highest value (317) are:
+
+W3, W4, W5, W6, W1', W2', W3', W4', W5', W6', W1'', W2'', W3'', W4'', W5''",
+ascii_data_d2_62,peak_label,False,5.279337406158447,W2,"The highest value on the Y-axis is 387, and the corresponding data point is marked with a '*' directly above the label ""W5"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W5",
+ascii_data_d2_63,peak_label,False,3.0599191188812256,Tue,"The highest value on the Y-axis is 44, which corresponds to the point marked with a '*' above the label ""Mon"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mon",
+ascii_data_d2_64,peak_label,False,3.5745739936828613,2019,"The highest value on the Y-axis is 80, which corresponds to the year 2022 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2022",
+ascii_data_d2_65,peak_label,False,4.972069263458252,Q4',"The highest value on the Y-axis is 127, but there are no data points at that level. The next highest visible data points are at the 112 level, marked by ""##"". These points correspond to the Q3 and Q4 labels on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Q3, Q4",
+ascii_data_d2_66,peak_label,False,3.8161675930023193,May,"The highest value on the Y-axis is 55, and the corresponding data point (*) is located above the ""Jul"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Jul",
+ascii_data_d2_67,peak_label,False,12.841065168380737,2021',"The highest value on the Y-axis is 270, but there are no data points reaching this value. The highest data points visible are at 240, marked by '////'. These points correspond to the years 2023 and 2024 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2023, 2024",
+ascii_data_d2_68,peak_label,False,4.304852485656738,Sun',"The highest value in the chart is marked by a single '*' symbol at the top of the chart, corresponding to a Y-axis value of 181. This point aligns with the ""Sun"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sun",
+ascii_data_d2_69,peak_label,False,3.2656803131103516,May',"The highest value on the chart is 195, which corresponds to the data point marked with a single asterisk (*) directly above the label ""Apr"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Apr",
+ascii_data_d2_70,peak_label,False,3.606461763381958,Q4',"The highest value on the Y-axis is 119, and the corresponding data point is marked with a '*' directly above the label ""Q1'"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1'",
+ascii_data_d2_71,peak_label,False,5.630146265029907,Q1''',"The highest value on the Y-axis is 194, but there are no data points at this level. The highest data point is at 182, marked by a '*'. This point corresponds to the label ""Q4"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d2_72,peak_label,False,5.750040769577026,May,"The highest value on the Y-axis is 218, and the corresponding data point (*) is located above the ""Nov"" label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Nov",
+ascii_data_d2_73,peak_label,False,5.3016438484191895,"2023', 2024', 2025'","The highest value on the Y-axis is 116. At this value, the symbols '////' and '||||' are present. These symbols correspond to the years 2022 and 2025 on the X-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value (116) are 2022, 2025.",
+ascii_data_d2_74,peak_label,False,3.917583703994751,Mar,"The highest value on the Y-axis is 300, and the corresponding data point on the chart is marked with an 'x'. This point aligns with the label 'May' on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+May",
+ascii_data_d2_75,peak_label,False,8.556915760040283,W2,"The highest value on the Y-axis is 252, but there are no data points at that level. The next highest value with data points is 230, which corresponds to the label W1 on the x-axis. However, the chart shows a symbol '//' at 230, which is not directly labeled with a specific W value but is positioned over W1. Given the chart's structure and the distribution of the symbols, the label W1 seems to be the one associated with the highest value shown by a symbol.
+
+Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W1",
+ascii_data_d2_76,peak_label,False,5.949538230895996,"Mar, Apr, May","The highest value on the Y-axis is 154, but there are no data points marked at this value. The next highest value with data points is 132, which corresponds to the symbols '##' and '//' in October (Oct) and November (Nov). Therefore, the labels on the x-axis that correspond to the highest value with data points are:
+
+Oct, Nov",
+ascii_data_d2_77,peak_label,False,2.814913749694824,Q3',"The highest value on the Y-axis is 40, which corresponds to the data point marked with an 'x' in the Q4 column. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d2_78,peak_label,False,7.943241596221924,W4'',"The highest value on the Y-axis that has a corresponding data point is 100, marked by an 'x'. This data point aligns with the label 'W5' on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W5",
+ascii_data_d2_79,peak_label,False,5.2025511264801025,"Q4', Q1', Q4'', Q1''","The highest value on the Y-axis is 132, but there are no data points at this value. The highest data points are at 118, which correspond to the labels Q4, Q1', and Q2' on the X-axis. Therefore, the labels that correspond to the highest value are:
+
+Q4, Q1', Q2'",
+ascii_data_d2_80,peak_label,False,5.498511075973511,Wed',"The highest value in the chart is indicated by the star (*) at the 236 mark on the Y-axis. This star corresponds to the label ""Wed"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Wed",
+ascii_data_d2_81,peak_label,False,4.186838626861572,Dec,"The highest value on the Y-axis is 92, but there are no data points at this level. The highest data points are at the 84 level, marked by ""//"". These points correspond to the ""Nov"" label on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Nov",
+ascii_data_d2_82,peak_label,False,4.5702807903289795,Jul,"The highest value on the Y-axis is 80, and it corresponds to the label ""Mar"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mar",
+ascii_data_d2_83,peak_label,False,6.418715715408325,"Q4'', Q1'', Q2''","The highest value on the Y-axis is 104, and the data point that corresponds to this value is marked with a '+' and an 'x', which are located above the label ""Q1"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1",
+ascii_data_d2_84,peak_label,False,23.53350019454956,"W4', W5'","The highest value on the Y-axis is 91, but there are no data points at that level. The highest data points visible are at the 39 level, which correspond to the label W3 on the x-axis. However, the question asks for the label(s) that correspond to the highest value, and from the chart, the highest value is represented by the stars at the 0 level, which are more numerous and spread across W1, W2, W3', W4', W5', and W6'. Since the stars at the 0 level are the only ones present at this level and it's the lowest on the Y-axis, the correct interpretation should focus on the highest Y-axis value that has a data point, which is 39. 
+
+Therefore, the label that corresponds to the highest value with a data point is:
+
+W3",
+ascii_data_d2_85,peak_label,False,11.32315731048584,Q1',"The highest value on the Y-axis is 30, and it corresponds to the data point marked with ""XX"" on the chart. However, since the ""XX"" symbol appears in multiple places, we need to identify which specific ""XX"" reaches the highest value of 30 on the Y-axis. 
+
+Looking at the chart, the ""XX"" symbol reaches the 30 mark in the first column, which is labeled ""Q3"" on the X-axis. 
+
+Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q3",
+ascii_data_d2_86,peak_label,False,7.7274415493011475,W2',"The highest value on the Y-axis that corresponds to a data point is 275, which is marked by a '+' symbol. This symbol is aligned with the label ""W2"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W2",
+ascii_data_d2_87,peak_label,False,4.6850714683532715,Q3,"The highest value on the Y-axis is 65, and the corresponding data point is marked with an 'o' on the X-axis. This point aligns with the label Q3. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q3",
+ascii_data_d2_88,peak_label,False,12.50437617301941,"Fri, Sat'","The highest value on the Y-axis is 84, and the data point that reaches this value is marked with a '*' symbol. On the X-axis, this point corresponds to ""Wed"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Wed",
+ascii_data_d2_89,peak_label,False,6.684906482696533,Nov,"The highest value on the Y-axis is 122, but there are no data points that reach this value. The next highest value is 66, which has a data point marked with a '*'. This data point is located above the label 'May' on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+May",
+ascii_data_d2_90,peak_label,False,4.837320327758789,"Thu', Fri'","The highest value on the Y-axis that has a data point is 72. The data points at this level correspond to the labels ""Wed"" and ""Fri"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Wed, Fri",
+ascii_data_d2_91,peak_label,False,6.000170707702637,"2023, 2023'","The highest value on the Y-axis is 146, and the corresponding data points are marked with stars (*) above the years 2023 and 2021 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2023, 2021",
+ascii_data_d2_92,peak_label,True,4.695068836212158,"W1, W3''","The highest value on the Y-axis is 114, and it corresponds to two points on the X-axis labeled W1 and W3''. Both of these points are marked with an asterisk (*) at the 114 level.
+
+Your answer: W1, W3''",
+ascii_data_d2_93,peak_label,False,4.273100137710571,Wed',"The highest value in the chart is 252, which corresponds to the label ""Sat"" on the x-axis. There are no other labels that reach this value. Therefore, the answer is:
+
+Sat",
+ascii_data_d2_94,peak_label,False,3.314183235168457,2024,"The highest value on the Y-axis is 66, and it corresponds to the year 2023, as indicated by the '*' symbol directly above the label for 2023 on the X-axis.",
+ascii_data_d2_95,peak_label,False,9.426244258880615,Sat,"The highest value in the chart is 193, which corresponds to the point marked 'o' on the Y-axis. However, this point does not align with any label on the X-axis, indicating it might be an outlier or not associated with the weekly data.
+
+For the data points that do align with the X-axis labels, the highest value is 67, which corresponds to the points marked 'o' and 'o' on the Y-axis. These points are aligned with ""Fri"" and ""Sun"" on the X-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value (67) are:
+Fri, Sun",
+ascii_data_d2_96,peak_label,False,8.145126342773438,"Wed, Thu, Tue', Wed''","The highest value on the Y-axis is 119, but there are no data points that reach this value. The next highest value with data points is 102. The data points at this level are represented by 'XXXX' and are located on the x-axis at:
+
+- Wednesday (Wed)
+- Tuesday (Tue'')
+
+So, the labels on the x-axis that correspond to the highest value with data points are: Wed, Tue''",
+ascii_data_d2_97,peak_label,False,4.312471151351929,"Aug, Sep","The highest value on the Y-axis is 101, but there are no data points that reach this value. The highest data points are at the 90 mark, which are represented by the symbols ""||"" in December and September. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Dec, Sep",
+ascii_data_d2_98,peak_label,False,9.651774644851685,Q2,"The highest value on the Y-axis is 97, but there is no data point at this value. The highest data points are at 79, marked by 'x', 'o', and '*'. These points are located above the labels Q4, Q1', and Q4' on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Q4, Q1', Q4'",
+ascii_data_d2_99,peak_label,False,7.1381542682647705,W2',"The highest value on the Y-axis is 36, but there are no data points that reach this value. The next highest value is 32, and the data points that reach this value are at W1 and W1'. Therefore, the labels on the x-axis that correspond to the highest value are W1, W1'.",
+ascii_data_d3_0,peak_label,False,4.440281391143799,Thu',"The highest value on the Y-axis is 361, and the corresponding data point (*) is located above the label ""Mon"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mon",
+ascii_data_d3_1,peak_label,False,2.919862747192383,W4,"The highest value on the Y-axis is 70, and the corresponding label on the x-axis is W5'. Therefore, the label that corresponds to the highest value is:
+
+W5'",
+ascii_data_d3_2,peak_label,False,4.8407886028289795,W3'',"The highest value on the Y-axis is 131, and the corresponding label on the x-axis is W6''. This is the point where the * symbol appears at the highest Y-axis value in the chart.",
+ascii_data_d3_3,peak_label,False,13.32527470588684,"2020, 2024, 2019, 2021, 2025, 2022, 2025', 2018, 2023","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value on the Y-axis that has data points is 100. The data points at this level are marked by 'o', 'x', and '+'. The 'x' symbol appears at the 2022 mark on the X-axis. The 'o' and '+' symbols appear multiple times, but the highest 'o' and '+' points on the 100 level correspond to 2024 and 2025 on the X-axis.
+
+Therefore, the X-axis labels corresponding to the highest value (100 on the Y-axis) are 2022, 2024, 2025.",
+ascii_data_d3_4,peak_label,False,5.900179862976074,W3,"The highest value on the Y-axis is 1000, but there are no data points reaching that level. The next highest value is 100, and the data points that reach this level are marked with ""XX"" and are located at the W1' position on the X-axis.
+
+Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W1'",
+ascii_data_d3_5,peak_label,False,9.975936889648438,"2021, 2022, 2023, 2024, 2025, 2018, 2019, 2020, 2022', 2023', 2024'","The chart provided has a Y-axis that represents values from 1 to 1000, and an X-axis that spans from 2018 to 2025, with some years marked with a prime ('). The highest value on the Y-axis that is represented by a data point is 100, marked by various symbols such as * and o.
+
+The years corresponding to the highest value (100) are 2018, 2019, 2020, and 2023'. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2018, 2019, 2020, 2023'",
+ascii_data_d3_6,peak_label,False,4.0365355014801025,Sat,"The highest value on the Y-axis is 171, and the corresponding data point is marked with a '*' directly at this value. On the X-axis, this point aligns with ""Wed'"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Wed'",
+ascii_data_d3_7,peak_label,False,6.288146495819092,"W2', W5","The highest value on the Y-axis that is represented by a data point is 100. The data point marked with an 'x' is at this level. On the X-axis, this 'x' corresponds to the label W2'. Therefore, the label on the x-axis that corresponds to the highest value is W2'.",
+ascii_data_d3_8,peak_label,False,6.596358776092529,Tue',"The highest value on the Y-axis is 111, but there is no data point corresponding to this value. The highest data points on the chart are marked by '+' at 101. However, there are no data points at 101 either. The next highest data points are at 81, marked by 'o' and '+'. These points are located above ""Thu"" and ""Fri"" on the X-axis. 
+
+Therefore, the labels on the x-axis that correspond to the highest value (81) are:
+Thu, Fri",
+ascii_data_d3_9,peak_label,False,5.270543575286865,Q1'',"The highest value on the Y-axis is 702, and the corresponding data point is marked with an asterisk (*) directly above the label ""Q4"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4",
+ascii_data_d3_10,peak_label,False,15.175662279129028,"2019, 2020', 2022', 2021', 2019', 2023, 2018","The highest value on the Y-axis is 1000, but there are no data points reaching that value. The next highest value is 100, and the data points that reach this value are marked by a '+' and an 'x'. These points correspond to the years 2019 and 2025 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value (100) are:
+
+2019, 2025",
+ascii_data_d3_11,peak_label,False,6.42163872718811,"Jan, Feb, Mar, Apr, Jul, May, Jun, Dec","The highest values on the chart are represented by the stars (*) at the 100 level on the Y-axis. These stars are located above the months of January (Jan), February (Feb), October (Oct), March (Mar), April (Apr), July (Jul), May, November (Nov), and June (Jun). Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Jan, Feb, Oct, Mar, Apr, Jul, May, Nov, Jun",
+ascii_data_d3_12,peak_label,True,12.999110698699951,"Q4, Q3'', Q1', Q1'', Q4''', Q4', Q1, Q3''', Q4'', Q3, Q3', Q2, Q2', Q1''', Q2'', Q2'''","The highest value on the Y-axis is 100, and the data points corresponding to this value are marked by stars (*) on the chart. These stars are aligned with the following labels on the x-axis: Q4, Q3'', Q1', Q1'', Q4''', Q4', Q1, Q3''', Q4'', Q3, Q3', Q2, Q2', Q1''', Q2'', Q2'''. Since all these points are at the same Y-axis value of 100, they all correspond to the highest value.
+
+Your answer: Q4, Q3'', Q1', Q1'', Q4''', Q4', Q1, Q3''', Q4'', Q3, Q3', Q2, Q2', Q1''', Q2'', Q2'''",
+ascii_data_d3_13,peak_label,False,6.224762201309204,"2019, 2021, 2020","The highest value on the Y-axis is 54. On the chart, the data points that reach this height are labeled with * and are located above the years 2019 and 2024 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2019, 2024",
+ascii_data_d3_14,peak_label,False,7.454302787780762,W2,"The highest value on the Y-axis is 277, but there are no data points at this value. The next highest value with data points is 249, which corresponds to the label W3 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W3",
+ascii_data_d3_15,peak_label,False,2.5900299549102783,Sat',"The highest value on the Y-axis is 203, but there are no data points at this level. The next highest value with data points is 178, which corresponds to ""Sat"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sat",
+ascii_data_d3_16,peak_label,False,18.36635947227478,"W6, W1, W2, W3, W4, W5, W6', W1', W2', W4'","The highest value on the Y-axis is 10, and the data points that reach this value are marked by various symbols. From the chart, the labels on the x-axis that correspond to the highest value (10) are:
+
+W2, W3, W4, W5, W1', W2', W3', W4'
+
+These labels all have data points (marked with 'x', '*', or '+') that align with the 10 value on the Y-axis.",
+ascii_data_d3_17,peak_label,False,4.848537921905518,"Q3, Q2'', Q3''","The highest value on the Y-axis is 70. The symbols at this level are 'x' at Q1 and 'x' at Q4''. Therefore, the labels on the x-axis that correspond to the highest value are Q1, Q4''.",
+ascii_data_d3_18,peak_label,False,6.52924108505249,"Wed, Mon, Sat'","The highest value in the chart is 187, which corresponds to the data points marked with '*' on the Y-axis at 187. These points are located above the labels ""Wed"" and ""Tue"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Wed, Tue",
+ascii_data_d3_19,peak_label,False,7.971065521240234,Oct,"The highest value on the Y-axis is 121, but there are no data points at this value. The highest data points are at the value of 66, marked by 'XXX'. These points correspond to the labels ""Dec"" and ""Jun"" on the x-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value are: Dec, Jun",
+ascii_data_d3_20,peak_label,False,6.012856721878052,2021,"The highest value on the Y-axis is 85, but there are no data points that reach this value. The highest data points, marked by 'XXXX', reach up to 40 on the Y-axis. These data points correspond to the years 2021 and 2022 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value (40) are:
+
+2021, 2022",
+ascii_data_d3_21,peak_label,False,5.101538896560669,Sep,"The highest value on the Y-axis is 156, but there are no data points marked at this value. The highest marked value is at 143, which corresponds to the ""XX"" symbol. On the X-axis, this ""XX"" symbol is aligned with ""Oct"". Therefore, the label on the x-axis that corresponds to the highest marked value is:
+
+Oct",
+ascii_data_d3_22,peak_label,False,5.918181419372559,"Nov', Dec', Jan'","The highest value on the Y-axis is 69. The data point that corresponds to this value is marked with an 'o' and is located above the 'Nov' label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Nov",
+ascii_data_d3_23,peak_label,True,19.443822145462036,"2020, 2021, 2022, 2023, 2024, 2025, 2018, 2019, 2020', 2021'","The x-axis labels that correspond to the highest value on the y-axis are 2020 and 2021. However, since the y-axis values for these points are not explicitly marked with symbols in the highest position (1000), we need to look at the next highest visible value, which is 100. The labels 2020 and 2021 do not reach this level either.
+
+Looking at the symbols, the highest consistent values (10 on the y-axis) are represented by the 'XXXX' and '####' symbols. These symbols appear in several years, but the years with the most symbols (indicating a higher frequency or value) are 2020 and 2021. 
+
+However, if we strictly follow the highest visible value (10 on the y-axis) and the presence of symbols, the labels that correspond to the highest value are:
+
+2020, 2021, 2022, 2023, 2024, 2025, 2018, 2019, 2020', 2021', 2022'
+
+All these years have symbols reaching up to the 10 mark on the y-axis. If we consider the density of symbols as an indicator of higher value, then 2020, 2021, and 2022 stand out. But based on the given data and the highest visible value, all listed years are correct.",
+ascii_data_d3_24,peak_label,False,5.330470561981201,"Oct', Sep'","The highest value on the Y-axis is 264, and the corresponding data point is marked with an 'x' above the label ""Nov"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Nov",
+ascii_data_d3_25,peak_label,False,4.8941428661346436,W1'',"The highest value on the Y-axis is 162, and the corresponding data point is marked with an 'o'. On the X-axis, this data point aligns with the label 'W5'. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W5",
+ascii_data_d3_26,peak_label,False,8.302177906036377,Mar,"The highest value on the Y-axis is 104, but there are no data points reaching this value. The highest points visible on the chart are at 65, marked by 'XX'. These points correspond to February (Feb) and December (Dec) on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Feb, Dec",
+ascii_data_d3_27,peak_label,False,9.844653129577637,Oct,"The highest value on the Y-axis is 100, and the corresponding data point is marked with an asterisk (*) above the label ""Mar"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mar",
+ascii_data_d3_28,peak_label,False,10.003818988800049,"Q3, Q1, Q2, Q4', Q2', Q3'''","The highest value on the Y-axis is 1000, but there are no data points that reach this value. The next highest value is 100, and the data points that correspond to this value are marked by an 'o' and an 'x'. These points are located at Q4 and Q1 on the X-axis, respectively. However, since the question asks for the label(s) corresponding to the highest value and not the highest observed data point, we need to consider the highest observed data point which is at 100.
+
+Therefore, the label(s) on the x-axis that correspond to the highest value (100) are:
+
+Q4, Q1",
+ascii_data_d3_29,peak_label,False,17.960530996322632,"Q2, Q3, Q4, Q1, Q2', Q3', Q4', Q1', Q2'', Q3'', Q4'', Q1'', Q2'''","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value is 100, and there are several data points at this level. The labels on the x-axis that correspond to these data points at the 100 level are:
+
+Q3, Q4, Q1', Q3', Q4', Q1'', Q2'', Q3'', Q4'', Q1'', Q2'''
+
+However, if we consider only the distinct labels (removing duplicates), the labels are:
+
+Q3, Q4, Q1', Q3', Q4', Q2''
+
+These are the labels on the x-axis that correspond to the highest value (100) on the chart.",
+ascii_data_d3_30,peak_label,False,3.5341954231262207,Sat',"The highest value in the chart is at 155, and it corresponds to the label ""Wed''"" on the x-axis.",
+ascii_data_d3_31,peak_label,False,5.10806941986084,"Sun, Tue'","The highest value on the Y-axis is 55. The data point that corresponds to this value is marked by an 'x' and is aligned with 'Sun' on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Sun",
+ascii_data_d3_32,peak_label,False,6.145691156387329,W6,"The highest value on the Y-axis that is represented in the chart is 48. However, at this value, there are no data points marked on the chart. The next highest value on the Y-axis with data points is 43. At this level, the data points are marked with ""XX"" and ""||"" symbols, corresponding to the labels W5 and W3' on the X-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value with data points are W5, W3'.",
+ascii_data_d3_33,peak_label,True,9.46359395980835,"W5, W6, W1, W2, W3, W4, W5', W6', W1', W2', W3', W4', W5'', W6''","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value is 100, and the data points at this level are marked by various symbols. The labels on the x-axis that correspond to the highest value (100) are W5, W6, W1, W2, W3, W4, W5', W6', W1', W2', W3', W4', W5'', and W6''. However, since the question asks for the highest value and all these points share the same highest value of 100, the answer includes all of these labels.
+
+Your answer: W5, W6, W1, W2, W3, W4, W5', W6', W1', W2', W3', W4', W5'', W6''",
+ascii_data_d3_34,peak_label,False,6.9099671840667725,2021,"The highest value on the Y-axis is 161, and the corresponding data point is marked with a '*' above the label ""2025"" on the X-axis. However, the X-axis labels repeat ""2025"" and ""2018"" to ""2025'"" which could be a typo or intended to represent a different series or data set. Assuming the first instance of each year is the correct one, the label corresponding to the highest value is:
+
+2025",
+ascii_data_d3_35,peak_label,False,5.754398822784424,Mar,"The highest value on the Y-axis that is marked by a data point is 60. This value corresponds to the label ""Mar'"" on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mar'",
+ascii_data_d3_36,peak_label,False,8.74999713897705,2020,"The highest value on the Y-axis is 121, and there are no data points that reach this value. The next highest value on the Y-axis that has data points is 106, which corresponds to the years 2025 and 2025'. Therefore, the labels on the x-axis that correspond to the highest value shown on the chart are:
+
+2025, 2025'",
+ascii_data_d3_37,peak_label,False,7.452814817428589,"Q2'', Q3''","The highest value on the Y-axis is 143, but there are no data points reaching this value. The highest data points visible on the chart are at the value of 130, which corresponds to the label Q1 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1",
+ascii_data_d3_38,peak_label,False,20.304720640182495,Feb,"The highest value on the Y-axis is 178, but there are no data points at this level. The next highest value with data points is 144, which corresponds to the symbols '||'. On the X-axis, these symbols are present in August (Aug). However, to ensure we are identifying the highest value correctly, let's check the other data points:
+
+- November (Nov) has 'XX' at 110.
+- June (Jun) has '##' at 93.
+- April (Apr) has 'XX' at 110.
+- May (May) has '##' at 93.
+- July (Jul) has 'XX' at 93.
+- October (Oct) has 'XX' at 110.
+- March (Mar) has 'XX' at 93.
+- January (Jan) has 'XX' at 93.
+- February (Feb) has 'XX' at 93.
+- December (Dec) has 'XX' at 93.
+
+The highest data points are at 144, which are represented by '||' in August (Aug). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+August (Aug)",
+ascii_data_d3_39,peak_label,False,3.737983465194702,Nov,"The highest value on the Y-axis is 198, and the corresponding label on the x-axis is November (Nov). Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Nov",
+ascii_data_d3_40,peak_label,False,4.9098076820373535,"Q3, Q4, Q2'","The highest value on the Y-axis is 134, but there are no data points that reach this value. The next highest value with data points is 115, which corresponds to Q3 and Q4 on the x-axis. Therefore, the labels on the x-axis that correspond to the highest value are Q3, Q4.",
+ascii_data_d3_41,peak_label,False,5.959336519241333,"Oct, Nov, Dec, Jan","The highest value on the Y-axis is 56, but there are no data points at that level. The highest data points are at the 50 level, which are marked by '+' and 'o' symbols. These points correspond to October (Oct) and November (Nov) on the X-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value are: Oct, Nov",
+ascii_data_d3_42,peak_label,False,3.73128604888916,2024,"The highest value on the Y-axis is 146, and the corresponding data point (*) is located above the label ""2024'"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2024'",
+ascii_data_d3_43,peak_label,False,2.6787281036376953,Q4,"The highest value on the Y-axis is 64, and the corresponding label on the X-axis is Q3. Therefore, Q3 corresponds to the highest value.",
+ascii_data_d3_44,peak_label,False,10.913636207580566,"Sep, Oct, Nov, Dec, Feb, Apr","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value is 100, and the data points at this level are marked with symbols. The symbols at the 100 level are located at September (Sep), October (Oct), November (Nov), and December (Dec). However, only November (Nov) has a symbol that is not repeated at a lower level (a '*'), indicating it might be the highest among the visible data points.
+
+Therefore, the label on the x-axis that corresponds to the highest value is:
+Nov",
+ascii_data_d3_45,peak_label,False,21.306392669677734,Q3'',"The highest value on the Y-axis is 314, but there is no data point at this level. The highest data point visible on the chart is at the 209 level, marked by an 'o'. This point corresponds to the label 'Q4' on the X-axis. Therefore, the label corresponding to the highest value is:
+
+Q4",
+ascii_data_d3_46,peak_label,False,10.79250192642212,"Q4'', Q3, Q3'', Q2''","The highest value on the Y-axis is 99, but there are no data points corresponding to this value. The next highest value with data points is 87. At the Y-value of 87, the data points (marked with symbols) are present at the X-axis labels ""Q2"", ""Q4''"", and ""Q2''"". However, the most prominent symbols at this level are ""####"" which appear at ""Q4''"" and ""Q2''"". Since the question asks for the label(s) corresponding to the highest value and these symbols are the most significant at the highest marked data point, the answer is:
+
+Q4'', Q2''",
+ascii_data_d3_47,peak_label,False,5.7071051597595215,"2018', 2019'","The highest value on the Y-axis is 83, and the corresponding X-axis labels for this value are 2025 and 2019'. These labels are associated with the highest points marked by '####' and 'XXXX' on the chart.",
+ascii_data_d3_48,peak_label,False,5.955929279327393,Q4',"The highest value on the Y-axis is 375, but there are no data points at this level. The highest data points are at the 344 level, marked by '|||'. These points correspond to the Q4' label on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q4'",
+ascii_data_d3_49,peak_label,False,6.034836530685425,W5,"The highest value on the Y-axis that has a corresponding data point is 46. The label on the x-axis that corresponds to this value is W6.
+
+Your answer: W6",
+ascii_data_d3_50,peak_label,False,3.41459584236145,Tue,"The highest value on the Y-axis that is marked by a data point is 240. This point is marked by an 'o' and corresponds to the label ""Mon'"" on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mon'",
+ascii_data_d3_51,peak_label,False,6.479408025741577,"Feb', Jul","The highest value in the chart is 42, and it does not correspond to any specific label on the x-axis as there are no data points (symbols like |||, ###, XXX) reaching up to the 42 mark. However, the closest to the top is the data point marked by XXX, which reaches up to the 34 mark and corresponds to the label ""Aug"" on the x-axis. If we are to consider the highest visible data point, the label is:
+
+Aug",
+ascii_data_d3_52,peak_label,False,9.160755395889282,"Q4'', Q1, Q1', Q2', Q3, Q2, Q4', Q3', Q4","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value is 100, and the data points at this level are found above the labels Q3'', Q2'', Q4''', Q1, Q1', Q2', Q3, Q2, Q4', Q3', and Q1'''. However, the highest data point that actually reaches the 100 level is only above the label Q1'''. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q1'''",
+ascii_data_d3_53,peak_label,False,5.551720857620239,"May, Jun, Jul, Nov, Dec, Jan","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value is 100, and the data points at this level correspond to May, June, July, November, and December. Therefore, the labels on the x-axis that correspond to the highest value (100) are:
+
+May, June, July, November, December",
+ascii_data_d3_54,peak_label,False,12.30799126625061,"Sat, Sun'","The highest value on the Y-axis is 98, but there are no data points at this level. The highest data points are at the 91 level, which are marked by '///'. These data points correspond to the labels ""Fri"" and ""Tue'"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+Fri, Tue'",
+ascii_data_d3_55,peak_label,True,13.990566730499268,"Q3'', Q4''', Q1'', Q2''","To determine which label(s) on the x-axis correspond to the highest value, we need to analyze the chart and identify the highest points on the y-axis, which in this case is 1000. However, there are no data points reaching 1000 in the chart provided.
+
+The highest value shown on the y-axis with data points is 100. We need to identify which x-axis labels correspond to the data points at this level.
+
+Looking at the chart, the data points at the 100 level are represented by:
+- `////` (which appears in Q3)
+- `####` (which appears in Q3 and Q4'')
+- `||||` (which appears in Q4'' and Q4)
+
+However, the highest points at the 100 level are:
+- `####` in Q3 and Q4''
+
+Therefore, the labels on the x-axis that correspond to the highest value (100) are Q3, Q4''. 
+
+Your answer: Q3, Q4''",
+ascii_data_d3_56,peak_label,False,13.424891471862793,"2021, 2022, 2023, 2024","The chart provided is an ASCII representation of a line or scatter plot. The Y-axis represents values on a logarithmic scale, starting from 1 up to 1000, while the X-axis represents years, with some years repeated and marked with an apostrophe ('). The highest value on the Y-axis that is represented by a data point is 100, and these points are located above the years 2020, 2021, 2022, and 2023.
+
+However, the highest value (100 on the Y-axis) corresponds to the years 2020, 2021, 2022, and 2023. Since the question asks for the label(s) on the x-axis that correspond to the highest value, the answer is:
+
+2020, 2021, 2022, 2023",
+ascii_data_d3_57,peak_label,False,4.209510326385498,Aug,"The highest value on the Y-axis is 147, and the corresponding data point (*) is located above the label ""Jul"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Jul",
+ascii_data_d3_58,peak_label,False,8.74829912185669,"W1', W4, W6', W5', W2, W3, W5","The highest value on the Y-axis is 1000, but there are no data points marked at that level. The next highest value is 100, and the data points at this level are marked above the labels W1', W4, W4', W6', W5', W2, W3, W5, and W6''. Therefore, the labels on the x-axis that correspond to the highest value (100) are:
+
+W1', W4, W4', W6', W5', W2, W3, W5, W6''",
+ascii_data_d3_59,peak_label,False,5.323529005050659,W6',"The highest value on the Y-axis is 253, and the label on the x-axis that corresponds to this value is W5. There are no other labels that reach this height on the chart. Thus, the answer is:
+
+W5",
+ascii_data_d3_60,peak_label,False,18.94029188156128,"Q4, Q1, Q2","To determine which label(s) on the x-axis correspond to the highest value, we need to analyze the chart and identify the points that reach the highest on the y-axis.
+
+The y-axis scale is as follows:
+- 49
+- 42
+- 35
+- 28
+- 21
+- 14
+- 7
+- 0
+
+The highest value on the y-axis that is represented by data points is 42. We need to find which x-axis labels have data points at this level.
+
+Looking at the chart, the data points at y = 42 are marked with 'XXX'. These points are located at:
+- Q2
+- Q2'
+
+Therefore, the labels on the x-axis that correspond to the highest value (42) are:
+Q2, Q2'",
+ascii_data_d3_61,peak_label,False,7.596486568450928,"Mon', Tue'","The highest value on the Y-axis is 109, but there are no data points at this level. The next highest value with data points is 97, which corresponds to the labels ""Sat"" and ""Sun"" on the X-axis. Therefore, the labels corresponding to the highest value with data points are:
+
+Sat, Sun",
+ascii_data_d3_62,peak_label,True,15.361489534378052,"2023, 2019, 2020, 2022, 2018', 2018, 2024, 2025'","The highest value on the Y-axis is 1000, but there are no data points marked at this level. The next highest value is 100, and the data points marked with 'XXXX' are at this level. These points correspond to the years 2023, 2019, 2020, and 2024 on the X-axis. However, since the question asks for the label(s) corresponding to the highest value, and considering the data points, the years 2023, 2019, 2020, and 2024 all have data points at the highest visible data level (100).
+
+Your answer: 2023, 2019, 2020, 2024",
+ascii_data_d3_63,peak_label,False,6.5113914012908936,"2024', 2025', 2018'","The highest value on the Y-axis is 60, and the corresponding X-axis labels are 2023, 2024, and 2025. These labels are associated with the data points that reach the 60 mark on the Y-axis.",
+ascii_data_d3_64,peak_label,False,11.746684551239014,"Mon, Tue, Wed, Thu, Wed', Thu', Fri'","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value on the Y-axis is 100, and the data points that reach this level are marked with 'o', 'x', and '*' symbols. These symbols are positioned above the labels ""Tue"", ""Wed"", ""Thu"", ""Sat"", ""Mon'"", and ""Tue'"". However, the highest consistent value is 100, which is reached by:
+
+- 'o' on ""Tue""
+- 'x' on ""Wed"", ""Thu"", and ""Sat""
+- '*' on ""Mon'"", ""Tue'""
+
+Therefore, the labels on the x-axis that correspond to the highest value (100) are: Tue, Wed, Thu, Sat, Mon', Tue'.",
+ascii_data_d3_65,peak_label,False,16.532880067825317,"2018', 2025'","The highest value on the Y-axis is 1000, which is not marked by any symbol on the chart. The next highest value is 100, which is marked by an 'x' and a '+' symbol. The '+' symbol is aligned with the year 2022, and the 'x' symbol is aligned with the year 2025. However, there is another 'x' symbol at 100 for the year 2025', and another '+' symbol at 100 for the year 2024'. 
+
+Since the question asks for the label(s) corresponding to the highest value, and the highest value marked on the chart is 100, the correct answer is:
+
+2022, 2025, 2025', 2024'",
+ascii_data_d3_66,peak_label,False,6.1753926277160645,"W6', W1', W3'","The highest values on the Y-axis are represented by the points at the 91 mark. The labels on the X-axis that correspond to these points are W4, W5, and W6. Therefore, the labels corresponding to the highest value are:
+
+W4, W5, W6",
+ascii_data_d3_67,peak_label,False,5.037059545516968,Q2',"The highest value on the Y-axis is 226, and the corresponding data point is marked with a '*' directly above the label ""Q3"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q3",
+ascii_data_d3_68,peak_label,False,7.743731498718262,"Jun, Aug, Sep, Oct, Nov","The highest value on the Y-axis is 1000, but there are no data points that reach this value. The highest data points are at the 100 level, which are present in February, March, May, June, and September. However, since the question asks for the label(s) on the x-axis that correspond to the highest value and considering the symbols, the highest values (100) are in February, March, May, June, and September.
+
+Your answer: Feb, Mar, May, Jun, Sep",
+ascii_data_d3_69,peak_label,False,6.534140110015869,"2018, 2020, 2021, 2019', 2020', 2021'","The highest value on the Y-axis that has data points is 71. The data points at this level are marked by 'o', 'x', and '+'. On the X-axis, these points correspond to the years 2019, 2021, and 2024. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2019, 2021, 2024",
+ascii_data_d3_70,peak_label,False,8.846657991409302,"2021, 2025'","The highest value on the Y-axis is 1000, but there are no data points that reach this value. The next highest visible value is 100, which is represented by the symbol ""||||"". This symbol appears in two places on the chart, corresponding to the years 2019 and 2024.
+
+Therefore, the x-axis labels that correspond to the highest value (100) are 2019 and 2024.",
+ascii_data_d3_71,peak_label,False,6.675572395324707,W4'',"The highest value on the Y-axis is 161, and the corresponding data point is marked with a '*' directly above the label ""W1'"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W1'",
+ascii_data_d3_72,peak_label,False,8.86126184463501,"W6, W5', W6', W4', W4, W2''","The highest value on the Y-axis is 1000, but there are no data points that reach this value. The next highest value is 100, and the data points that reach this value are marked with ""###"". These points correspond to the labels ""W6"" and ""W5'"".
+
+Therefore, the labels on the x-axis that correspond to the highest value (100) are:
+
+W6, W5'",
+ascii_data_d3_73,peak_label,False,4.1440839767456055,Mon,"The highest value on the Y-axis is 198, and it corresponds to the label ""Mon"" on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mon",
+ascii_data_d3_74,peak_label,False,27.069385766983032,"Q2, Q3, Q1, Q2', Q3', Q4', Q2'', Q3'', Q4'', Q1'', Q2''', Q3''', Q4'''","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value on the Y-axis that has data points is 100. The data points at the 100 level are marked by various symbols (o, x, +, *). These points correspond to the following labels on the x-axis: Q2, Q3, Q4, Q1', Q2', Q3', Q4', Q1'', Q2'', Q3'', Q4'', Q1''', Q2''', Q3''', Q4'''.
+
+However, to answer the specific question about which label(s) on the x-axis correspond to the highest value (100) marked by any symbol, we need to look at the symbols at the 100 level and their corresponding labels. The highest value data points (at 100) are:
+
+- Q2: o
+- Q3: o
+- Q4: o
+- Q1': +
+- Q2': o
+- Q3': o
+- Q4': x
+- Q1'': +
+- Q2'': *
+- Q3'': *
+- Q4'': *
+- Q1''': o
+- Q2''': +
+- Q3''': +
+
+Thus, all the labels from Q2 to Q3''' correspond to the highest value (100) on the chart. Therefore, the labels are:
+
+Q2, Q3, Q4, Q1', Q2', Q3', Q4', Q1'', Q2'', Q3'', Q4'', Q1''', Q2''', Q3'''",
+ascii_data_d3_75,peak_label,False,2.8600926399230957,Q3'',"The highest value on the Y-axis is 65, and the corresponding label on the x-axis is Q3'. Therefore, the label that corresponds to the highest value is:
+
+Q3'",
+ascii_data_d3_76,peak_label,False,8.09037160873413,"2023, 2024","The highest value on the Y-axis that is represented by a data point in the chart is 100. The symbols that reach this height are 'x' and '*'. On the X-axis, these symbols at the 100 level correspond to the years 2020 and 2025.
+
+Therefore, the labels on the x-axis that correspond to the highest value are 2020, 2025.",
+ascii_data_d3_77,peak_label,False,7.985553503036499,"Jul, Jan, Sep, Jun, Aug, Nov, Dec, Dec', May, Feb, Oct, Apr, Mar","The highest value on the Y-axis is 100, and the data points marked with '*' that correspond to this value are spread across several months. The months that correspond to the highest value (100) are:
+
+Jul, Jan, Sep, Jun, Aug, Nov, Dec, Dec', May, Feb, Oct, Apr, Mar
+
+Since all the '*' marks are at the same height on the Y-axis (100), all the months listed on the X-axis correspond to the highest value.",
+ascii_data_d3_78,peak_label,False,3.1584720611572266,2021,"The highest value on the Y-axis is 70, and the corresponding point on the chart is aligned with the label ""2019"" on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+2019",
+ascii_data_d3_79,peak_label,False,5.665968418121338,W1,"The highest value on the Y-axis is 72, but there are no data points at this level. The next highest value with a data point is 63, which corresponds to the label W5 on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W5",
+ascii_data_d3_80,peak_label,False,13.69918966293335,Q4,"The highest value on the Y-axis is 36, and the label on the x-axis that corresponds to this value is Q2'''. 
+
+To break down the analysis:
+- The Y-axis represents the values, ranging from 1 to 36.
+- The X-axis represents different categories labeled with Q1, Q2, Q3, Q4, and their derivatives.
+- The highest point marked with a * is at 36, which aligns with the label Q2''' on the x-axis.
+
+Therefore, the label on the x-axis that corresponds to the highest value is Q2'''.",
+ascii_data_d3_81,peak_label,False,6.154642820358276,Q3',"The highest value on the Y-axis is 50. The label on the x-axis that corresponds to this highest value is Q2. However, since the question asks for the label(s) corresponding to the highest value and the chart shows that the peak (###) at 50 is only present at Q2, the answer is:
+
+Q2",
+ascii_data_d3_82,peak_label,False,8.515753507614136,"W1', W2', W6, W3', W4, W5, W2, W1, W3","The labels on the x-axis that correspond to the highest value (100) are W1', W2', W6, W3', W4, W5, W2, W1, and W3. Since all the * symbols are at the 100 mark on the Y-axis, all the labels listed on the x-axis are at the highest value.",
+ascii_data_d3_83,peak_label,False,40.30641961097717,Sep',"The highest value on the Y-axis is 77, but there are no data points reaching this value. The highest data points visible are at the 49 level. However, if we are to identify the x-axis labels that correspond to the highest visible data points, we look at the peaks of the data series.
+
+The x-axis labels that correspond to the highest visible data points (at the 49 level) are:
+- Oct'
+- Apr
+- Jul
+- Jun
+- Sep'
+- Aug
+- Dec'
+- Dec
+- Sep
+- Mar
+- Nov
+- May
+- Jan
+- Feb
+- Nov'
+- Oct
+
+However, since the question asks for the label(s) corresponding to the highest value and considering the data points at the 49 level are widespread, we should identify the most prominent peaks. The most prominent peaks (where the data points reach the highest within the visible range) are:
+
+- Oct'
+- Apr
+- Jul
+- Jun
+- Sep'
+- Aug
+- Dec'
+- Dec
+- Sep
+- Mar
+- Nov
+- May
+- Jan
+- Feb
+- Nov'
+- Oct
+
+Since all these labels have data points reaching up to 49, they all correspond to the highest visible value. However, if we are to consider the peaks that are slightly more pronounced (having more symbols stacked up), the most notable ones are:
+
+- Oct'
+- Apr
+- Jul
+- Jun
+- Dec'
+- Dec
+- Sep
+- Mar
+- Nov
+- May
+- Jan
+- Feb
+- Nov'
+- Oct
+
+Given the data distribution, the most precise answer would be to list all months as they all have data points reaching the highest visible value. If we must narrow it down to the most prominent, we could consider:
+
+- Oct', Apr, Jul, Jun, Dec', Dec, Sep, Mar, Nov, May, Jan, Feb, Nov', Oct
+
+But since the question asks for the highest value and all these months reach the same height, the best answer is:
+
+Oct', Apr, Jul, Jun, Dec', Dec, Sep, Mar, Nov, May, Jan, Feb, Nov', Oct",
+ascii_data_d3_84,peak_label,False,10.33498477935791,"W4, W4''","The highest value on the Y-axis is 238, and the corresponding data point on the chart is marked with an 'o'. This point aligns with the label 'W4' on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+W4",
+ascii_data_d3_85,peak_label,False,24.0311381816864,"Q4'', Q1'', Q1, Q4, Q2","The highest value on the Y-axis is 1000, but there are no data points that reach this value. The next highest value on the Y-axis is 100, and the data points that reach this value are marked with 'XXX'. These data points are located at the following positions on the X-axis: Q4'', Q4, and Q2. Therefore, the labels on the x-axis that correspond to the highest value are Q4'', Q4, and Q2.",
+ascii_data_d3_86,peak_label,False,13.723786115646362,"Sun', Thu', Wed', Fri', Mon', Tue'","The highest value on the Y-axis is 1000, but there are no data points corresponding to this value. The next highest value is 100, and the data points that reach this level are marked with 'XXX'. These points correspond to the labels 'Sun', 'Thu', and 'Wed' on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value (100) are:
+
+Sun, Thu, Wed",
+ascii_data_d3_87,peak_label,False,3.0559868812561035,Jan,"The highest value on the Y-axis that corresponds to a data point is 126, and the label on the x-axis that corresponds to this value is September (Sep). 
+
+Therefore, the label corresponding to the highest value is:
+Sep",
+ascii_data_d3_88,peak_label,False,7.416154623031616,W1'',"The highest value on the Y-axis is 480, but there are no data points at this level. The next highest visible value is 336, where there are two data points marked with * and x. These points correspond to the labels W4'' and W6 on the x-axis.
+
+Therefore, the labels on the x-axis that correspond to the highest value (336) are W4'', W6.",
+ascii_data_d3_89,peak_label,False,9.425098657608032,2022,"The highest value on the Y-axis is 238, but there are no data points at this level. The next highest level with data points is 102, where we see two data points marked with 'x'. These data points correspond to the years 2021 and 2025 on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2021, 2025",
+ascii_data_d3_90,peak_label,False,9.227389812469482,May,"The highest value on the Y-axis is 101, but there are no data points that reach this value. The next highest value is 92, and the data points that correspond to this value are marked with ""//"" above the label ""Mar"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mar",
+ascii_data_d3_91,peak_label,False,5.018180847167969,"Q2''', Q3'''","The highest value on the Y-axis is 95, and the data point that corresponds to this value is marked with an 'o' and an 'x'. On the X-axis, this data point is located at the label ""Q2"". Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Q2",
+ascii_data_d3_92,peak_label,False,4.454608678817749,Tue',"The highest value on the Y-axis is 142, and the corresponding data point (*) is directly above the ""Mon"" label on the x-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Mon",
+ascii_data_d3_93,peak_label,False,6.858010292053223,2022,"The highest value on the chart is represented by the symbol '+' which corresponds to the year 2020 on the x-axis. This point is at the top of the chart, aligning with the highest value on the y-axis, which is 182. Therefore, the label on the x-axis that corresponds to the highest value is 2020.",
+ascii_data_d3_94,peak_label,False,13.887918949127197,"2021, 2019, 2025, 2023, 2018, 2024","The highest values on the chart are represented by the stars (*) at the 100 level. The x-axis labels corresponding to these high values are 2021, 2022, 2023, and 2025. Therefore, the labels on the x-axis that correspond to the highest value are:
+
+2021, 2022, 2023, 2025",
+ascii_data_d3_95,peak_label,False,17.151105642318726,"2022, 2023, 2024, 2025, 2018, 2019, 2020, 2021'","The x-axis labels that correspond to the highest value on the y-axis (1000) are not marked with any symbols, indicating that no data points reach this value. However, the highest values marked on the chart are at 100, and these are seen in the years 2018, 2019, and 2020, which are marked with 'XXXX'. 
+
+Therefore, the x-axis labels corresponding to the highest marked value (100) are:
+2018, 2019, 2020",
+ascii_data_d3_96,peak_label,False,14.049013376235962,"W1, W2'","The highest value on the Y-axis is 113, but there are no data points at this level. The next highest visible data points are at 102, marked by ""|||"" and ""///"". These symbols appear above the W1, W2, and W3 labels on the x-axis. However, the highest continuous points that seem to persist across the chart are the ""XXX"" symbols, which peak at 91 above the W2, W3, and W4 labels.
+
+Given the question asks for the label(s) corresponding to the highest value, and considering the ""XXX"" symbols represent the highest consistent data points, the labels are:
+
+W2, W3, W4
+
+These labels correspond to the highest consistent data points visible on the chart.",
+ascii_data_d3_97,peak_label,False,16.20530128479004,"Aug, Sep, Oct, Nov, Dec, Jan","The highest value on the Y-axis is 1000, but there are no data points at that level. The next highest value is 100, and the data points that reach this level are marked by a plus (+), an asterisk (*), and an x. These data points are located above the labels ""May"", ""Jun"", and ""Jul"" on the X-axis. Therefore, the labels on the x-axis that correspond to the highest value (100) are:
+
+May, Jun, Jul",
+ascii_data_d3_98,peak_label,False,4.935377836227417,Mar,"The highest value on the Y-axis is 262, but there are no data points (symbols) at this level. The next highest value with data points is 240, which corresponds to October (Oct) on the X-axis. Therefore, the label on the x-axis that corresponds to the highest value is:
+
+Oct",
+ascii_data_d3_99,peak_label,False,7.920761823654175,"2021, 2024'","The highest value on the Y-axis is 112, but there are no data points that reach this value. The next highest value that is represented on the chart is 96. The data points that reach the 96 value are marked by '////' and are located above the years 2021' and 2023'. Therefore, the labels on the x-axis that correspond to the highest value (96) are:
+
+2021', 2023'",

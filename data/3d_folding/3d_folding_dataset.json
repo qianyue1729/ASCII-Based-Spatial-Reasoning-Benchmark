@@ -1,0 +1,5478 @@
+[
+  {
+    "id": "3d_folding_001",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + \n      / \\\n     / H \\\n    /     \\\n   + - - - + - - - +\n    \\     / \\     /\n     \\ ~ / C \\ Q /\n      \\ /     \\ /\n       + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_002",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "     + - - - + - - - +\n      \\     / \\     / \\\n       \\ ^ / Q \\ Z / A \\\n        \\ /     \\ /     \\\n         + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_003",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| R | K | B |\n+---+---+---+\n| P | N | ~ |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_004",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| ? | $ | % |\n+---+---+---+\n| X | R | & |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_005",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| ? | X |\n+---+---+\n| ~ | H |\n+---+---+\n| = | ^ |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_006",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | * |\n    +---+\n    | Z |\n+---+---+---+\n| Q | @ | ~ |\n+---+---+---+\n    | R |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_007",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | B |\n+---+---+---+\n| ! | $ | R |\n+---+---+---+\n    | N |\n    +---+\n    | P |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_008",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "         + - - - + - - - +\n         \\  C  / \\  =  /\n          \\   / A \\   /\n           \\ /     \\ /\n            + - - - +\n             \\  M  /\n              \\   /\n               \\ /\n                +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_009",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "        +---+\n        | Y |\n+---+---+---+---+\n| K | ^ | # | = |\n+---+---+---+---+\n        | A |\n        +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_010",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| % | & |\n+---+---+\n| W | E |\n+---+---+\n| = | $ |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_011",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + \n      / \\\n     / $ \\\n    /     \\\n   + - - - + - - - +\n    \\     / \\     /\n     \\ A / R \\ & /\n      \\ /     \\ /\n       + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_012",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "+ - - - +\n \\     / \\\n  \\ D / Z \\\n   \\ /     \\\n    + - - - + \n     \\     / \\     \n      \\ P / N \\   \n       \\ /     \\ \n        + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_013",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / Z \\ M / ! \\\n           /     \\ /     \\\n          + - - - + - - - +\n                   \\     /\n                    \\ C /\n                     \\ /\n                      +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_014",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + \n      / \\\n     / * \\\n    /     \\\n   + - - - + - - - +\n    \\     / \\     /\n     \\ H / Y \\ G /\n      \\ /     \\ /\n       + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_015",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| Q | ^ | H |\n+---+---+---+\n| P | B | @ |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_016",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + \n      / \\\n     / = \\\n    /     \\\n   + - - - + - - - +\n    \\     / \\     /\n     \\ & / A \\ Q /\n      \\ /     \\ /\n       + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_017",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + \n      / \\\n     / & \\\n    /     \\\n   + - - - + - - - +\n    \\     / \\     /\n     \\ D / % \\ G /\n      \\ /     \\ /\n       + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_018",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | ? |\n    +---+\n    | D |\n+---+---+---+\n| K | N | R |\n+---+---+---+\n    | Q |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_019",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "          + \n         / \\     \n        / ~ \\   \n       /     \\ \n      + - - - +\n     / \\     /\n    / A \\ ! /\n   /     \\ /  \n  + - - - +\n   \\     /\n    \\ H /\n     \\ /\n      +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_020",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n     / \\     /\n    / Q \\ ! /\n   /     \\ /\n  + - - - +\n   \\  Z  / \\\n    \\   / # \\  \n     \\ /     \\\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_021",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | G |\n    +---+\n    | Y |\n+---+---+---+\n| C | ! | Q |\n+---+---+---+\n    | Z |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_022",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "          + \n         / \\     \n        / M \\   \n       /     \\ \n      + - - - +\n       \\     / \\\n        \\ % / ~ \\\n         \\ /     \\\n          + - - - +\n           \\     /\n            \\ ? /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_023",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| X | K | ? |\n+---+---+---+\n| = | # | N |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_024",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | R |\n+---+---+---+---+\n| X | A | = | ! |\n+---+---+---+---+\n    | * |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_025",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| X | H | # |\n+---+---+---+\n| A | M | G |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_026",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "          + \n         / \\     \n        / Q \\   \n       /     \\ \n      + - - - +\n       \\     / \\\n        \\ C / G \\\n         \\ /     \\\n          + - - - +\n           \\     /\n            \\ ! /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_027",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | C |\n    +---+\n    | @ |\n+---+---+---+\n| A | Z | N |\n+---+---+---+\n    | & |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_028",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n     / \\     /\n    / Q \\ E /\n   /     \\ /\n  + - - - +\n   \\  P  / \\\n    \\   / C \\  \n     \\ /     \\\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_029",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | B |\n+---+---+---+---+\n| A | E | P | H |\n+---+---+---+---+\n    | Y |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_030",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | R |\n+---+---+---+\n| C | Q | Y |\n+---+---+---+\n    | E |\n    +---+\n    | ^ |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_031",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | = |\n    +---+\n    | Z |\n+---+---+---+\n| Q | X | H |\n+---+---+---+\n    | N |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_032",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / $ \\ M / ^ \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ R /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_033",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "           +\n          / \\\n         / Y \\\n        /     \\\n       + - - - +\n      / \\  M  / \\\n     / % \\   / P \\\n    /     \\ /     \\\n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_034",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / G \\ ^ / ~ \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ ! /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_035",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + \n      / \\\n     / N \\\n    /     \\\n   + - - - + - - - +\n    \\     / \\     /\n     \\ E / Q \\ W /\n      \\ /     \\ /\n       + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_036",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n     / \\     /\n    / % \\ ? /\n   /     \\ /\n  + - - - +\n   \\  B  / \\\n    \\   / # \\  \n     \\ /     \\\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_037",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | P |\n    +---+\n    | M |\n+---+---+---+\n| * | C | $ |\n+---+---+---+\n    | ^ |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_038",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n       \\     / \\\n        \\ M / A \\\n         \\ /     \\\n          + - - - +\n         / \\     /\n        / # \\ ~ /\n       /     \\ /\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_039",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | @ |\n+---+---+---+\n| ! | G | P |\n+---+---+---+\n    | C |\n    +---+\n    | Y |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_040",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n       \\     / \\\n        \\ % / A \\\n         \\ /     \\\n          + - - - +\n         / \\     /\n        / * \\ R /\n       /     \\ /\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_041",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| B | = | ^ |\n+---+---+---+\n| R | Q | ? |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_042",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| X | K |\n+---+---+\n| * | G |\n+---+---+\n| % | @ |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_043",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "        +---+\n        | % |\n+---+---+---+---+\n| ^ | # | Q | H |\n+---+---+---+---+\n        | R |\n        +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_044",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | Z |\n+---+---+---+\n| R | * | B |\n+---+---+---+\n    | $ |\n    +---+\n    | P |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_045",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + \n      / \\\n     / Z \\\n    /     \\\n   + - - - + - - - +\n    \\     / \\     /\n     \\ # / ? \\ H /\n      \\ /     \\ /\n       + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_046",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| X | ! |\n+---+---+\n| C | % |\n+---+---+\n| # | B |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_047",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "     + - - - + - - - +\n      \\     / \\     / \\\n       \\ H / B \\ M / @ \\\n        \\ /     \\ /     \\\n         + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_048",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| K | # |\n+---+---+\n| = | * |\n+---+---+\n| G | M |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_049",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n       \\     / \\\n        \\ # / ? \\\n         \\ /     \\\n          + - - - +\n         / \\     /\n        / Q \\ R /\n       /     \\ /\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_050",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | Z |\n+---+---+---+\n| Y | % | D |\n+---+---+---+\n    | $ |\n    +---+\n    | G |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_051",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| K | ! |\n+---+---+\n| * | A |\n+---+---+\n| G | % |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_052",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "            + - - - +\n           / \\     /\n          / W \\ A /\n         /     \\ /\n        + - - - +\n       / \\     /\n      / K \\ = /\n     /     \\ /\n    + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_053",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + - - - + - - - +\n      / \\     / \\     /\n     / & \\ P / Y \\ $ /\n    /     \\ /     \\ / \n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_054",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | P |\n    +---+\n    | Y |\n+---+---+---+\n| = | G | B |\n+---+---+---+\n    | Q |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_055",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | R |\n+---+---+---+\n| Y | $ | C |\n+---+---+---+\n    | E |\n    +---+\n    | * |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_056",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "+ - - - +\n \\     / \\\n  \\ @ / ^ \\\n   \\ /     \\\n    + - - - + \n     \\     / \\     \n      \\ % / E \\   \n       \\ /     \\ \n        + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_057",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "          + \n         / \\     \n        / E \\   \n       /     \\ \n      + - - - +\n       \\     / \\\n        \\ * / C \\\n         \\ /     \\\n          + - - - +\n           \\     /\n            \\ M /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_058",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n     / \\     /\n    / M \\ # /\n   /     \\ /\n  + - - - +\n   \\  C  / \\\n    \\   / Y \\  \n     \\ /     \\\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_059",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / ^ \\ H / ! \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ ~ /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_060",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| D | Y |\n+---+---+\n| @ | C |\n+---+---+\n| H | Q |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_061",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "            + - - - +\n           / \\     /\n          / ^ \\ ! /\n         /     \\ /\n        + - - - +\n       / \\     /\n      / M \\ W /\n     /     \\ /\n    + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_062",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / Y \\ A / ^ \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ = /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_063",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | % |\n    +---+\n    | H |\n+---+---+---+\n| E | Y | ^ |\n+---+---+---+\n    | Z |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_064",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| M | % |\n+---+---+\n| D | ~ |\n+---+---+\n| A | K |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_065",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "+ - - - +\n \\     / \\\n  \\ % / = \\\n   \\ /     \\\n    + - - - + \n     \\     / \\     \n      \\ & / ~ \\   \n       \\ /     \\ \n        + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_066",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + - - - + - - - +\n      / \\     / \\     /\n     / $ \\ C / E \\ Z /\n    /     \\ /     \\ / \n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_067",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "            + - - - +\n           / \\     /\n          / B \\ Q /\n         /     \\ /\n        + - - - +\n       / \\     /\n      / A \\ $ /\n     /     \\ /\n    + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_068",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| % | # | $ |\n+---+---+---+\n| K | E | D |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_069",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "+ - - - +\n \\     / \\\n  \\ Q / * \\\n   \\ /     \\\n    + - - - + \n     \\     / \\     \n      \\ ^ / Z \\   \n       \\ /     \\ \n        + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_070",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | P |\n+---+---+---+---+\n| @ | Q | A | X |\n+---+---+---+---+\n    | ? |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_071",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | ^ |\n+---+---+---+\n| D | Z | ? |\n+---+---+---+\n    | G |\n    +---+\n    | * |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_072",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n     / \\     /\n    / * \\ ~ /\n   /     \\ /\n  + - - - +\n   \\  N  / \\\n    \\   / % \\  \n     \\ /     \\\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_073",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | ^ |\n+---+---+---+---+\n| M | D | E | G |\n+---+---+---+---+\n    | & |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_074",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "            + - - - +\n           / \\     /\n          / % \\ & /\n         /     \\ /\n        + - - - +\n       / \\     /\n      / @ \\ G /\n     /     \\ /\n    + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_075",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | Q |\n    +---+\n    | K |\n+---+---+---+\n| N | G | C |\n+---+---+---+\n    | M |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_076",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| * | Y | H |\n+---+---+---+\n| ! | & | W |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_077",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / ~ \\ Q / E \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ ! /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_078",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | @ |\n+---+---+---+---+\n| ! | ^ | K | C |\n+---+---+---+---+\n    | X |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_079",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "          + \n         / \\     \n        / N \\   \n       /     \\ \n      + - - - +\n     / \\     /\n    / $ \\ R /\n   /     \\ /  \n  + - - - +\n   \\     /\n    \\ % /\n     \\ /\n      +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_080",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / ^ \\ W / Q \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ ~ /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_081",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | & |\n+---+---+---+---+\n| @ | R | ^ | = |\n+---+---+---+---+\n    | % |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_082",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "        +---+\n        | = |\n+---+---+---+---+\n| B | H | N | R |\n+---+---+---+---+\n        | ^ |\n        +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_083",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "       + \n      / \\\n     / Y \\\n    /     \\\n   + - - - + - - - +\n    \\     / \\     /\n     \\ X / A \\ E /\n      \\ /     \\ /\n       + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_084",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n     / \\     /\n    / ^ \\ B /\n   /     \\ /\n  + - - - +\n   \\  R  / \\\n    \\   / K \\  \n     \\ /     \\\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_085",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| ? | N |\n+---+---+\n| X | A |\n+---+---+\n| P | $ |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_086",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | K |\n+---+---+---+\n| ? | W | # |\n+---+---+---+\n    | Y |\n    +---+\n    | D |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_087",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / = \\ B / N \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ H /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_088",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+\n| ~ | K |\n+---+---+\n| A | Q |\n+---+---+\n| D | & |\n+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_089",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / E \\ B / P \\\n           /     \\ /     \\\n          + - - - + - - - +\n                   \\     /\n                    \\ G /\n                     \\ /\n                      +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_090",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "        +---+\n        | $ |\n+---+---+---+---+\n| ^ | N | ! | % |\n+---+---+---+---+\n        | X |\n        +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_091",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | ? |\n+---+---+---+---+\n| C | $ | % | E |\n+---+---+---+---+\n    | X |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_092",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "          + \n         / \\     \n        / % \\   \n       /     \\ \n      + - - - +\n     / \\     /\n    / G \\ X /\n   /     \\ /  \n  + - - - +\n   \\     /\n    \\ = /\n     \\ /\n      +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_093",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| @ | & | ~ |\n+---+---+---+\n| ? | M | * |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_094",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "              + - - - +\n             / \\     / \\\n            / H \\ ^ / # \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ ! /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_095",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "           +\n          / \\\n         / P \\\n        /     \\\n       + - - - +\n      / \\  #  / \\\n     / ~ \\   / G \\\n    /     \\ /     \\\n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_096",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "+---+---+---+\n| Z | X | G |\n+---+---+---+\n| E | W | B |\n+---+---+---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_097",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n     / \\     /\n    / Q \\ D /\n   /     \\ /\n  + - - - +\n   \\  A  / \\\n    \\   / C \\  \n     \\ /     \\\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_098",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "          + \n         / \\     \n        / * \\   \n       /     \\ \n      + - - - +\n     / \\     /\n    / ! \\ A /\n   /     \\ /  \n  + - - - +\n   \\     /\n    \\ E /\n     \\ /\n      +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_099",
+    "difficulty": 1,
+    "polyhedron_type": "cube",
+    "task_type": "validity",
+    "ascii_net": "    +---+\n    | = |\n    +---+\n    | B |\n+---+---+---+\n| % | P | D |\n+---+---+---+\n    | Q |\n    +---+",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_100",
+    "difficulty": 1,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "validity",
+    "ascii_net": "         + - - - + - - - +\n         \\  @  / \\  Q  /\n          \\   / E \\   /\n           \\ /     \\ /\n            + - - - +\n             \\  P  /\n              \\   /\n               \\ /\n                +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_101",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / % \\\n         /     \\\n        + - - - + - - - +\n        |  A    |  &    |\n        |       |       |\n        + - - - + - - - +  \n                |       |  *\n                |  ?    |  W   +\n                |       |  *\n                + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_102",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | & |\n+---+---+---+---+\n| X | ? | G | Q |\n+---+---+---+---+\n        | D |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '?' is the Bottom, which symbol is on the Top?",
+        "answer": "Q",
+        "meta": {
+          "target": "R",
+          "opposite": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_103",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "          + \n         / \\     \n        / N \\   \n       /     \\ \n      + - - - +\n     / \\     /\n    / & \\ G /\n   /     \\ /  \n  + - - - +\n   \\     /\n    \\ D /\n     \\ /\n      +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'G' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "&, D, N",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_104",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | R |\n    +---+\n    | Q |\n+---+---+---+\n| @ | ^ | C |\n+---+---+---+\n    | # |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'Q' in the folded shape?",
+        "answer": "@, C, R, ^",
+        "meta": {
+          "target": "R"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_105",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / = \\\n         /     \\\n+ - - - + - - - + - - - +\n|  @    |  ^    |  $    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ R /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_106",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "         + - - - + - - - +\n         \\  &  / \\  B  /\n          \\   / R \\   /\n           \\ /     \\ /\n            + - - - +\n             \\  Z  /\n              \\   /\n               \\ /\n                +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '&' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "B, R, Z",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_107",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | B |\n+---+---+---+---+\n| X | ^ | G | # |\n+---+---+---+---+\n    | = |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'B' is the Bottom, which symbol is on the Top?",
+        "answer": "=",
+        "meta": {
+          "target": "U",
+          "opposite": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_108",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "+ - - - +\n \\     / \\\n  \\ * / R \\\n   \\ /     \\\n    + - - - + \n     \\     / \\     \n      \\ Z / ? \\   \n       \\ /     \\ \n        + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'R' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "*, ?, Z",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_109",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n      |  A    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  K  |   ^   |  M  +\n   *  |       |  *\n      + - - - +\n      |  W    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_110",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | ? |\n+---+---+---+\n| ! | A | # |\n+---+---+---+\n    | X |\n    +---+\n    | G |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '#' is the Bottom, which symbol is on the Top?",
+        "answer": "!",
+        "meta": {
+          "target": "U",
+          "opposite": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_111",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / ~ \\\n         /     \\\n        + - - - +\n        |  @    |\n        |       |\n        + - - - +\n        |  C    |\n        |       |\n        + - - - +\n        |  P    |\n        |       |\n        + - - - +\n         \\     /\n          \\ Y /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_112",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | W |\n+---+---+---+---+\n| ~ | Q | P | R |\n+---+---+---+---+\n        | = |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'R' in the folded shape?",
+        "answer": "=, P, W, ~",
+        "meta": {
+          "target": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_113",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "+ - - - + - - - + - - - +\n|  W    |  @    |  C    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     / \\     /\n          \\ Z /   \\ K /\n           \\ /     \\ /\n            +       +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_114",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | P |\n+---+---+---+---+\n| K | E | B | = |\n+---+---+---+---+\n        | R |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol 'R' is Front and 'K' is Top, which symbol is on the Right?",
+        "answer": "=",
+        "meta": {
+          "front": "D",
+          "top": "B",
+          "right": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_115",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | & |\n+---+---+---+---+\n| ~ | % | ? | M |\n+---+---+---+---+\n    | G |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'G' in the folded shape?",
+        "answer": "%, ?, M, ~",
+        "meta": {
+          "target": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_116",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "                    +\n                   / \\\n                  / H \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  D    |  =    |  %    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ M /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_117",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "                    +\n                   / \\\n                  / M \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  K    |  @    |  *    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ X /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_118",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / # \\\n         /     \\\n        + - - - + - - - +\n        |  G    |  &    |\n        |       |       |\n        + - - - + - - - +  \n                |  M    |\n                |       |\n                + - - - +\n                 \\     /\n                  \\ ! /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_119",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | C |\n+---+---+---+\n| * | R | Q |\n+---+---+---+\n    | ~ |\n    +---+\n    | A |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '~' is the Bottom, which symbol is on the Top?",
+        "answer": "C",
+        "meta": {
+          "target": "R",
+          "opposite": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_120",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "    +\n   / \\\n  / ^ \\\n /     \\\n+ - - - + - - - + - - - +\n|  P    |  &    |  E    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ Y /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_121",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / $ \\\n         /     \\\n        + - - - + - - - +\n        |  &    |  Q    |\n        |       |       |\n        + - - - + - - - +  \n                |       |  *\n                |  *    |  =   +\n                |       |  *\n                + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_122",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +       +\n           / \\     / \\\n          / P \\   / H \\\n         /     \\ /     \\\n+ - - - + - - - + - - - +\n|  @    |  X    |  A    |\n|       |       |       |\n+ - - - + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_123",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "          + \n         / \\     \n        / * \\   \n       /     \\ \n      + - - - +\n       \\     / \\\n        \\ $ / Q \\\n         \\ /     \\\n          + - - - +\n           \\     /\n            \\ Y /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '*' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "$, Q, Y",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_124",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | X |\n+---+---+---+\n| W | Z | C |\n+---+---+---+\n    | D |\n    +---+\n    | $ |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'C' in the folded shape?",
+        "answer": "$, D, X, Z",
+        "meta": {
+          "target": "U"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_125",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | B |\n    +---+\n    | N |\n+---+---+---+\n| @ | R | ? |\n+---+---+---+\n    | Y |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'B' is the Bottom, which symbol is on the Top?",
+        "answer": "R",
+        "meta": {
+          "target": "B",
+          "opposite": "F"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_126",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | & |\n+---+---+---+---+\n| % | ? | # | R |\n+---+---+---+---+\n        | G |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol 'G' is Front and '%' is Top, which symbol is on the Right?",
+        "answer": "R",
+        "meta": {
+          "front": "D",
+          "top": "B",
+          "right": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_127",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "                    +\n                   / \\\n                  / W \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  #    |  %    |  X    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ D /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_128",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | R |\n+---+---+---+---+\n| C | & | $ | * |\n+---+---+---+---+\n    | H |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'C' in the folded shape?",
+        "answer": "&, *, H, R",
+        "meta": {
+          "target": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_129",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "          + \n         / \\     \n        / A \\   \n       /     \\ \n      + - - - +\n       \\     / \\\n        \\ Z / Q \\\n         \\ /     \\\n          + - - - +\n           \\     /\n            \\ * /\n             \\ /\n              +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'A' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "*, Q, Z",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_130",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "                    +\n                   / \\\n                  / * \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  P    |  B    |  K    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ = /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_131",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | G |\n+---+---+---+---+\n| W | ~ | = | A |\n+---+---+---+---+\n    | ? |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'W' in the folded shape?",
+        "answer": "?, A, G, ~",
+        "meta": {
+          "target": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_132",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "    +\n   / \\\n  / M \\\n /     \\\n+ - - - + - - - + - - - +\n|  E    |  W    |  K    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ Z /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_133",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "         + - - - + - - - +\n         \\  %  / \\  !  /\n          \\   / G \\   /\n           \\ /     \\ /\n            + - - - +\n             \\  N  /\n              \\   /\n               \\ /\n                +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'N' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "!, %, G",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_134",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "+ - - - +\n \\     / \\\n  \\ M / ? \\\n   \\ /     \\\n    + - - - + \n     \\     / \\     \n      \\ W / A \\   \n       \\ /     \\ \n        + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'W' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "?, A, M",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_135",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "            + - - - +\n           / \\     /\n          / ~ \\ A /\n         /     \\ /\n        + - - - +\n       / \\     /\n      / Q \\ $ /\n     /     \\ /\n    + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'Q' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "$, A, ~",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_136",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / C \\\n         /     \\\n+ - - - + - - - + - - - +\n|  #    |  M    |  K    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ X /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_137",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "            + - - - +\n           / \\     /\n          / G \\ H /\n         /     \\ /\n        + - - - +\n       / \\     /\n      / ~ \\ ^ /\n     /     \\ /\n    + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'G' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "H, ^, ~",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_138",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | D |\n+---+---+---+---+\n| Y | N | E | K |\n+---+---+---+---+\n        | Z |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol 'E' is Front and 'N' is Top, which symbol is on the Right?",
+        "answer": "D",
+        "meta": {
+          "front": "F",
+          "top": "R",
+          "right": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_139",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | & |\n+---+---+---+---+\n| B | W | K | H |\n+---+---+---+---+\n        | @ |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol 'H' is Front and '@' is Top, which symbol is on the Right?",
+        "answer": "B",
+        "meta": {
+          "front": "L",
+          "top": "D",
+          "right": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_140",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  ?  |   Y   |  \n   *  |       |  \n      + - - - +\n      |   W   |\n      |       |\n      + - - - +\n      |       |  *\n      |   %   |  X  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_141",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "+ - - - +\n \\     / \\\n  \\ $ / E \\\n   \\ /     \\\n    + - - - + \n     \\     / \\     \n      \\ * / P \\   \n       \\ /     \\ \n        + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'E' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "$, *, P",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_142",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "                    +\n                   / \\\n                  / D \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  C    |  ^    |  B    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ ! /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_143",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +       +\n           / \\     / \\\n          / Y \\   / G \\\n         /     \\ /     \\\n+ - - - + - - - + - - - +\n|  N    |  P    |  Z    |\n|       |       |       |\n+ - - - + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_144",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "    +\n   / \\\n  / ! \\\n /     \\\n+ - - - + - - - + - - - +\n|  M    |  ~    |  A    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ ^ /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_145",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "           +\n          / \\\n         / B \\\n        /     \\\n       + - - - +\n      / \\  A  / \\\n     / D \\   / Z \\\n    /     \\ /     \\\n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'D' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "A, B, Z",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_146",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "    +\n   / \\\n  / Y \\\n /     \\\n+ - - - + - - - + - - - +\n|  &    |  A    |  R    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ ? /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_147",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / W \\\n         /     \\\n        + - - - + - - - +\n        |  Y    |  ^    |\n        |       |       |\n        + - - - + - - - +  \n                |  $    |\n                |       |\n                + - - - +\n                 \\     /\n                  \\ D /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_148",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | * |\n+---+---+---+\n| # | % | M |\n+---+---+---+\n    | N |\n    +---+\n    | ! |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol '#' is Front and '!' is Top, which symbol is on the Right?",
+        "answer": "N",
+        "meta": {
+          "front": "U",
+          "top": "B",
+          "right": "R"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_149",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "           +\n          / \\\n         / M \\\n        /     \\\n       + - - - +\n      / \\  ?  / \\\n     / C \\   / @ \\\n    /     \\ /     \\\n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '@' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "?, C, M",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_150",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | Z |\n+---+---+---+---+\n| ~ | ^ | E | R |\n+---+---+---+---+\n        | P |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '~' is the Bottom, which symbol is on the Top?",
+        "answer": "E",
+        "meta": {
+          "target": "B",
+          "opposite": "F"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_151",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | N |\n+---+---+---+---+\n| R | C | H | $ |\n+---+---+---+---+\n    | % |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'N' in the folded shape?",
+        "answer": "$, C, H, R",
+        "meta": {
+          "target": "U"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_152",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / R \\\n         /     \\\n+ - - - + - - - +\n|  &    |  G    |\n|       |       |\n+ - - - + - - - +\n|  X    |\n|       |\n+ - - - +\n \\     /\n  \\ ? /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_153",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | H |\n+---+---+---+\n| N | @ | K |\n+---+---+---+\n    | B |\n    +---+\n    | ! |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'B' is the Bottom, which symbol is on the Top?",
+        "answer": "H",
+        "meta": {
+          "target": "R",
+          "opposite": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_154",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | # |\n    +---+\n    | X |\n+---+---+---+\n| Z | ? | P |\n+---+---+---+\n    | M |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol '#' is Front and 'Z' is Top, which symbol is on the Right?",
+        "answer": "M",
+        "meta": {
+          "front": "B",
+          "top": "U",
+          "right": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_155",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | N |\n+---+---+---+---+\n| G | ~ | Y | C |\n+---+---+---+---+\n        | B |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '~' is the Bottom, which symbol is on the Top?",
+        "answer": "C",
+        "meta": {
+          "target": "R",
+          "opposite": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_156",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "     + - - - + - - - +\n      \\     / \\     / \\\n       \\ # / Q \\ W / E \\\n        \\ /     \\ /     \\\n         + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'W' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "#, E, Q",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_157",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | C |\n    +---+\n    | N |\n+---+---+---+\n| H | Y | & |\n+---+---+---+\n    | * |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol 'C' is Front and 'H' is Top, which symbol is on the Right?",
+        "answer": "N",
+        "meta": {
+          "front": "B",
+          "top": "D",
+          "right": "R"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_158",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / A \\\n         /     \\\n+ - - - + - - - +\n|  X    |  $    |\n|       |       |\n+ - - - + - - - +\n|  @    |\n|       |\n+ - - - +\n \\     /\n  \\ Z /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_159",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "       + - - - + - - - +\n      / \\     / \\     /\n     / Y \\ N / * \\ G /\n    /     \\ /     \\ / \n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'Y' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "*, G, N",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_160",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +       +\n           / \\     / \\\n          / B \\   / Q \\\n         /     \\ /     \\\n+ - - - + - - - + - - - +\n|  G    |  %    |  X    |\n|       |       |       |\n+ - - - + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_161",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "         + - - - + - - - +\n         \\  B  / \\  $  /\n          \\   / A \\   /\n           \\ /     \\ /\n            + - - - +\n             \\  #  /\n              \\   /\n               \\ /\n                +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'B' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "#, $, A",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_162",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "     + - - - + - - - +\n      \\     / \\     / \\\n       \\ = / D \\ K / Y \\\n        \\ /     \\ /     \\\n         + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'D' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "=, K, Y",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_163",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | $ |\n+---+---+---+\n| M | A | B |\n+---+---+---+\n    | P |\n    +---+\n    | H |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol '$' is Front and 'H' is Top, which symbol is on the Right?",
+        "answer": "B",
+        "meta": {
+          "front": "L",
+          "top": "B",
+          "right": "U"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_164",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "     + - - - + - - - +\n      \\     / \\     / \\\n       \\ $ / B \\ A / D \\\n        \\ /     \\ /     \\\n         + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'D' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "$, A, B",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_165",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "         + - - - + - - - +\n         \\  W  / \\  Z  /\n          \\   / X \\   /\n           \\ /     \\ /\n            + - - - +\n             \\  B  /\n              \\   /\n               \\ /\n                +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'X' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "B, W, Z",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_166",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "    +\n   / \\\n  / ? \\\n /     \\\n+ - - - + - - - + - - - +\n|  Q    |  ^    |  $    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ X /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_167",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / Z \\\n         /     \\\n+ - - - + - - - +\n|  #    |  B    |\n|       |       |\n+ - - - + - - - +\n|  &    |\n|       |\n+ - - - +\n \\     /\n  \\ C /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_168",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / = \\\n         /     \\\n        + - - - +\n        |  &    |\n        |       |\n        + - - - +\n        |  H    |\n        |       |\n        + - - - +\n        |  X    |\n        |       |\n        + - - - +\n         \\     /\n          \\ Q /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_169",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n      |       |  *\n      |   C   |  *  +\n      |       |  *\n      + - - - +\n      |   !   |\n      |       |\n      + - - - +\n      |       |  *\n      |   W   |  Q  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_170",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "     + - - - + - - - +\n      \\     / \\     / \\\n       \\ Q / H \\ K / Y \\\n        \\ /     \\ /     \\\n         + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'H' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "K, Q, Y",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_171",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / M \\\n         /     \\\n+ - - - + - - - + - - - +\n|  @    |  Y    |  =    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ W /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_172",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "                    +\n                   / \\\n                  / X \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  D    |  ~    |  K    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ B /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_173",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  %  |   D   |  \n   *  |       |  \n      + - - - +\n      |   R   |\n      |       |\n      + - - - +\n      |       |  *\n      |   B   |  G  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_174",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "     + - - - + - - - +\n      \\     / \\     / \\\n       \\ ^ / $ \\ # / Z \\\n        \\ /     \\ /     \\\n         + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '$' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "#, Z, ^",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_175",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | R |\n+---+---+---+---+\n| N | Z | A | Y |\n+---+---+---+---+\n    | X |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol 'Z' is Front and 'R' is Top, which symbol is on the Right?",
+        "answer": "N",
+        "meta": {
+          "front": "F",
+          "top": "D",
+          "right": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_176",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "      + - - - +\n      |  W    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  A  |   Q   |  D  +\n   *  |       |  *\n      + - - - +\n      |  M    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_177",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +       +\n           / \\     / \\\n          / ? \\   / P \\\n         /     \\ /     \\\n+ - - - + - - - + - - - +\n|  B    |  $    |  X    |\n|       |       |       |\n+ - - - + - - - + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_178",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "           +\n          / \\\n         / E \\\n        /     \\\n       + - - - +\n      / \\  ~  / \\\n     / D \\   / C \\\n    /     \\ /     \\\n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '~' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "C, D, E",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_179",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "+ - - - +\n \\     / \\\n  \\ N / H \\\n   \\ /     \\\n    + - - - + \n     \\     / \\     \n      \\ K / P \\   \n       \\ /     \\ \n        + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'H' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "K, N, P",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_180",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "       + - - - + - - - +\n      / \\     / \\     /\n     / M \\ C / % \\ R /\n    /     \\ /     \\ / \n   + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'M' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "%, C, R",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_181",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / K \\\n         /     \\\n        + - - - + - - - +\n        |       |       |   *\n        |   M   |   @   |   Q   +\n        |       |       |   *\n        + - - - + - - - +   \n                |       |  \n                |   X   |  \n                |       |  \n                + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_182",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | ! |\n+---+---+---+---+\n| Z | Q | % | ^ |\n+---+---+---+---+\n        | N |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol '^' is Front and '%' is Top, which symbol is on the Right?",
+        "answer": "!",
+        "meta": {
+          "front": "L",
+          "top": "F",
+          "right": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_183",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "     + - - - + - - - +\n      \\     / \\     / \\\n       \\ ^ / ? \\ A / ~ \\\n        \\ /     \\ /     \\\n         + - - - + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '?' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "A, ^, ~",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_184",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / * \\\n         /     \\\n+ - - - + - - - +\n|  A    |  N    |\n|       |       |\n+ - - - + - - - +\n|  P    |\n|       |\n+ - - - +\n \\     /\n  \\ R /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_185",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | ~ |\n+---+---+---+---+\n| ! | # | = | H |\n+---+---+---+---+\n    | W |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '~' in the folded shape?",
+        "answer": "!, #, =, H",
+        "meta": {
+          "target": "U"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_186",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "            + - - - +\n           / \\     /\n          / W \\ ! /\n         /     \\ /\n        + - - - +\n       / \\     /\n      / * \\ # /\n     /     \\ /\n    + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '#' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "!, *, W",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_187",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | X |\n    +---+\n    | H |\n+---+---+---+\n| * | Z | = |\n+---+---+---+\n    | % |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '*' is the Bottom, which symbol is on the Top?",
+        "answer": "=",
+        "meta": {
+          "target": "D",
+          "opposite": "U"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_188",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / ~ \\\n         /     \\\n        + - - - + - - - +\n        |  #    |  G    |\n        |       |       |\n        + - - - + - - - +  \n                |  @    |\n                |       |\n                + - - - +\n                 \\     /\n                  \\ B /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_189",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / W \\\n         /     \\\n        + - - - + - - - +\n        |  R    |  N    |\n        |       |       |\n        + - - - + - - - +  \n                |       |  *\n                |  $    |  ?   +\n                |       |  *\n                + - - - +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_190",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "            + - - - +\n           / \\     /\n          / C \\ Y /\n         /     \\ /\n        + - - - +\n       / \\     /\n      / & \\ K /\n     /     \\ /\n    + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'Y' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "&, C, K",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_191",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "+ - - - + - - - + - - - +\n|  K    |  !    |  ?    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     / \\     /\n          \\ Z /   \\ H /\n           \\ /     \\ /\n            +       +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_192",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | R |\n    +---+\n    | N |\n+---+---+---+\n| = | Z | $ |\n+---+---+---+\n    | M |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'M' in the folded shape?",
+        "answer": "$, =, R, Z",
+        "meta": {
+          "target": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_193",
+    "difficulty": 2,
+    "polyhedron_type": "tetrahedron",
+    "task_type": "reasoning",
+    "ascii_net": "          + \n         / \\     \n        / ? \\   \n       /     \\ \n      + - - - +\n     / \\     /\n    / # \\ C /\n   /     \\ /  \n  + - - - +\n   \\     /\n    \\ = /\n     \\ /\n      +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '#' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "=, ?, C",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_194",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | P |\n    +---+\n    | = |\n+---+---+---+\n| * | D | G |\n+---+---+---+\n    | $ |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'P' in the folded shape?",
+        "answer": "$, *, =, G",
+        "meta": {
+          "target": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_195",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | ^ |\n+---+---+---+---+\n| M | # | K | G |\n+---+---+---+---+\n    | * |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'M' in the folded shape?",
+        "answer": "#, *, G, ^",
+        "meta": {
+          "target": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_196",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | = |\n    +---+\n    | ~ |\n+---+---+---+\n| K | E | $ |\n+---+---+---+\n    | * |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '$' is the Bottom, which symbol is on the Top?",
+        "answer": "K",
+        "meta": {
+          "target": "U",
+          "opposite": "D"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_197",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "            +\n           / \\\n          / = \\\n         /     \\\n+ - - - + - - - +\n|  A    |  N    |\n|       |       |\n+ - - - + - - - +\n|  Q    |\n|       |\n+ - - - +\n \\     /\n  \\ E /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "No",
+        "meta": {
+          "is_valid": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_198",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "    +---+\n    | * |\n+---+---+---+---+\n| C | E | Q | % |\n+---+---+---+---+\n    | A |\n    +---+",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'E' is the Bottom, which symbol is on the Top?",
+        "answer": "%",
+        "meta": {
+          "target": "F",
+          "opposite": "B"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_199",
+    "difficulty": 2,
+    "polyhedron_type": "cube",
+    "task_type": "reasoning",
+    "ascii_net": "        +---+\n        | ? |\n+---+---+---+---+\n| D | W | A | Q |\n+---+---+---+---+\n        | Y |\n        +---+",
+    "questions": [
+      {
+        "type": "reasoning_orientation_right",
+        "question": "If symbol '?' is Front and 'A' is Top, which symbol is on the Right?",
+        "answer": "Q",
+        "meta": {
+          "front": "U",
+          "top": "F",
+          "right": "L"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_200",
+    "difficulty": 2,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "validity",
+    "ascii_net": "                    +\n                   / \\\n                  / & \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  G    |  C    |  Q    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ Z /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "validity_check",
+        "question": "Can this net be folded into a closed 3D shape without overlapping faces? Answer Yes or No.",
+        "answer": "Yes",
+        "meta": {
+          "is_valid": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_201",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / ~ \\\n         /     \\\n+ - - - + - - - + - - - +\n|  &    |  A    |  =    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ Q /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '~' in the folded shape?",
+        "answer": "&, =, A",
+        "meta": {
+          "target": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_202",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / = \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  @    |  M    |  R    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ ~ /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'R' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "=, @, M, ~",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_203",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / # \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  A    |  B    |  Z    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ ? /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'B' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "#, ?, A, Z",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_204",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / M \\\n         /     \\\n+ - - - + - - - + - - - +\n|  Y    |  !    |  E    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ & /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'M' is the Bottom, which symbol is on the Top?",
+        "answer": "&",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_205",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / P \\\n /     \\\n+ - - - + - - - + - - - +\n|  =    |  !    |  ~    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ Y /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '~' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "!, =, P, Y",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_206",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / * \\\n /     \\\n+ - - - + - - - + - - - +\n|  C    |  G    |  K    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ R /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'R' is the Bottom, which symbol is on the Top?",
+        "answer": "*",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_207",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / A \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  &    |  N    |  ^    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ P /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '^' in the folded shape?",
+        "answer": "&, A, N, P",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_208",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / $ \\\n /     \\\n+ - - - + - - - + - - - +\n|  C    |  &    |  N    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ G /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '$' is the Bottom, which symbol is on the Top?",
+        "answer": "G",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_209",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / A \\\n         /     \\\n+ - - - + - - - + - - - +\n|  &    |  N    |  %    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ Z /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'A' in the folded shape?",
+        "answer": "%, &, N",
+        "meta": {
+          "target": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_210",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / B \\\n         /     \\\n+ - - - + - - - + - - - +\n|  Y    |  M    |  D    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ N /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'D' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "B, M, N, Y",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_211",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / Z \\\n /     \\\n+ - - - + - - - + - - - +\n|  #    |  ~    |  W    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ $ /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'Z' is the Bottom, which symbol is on the Top?",
+        "answer": "$",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_212",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / A \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  Y    |  #    |  M    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ ? /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'Y' in the folded shape?",
+        "answer": "#, ?, A, M",
+        "meta": {
+          "target": "2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_213",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / X \\\n         /     \\\n+ - - - + - - - + - - - +\n|  #    |  E    |  A    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ R /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'X' is the Bottom, which symbol is on the Top?",
+        "answer": "R",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_214",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / & \\\n         /     \\\n+ - - - + - - - + - - - +\n|  %    |  W    |  C    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ N /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '&' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "%, C, W",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_215",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / W \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  H    |  E    |  @    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ P /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'W' is the Bottom, which symbol is on the Top?",
+        "answer": "P",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_216",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  !  |   *   |  \n   *  |       |  \n      + - - - +\n      |   R   |\n      |       |\n      + - - - +\n      |       |  *\n      |   C   |  K  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '*' in the folded shape?",
+        "answer": "!, C, K, R",
+        "meta": {
+          "target": "2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_217",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / ? \\\n         /     \\\n+ - - - + - - - + - - - +\n|  ^    |  H    |  &    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ W /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '^' in the folded shape?",
+        "answer": "&, ?, H, W",
+        "meta": {
+          "target": "2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_218",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / M \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  N    |  C    |  X    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ R /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'X' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "C, M, N, R",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_219",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / C \\\n         /     \\\n+ - - - + - - - + - - - +\n|  K    |  ?    |  !    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ A /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '!' in the folded shape?",
+        "answer": "?, A, C, K",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_220",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  D    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  ~  |   X   |  K  +\n   *  |       |  *\n      + - - - +\n      |  &    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '~' in the folded shape?",
+        "answer": "&, D, X",
+        "meta": {
+          "target": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_221",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / D \\\n         /     \\\n+ - - - + - - - + - - - +\n|  *    |  %    |  A    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ H /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'A' in the folded shape?",
+        "answer": "%, *, D, H",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_222",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / ~ \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  X    |  E    |  Z    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ Q /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'Q' in the folded shape?",
+        "answer": "E, X, Z",
+        "meta": {
+          "target": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_223",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  ~    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  %  |   C   |  X  +\n   *  |       |  *\n      + - - - +\n      |  A    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'C' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "%, A, X, ~",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_224",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / H \\\n         /     \\\n+ - - - + - - - + - - - +\n|  K    |  ~    |  =    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ ! /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'H' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "=, K, ~",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_225",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / * \\\n         /     \\\n+ - - - + - - - + - - - +\n|  G    |  ?    |  N    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ W /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'N' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "*, ?, G, W",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_226",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / K \\\n         /     \\\n+ - - - + - - - + - - - +\n|  W    |  $    |  ^    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ M /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'K' is the Bottom, which symbol is on the Top?",
+        "answer": "M",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_227",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / * \\\n /     \\\n+ - - - + - - - + - - - +\n|  D    |  N    |  C    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ X /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'C' in the folded shape?",
+        "answer": "*, D, N, X",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_228",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / Y \\\n /     \\\n+ - - - + - - - + - - - +\n|  &    |  $    |  G    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ ^ /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '$' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "&, G, Y, ^",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_229",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / @ \\\n         /     \\\n+ - - - + - - - + - - - +\n|  Z    |  *    |  W    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ ! /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '@' in the folded shape?",
+        "answer": "*, W, Z",
+        "meta": {
+          "target": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_230",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / Q \\\n         /     \\\n+ - - - + - - - + - - - +\n|  Y    |  X    |  =    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ & /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '=' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "&, Q, X, Y",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_231",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  #  |   Q   |  \n   *  |       |  \n      + - - - +\n      |   ^   |\n      |       |\n      + - - - +\n      |       |  *\n      |   N   |  %  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '#' is the Bottom, which symbol is on the Top?",
+        "answer": "%",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_232",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / A \\\n         /     \\\n+ - - - + - - - + - - - +\n|  @    |  P    |  %    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ = /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'P' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "%, =, @, A",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_233",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  Q    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  $  |   ^   |  B  +\n   *  |       |  *\n      + - - - +\n      |  =    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '^' in the folded shape?",
+        "answer": "$, =, B, Q",
+        "meta": {
+          "target": "3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_234",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  B    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  G  |   X   |  D  +\n   *  |       |  *\n      + - - - +\n      |  E    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'G' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "B, E, X",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_235",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / & \\\n         /     \\\n+ - - - + - - - + - - - +\n|  ~    |  B    |  =    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ Y /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '&' is the Bottom, which symbol is on the Top?",
+        "answer": "Y",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_236",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  ^  |   D   |  \n   *  |       |  \n      + - - - +\n      |   @   |\n      |       |\n      + - - - +\n      |       |  *\n      |   #   |  =  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '^' is the Bottom, which symbol is on the Top?",
+        "answer": "=",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_237",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / X \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  G    |  W    |  @    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ H /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'H' is the Bottom, which symbol is on the Top?",
+        "answer": "X",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_238",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  M  |   D   |  \n   *  |       |  \n      + - - - +\n      |   C   |\n      |       |\n      + - - - +\n      |       |  *\n      |   G   |  N  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'M' is the Bottom, which symbol is on the Top?",
+        "answer": "N",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_239",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / $ \\\n /     \\\n+ - - - + - - - + - - - +\n|  Q    |  %    |  ~    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ E /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '~' in the folded shape?",
+        "answer": "$, %, E, Q",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_240",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / B \\\n /     \\\n+ - - - + - - - + - - - +\n|  Q    |  M    |  H    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ & /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'Q' in the folded shape?",
+        "answer": "&, B, H, M",
+        "meta": {
+          "target": "2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_241",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / = \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  K    |  ?    |  A    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ * /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'K' in the folded shape?",
+        "answer": "*, =, ?, A",
+        "meta": {
+          "target": "2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_242",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / H \\\n /     \\\n+ - - - + - - - + - - - +\n|  K    |  !    |  ~    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ Z /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '~' in the folded shape?",
+        "answer": "!, H, K, Z",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_243",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  W  |   R   |  \n   *  |       |  \n      + - - - +\n      |   A   |\n      |       |\n      + - - - +\n      |       |  *\n      |   #   |  G  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'A' in the folded shape?",
+        "answer": "#, G, R, W",
+        "meta": {
+          "target": "3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_244",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / A \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  W    |  C    |  Q    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ Y /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'Y' is the Bottom, which symbol is on the Top?",
+        "answer": "A",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_245",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / B \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  N    |  *    |  R    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ G /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'G' in the folded shape?",
+        "answer": "*, N, R",
+        "meta": {
+          "target": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_246",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / ! \\\n /     \\\n+ - - - + - - - + - - - +\n|  *    |  N    |  G    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ ? /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '*' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "!, ?, G, N",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "5",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_247",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / Q \\\n         /     \\\n+ - - - + - - - + - - - +\n|  ?    |  N    |  G    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ @ /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'N' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "?, @, G, Q",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_248",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / * \\\n /     \\\n+ - - - + - - - + - - - +\n|  Z    |  %    |  ?    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ N /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '?' in the folded shape?",
+        "answer": "%, *, N, Z",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_249",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  E    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  ^  |   R   |  K  +\n   *  |       |  *\n      + - - - +\n      |  #    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'E' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "#, K, R, ^",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "5",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_250",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / H \\\n         /     \\\n+ - - - + - - - + - - - +\n|  R    |  %    |  =    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ W /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '%' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "=, H, R, W",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_251",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  A  |   $   |  \n   *  |       |  \n      + - - - +\n      |   &   |\n      |       |\n      + - - - +\n      |       |  *\n      |   Z   |  !  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'Z' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "!, $, &, A",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_252",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  R    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  E  |   %   |  B  +\n   *  |       |  *\n      + - - - +\n      |  M    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '%' in the folded shape?",
+        "answer": "B, E, M, R",
+        "meta": {
+          "target": "3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_253",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  A    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  W  |   M   |  N  +\n   *  |       |  *\n      + - - - +\n      |  @    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'W' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "@, A, M",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_254",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  P  |   $   |  \n   *  |       |  \n      + - - - +\n      |   W   |\n      |       |\n      + - - - +\n      |       |  *\n      |   Y   |  ~  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '~' in the folded shape?",
+        "answer": "$, W, Y",
+        "meta": {
+          "target": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_255",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  &  |   =   |  \n   *  |       |  \n      + - - - +\n      |   G   |\n      |       |\n      + - - - +\n      |       |  *\n      |   Q   |  H  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'H' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "=, G, Q",
+        "meta": {
+          "base": "5",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_256",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / $ \\\n         /     \\\n+ - - - + - - - + - - - +\n|  D    |  K    |  *    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ R /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '$' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "*, D, K",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_257",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / Y \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  C    |  G    |  H    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ Q /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'Y' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "C, G, H",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_258",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / E \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  R    |  Z    |  =    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ ? /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '?' in the folded shape?",
+        "answer": "=, R, Z",
+        "meta": {
+          "target": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_259",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  W  |   K   |  \n   *  |       |  \n      + - - - +\n      |   ~   |\n      |       |\n      + - - - +\n      |       |  *\n      |   A   |  *  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'K' in the folded shape?",
+        "answer": "*, A, W, ~",
+        "meta": {
+          "target": "2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_260",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / R \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  G    |  =    |  D    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ E /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'E' is the Bottom, which symbol is on the Top?",
+        "answer": "R",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_261",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  %  |   Z   |  \n   *  |       |  \n      + - - - +\n      |   B   |\n      |       |\n      + - - - +\n      |       |  *\n      |   *   |  ^  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '^' is the Bottom, which symbol is on the Top?",
+        "answer": "%",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_262",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / P \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  ~    |  Y    |  ?    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ A /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'A' is the Bottom, which symbol is on the Top?",
+        "answer": "P",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_263",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  Q  |   K   |  \n   *  |       |  \n      + - - - +\n      |   #   |\n      |       |\n      + - - - +\n      |       |  *\n      |   %   |  Z  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'Q' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "#, %, K",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_264",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / Q \\\n /     \\\n+ - - - + - - - + - - - +\n|  H    |  N    |  G    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ A /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'Q' is the Bottom, which symbol is on the Top?",
+        "answer": "A",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_265",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / R \\\n /     \\\n+ - - - + - - - + - - - +\n|  D    |  B    |  H    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ = /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'R' is the Bottom, which symbol is on the Top?",
+        "answer": "=",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_266",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / Q \\\n         /     \\\n+ - - - + - - - + - - - +\n|  =    |  ?    |  ^    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ Y /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '=' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "?, Q, Y, ^",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "5",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_267",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / N \\\n         /     \\\n+ - - - + - - - + - - - +\n|  Z    |  R    |  K    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ A /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'N' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "K, R, Z",
+        "meta": {
+          "base": "1",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_268",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / Y \\\n /     \\\n+ - - - + - - - + - - - +\n|  Z    |  ?    |  %    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ $ /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '%' in the folded shape?",
+        "answer": "$, ?, Y, Z",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_269",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  P    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  Y  |   W   |  %  +\n   *  |       |  *\n      + - - - +\n      |  Q    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'W' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "%, P, Q, Y",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_270",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / D \\\n         /     \\\n+ - - - + - - - + - - - +\n|  @    |  M    |  %    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ Y /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'M' in the folded shape?",
+        "answer": "%, @, D, Y",
+        "meta": {
+          "target": "3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_271",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  %  |   *   |  \n   *  |       |  \n      + - - - +\n      |   H   |\n      |       |\n      + - - - +\n      |       |  *\n      |   =   |  Y  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '%' is the Bottom, which symbol is on the Top?",
+        "answer": "Y",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_272",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / B \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  ?    |  ~    |  C    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ H /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'H' is the Bottom, which symbol is on the Top?",
+        "answer": "B",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_273",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / Y \\\n /     \\\n+ - - - + - - - + - - - +\n|  Q    |  G    |  K    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ $ /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'Q' in the folded shape?",
+        "answer": "$, G, K, Y",
+        "meta": {
+          "target": "2"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_274",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / & \\\n /     \\\n+ - - - + - - - + - - - +\n|  G    |  ~    |  H    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ $ /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '&' in the folded shape?",
+        "answer": "G, H, ~",
+        "meta": {
+          "target": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_275",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / Q \\\n         /     \\\n+ - - - + - - - + - - - +\n|  G    |  R    |  C    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ M /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'Q' is the Bottom, which symbol is on the Top?",
+        "answer": "M",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_276",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / ~ \\\n         /     \\\n+ - - - + - - - + - - - +\n|  H    |  =    |  X    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ Y /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol '=' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "H, X, Y, ~",
+        "meta": {
+          "base": "3",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_277",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  E    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  C  |   P   |  D  +\n   *  |       |  *\n      + - - - +\n      |  #    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'D' is the Bottom, which symbol is on the Top?",
+        "answer": "C",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_278",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / K \\\n /     \\\n+ - - - + - - - + - - - +\n|  #    |  Q    |  A    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ G /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'G' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "#, A, Q",
+        "meta": {
+          "base": "5",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_279",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / @ \\\n /     \\\n+ - - - + - - - + - - - +\n|  *    |  X    |  G    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ W /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '@' is the Bottom, which symbol is on the Top?",
+        "answer": "W",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_280",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / Z \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  W    |  R    |  ?    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ # /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '#' is the Bottom, which symbol is on the Top?",
+        "answer": "Z",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_281",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / ~ \\\n         /     \\\n+ - - - + - - - + - - - +\n|  P    |  Q    |  *    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ # /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '~' is the Bottom, which symbol is on the Top?",
+        "answer": "#",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_282",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / Q \\\n         /     \\\n+ - - - + - - - + - - - +\n|  !    |  ~    |  D    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ C /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '~' in the folded shape?",
+        "answer": "!, C, D, Q",
+        "meta": {
+          "target": "3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_283",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / Q \\\n /     \\\n+ - - - + - - - + - - - +\n|  N    |  $    |  %    |\n|       |       |       |\n+ - - - + - - - + - - - +\n \\     /\n  \\ M /\n   \\ /\n    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'Q' in the folded shape?",
+        "answer": "$, %, N",
+        "meta": {
+          "target": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_284",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / M \\\n /     \\\n+ - - - + - - - + - - - +\n|  $    |  K    |  #    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ C /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'C' is the Bottom, which symbol is on the Top?",
+        "answer": "M",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_285",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / Z \\\n /     \\\n+ - - - + - - - + - - - +\n|  Y    |  ^    |  @    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ = /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'Y' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "=, @, Z, ^",
+        "meta": {
+          "base": "2",
+          "sides": [
+            "1",
+            "5",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_286",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / % \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  $    |  E    |  G    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ M /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'M' in the folded shape?",
+        "answer": "$, E, G",
+        "meta": {
+          "target": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_287",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "    +\n   / \\\n  / $ \\\n /     \\\n+ - - - + - - - + - - - +\n|  #    |  Q    |  A    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ & /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '$' in the folded shape?",
+        "answer": "#, A, Q",
+        "meta": {
+          "target": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_288",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  Q    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  M  |   Y   |  N  +\n   *  |       |  *\n      + - - - +\n      |  ~    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'N' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "Q, Y, ~",
+        "meta": {
+          "base": "5",
+          "sides": [
+            "2",
+            "3",
+            "4"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_289",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  @  |   P   |  \n   *  |       |  \n      + - - - +\n      |   $   |\n      |       |\n      + - - - +\n      |       |  *\n      |   R   |  M  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '@' is the Bottom, which symbol is on the Top?",
+        "answer": "M",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_290",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  K  |   Y   |  \n   *  |       |  \n      + - - - +\n      |   B   |\n      |       |\n      + - - - +\n      |       |  *\n      |   A   |  !  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'A' in the folded shape?",
+        "answer": "!, B, K, Y",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_291",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / B \\\n         /     \\\n+ - - - + - - - + - - - +\n|  X    |  G    |  P    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ K /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'P' in the folded shape?",
+        "answer": "B, G, K, X",
+        "meta": {
+          "target": "4"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_292",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  %  |   Z   |  \n   *  |       |  \n      + - - - +\n      |   #   |\n      |       |\n      + - - - +\n      |       |  *\n      |   B   |  &  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to '%' in the folded shape?",
+        "answer": "#, B, Z",
+        "meta": {
+          "target": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_293",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / # \\\n         /     \\\n+ - - - + - - - + - - - +\n|  %    |  *    |  G    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ ! /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_side_identification",
+        "question": "If symbol 'G' is the Base, what are the symbols on the other faces (the sides)?",
+        "answer": "!, #, %, *",
+        "meta": {
+          "base": "4",
+          "sides": [
+            "1",
+            "5",
+            "2",
+            "3"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_294",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / Q \\\n         /     \\\n+ - - - + - - - + - - - +\n|  P    |  X    |  N    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ & /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '&' is the Bottom, which symbol is on the Top?",
+        "answer": "Q",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_295",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n      |  %    |\n      |       |\n      + - - - +\n   *  |       |  *\n+  K  |   B   |  A  +\n   *  |       |  *\n      + - - - +\n      |  D    |\n      |       |\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'A' is the Bottom, which symbol is on the Top?",
+        "answer": "K",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_296",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / Q \\\n         /     \\\n+ - - - + - - - + - - - +\n|  E    |  P    |  Y    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ ! /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_adjacency",
+        "question": "Which symbols are directly adjacent to 'P' in the folded shape?",
+        "answer": "!, E, Q, Y",
+        "meta": {
+          "target": "3"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_297",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "      + - - - +\n   *  |       | \n+  =  |   M   |  \n   *  |       |  \n      + - - - +\n      |   C   |\n      |       |\n      + - - - +\n      |       |  *\n      |   A   |  %  +\n      |       |  *\n      + - - - +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '=' is the Bottom, which symbol is on the Top?",
+        "answer": "%",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_298",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "                    +\n                   / \\\n                  / Q \\\n                 /     \\\n+ - - - + - - - + - - - +\n|  #    |  M    |  *    |\n|       |       |       |\n+ - - - + - - - + - - - +\n  \\     /\n   \\ W /\n    \\ /\n     +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'Q' is the Bottom, which symbol is on the Top?",
+        "answer": "W",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_299",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / K \\\n         /     \\\n+ - - - + - - - + - - - +\n|  &    |  @    |  C    |\n|       |       |       |\n+ - - - + - - - + - - - +\n                 \\     /\n                  \\ B /\n                   \\ /\n                    +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol 'B' is the Bottom, which symbol is on the Top?",
+        "answer": "K",
+        "meta": {
+          "target": "5",
+          "opposite": "1"
+        }
+      }
+    ]
+  },
+  {
+    "id": "3d_folding_300",
+    "difficulty": 3,
+    "polyhedron_type": "triangular_prism",
+    "task_type": "reasoning",
+    "ascii_net": "            +\n           / \\\n          / & \\\n         /     \\\n+ - - - + - - - + - - - +\n|  Q    |  Y    |  ?    |\n|       |       |       |\n+ - - - + - - - + - - - +\n         \\     /\n          \\ R /\n           \\ /\n            +",
+    "questions": [
+      {
+        "type": "reasoning_opposite",
+        "question": "If the face with symbol '&' is the Bottom, which symbol is on the Top?",
+        "answer": "R",
+        "meta": {
+          "target": "1",
+          "opposite": "5"
+        }
+      }
+    ]
+  }
+]

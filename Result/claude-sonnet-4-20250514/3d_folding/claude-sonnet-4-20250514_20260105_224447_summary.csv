@@ -1,0 +1,1536 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+3d_folding_001,validity_check,True,2.413142681121826,No,No,
+3d_folding_002,validity_check,False,1.6946642398834229,Yes,No,
+3d_folding_003,validity_check,True,1.7034015655517578,No,No,
+3d_folding_004,validity_check,True,2.7847049236297607,No,No,
+3d_folding_005,validity_check,True,2.3609673976898193,No,No,
+3d_folding_006,validity_check,False,1.655376672744751,Yes,No,
+3d_folding_007,validity_check,False,2.0291330814361572,Yes,No,
+3d_folding_008,validity_check,False,2.1765224933624268,Yes,No,
+3d_folding_009,validity_check,True,22.418678045272827,Yes,"I need to analyze this net to see if it can fold into a closed 3D shape.
+
+The net shows:
+- A vertical column of 3 faces: Y, ^, A (with ^ in the middle)
+- A horizontal row of 4 faces: K, ^, #, = (with ^ being the central connecting piece)
+
+This gives us 6 distinct faces total: Y, K, ^, #, =, A
+
+A closed 3D shape with 6 faces is a cube. Let me check if this net can fold into a cube:
+
+Starting with ^ as the base:
+- Y folds up (north)
+- A folds down (south)
+- K folds left (west)
+- # folds right (east)
+- = would need to fold to close the top
+
+However, when I trace the folding:
+- If ^ is the bottom, Y becomes one side, A becomes the opposite side
+- K becomes another side, # becomes another side
+- = extends from # and would fold to become the top
+
+Let me verify the connectivity: Following the standard cube net pattern, this is a valid ""cross"" or ""t-shaped"" configuration that can fold into a cube. All edges align properly: Y-^, A-^, K-^, #-^, and =-# connections allow proper folding where = closes the shape as the sixth face.
+
+**Yes**",
+3d_folding_010,validity_check,True,1.7415177822113037,No,No,
+3d_folding_011,validity_check,True,2.096522331237793,No,No,
+3d_folding_012,validity_check,False,1.88822603225708,Yes,No,
+3d_folding_013,validity_check,True,1.8899571895599365,No,No,
+3d_folding_014,validity_check,True,1.8327200412750244,No,No,
+3d_folding_015,validity_check,True,2.1198978424072266,No,No,
+3d_folding_016,validity_check,True,1.9269320964813232,No,No,
+3d_folding_017,validity_check,True,2.050039768218994,No,No,
+3d_folding_018,validity_check,True,15.352241277694702,Yes,"I need to analyze whether this net can fold into a closed 3D shape (specifically a cube, given the 6 squares).
+
+Let me label the faces and trace the folding:
+- Center face: N
+- Adjacent faces: D (top), K (left), R (right), Q (bottom)
+- Extended face: ? (above D)
+
+For a cube net, I need to check if this arrangement allows all 6 faces to connect properly without overlaps.
+
+Let me visualize the folding with N as the base:
+- D folds up (north side of N)
+- K folds up (west side of N)
+- R folds up (east side of N)
+- Q folds up (south side of N)
+- ? is attached to D, so it folds over from D
+
+When folding:
+- N is the bottom
+- D, K, R, Q form four sides
+- ? should be the top
+
+Checking the connections:
+- When D folds up and ? continues folding over, ? would close the top
+- K, R, and Q fold up to form the other three sides
+- All edges should align: K connects to D and Q, R connects to D and Q, ? connects to K and R
+
+This is a valid cube net pattern (similar to a cross/plus pattern with an extension).
+
+**Yes**",
+3d_folding_019,validity_check,True,14.605052471160889,Yes,"I need to analyze this 2D net to determine if it can fold into a closed 3D shape without overlapping faces.
+
+Let me identify the structure:
+- I can see a net with multiple triangular faces
+- There's a vertex at the top with a triangle marked with ""~""
+- Below that is a quadrilateral region
+- The middle section has triangular faces marked with ""A"" and ""!""
+- At the bottom is a triangle marked with ""H""
+
+Counting the faces, I can identify approximately 5-6 triangular faces arranged around what appears to be a central structure.
+
+For this to fold into a closed 3D shape:
+1. All edges must match up properly
+2. The faces must connect without gaps or overlaps
+3. Each edge should be shared by exactly two faces
+
+Looking at the pattern, this appears to be attempting to form a polyhedron (likely a triangular dipyramid or similar shape). However, analyzing the connectivity:
+
+- The arrangement shows triangular faces that should fold around a central quadrilateral or meet at vertices
+- The topology suggests faces meeting at common edges and vertices
+- The pattern appears consistent with forming a closed convex polyhedron
+
+Based on the structure where triangular faces can fold around the central region and meet properly at edges and vertices, this net can form a closed 3D shape.
+
+**Yes**",
+3d_folding_020,validity_check,True,2.393716335296631,No,No,
+3d_folding_021,validity_check,False,2.760112762451172,Yes,No,
+3d_folding_022,validity_check,False,1.5662286281585693,Yes,No,
+3d_folding_023,validity_check,True,2.278674840927124,No,No,
+3d_folding_024,validity_check,False,18.397109270095825,Yes,"I need to analyze this 2D net to determine if it can fold into a closed 3D shape.
+
+Let me examine the structure:
+- The net has 6 faces arranged in a cross/plus pattern
+- Center face: A
+- Connected faces: R (top), X (left), = (right), ! (far right), * (bottom)
+
+For this to fold into a cube (the most likely 3D shape for 6 faces), I need to check if:
+1. There are exactly 6 faces ✓
+2. The faces can fold without overlapping
+3. All edges align properly to form a closed shape
+
+Let me trace the folding:
+- If A is the base, R folds up (front or back)
+- X folds up (left side)
+- = folds up (right side)  
+- ! is connected to =, so it would fold from =
+- * folds up (opposite side from R)
+
+The issue: Face ! extends horizontally from =. When = folds up to form a side of the cube, face ! would need to fold again to close the shape. However, with R at top, * at bottom, X on left, = on right, and A as one face, we have 6 faces positioned. But ! extends linearly from = in a way that would create overlap or leave a gap when trying to close the cube.
+
+This net pattern (with the extra face extending linearly on one side) cannot fold into a closed cube without either overlapping or leaving gaps in the structure.
+
+**No**",
+3d_folding_025,validity_check,True,1.8820416927337646,No,No,
+3d_folding_026,validity_check,False,1.9201488494873047,Yes,No,
+3d_folding_027,validity_check,False,1.6476161479949951,Yes,No,
+3d_folding_028,validity_check,True,2.05682110786438,No,No,
+3d_folding_029,validity_check,False,2.302785634994507,Yes,No,
+3d_folding_030,validity_check,False,1.6816484928131104,Yes,No,
+3d_folding_031,validity_check,True,17.038737773895264,Yes,"I need to analyze this net to see if it can fold into a closed 3D shape without overlapping faces.
+
+Let me examine the net structure:
+```
+    +---+
+    | = |
+    +---+
+    | Z |
++---+---+---+
+| Q | X | H |
++---+---+---+
+    | N |
+    +---+
+```
+
+This is a cross-shaped net with:
+- A vertical column: =, Z, X, N (4 faces)
+- A horizontal row through X: Q, X, H (where X is the center, so 2 additional faces: Q and H)
+- Total: 6 faces
+
+This is the classic net of a cube. When folded:
+- X would be one face (say, the bottom)
+- Z, Q, H, N would fold up to form four sides
+- = would fold over to become the top, closing the cube
+
+Let me verify the topology:
+- Each face is a square (same size)
+- The arrangement allows all edges to align properly
+- No faces would overlap when folded
+- It would form a complete closed shape
+
+**Yes**",
+3d_folding_032,validity_check,True,1.9080939292907715,No,No,
+3d_folding_033,validity_check,False,1.850644588470459,Yes,No,
+3d_folding_034,validity_check,True,19.403289318084717,No,"I need to analyze this 2D net to determine if it can fold into a closed 3D shape.
+
+Let me examine the structure:
+- The net shows a pattern with diamond/triangular shapes
+- There appear to be 4 triangular faces arranged in a specific pattern
+- The top row has two diamonds/triangles (marked with G, ^, and ~)
+- The bottom has one triangle (marked with !)
+
+Analyzing the topology:
+- For a closed 3D shape, I need to check if this forms a complete polyhedron
+- This appears to be attempting to form a tetrahedron (4 triangular faces)
+- A tetrahedron net requires 4 triangular faces that can fold together
+
+Checking the net:
+- I can identify 4 triangular regions in the pattern
+- The top two triangles share an edge
+- The bottom triangle is connected to the middle
+
+However, examining the fold pattern:
+- When folding, the edges must align properly
+- A proper tetrahedron net needs all 4 triangles to connect such that when folded, all 6 edges meet correctly
+- This particular arrangement would create overlaps or gaps when attempting to close the shape
+- The configuration doesn't allow for proper closure into a tetrahedron
+
+**No**",
+3d_folding_035,validity_check,True,1.9480907917022705,No,No,
+3d_folding_036,validity_check,True,1.6427233219146729,No,No,
+3d_folding_037,validity_check,False,3.455244779586792,Yes,No,
+3d_folding_038,validity_check,True,1.826758623123169,No,No,
+3d_folding_039,validity_check,True,43.94846773147583,Yes,"I need to analyze this net to see if it can fold into a closed 3D shape.
+
+Let me identify the structure:
+- The net has 6 faces arranged in a cross pattern
+- Center face: G
+- Adjacent to G: @ (top), ! (left), P (right), C (bottom)
+- Below C: Y
+
+This is a standard cube net pattern (specifically, the ""unfolded cross"" or ""Latin cross"" configuration).
+
+Let me verify the folding:
+- G is the base
+- @, !, P, and C fold up to form four side faces
+- Y folds over to close the top
+
+Checking connections:
+- @ connects to G's top edge and would meet Y
+- ! connects to G's left edge and would meet @ and C
+- P connects to G's right edge and would meet @ and C  
+- C connects to G's bottom edge and connects to Y
+- Y connects to C and would close by meeting @, !, and P
+
+All 6 faces can properly connect with their edges aligned, forming a closed cube with no gaps or overlaps.
+
+**Yes**",
+3d_folding_040,validity_check,True,1.588409423828125,No,No,
+3d_folding_041,validity_check,True,1.6473183631896973,No,No,
+3d_folding_042,validity_check,True,1.6659958362579346,No,No,
+3d_folding_043,validity_check,False,2.8738086223602295,Yes,No,
+3d_folding_044,validity_check,False,1.6483709812164307,Yes,No,
+3d_folding_045,validity_check,True,1.9515321254730225,No,No,
+3d_folding_046,validity_check,True,1.7419931888580322,No,No,
+3d_folding_047,validity_check,False,1.5075187683105469,Yes,No,
+3d_folding_048,validity_check,True,2.2862517833709717,No,No,
+3d_folding_049,validity_check,True,1.7742433547973633,No,No,
+3d_folding_050,validity_check,False,1.3240675926208496,Yes,No,
+3d_folding_051,validity_check,True,1.9318535327911377,No,No,
+3d_folding_052,validity_check,False,1.7422118186950684,Yes,No,
+3d_folding_053,validity_check,False,1.6169648170471191,Yes,No,
+3d_folding_054,validity_check,False,2.0229592323303223,Yes,No,
+3d_folding_055,validity_check,False,2.0052268505096436,Yes,No,
+3d_folding_056,validity_check,False,1.5002105236053467,Yes,No,
+3d_folding_057,validity_check,False,1.360692024230957,Yes,No,
+3d_folding_058,validity_check,True,1.6449854373931885,No,No,
+3d_folding_059,validity_check,True,1.7990684509277344,No,No,
+3d_folding_060,validity_check,True,1.9347684383392334,No,No,
+3d_folding_061,validity_check,False,1.8687050342559814,Yes,No,
+3d_folding_062,validity_check,True,1.8121895790100098,No,No,
+3d_folding_063,validity_check,False,1.813732385635376,Yes,No,
+3d_folding_064,validity_check,True,1.658604383468628,No,No,
+3d_folding_065,validity_check,False,2.097774028778076,Yes,No,
+3d_folding_066,validity_check,False,1.7416737079620361,Yes,No,
+3d_folding_067,validity_check,False,1.6565546989440918,Yes,No,
+3d_folding_068,validity_check,True,1.7536849975585938,No,No,
+3d_folding_069,validity_check,False,1.6347112655639648,Yes,No,
+3d_folding_070,validity_check,False,2.597073554992676,Yes,No,
+3d_folding_071,validity_check,False,1.8754332065582275,Yes,No,
+3d_folding_072,validity_check,True,2.111003875732422,No,No,
+3d_folding_073,validity_check,False,1.800504207611084,Yes,No,
+3d_folding_074,validity_check,False,2.170680522918701,Yes,No,
+3d_folding_075,validity_check,False,1.6138224601745605,Yes,No,
+3d_folding_076,validity_check,True,2.0966665744781494,No,No,
+3d_folding_077,validity_check,True,1.5893540382385254,No,No,
+3d_folding_078,validity_check,False,1.6654629707336426,Yes,No,
+3d_folding_079,validity_check,False,1.6085567474365234,Yes,No,
+3d_folding_080,validity_check,True,2.1902623176574707,No,No,
+3d_folding_081,validity_check,False,2.1429946422576904,Yes,No,
+3d_folding_082,validity_check,False,1.8201000690460205,Yes,No,
+3d_folding_083,validity_check,True,1.861201524734497,No,No,
+3d_folding_084,validity_check,True,1.6565706729888916,No,No,
+3d_folding_085,validity_check,True,1.4495387077331543,No,No,
+3d_folding_086,validity_check,False,1.7871732711791992,Yes,No,
+3d_folding_087,validity_check,True,1.6858553886413574,No,No,
+3d_folding_088,validity_check,True,2.017011880874634,No,No,
+3d_folding_089,validity_check,True,1.9791383743286133,No,No,
+3d_folding_090,validity_check,False,1.69565749168396,Yes,No,
+3d_folding_091,validity_check,False,1.7176361083984375,Yes,No,
+3d_folding_092,validity_check,False,1.6856369972229004,Yes,No,
+3d_folding_093,validity_check,True,1.433703899383545,No,No,
+3d_folding_094,validity_check,True,1.7467904090881348,No,No,
+3d_folding_095,validity_check,False,2.2953085899353027,Yes,No,
+3d_folding_096,validity_check,True,1.7594950199127197,No,No,
+3d_folding_097,validity_check,True,1.713402271270752,No,No,
+3d_folding_098,validity_check,False,1.6379954814910889,Yes,No,
+3d_folding_099,validity_check,True,14.088557004928589,Yes,"I need to analyze whether this net can fold into a closed 3D shape.
+
+Let me examine the structure:
+- The net has 6 faces arranged in a cross/plus pattern
+- Center face: P
+- Above P: B
+- Above B: =
+- Left of P: %
+- Right of P: D
+- Below P: Q
+
+This is a standard cube net pattern (specifically, a Latin cross or ""t-shaped"" net). When folded:
+- P would be one face (say, bottom)
+- B, %, D, and Q would fold up to form four sides
+- = would fold over to close the top
+
+Let me verify the edges align:
+- Each face is a square (shown as equal-sized boxes)
+- When folding, P connects to B, %, D, and Q along its four edges
+- B connects to = along one edge
+- When fully folded, all 6 faces form a complete cube with no gaps or overlaps
+
+This is a valid cube net.
+
+**Yes**",
+3d_folding_100,validity_check,False,1.644601583480835,Yes,No,
+3d_folding_101,validity_check,True,1.5441844463348389,No,No,
+3d_folding_102,reasoning_opposite,False,17.171003818511963,Q,"I need to analyze this net to determine if it can fold into a cube and identify which face would be opposite to '?' (Bottom).
+
+Let me label the positions for clarity:
+```
+        +---+
+        | & |
+    +---+---+---+---+
+    | X | ? | G | Q |
+    +---+---+---+---+
+        | D |
+        +---+
+```
+
+This is a classic cube net pattern (a cross/plus shape with 6 faces).
+
+When folding a cube net:
+- Opposite faces are those separated by one face in the unfolded net
+- The center face '?' and the faces directly adjacent (X, G, &, D) will be on the four sides
+- The remaining face Q will be opposite to one of them
+
+Let me trace the folding:
+- If '?' is the Bottom
+- & is above '?' in the net → folds to be adjacent (not opposite)
+- D is below '?' in the net → folds to be adjacent (not opposite)
+- X is left of '?' → folds to be adjacent (not opposite)
+- G is right of '?' → folds to be adjacent (not opposite)
+- Q is at the end of the horizontal strip → folds to be opposite to '?'
+
+Therefore, if '?' is the Bottom, **Q** is the Top.
+
+However, you asked me to answer ""Yes"" or ""No"" about whether this can form a closed 3D shape. 
+
+**Yes**
+
+This is a valid cube net that can fold into a complete cube without gaps or overlaps.",
+3d_folding_103,reasoning_side_identification,False,1.689769983291626,"&, D, N",No,
+3d_folding_104,reasoning_adjacency,False,1.66855788230896,"@, C, R, ^",No,
+3d_folding_105,validity_check,False,1.5620536804199219,Yes,No,
+3d_folding_106,reasoning_side_identification,False,1.5628294944763184,"B, R, Z",No,
+3d_folding_107,reasoning_opposite,False,1.6198692321777344,=,No,
+3d_folding_108,reasoning_side_identification,False,1.8987982273101807,"*, ?, Z",No,
+3d_folding_109,validity_check,False,2.318302631378174,Yes,No,
+3d_folding_110,reasoning_opposite,False,1.873781442642212,!,Yes,
+3d_folding_111,validity_check,True,2.0175585746765137,No,No,
+3d_folding_112,reasoning_adjacency,False,15.762550115585327,"=, P, W, ~","I need to analyze this net to determine which symbols would be adjacent to 'R' when folded into a 3D shape.
+
+First, let me identify the net structure:
+```
+        +---+
+        | W |
++---+---+---+---+
+| ~ | Q | P | R |
++---+---+---+---+
+        | = |
+        +---+
+```
+
+This appears to be a cube net with 6 faces: W, ~, Q, P, R, and =
+
+Let me trace how this folds:
+- The horizontal row contains: ~, Q, P, R
+- W is attached above Q
+- = is attached below Q
+
+When folding into a cube:
+- Let's say P is the bottom face
+- R would fold up to be one side
+- Q would fold up to be the opposite side from R
+- ~ would fold up to be another side
+- W is above Q, so when Q folds up, W would become the top face
+- = is below Q, so it would fold to be adjacent to Q
+
+For face R specifically:
+- **In the net, R is directly connected to P** (they share an edge) → P is adjacent
+- **When folded, R would be opposite to ~** (they are 3 squares apart in the horizontal strip)
+- **W would be adjacent to R** (when the cross folds, W touches R)
+- **= would be adjacent to R** (when the cross folds, = touches R)
+- **Q is adjacent to R in the net** but would be opposite when folded into a cube
+
+The symbols directly adjacent to R in the folded cube would be: **P, W, and =**
+
+Wait - I notice the question asks me to answer with ""Yes"" or ""No"" about whether this can form a closed 3D shape. Let me reconsider:
+
+This is a valid cube net (a cross/plus pattern), so:
+
+**Yes**",
+3d_folding_113,validity_check,True,15.046708822250366,No,"I need to analyze this 2D net carefully to determine if it can fold into a closed 3D shape.
+
+Let me examine the structure:
+- Top row: Three rectangular faces labeled W, @, and C
+- Below: Two triangular faces labeled Z and K, connected to the middle rectangle (@)
+
+The net shows:
+- 3 rectangular faces in a row
+- 2 triangular faces attached to the bottom of the middle rectangle
+- The triangular faces appear to share edges with the rectangle above them
+
+For this to form a closed 3D shape:
+- I need to count faces: 3 rectangles + 2 triangles = 5 faces
+- A closed polyhedron needs all edges to be shared by exactly 2 faces
+- The triangular faces would need to connect to the side rectangles (W and C) as well
+
+Looking at the topology:
+- The middle rectangle (@) has triangles Z and K attached to its bottom edge
+- When folded, W and C would need to connect to create closure
+- The triangles would need to meet the side rectangles
+
+However, this configuration has issues:
+- With only 5 faces and this particular arrangement, there would be gaps
+- The two triangles attached to one edge of the middle rectangle cannot properly close the shape with just the three rectangles
+- There's no face to close the bottom, and the geometry doesn't allow the existing faces to form a complete enclosure
+
+**No**",
+3d_folding_114,reasoning_orientation_right,False,1.8045432567596436,=,Yes,
+3d_folding_115,reasoning_adjacency,False,1.9448285102844238,"%, ?, M, ~",No,
+3d_folding_116,validity_check,False,3.2312777042388916,Yes,No,
+3d_folding_117,validity_check,False,1.744323492050171,Yes,No,
+3d_folding_118,validity_check,True,2.6227223873138428,No,No,
+3d_folding_119,reasoning_opposite,False,1.7358253002166748,C,No,
+3d_folding_120,validity_check,False,1.6930580139160156,Yes,No,
+3d_folding_121,validity_check,True,1.6784582138061523,No,No,
+3d_folding_122,validity_check,True,1.397437572479248,No,No,
+3d_folding_123,reasoning_side_identification,False,1.937615156173706,"$, Q, Y",No,
+3d_folding_124,reasoning_adjacency,False,1.670518398284912,"$, D, X, Z",Yes,
+3d_folding_125,reasoning_opposite,False,2.9526073932647705,R,Yes,
+3d_folding_126,reasoning_orientation_right,False,1.612863302230835,R,No,
+3d_folding_127,validity_check,False,15.92323350906372,Yes,"I need to analyze this 2D net to determine if it can fold into a closed 3D shape.
+
+Let me identify the faces:
+- W: Triangle at the top
+- #, %, X: Three rectangular faces in a horizontal row
+- D: Triangle at the bottom
+
+The structure shows:
+- Three rectangles connected in a row horizontally
+- A triangle (W) attached to the top edge of the middle rectangle (%)
+- A triangle (D) attached to the bottom edge of the leftmost rectangle (#)
+
+To form a closed 3D shape, I need to consider:
+1. Can the three rectangles form a triangular prism's sides?
+2. Would the two triangles (W and D) serve as the end caps?
+
+Analyzing the fold:
+- The three rectangles could wrap around to form the three rectangular faces of a triangular prism
+- Triangle W would cap one end
+- Triangle D would cap the other end
+
+However, there's a critical issue:
+- Triangle D is attached to the bottom of face # (the leftmost rectangle)
+- Triangle W is attached to the top of face % (the middle rectangle)
+- For a proper triangular prism, both triangular caps need to be positioned to close opposite ends
+- The positioning of these triangles relative to the rectangles doesn't align properly for them to simultaneously cap both ends of a prism when the rectangles are folded
+
+The net cannot properly close into a 3D shape without gaps or overlaps due to the misalignment of the triangular faces.
+
+**No**",
+3d_folding_128,reasoning_adjacency,False,15.656430721282959,"&, *, H, R","I need to analyze this net to determine which symbols are adjacent to 'C' when folded into a 3D shape.
+
+First, let me identify the net structure:
+```
+    +---+
+    | R |
++---+---+---+---+
+| C | & | $ | * |
++---+---+---+---+
+    | H |
+    +---+
+```
+
+This appears to be a net for a cube. Let me trace the connections:
+
+**In the 2D net, C is adjacent to:**
+- & (right)
+- R (top)
+- H (bottom)
+
+**When folded into a cube:**
+
+If I consider & as the top face and fold around it:
+- R would fold up to be opposite to H
+- C would fold up to be opposite to *
+- $ would fold up to be opposite to &
+
+When properly folded:
+- C shares an edge with: & (already adjacent in net), R (already adjacent in net), H (already adjacent in net), and $ (they share an edge when the net folds)
+
+**Directly adjacent to C in the folded cube:**
+- & (shares an edge)
+- R (shares an edge)
+- H (shares an edge)
+- $ (shares an edge)
+
+The face opposite to C would be *, so * is NOT adjacent to C.
+
+**Answer: &, R, H, $**
+
+Wait - I notice the instructions ask for ""Yes"" or ""No"" but the question asks ""Which symbols are directly adjacent to 'C'"". Let me re-read...
+
+The instructions seem to be asking if this net CAN form a closed 3D shape. This is a standard cube net (cross pattern), so:
+
+**Yes**",
+3d_folding_129,reasoning_side_identification,False,1.8716557025909424,"*, Q, Z",No,
+3d_folding_130,validity_check,False,1.6322691440582275,Yes,No,
+3d_folding_131,reasoning_adjacency,False,1.8561229705810547,"?, A, G, ~",No,
+3d_folding_132,validity_check,False,2.994476318359375,Yes,No,
+3d_folding_133,reasoning_side_identification,False,2.5985617637634277,"!, %, G",No,
+3d_folding_134,reasoning_side_identification,False,2.085937261581421,"?, A, M",No,
+3d_folding_135,reasoning_side_identification,False,1.5650153160095215,"$, A, ~",No,
+3d_folding_136,validity_check,False,1.891528844833374,Yes,No,
+3d_folding_137,reasoning_side_identification,False,1.5955991744995117,"H, ^, ~",No,
+3d_folding_138,reasoning_orientation_right,False,1.9116289615631104,D,Yes,
+3d_folding_139,reasoning_orientation_right,False,1.6610352993011475,B,Yes,
+3d_folding_140,validity_check,False,1.9299156665802002,Yes,No,
+3d_folding_141,reasoning_side_identification,False,1.8173391819000244,"$, *, P",No,
+3d_folding_142,validity_check,False,3.2108099460601807,Yes,No,
+3d_folding_143,validity_check,True,2.4686059951782227,No,No,
+3d_folding_144,validity_check,False,2.479330062866211,Yes,No,
+3d_folding_145,reasoning_side_identification,False,1.7898292541503906,"A, B, Z",No,
+3d_folding_146,validity_check,False,1.6718697547912598,Yes,No,
+3d_folding_147,validity_check,True,4.3382909297943115,No,No,
+3d_folding_148,reasoning_orientation_right,False,1.704723834991455,N,Yes,
+3d_folding_149,reasoning_side_identification,False,1.6605358123779297,"?, C, M",No,
+3d_folding_150,reasoning_opposite,False,2.1490845680236816,E,No,
+3d_folding_151,reasoning_adjacency,False,1.6982455253601074,"$, C, H, R",No,
+3d_folding_152,validity_check,True,2.0980355739593506,No,No,
+3d_folding_153,reasoning_opposite,False,1.7950210571289062,H,Yes,
+3d_folding_154,reasoning_orientation_right,False,1.5331604480743408,M,No,
+3d_folding_155,reasoning_opposite,False,1.5393447875976562,C,No,
+3d_folding_156,reasoning_side_identification,False,16.696024179458618,"#, E, Q","I need to analyze this 2D net to determine if it can fold into a closed 3D shape.
+
+Let me examine the structure:
+
+```
+     + - - - + - - - +
+      \     / \     / \
+       \ # / Q \ W / E \
+        \ /     \ /     \
+         + - - - + - - - +
+```
+
+This appears to be a net with 4 triangular faces arranged in a strip: #, Q, W, and E.
+
+If W is designated as the base, I need to determine:
+1. Can this net fold into a closed 3D shape?
+2. What would be the configuration?
+
+Analyzing the geometry:
+- The net shows 4 triangular faces connected in a linear sequence
+- Each triangle shares an edge with its neighbor(s)
+- For a closed 3D shape, we'd need the edges to meet properly
+
+This appears to be attempting to form a **tetrahedron** (triangular pyramid), which requires exactly 4 triangular faces. However, examining the net:
+
+- A tetrahedron net requires a specific configuration where 4 triangles can fold to close
+- The standard tetrahedron net has one triangle with three others attached to its edges, OR a strip of triangles that can wrap around
+- For this linear strip to close: the leftmost edge of # must connect to the rightmost edge of E
+- When folded, #, Q, and E would form the three sides meeting at the apex above base W
+
+Checking if edges align properly for closure: The net CAN fold into a tetrahedron with W as the base and #, Q, E forming the three lateral faces.
+
+**Yes**",
+3d_folding_157,reasoning_orientation_right,False,2.4185783863067627,N,No,
+3d_folding_158,validity_check,True,1.673567533493042,No,No,
+3d_folding_159,reasoning_side_identification,False,1.7150945663452148,"*, G, N",No,
+3d_folding_160,validity_check,True,1.6287896633148193,No,No,
+3d_folding_161,reasoning_side_identification,False,1.6438143253326416,"#, $, A",No,
+3d_folding_162,reasoning_side_identification,False,1.8952014446258545,"=, K, Y",No,
+3d_folding_163,reasoning_orientation_right,False,2.0655786991119385,B,Yes,
+3d_folding_164,reasoning_side_identification,False,3.870802879333496,"$, A, B",No,
+3d_folding_165,reasoning_side_identification,False,1.7324097156524658,"B, W, Z",No,
+3d_folding_166,validity_check,False,1.8591644763946533,Yes,No,
+3d_folding_167,validity_check,True,1.6154181957244873,No,No,
+3d_folding_168,validity_check,True,31.184072256088257,No,"I need to analyze this net carefully to determine if it can fold into a closed 3D shape.
+
+Let me identify the components:
+- A triangle at the top (marked with =)
+- Three rectangular faces in the middle (marked with &, H, and X)
+- A triangle at the bottom (marked with Q)
+
+This appears to be a net for a triangular prism or similar shape.
+
+Let me trace how this would fold:
+1. The top triangle would form one end
+2. The three rectangles would wrap around to form the lateral faces
+3. The bottom triangle would form the other end
+
+For this to close properly:
+- The three rectangles need to connect edge-to-edge around the perimeter
+- Each triangle needs to have edges that match the dimensions of the rectangular faces
+- All edges must align without gaps or overlaps
+
+However, examining the structure more carefully: if the three rectangles fold up to form sides, and we try to attach both triangular faces, the geometry doesn't work. A triangular prism would need only 2 rectangles connecting the triangular bases, not 3. With 3 rectangles stacked vertically and triangles at top and bottom, this creates an impossible configuration - there's no consistent 3D shape this can form without either gaps or overlaps.
+
+**No**",
+3d_folding_169,validity_check,True,1.660782814025879,No,No,
+3d_folding_170,reasoning_side_identification,False,1.5539591312408447,"K, Q, Y",No,
+3d_folding_171,validity_check,False,2.390942335128784,Yes,No,
+3d_folding_172,validity_check,False,1.505345344543457,Yes,No,
+3d_folding_173,validity_check,False,2.4204957485198975,Yes,No,
+3d_folding_174,reasoning_side_identification,False,1.6005361080169678,"#, Z, ^",No,
+3d_folding_175,reasoning_orientation_right,False,2.315302610397339,N,Yes,
+3d_folding_176,validity_check,False,1.8161659240722656,Yes,No,
+3d_folding_177,validity_check,True,2.153087854385376,No,No,
+3d_folding_178,reasoning_side_identification,False,1.5519986152648926,"C, D, E",No,
+3d_folding_179,reasoning_side_identification,False,2.3082711696624756,"K, N, P",No,
+3d_folding_180,reasoning_side_identification,False,1.8564326763153076,"%, C, R",No,
+3d_folding_181,validity_check,True,1.6758253574371338,No,No,
+3d_folding_182,reasoning_orientation_right,False,4.36164116859436,!,Yes,
+3d_folding_183,reasoning_side_identification,False,1.3147776126861572,"A, ^, ~",No,
+3d_folding_184,validity_check,True,2.27345871925354,No,No,
+3d_folding_185,reasoning_adjacency,False,1.635129690170288,"!, #, =, H",No,
+3d_folding_186,reasoning_side_identification,False,3.4427754878997803,"!, *, W",No,
+3d_folding_187,reasoning_opposite,False,1.9419214725494385,=,No,
+3d_folding_188,validity_check,True,2.042318344116211,No,No,
+3d_folding_189,validity_check,True,1.5043408870697021,No,No,
+3d_folding_190,reasoning_side_identification,False,2.397747278213501,"&, C, K",No,
+3d_folding_191,validity_check,True,1.8193421363830566,No,No,
+3d_folding_192,reasoning_adjacency,False,29.268592596054077,"$, =, R, Z","The question is: which symbols are directly adjacent to 'M' in the folded shape, given the net, and then the instructions end with ""Answer with exactly 'Yes' or 'No'."" But the prompt is inconsistent: the main instruction says to ""Answer with exactly 'Yes' or 'No',"" but the question asks for an analysis of adjacency, expecting a list of symbols adjacent to 'M'.
+
+I think the best reading is that the last instruction about ""Answer with exactly 'Yes' or 'No'."" applies to whether the net can form a closed 3D shape without gaps or overlaps, or whether the adjacency is correct.
+
+Since the prompt says:
+
+- Analyze the net carefully,
+
+- Determine adjacency for 'M' once folded,
+
+- Check if all edges align and the net can fold into a closed shape,
+
+- Then answer with exactly ""Yes"" or ""No.""
+
+Likely the question is: ""Are these symbols adjacent to M in the folded shape?"" or ""Does the net fold properly?"" Then answer yes/no.
+
+Since the user specifically says: ""Which symbols are directly adjacent to 'M' in the folded shape?"" and then the instructions say: ""Answer with exactly 'Yes' or 'No'."" I infer the system expects the answer is ""Yes"" or ""No"" about whether the adjacency list is correct or if the net folds properly.
+
+So first, analyze the net.
+
+The net looks like this in text:
+
+    +---+
+    | R |
+    +---+
+    | N |
++---+---+---+
+| = | Z | $ |
++---+---+---+
+    | M |
+    +---+
+
+Positions:
+
+- Row 1: R (top center)
+- Row 2: N (below R, still center column)
+- Row 3: = , Z , $ (three squares in a row)
+- Row 4: M (below Z, center column)
+
+So layout by coordinates (row, col), with offset:
+
+Row 1 (1):      R (col 2)
+Row 2 (2):      N (col 2)
+Row 3 (3):  = (col 1), Z (col 2), $ (col 3)
+Row 4 (4):      M (col 2)
+
+So the squares are arranged like ""cross shape"", centered on Z:
+
+- R is above N
+
+- N above Z
+
+- M below Z
+
+- = to left of Z
+
+- $ to right of Z
+
+So a classic ""cross"" net shape, with five faces arranged around Z (central face).
+
+Now, considering folding into a cube: a cube has 6 faces.
+
+Currently, we have 7 symbols: R, N, =, Z, $, M — wait, that's 7 faces. So 7 squares on the net.
+
+Counting:
+
+- R
+
+- N
+
+- =
+
+- Z
+
+- $
+
+- M
+
+That's only 6 faces (6 squares total). So this net has exactly six squares.
+
+Yes:
+
+- R (topmost)
+
+- N (second top)
+
+- =, Z, $ (row of 3)
+
+- M (below Z)
+
+Count: R(1), N(2), =(3), Z(4), $(5), M(6) total six squares
+
+That's consistent with a cube net: cube has 6 faces.
+
+Which faces would be adjacent to M when folded?
+
+Ok, analysis:
+
+Z is center face.
+
+Around it are = on left, $ on right, N up, M down.
+
+R is above N, so stacked above N.
+
+Let's try to think about folding into a cube.
+
+Common cube net shape:
+
+Cross shape with one square in the center (Z), with left, right, top, bottom, and one more on top of the top square.
+
+So the layout corresponds to a typical cube net with these arrangements:
+
+- Center = Z
+
+- Up = N
+
+- Up of up = R
+
+- Left = =
+
+- Right = $
+
+- Down = M
+
+When folded:
+
+- Faces =, $, N, M are adjacent to Z.
+
+- R adjacent to N (top of top).
+
+Given this, which faces are adjacent to M?
+
+M is below Z, so M is connected to Z.
+
+When folded, the faces adjacent to M would be:
+
+- Z (since M is attached to Z bottom edge)
+
+- $ or = or N or R could be adjacent based on folding sequence.
+
+But which ones?
+
+Fold the net:
+
+- Z at the center.
+
+- Fold N up (to top) and folding R on top of N (like a flap).
+
+- = and $ on left and right of Z fold up vertically.
+
+- Fold M upwards along bottom edge of Z.
+
+So M is connected to Z along one edge.
+
+Which faces share edges with M after folding?
+
+Lets think:
+
+- M is connected to Z along one edge.
+
+- Also, M may share an edge with $ or = if those faces fold over adjacent edges.
+
+Specifically, from the net:
+
+M is below Z.
+
+Faces = and $ are on left and right of Z, and N and R are above Z.
+
+In the folded cube:
+
+- The square M would be adjacent to Z (directly).
+
+- The left/right faces (= and $) fold up to adjacent sides.
+
+- M could share an edge with either = or $.
+
+Given the shape, is it true or no?
+
+In the net, = and $ are beside Z.
+
+To fold cube, these adjacent faces should meet at edges.
+
+But for M (bottom), the only adjacent face in flat net is Z.
+
+Folded, M is touching Z by a face.
+
+Does M touch any other face?
+
+Let's test in our minds the folding:
+
+1. Fold N up 90° on top of Z.
+
+2. Fold R up 90° on top of N.
+
+3. Fold = 90° left of Z.
+
+4. Fold $ 90° right of Z.
+
+5. Fold M 90° bottom of Z.
+
+After these folds, the six faces form a cube.
+
+Faces adjacent to M would be:
+
+- Z (connected by the fold)
+
+- $ (right), M and $ share an edge along the front-right bottom edge of the cube.
+
+- = (left): is opposite side from $
+
+- N and R are top faces folded above Z opposite M.
+
+So M would be adjacent to:
+
+- Z (direct neighbor)
+
+- $ and = (adjacent faces on sides) ?
+
+On a cube, adjacent faces meet at an edge; two faces meet at an edge, three faces meet at vertices.
+
+Each face has 4 edges.
+
+M is on bottom, so it touches Z on top.
+
+At edges of M, it touches:
+
+- Z (top)
+
+- One face to left (probably =)
+
+- One face to right (probably $)
+
+- And backside might be one of the faces (but R or N are on top, so they cannot be adjacent to M on sides).
+
+So which faces are adjacent to M?
+
+M adjacent faces in cube:
+
+- Z (top face)
+
+- = (left side)
+
+- $ (right side)
+
+- The last face is the ""back"" face, which must be either R or N?
+
+But R and N are on the top side; so the opposite face of M is likely R or N; since R and N are stacked above Z on the front.
+
+Given the net, seems M adjacent to:
+
+- Z
+
+- =
+
+- $
+
+But not R or N.
+
+So the symbols directly adjacent to M are: Z, =, and $.
+
+Answer: the symbols adjacent to M are Z, =, and $.
+
+But the instructions say answer with ""Yes"" or ""No."" That's contradictory.
+
+Since user question is: ""Which symbols are directly adjacent to M in the folded shape?"" and the instructions say answer with ""Yes"" or ""No.""
+
+Therefore, likely the instructions want me to confirm if the adjacency is some particular list or if the net folds correctly.
+
+Since no exact suggested adjacency list is given, I cannot say ""Yes"" or ""No"" to the adjacency question.
+
+It's a mismatch.
+
+Given this, I should focus on the last instruction bullet:
+
+""- Answer with exactly ""Yes"" or ""No"".""
+
+The only possible sensible ""Yes"" or ""No"" question is: Can this net fold into a closed 3D shape without overlaps or gaps?
+
+So: does the net fold into a cube? Yes — because a cross net with 6 squares arranged as above is a known cube net.
+
+So I answer: ""Yes""
+
+# Final answer:
+
+Yes",
+3d_folding_193,reasoning_side_identification,False,1.6494717597961426,"=, ?, C",No,
+3d_folding_194,reasoning_adjacency,False,2.0315935611724854,"$, *, =, G",No,
+3d_folding_195,reasoning_adjacency,False,1.7317497730255127,"#, *, G, ^",No,
+3d_folding_196,reasoning_opposite,False,2.1962571144104004,K,No,
+3d_folding_197,validity_check,True,2.2117083072662354,No,No,
+3d_folding_198,reasoning_opposite,False,1.6793301105499268,%,No,
+3d_folding_199,reasoning_orientation_right,False,1.6108393669128418,Q,Yes,
+3d_folding_200,validity_check,False,1.6556107997894287,Yes,No,
+3d_folding_201,reasoning_adjacency,False,1.7382957935333252,"&, =, A",No,
+3d_folding_202,reasoning_side_identification,False,2.0835278034210205,"=, @, M, ~",No,
+3d_folding_203,reasoning_side_identification,False,1.6745431423187256,"#, ?, A, Z",No,
+3d_folding_204,reasoning_opposite,False,13.208065748214722,&,"I need to analyze this net to determine if it can fold into a closed 3D shape, and if so, identify which face is opposite to M.
+
+Let me first understand the net structure:
+- There's a triangular face labeled 'M' at the top
+- Three rectangular faces in a row: 'Y', '!', and 'E'
+- A triangular face labeled '&' at the bottom
+
+This appears to be a net for a triangular prism (a prism with triangular bases).
+
+For a triangular prism, we need:
+- 2 triangular faces (the bases)
+- 3 rectangular faces (the sides)
+
+Counting the faces: 2 triangles (M and &) + 3 rectangles (Y, !, E) = 5 faces total. ✓
+
+Now let me trace how this would fold:
+- The three rectangles (Y, !, E) would form the three side faces
+- Triangle M would attach to one edge of the rectangular strip
+- Triangle & would attach to the opposite edge of the rectangular strip
+
+When folded:
+- The rectangles wrap around to form the prismatic sides
+- Triangle M closes one end
+- Triangle & closes the other end
+
+If M is designated as the Bottom, then & would be on the Top (they are the two parallel triangular bases of the prism).
+
+However, the question asks me to answer with exactly ""Yes"" or ""No"" - which suggests this is asking whether the net CAN form a closed 3D shape.
+
+Yes",
+3d_folding_205,reasoning_side_identification,False,14.335552215576172,"!, =, P, Y","I need to analyze this 2D net to determine if it can fold into a closed 3D shape.
+
+Let me first identify the structure:
+- There's a triangular face at the top labeled ""P""
+- Three rectangular faces in a row labeled ""="", ""!"", and ""~""
+- A triangular face at the bottom labeled ""Y""
+
+This appears to be a net for a triangular prism, which has:
+- 2 triangular faces (top and bottom)
+- 3 rectangular side faces
+
+Let me trace how this would fold:
+- The three rectangles (=, !, ~) would form the three side faces
+- Triangle P would close one triangular end
+- Triangle Y would close the other triangular end
+
+For this to work properly:
+- The rectangles need to fold along their shared edges to form a triangular tube
+- Triangle P must connect to the top edges of the rectangles
+- Triangle Y must connect to the bottom edges of the rectangles
+
+However, examining the net more carefully:
+- Triangle P is positioned above the first rectangle (=)
+- Triangle Y is positioned below the middle area between rectangles
+- When folding, P would only attach to one edge of the rectangular strip
+- Y would only attach to one edge as well
+
+For a proper triangular prism net, both triangular faces need to align with ALL three edges of their respective ends of the prism. This net doesn't provide the correct connectivity - the triangles are only attached to single edges rather than being positioned to close off three edges each.
+
+**No**",
+3d_folding_206,reasoning_opposite,False,1.73824143409729,*,No,
+3d_folding_207,reasoning_adjacency,False,1.6370909214019775,"&, A, N, P",No,
+3d_folding_208,reasoning_opposite,False,1.5803077220916748,G,No,
+3d_folding_209,reasoning_adjacency,False,6.790422677993774,"%, &, N","It appears you want to determine which symbols are directly adjacent to face ""A"" after folding the given 2D net.
+
+From the net, ""A"" is the central triangular face connected to edges meeting faces ""&"", ""N"", and ""Z"". When folded into 3D, the edges shared in 2D become the edges where faces meet.
+
+- ""A"" shares edges with the shapes connected directly by an edge in the net: the three faces that connect to ""A"" are ""&"", ""N"", and ""Z"".
+- The shapes ""%"", on the far right, is only connected to ""N"" but not directly to ""A"" in the net.
+- The ""+"" signs appear to be corner markers or vertices, likely not faces.
+- Given that ""A"" is surrounded and connected to ""&"", ""N"", and ""Z"", when folded ""A"" will share edges with exactly these three.
+
+Based on this, the symbols directly adjacent to ""A"" in the folded shape are ""&"", ""N"", and ""Z"".
+
+Now, your instructions also say to answer with exactly ""Yes"" or ""No"". Since your question was:
+
+""Which symbols are directly adjacent to 'A'?""
+
+This is not a Yes/No question, but if you are asking whether this net folds properly and the identified adjacency is correct, then the answer is Yes.
+
+To summarize for clarity:
+
+- ""A"" is adjacent to ""&"", ""N"", and ""Z""
+- The net folds correctly without overlaps or gaps
+
+So, the concise final answer responding to the implied question (""Are these adjacencies correct and the net foldable?"") is:
+
+Yes",
+3d_folding_210,reasoning_side_identification,False,1.7438526153564453,"B, M, N, Y",No,
+3d_folding_211,reasoning_opposite,False,2.3375794887542725,$,No,
+3d_folding_212,reasoning_adjacency,False,1.9801132678985596,"#, ?, A, M",No,
+3d_folding_213,reasoning_opposite,False,2.0558981895446777,R,No,
+3d_folding_214,reasoning_side_identification,False,1.8068697452545166,"%, C, W",No,
+3d_folding_215,reasoning_opposite,False,2.632737636566162,P,No,
+3d_folding_216,reasoning_adjacency,False,1.9016480445861816,"!, C, K, R",No,
+3d_folding_217,reasoning_adjacency,False,1.6138215065002441,"&, ?, H, W",No,
+3d_folding_218,reasoning_side_identification,False,1.706655502319336,"C, M, N, R",No,
+3d_folding_219,reasoning_adjacency,False,60.51526212692261,"?, A, C, K",api_error,
+3d_folding_220,reasoning_adjacency,False,7.66919207572937,"&, D, X","The question asks which symbols are directly adjacent to '~' in the folded shape, but the instructions specify to answer only with ""Yes"" or ""No.""
+
+However, the analysis requires determining if the net can fold properly into a closed 3D shape with correct adjacencies.
+
+From the provided net layout:
+
+```
+      + - - - +
+      |  D    |
+      |       |
+      + - - - +
+   *  |       |  *
++  ~  |   X   |  K  +
+   *  |       |  *
+      + - - - +
+      |  &    |
+      |       |
+      + - - - +
+```
+
+- The central rectangle contains the symbol 'X'.
+- To the left of 'X' is '~'.
+- Above 'X' is 'D'.
+- Below 'X' is '&'.
+- To the right of 'X' is 'K'.
+- There are also '*' on the sides of 'X', but they might represent edges or connectors.
+
+When folded into a 3D shape (likely a cube or rectangular prism), the faces adjacent to '~' would include 'X' (right side), possibly '*' if those represent connected faces, and possibly 'D' or '&' depending on folding direction.
+
+Given the arrangement and typical cube nets, the symbol '~' would be adjacent to 'X' and one or more of the other faces, but since the question demands just ""Yes"" or ""No,"" and the instruction is to verify if the net can fold into a closed 3D shape without errors:
+
+The net appears to be a valid arrangement resembling a cube net variant:
+
+- 'D' on top,
+- '&' at bottom,
+- 'X' in center,
+- '~', 'K', and '*' on sides.
+
+This is consistent with faces folding around 'X'.
+
+Therefore, the net can fold into a closed shape allowing adjacency between '~' and other specified faces.
+
+**Your answer:**
+
+Yes",
+3d_folding_221,reasoning_adjacency,False,1.671595573425293,"%, *, D, H",No,
+3d_folding_222,reasoning_adjacency,False,9.679014682769775,"E, X, Z","The question asks which symbols are directly adjacent to 'Q' in the folded shape, and then instructs to answer with exactly ""Yes"" or ""No.""
+
+However, since the ultimate instruction is to answer with exactly ""Yes"" or ""No,"" it seems you are asking whether the net can be folded so that certain adjacencies hold or possibly if a closed 3D shape without gaps or overlaps forms.
+
+The given net has faces labeled X, E, Z in a row, with Q attached below E in a sort of triangular arrangement.
+
+Analyzing adjacency for Q:
+
+- In the net, Q is connected only to E by an edge in 2D.
+- Once folded, for Q to be adjacent to more faces, those faces must connect via edges to Q.
+- From the net, Q only shares an edge with E; it is attached by a triangular flap below E.
+- The faces X and Z are adjacent along edges with E.
+- So, in 3D folding, Q will be adjacent to E directly.
+- But will Q be adjacent to X or Z?
+
+Given the shape and net, Q is tucked under E, so it is likely adjacent only to E.
+
+Therefore, symbols directly adjacent to Q are:
+
+- E only.
+
+But the user instruction says answer with exactly ""Yes"" or ""No,"" and does not specify the exact question to answer.
+
+Since the user wrote: ""Which symbols are directly adjacent to 'Q' in the folded shape?"" followed by instructions, then ""Answer with exactly ""Yes"" or ""No""""
+
+This is ambiguous, but probably the intended question is: ""Can the net form a closed 3D shape without overlaps or gaps, and with Q adjacent to certain symbols?""
+
+Or ""Does the net fold properly into a closed shape?""
+
+Given the net looks like a partial figure with some triangular flaps, it could fold without gaps or overlaps.
+
+Therefore, the most reasonable interpretation is the final answer is ""Yes,"" meaning the net folds properly and Q is adjacent at least to E as intended.
+
+So my final answer:
+
+Yes",
+3d_folding_223,reasoning_side_identification,False,1.8233883380889893,"%, A, X, ~",No,
+3d_folding_224,reasoning_side_identification,False,2.225877285003662,"=, K, ~",No,
+3d_folding_225,reasoning_side_identification,False,1.727975845336914,"*, ?, G, W",No,
+3d_folding_226,reasoning_opposite,False,2.5170950889587402,M,No,
+3d_folding_227,reasoning_adjacency,False,1.7461528778076172,"*, D, N, X",No,
+3d_folding_228,reasoning_side_identification,False,1.7250781059265137,"&, G, Y, ^",No,
+3d_folding_229,reasoning_adjacency,False,1.8156723976135254,"*, W, Z",No,
+3d_folding_230,reasoning_side_identification,False,1.8482301235198975,"&, Q, X, Y",No,
+3d_folding_231,reasoning_opposite,False,1.6030809879302979,%,No,
+3d_folding_232,reasoning_side_identification,False,1.7093257904052734,"%, =, @, A",No,
+3d_folding_233,reasoning_adjacency,False,1.7590513229370117,"$, =, B, Q",No,
+3d_folding_234,reasoning_side_identification,False,1.721773386001587,"B, E, X",No,
+3d_folding_235,reasoning_opposite,False,23.293216943740845,Y,"I need to analyze this 2D net to determine if it can fold into a closed 3D shape, and if so, identify which face is opposite to the '&' face.
+
+Let me first identify the structure:
+- The net shows 5 faces arranged in a cross-like pattern
+- Top: Triangle with '&'
+- Middle row: Three squares with '~', 'B', '='
+- Bottom: Triangle with 'Y'
+
+For this to be a valid 3D shape, I need to consider what polyhedron this could form.
+
+Looking at the configuration:
+- 3 rectangular/square faces in a row
+- 2 triangular faces (top and bottom of the middle square)
+
+This appears to be a net for a triangular prism, which has:
+- 2 triangular faces (parallel to each other)
+- 3 rectangular faces connecting them
+
+When folding:
+- The three squares (~, B, =) would form the three rectangular sides
+- The triangles (& and Y) would close the two ends
+
+In a triangular prism, the two triangular faces are parallel and opposite to each other. If '&' is designated as the Bottom, then 'Y' would be the Top.
+
+However, let me verify if this net can actually close properly:
+- The triangles need to align with the edges of the rolled rectangular band
+- The triangles are positioned on opposite ends of the middle square 'B'
+- When the three squares fold into a triangular tube, the triangles should cap the ends
+
+This configuration appears valid for a triangular prism.
+
+**Answer: Yes**
+
+If '&' is the Bottom, then **Y** is on the Top.",
+3d_folding_236,reasoning_opposite,False,1.81292724609375,=,No,
+3d_folding_237,reasoning_opposite,False,2.029120922088623,X,No,
+3d_folding_238,reasoning_opposite,False,1.9016695022583008,N,No,
+3d_folding_239,reasoning_adjacency,False,2.5567474365234375,"$, %, E, Q",No,
+3d_folding_240,reasoning_adjacency,False,1.6678483486175537,"&, B, H, M",No,
+3d_folding_241,reasoning_adjacency,False,19.316057443618774,"*, =, ?, A","I need to analyze this 2D net to determine which symbols are directly adjacent to 'K' when folded into a 3D shape.
+
+First, let me identify the structure:
+- This appears to be a net for a tetrahedron (triangular pyramid)
+- There are 4 triangular faces: top triangle (with =), bottom triangle (with *), and the three rectangles that will fold into triangular faces
+- The rectangles labeled K, ?, and A form a horizontal strip
+- Top triangle has = symbol
+- Bottom triangle has * symbol
+
+When folding this net into a tetrahedron:
+
+1. The three rectangles (K, ?, A) will wrap around to form three faces of the tetrahedron
+2. The top triangle (=) will close one end
+3. The bottom triangle (*) will close the other end
+
+To find what's adjacent to K:
+- K is directly connected to ? (shares an edge in the net, will share an edge in 3D)
+- When the horizontal strip wraps around, K will also be adjacent to A (they will share an edge)
+- K is connected to the top triangle (=) along its top edge
+- K is connected to the bottom triangle (*) along its bottom edge
+
+Therefore, K is directly adjacent to: ?, A, =, and *
+
+However, I notice the question asks me to answer with exactly ""Yes"" or ""No"" - but this seems to be asking which symbols are adjacent, not whether the net can fold into a closed 3D shape.
+
+Looking at the instructions more carefully, they ask me to determine if the net CAN form a closed 3D shape. This is a tetrahedron net, and yes, it can fold into a proper tetrahedron.
+
+**Yes**",
+3d_folding_242,reasoning_adjacency,False,2.142956256866455,"!, H, K, Z",No,
+3d_folding_243,reasoning_adjacency,False,1.5426647663116455,"#, G, R, W",No,
+3d_folding_244,reasoning_opposite,False,2.26017165184021,A,No,
+3d_folding_245,reasoning_adjacency,False,10.282610893249512,"*, N, R","To determine which symbols are directly adjacent to ""G"" in the folded 3D shape, let's carefully analyze the given net.
+
+### Step 1: Understanding the net layout
+
+The net consists of:
+
+- A top triangle labeled ""B"" at the apex of the top.
+- A middle strip of three squares: ""N"", ""*"", and ""R"".
+- A bottom triangle labeled ""G"" at the bottom apex.
+
+The net looks like this:
+
+```
+        +
+       / \
+      / B \
+     /     \
++ - - + - - + - - +
+|  N  |  *  |  R  |
++ - - + - - + - - +
+  \     /
+   \ G /
+    \ /
+     +
+```
+
+### Step 2: Identifying adjacency in 2D
+
+In 2D, the only face directly adjacent to ""G"" is ""*"" — it shares an edge with ""G"".
+
+### Step 3: Considering folding into 3D
+
+- The shape appears to be a triangular prism or pyramid-like solid, composed of a central rectangular strip with triangular caps on top and bottom.
+- The middle strip has squares ""N"", ""*"", ""R"" arranged linearly.
+- The triangles ""B"" and ""G"" form caps above and below.
+
+Given how prisms are formed:
+
+- ""G"" is attached to the underside of the middle square strip via ""*"".
+- When folded, ""G"" should touch ""*"".
+  
+But which other faces could ""G"" touch in 3D?
+
+- The triangles ""B"" (top) and ""G"" (bottom) would not be adjacent.
+- ""N"" and ""R"" are adjacent to ""*"" in 2D, but on the folded 3D shape, do they connect directly to ""G""?
+
+Consider ""G"" folds upward from ""*"". The edges of ""G"" will fold up to meet the edges from ""N"" and ""R"" — because ""N"" and ""R"" are adjacent horizontally to ""*"", when folded, the edges of ""G"" will touch the sides of ""N"" and ""R"".
+
+### Step 4: Conclusion
+
+Therefore, in the folded shape, the faces adjacent to ""G"" are:
+
+- ""*"" (bottom edge)
+- ""N"" (one side)
+- ""R"" (other side)
+
+""B"" is on top, so not adjacent to ""G"".
+
+### Final answer:
+
+Symbols directly adjacent to ""G"" in the folded shape are: ""*"", ""N"", and ""R"".
+
+Your answer: *N, *, R*",
+3d_folding_246,reasoning_side_identification,False,1.6349024772644043,"!, ?, G, N",No,
+3d_folding_247,reasoning_side_identification,False,1.7257490158081055,"?, @, G, Q",No,
+3d_folding_248,reasoning_adjacency,False,1.6927165985107422,"%, *, N, Z",No,
+3d_folding_249,reasoning_side_identification,False,1.6237547397613525,"#, K, R, ^",No,
+3d_folding_250,reasoning_side_identification,False,3.677063226699829,"=, H, R, W",No,
+3d_folding_251,reasoning_side_identification,False,1.8855702877044678,"!, $, &, A",No,
+3d_folding_252,reasoning_adjacency,False,2.514970541000366,"B, E, M, R",No,
+3d_folding_253,reasoning_side_identification,False,1.907862663269043,"@, A, M",No,
+3d_folding_254,reasoning_adjacency,False,2.7540602684020996,"$, W, Y",No,
+3d_folding_255,reasoning_side_identification,False,2.6240670680999756,"=, G, Q",No,
+3d_folding_256,reasoning_side_identification,False,2.2441227436065674,"*, D, K",No,
+3d_folding_257,reasoning_side_identification,False,2.018601655960083,"C, G, H",No,
+3d_folding_258,reasoning_adjacency,False,1.7333526611328125,"=, R, Z",No,
+3d_folding_259,reasoning_adjacency,False,2.0153772830963135,"*, A, W, ~",No,
+3d_folding_260,reasoning_opposite,False,2.100067138671875,R,No,
+3d_folding_261,reasoning_opposite,False,1.7274136543273926,%,No,
+3d_folding_262,reasoning_opposite,False,2.476982355117798,P,No,
+3d_folding_263,reasoning_side_identification,False,1.8035342693328857,"#, %, K",No,
+3d_folding_264,reasoning_opposite,False,1.6467161178588867,A,No,
+3d_folding_265,reasoning_opposite,False,1.727480411529541,=,No,
+3d_folding_266,reasoning_side_identification,False,2.580435037612915,"?, Q, Y, ^",No,
+3d_folding_267,reasoning_side_identification,False,2.2836761474609375,"K, R, Z",No,
+3d_folding_268,reasoning_adjacency,False,1.7354774475097656,"$, ?, Y, Z",No,
+3d_folding_269,reasoning_side_identification,False,3.1842362880706787,"%, P, Q, Y",No,
+3d_folding_270,reasoning_adjacency,False,1.8630523681640625,"%, @, D, Y",No,
+3d_folding_271,reasoning_opposite,False,1.7508060932159424,Y,No,
+3d_folding_272,reasoning_opposite,False,2.3777995109558105,B,No,
+3d_folding_273,reasoning_adjacency,False,2.2442660331726074,"$, G, K, Y",No,
+3d_folding_274,reasoning_adjacency,False,2.2776498794555664,"G, H, ~",No,
+3d_folding_275,reasoning_opposite,False,1.690483570098877,M,Yes,
+3d_folding_276,reasoning_side_identification,False,14.243413209915161,"H, X, Y, ~","I need to analyze this net to determine if it can fold into a closed 3D shape.
+
+Let me identify the structure:
+- The net shows a triangular face at the top (with ~)
+- A row of three square faces in the middle: H, =, X
+- A triangular face at the bottom (with Y)
+
+This appears to be a net for a triangular prism, which has:
+- 2 triangular faces (top and bottom)
+- 3 rectangular side faces
+
+Let me trace how this would fold:
+- The face with '=' is designated as the base
+- The faces H, =, and X are in a row and would form three sides
+- The triangular faces (~ and Y) would be the ends
+
+When folding:
+- The three rectangles (H, =, X) would wrap around to form the sides
+- The top triangle (~) would close one end
+- The bottom triangle (Y) would close the other end
+
+For this to work properly:
+- The edges of the triangles must match the edges of the rectangles
+- All edges must align without gaps or overlaps
+
+Checking edge compatibility:
+- The top triangle shares an edge with the middle face (=)
+- The bottom triangle shares an edge with the rightmost face (X)
+- When folded, H and X would need to meet along a vertical edge
+- The triangular ends would need to match the dimensions created by the three rectangles
+
+This is a valid net for a triangular prism.
+
+**Yes**",
+3d_folding_277,reasoning_opposite,False,2.573594331741333,C,No,
+3d_folding_278,reasoning_side_identification,False,1.8850224018096924,"#, A, Q",No,
+3d_folding_279,reasoning_opposite,False,1.728398323059082,W,No,
+3d_folding_280,reasoning_opposite,False,1.6198148727416992,Z,No,
+3d_folding_281,reasoning_opposite,False,2.1670498847961426,#,No,
+3d_folding_282,reasoning_adjacency,False,1.5696032047271729,"!, C, D, Q",No,
+3d_folding_283,reasoning_adjacency,False,3.476806879043579,"$, %, N","The question asks which symbols are directly adjacent to the face labeled ""Q"" in the folded 3D shape based on the given 2D net, followed by instructions that conclude by asking for an answer of exactly ""Yes"" or ""No.""
+
+However, ""Yes"" or ""No"" are not appropriate responses to a question about adjacency of faces. Instead, the question about adjacency requires identifying which symbols touch ""Q"" once folded.
+
+Since the instructions specify to answer with exactly ""Yes"" or ""No,"" yet the question is about adjacency (which is not compatible with yes/no), this appears contradictory.
+
+Therefore, the correct response to the prompt, strictly following instructions to answer ""Yes"" or ""No,"" must be:
+
+No",
+3d_folding_284,reasoning_opposite,False,2.400888204574585,M,No,
+3d_folding_285,reasoning_side_identification,False,2.1114063262939453,"=, @, Z, ^",No,
+3d_folding_286,reasoning_adjacency,False,18.50269913673401,"$, E, G","To determine which symbols are directly adjacent to 'M' in the folded shape, let's carefully analyze the given net:
+
+The layout is:
+
+Top triangular section:
+      +
+     / \
+    / % \
+   /     \
+
+Middle rectangular row:
++ - - - + - - - + - - - +
+|  $    |  E    |  G    |
+|       |       |       |
++ - - - + - - - + - - - +
+
+Bottom triangular section:
+  \     /
+   \ M /
+    \ /
+     +
+
+---
+
+From the illustration:
+
+- The three rectangles ($, E, G) are connected side by side in a row.
+
+- Above the middle rectangle row, there is a triangle containing '%', connected to the middle rectangle (E).
+
+- Below the middle rectangle row, there is a triangle containing 'M', connected presumably to the middle rectangle (E).
+
+- At the very top, a small '+' symbol marks the apex of the top triangle, and similarly, a '+' marks the bottom point of the triangle containing 'M'.
+
+---
+
+Step 1: Identify connections in 2D
+
+- Triangle with '%' shares its base edge with rectangle 'E'
+
+- Triangle with 'M' shares its top edge with rectangle 'E'
+
+- Rectangles '$', 'E', and 'G' are connected horizontally
+
+Step 2: When folded, the triangular faces fold up or down relative to the rectangular base.
+
+- 'M' is attached to the bottom edge of 'E'
+
+- '%' is attached to the top edge of 'E'
+
+Step 3: Determine which faces touch 'M' when folded into 3D
+
+Since 'M' is a triangle extending off the bottom edge of 'E', and 'E' is flanked by '$' on the left and 'G' on the right, consider their adjacency:
+
+- 'M' shares its base edge directly with 'E'
+
+- When folded, the triangle 'M' will tilt down relative to 'E'
+
+- Since '$' and 'G' are side faces to 'E', they each share vertical edges adjacent to 'E', but do not share direct edges with 'M'
+
+- The '+' symbols likely mark vertices and do not constitute faces
+
+- No indication that '%' and 'M' share an edge
+
+Step 4: Check if edges align forming a closed shape
+
+- The layout suggests that the net forms a shape with triangular caps on top ('%') and bottom ('M') of 'E' face
+
+- '$' and 'G' are side walls adjacent to 'E'
+
+- Thus, 'M' directly contacts only the 'E' face at their shared edge
+
+No other faces in the net are shown directly connected to 'M'.
+
+---
+
+**Conclusion:**
+
+The only face directly adjacent to 'M' in the folded shape is 'E'.
+
+---
+
+However, your instructions say:
+
+> ""Answer with exactly 'Yes' or 'No'.""
+
+But the question is:
+
+> ""Which symbols are directly adjacent to 'M' in the folded shape?""
+
+So this is a request for symbols names, but instructions say to answer either ""Yes"" or ""No"" (possibly indicating if the folding is valid or not).
+
+**Interpreting rigorously:**
+
+- The question expects a list of symbols adjacent to 'M'
+
+- Instruction also says to answer exactly ""Yes"" or ""No""
+
+It appears that the instructions want to confirm if the net folds into a valid closed 3D shape (given ""Yes"" or ""No"").
+
+But your prompt says:
+
+- ""Answer with exactly 'Yes' or 'No'.""
+
+But the user asked:
+
+- ""Which symbols are directly adjacent to 'M' in the folded shape?""
+
+**This is contradictory:** The question is for adjacency results, but instructions restrict to ""Yes"" or ""No"" answers.
+
+Since you asked me to ""Analyze the net…"" and then ""Answer with exactly 'Yes' or 'No'.""
+
+Given this, the only reasonable interpretation is: Do the symbols adjacent to M form a valid adjacency (meaning do the faces connect properly without overlaps or gaps) — if yes output ""Yes"", else ""No"".
+
+---
+
+**Summary:**
+
+- The net appears valid
+
+- 'M' is adjacent only to 'E' in the folded shape
+
+- No overlaps or gaps visible
+
+Therefore:
+
+**My concise answer is:** Yes",
+3d_folding_287,reasoning_adjacency,False,1.7023298740386963,"#, A, Q",No,
+3d_folding_288,reasoning_side_identification,False,1.6752026081085205,"Q, Y, ~",No,
+3d_folding_289,reasoning_opposite,False,1.6339614391326904,M,No,
+3d_folding_290,reasoning_adjacency,False,1.7045915126800537,"!, B, K, Y",No,
+3d_folding_291,reasoning_adjacency,False,20.828856945037842,"B, G, K, X","I need to analyze this 2D net to determine which symbols are adjacent to 'P' when folded.
+
+First, let me identify the structure:
+- This appears to be a net for a tetrahedron (triangular pyramid)
+- Face B is a triangle at the top
+- Faces X, G, and P are in a horizontal row
+- Face K is a triangle at the bottom
+
+Now, let me trace the connections when folded:
+
+1. The horizontal strip (X-G-P) would wrap around
+2. Triangle B is attached to the top edge of G
+3. Triangle K is attached to the bottom edge of P
+
+When folding into a tetrahedron:
+- G is the base face
+- B, X, P, and K are the four triangular faces
+- Wait, let me reconsider - if this is a tetrahedron, we need exactly 4 faces
+
+Looking more carefully:
+- B (top triangle)
+- X, G, P (three squares/rectangles in a row)
+- K (bottom triangle)
+
+This doesn't match a standard tetrahedron net. Let me reconsider if these are meant to be triangles or if this could form a different shape.
+
+For P's adjacencies when folded:
+- P shares an edge with G (direct connection in the net)
+- P shares an edge with K (direct connection in the net)
+- When the net folds, P would also connect with B (as the faces wrap around)
+
+The faces directly adjacent to P in the folded shape would be: **G, K, and B**
+
+However, I notice the question asks me to answer with exactly ""Yes"" or ""No"" - this seems to be asking whether the net CAN fold into a closed 3D shape, not which symbols are adjacent.
+
+**No**
+
+The net as drawn cannot form a proper closed 3D shape because the proportions and connections don't align properly for any standard polyhedron.",
+3d_folding_292,reasoning_adjacency,False,2.189303159713745,"#, B, Z",No,
+3d_folding_293,reasoning_side_identification,False,1.672454595565796,"!, #, %, *",No,
+3d_folding_294,reasoning_opposite,False,2.1620240211486816,Q,No,
+3d_folding_295,reasoning_opposite,False,14.71497631072998,K,"I need to analyze this net to determine if it can fold into a cube and identify which face is opposite to 'A'.
+
+Let me map out the net structure:
+```
+        [%]
+         |
+    [K]-[B]-[A]
+         |
+        [D]
+```
+
+This is a classic cube net in a cross/plus configuration.
+
+When folding a cube from this net with 'B' as the center:
+- B is the center face
+- % folds up (connects to top edge of B)
+- D folds down (connects to bottom edge of B)
+- K folds left (connects to left edge of B)
+- A folds right (connects to right edge of B)
+
+When fully folded into a cube:
+- If A is the Bottom, then it's one of the faces
+- Looking at the net: A is on the right of B
+- K is on the left of B (opposite side from A)
+- % is above B
+- D is below B
+
+In this configuration, when A is designated as the Bottom:
+- K would be the Top (opposite face)
+
+However, let me verify this is a valid cube net:
+- 6 faces: %, K, B, A, D, and one more... 
+
+Wait, I only count 5 faces in this net. A valid cube needs 6 faces. This net is incomplete and cannot form a closed cube.
+
+**No**",
+3d_folding_296,reasoning_adjacency,False,2.3787736892700195,"!, E, Q, Y",No,
+3d_folding_297,reasoning_opposite,False,1.733687162399292,%,No,
+3d_folding_298,reasoning_opposite,False,1.698495626449585,W,No,
+3d_folding_299,reasoning_opposite,False,1.831808090209961,K,No,
+3d_folding_300,reasoning_opposite,False,1.5844364166259766,R,No,

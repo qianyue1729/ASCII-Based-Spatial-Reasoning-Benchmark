@@ -1,0 +1,462 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_data_d1_0,peak_label,False,60.50762581825256,"W4, W6''",api_error,
+ascii_data_d1_1,peak_label,False,60.53175115585327,W3',api_error,
+ascii_data_d1_2,peak_label,False,60.53346228599548,Dec,api_error,
+ascii_data_d1_3,peak_label,False,60.61474418640137,"2020', 2021'",api_error,
+ascii_data_d1_4,peak_label,False,60.534136056900024,2024',api_error,
+ascii_data_d1_5,peak_label,False,60.533472776412964,"2024, 2020'",api_error,
+ascii_data_d1_6,peak_label,False,60.53255534172058,"2022', 2023'",api_error,
+ascii_data_d1_7,peak_label,False,60.53399205207825,2020',api_error,
+ascii_data_d1_8,peak_label,True,41.550573110580444,"W1'', W2''","W1'', W2''
+
+The ASCII chart is a scatter plot with data points marked by `*`, plotted against a Y-axis scaled from 0 to 161 and an X-axis with 14 categorical labels (W1 through W6, W1' through W6', W1'', W2'').
+
+Data points are clustered as follows:
+- Y ≈ 46: three points aligned under W1, W2, W3
+- Y ≈ 69: three points aligned under W4, W5, W6
+- Y ≈ 92: three points aligned under W1', W2', W3'
+- Y ≈ 138: three points aligned under W4', W5', W6'
+- Y ≈ 161: two points aligned under W1'', W2''
+
+No data points appear on any higher row or above the 161 line. The two points at the 161 level are the maximum value on the chart and correspond exactly to the rightmost labels W1'' and W2''.",
+ascii_data_d1_9,peak_label,False,60.53547763824463,Q3'',api_error,
+ascii_data_d1_10,peak_label,False,60.55218529701233,W3,api_error,
+ascii_data_d1_11,peak_label,True,56.94250273704529,Q3,"Q3
+
+The ASCII chart is a scatter plot with one data point (*) per x-axis label, positioned at fixed, evenly spaced columns corresponding to the eight quarters (Q3, Q4, Q1, Q2, Q3', Q4', Q1', Q2').
+
+The y-axis is linear with equal intervals of 19 units (152 → 133 → 114 → 95 → 76 → 57 → 38 → 19 → 0). Each * aligns precisely with one of these horizontal levels:
+
+- Q3: 152
+- Q4: 114
+- Q1: 95
+- Q2: 57
+- Q3': 38
+- Q4': 57
+- Q1': 95
+- Q2': 114
+
+The maximum value is 152, occurring uniquely at the leftmost data point, which corresponds to the x-axis label **Q3**. No other point reaches or exceeds this level.",
+ascii_data_d1_12,peak_label,False,60.478721618652344,"Jan, Feb, Mar, Sep, Oct",api_error,
+ascii_data_d1_13,peak_label,False,60.53393363952637,Mar,api_error,
+ascii_data_d1_14,peak_label,False,60.53781700134277,2024',api_error,
+ascii_data_d1_15,peak_label,False,61.38991189002991,"W6'', W1''",api_error,
+ascii_data_d1_16,peak_label,False,60.52867579460144,2025,api_error,
+ascii_data_d1_17,peak_label,False,60.53675603866577,"Q4, Q4'''",api_error,
+ascii_data_d1_18,peak_label,False,60.478702545166016,2024',api_error,
+ascii_data_d1_19,peak_label,False,60.53190755844116,Q3,api_error,
+ascii_data_d1_20,peak_label,False,60.60144257545471,Q3''',api_error,
+ascii_data_d1_21,peak_label,False,60.536372423172,Q3,api_error,
+ascii_data_d1_22,peak_label,False,60.53366255760193,"Tue, Wed', Thu'",api_error,
+ascii_data_d1_23,peak_label,False,60.48095178604126,"Apr, Nov, Dec",api_error,
+ascii_data_d1_24,peak_label,False,60.534688234329224,"Q3, Q3''",api_error,
+ascii_data_d1_25,peak_label,False,60.397717237472534,"Q1, Q4'', Q1''",api_error,
+ascii_data_d1_26,peak_label,False,60.53515291213989,"2021, 2022, 2023, 2021'",api_error,
+ascii_data_d1_27,peak_label,False,60.53281331062317,W3',api_error,
+ascii_data_d1_28,peak_label,False,60.42108774185181,"Jan, Feb",api_error,
+ascii_data_d1_29,peak_label,False,60.41802382469177,Feb,api_error,
+ascii_data_d1_30,peak_label,False,60.534634590148926,Jun,api_error,
+ascii_data_d1_31,peak_label,False,60.64433002471924,"2019', 2020', 2021', 2022'",api_error,
+ascii_data_d1_32,peak_label,False,60.49549722671509,Feb,api_error,
+ascii_data_d1_33,peak_label,False,60.53220057487488,"W3', W4'",api_error,
+ascii_data_d1_34,peak_label,False,60.5333948135376,"Feb, Mar, Apr",api_error,
+ascii_data_d1_35,peak_label,False,60.42208766937256,Wed',api_error,
+ascii_data_d1_36,peak_label,False,60.53615069389343,"Tue, Tue'",api_error,
+ascii_data_d1_37,peak_label,False,60.531641483306885,Sun',api_error,
+ascii_data_d1_38,peak_label,False,60.53131723403931,"Q3, Q3''",api_error,
+ascii_data_d1_39,peak_label,False,60.5342583656311,Tue',api_error,
+ascii_data_d1_40,peak_label,False,60.533531188964844,"Mon, Sun'",api_error,
+ascii_data_d1_41,peak_label,False,60.49419093132019,"2020, 2020'",api_error,
+ascii_data_d1_42,peak_label,False,60.4210319519043,Jun,api_error,
+ascii_data_d1_43,peak_label,False,60.42014217376709,"2020', 2021'",api_error,
+ascii_data_d1_44,peak_label,False,60.537044525146484,W3',api_error,
+ascii_data_d1_45,peak_label,False,60.53369927406311,W3,api_error,
+ascii_data_d1_46,peak_label,False,60.53482246398926,Jan,api_error,
+ascii_data_d1_47,peak_label,False,60.47689127922058,"W6, W1",api_error,
+ascii_data_d1_48,peak_label,False,60.53552746772766,"Wed, Thu'",api_error,
+ascii_data_d1_49,peak_label,False,61.40113711357117,"2023, 2024",api_error,
+ascii_data_d1_50,peak_label,False,60.81093239784241,W3,api_error,
+ascii_data_d1_51,peak_label,False,60.53439116477966,"Sep, Oct",api_error,
+ascii_data_d1_52,peak_label,True,60.52346682548523,"Q4'', Q1'', Q2''","Q4'', Q1'', Q2''
+
+The ASCII bar chart shows 12 vertical bars aligned under the x-axis labels (from left to right: Q3, Q4, Q1, Q2, Q3', Q4', Q1', Q2', Q3'', Q4'', Q1'', Q2'').
+
+The y-axis scale is linear with marks every 13 units (0, 13, 26, 39, 52, 65, 78, 91, 104, 117). Bars are filled with ""###"" segments on these marked lines up to their respective heights.
+
+Bar heights, determined by the highest y-mark with ""###"" present:
+- Positions 1–3 (Q3, Q4, Q1): fill up to 52
+- Positions 4–6 (Q2, Q3', Q4'): fill up to 65
+- Positions 7–9 (Q1', Q2', Q3''): fill up to 78
+- Positions 10–12 (Q4'', Q1'', Q2''): fill up to 104
+
+The maximum value is 104, reached by the three rightmost bars under labels Q4'', Q1'', Q2''.",
+ascii_data_d1_53,peak_label,True,50.528324842453,"Tue, Wed', Thu'","Tue, Wed', Thu'",
+ascii_data_d1_54,peak_label,False,60.53373694419861,Sun,api_error,
+ascii_data_d1_55,peak_label,False,60.53085803985596,"Wed', Thu', Fri'",api_error,
+ascii_data_d1_56,peak_label,False,60.5304753780365,Sat',api_error,
+ascii_data_d1_57,peak_label,False,60.534008502960205,"Thu', Fri'",api_error,
+ascii_data_d1_58,peak_label,False,60.53359627723694,W5',api_error,
+ascii_data_d1_59,peak_label,False,60.61101412773132,"2018, 2019'",api_error,
+ascii_data_d1_60,peak_label,False,60.57522487640381,"Wed, Thu, Wed''",api_error,
+ascii_data_d1_61,peak_label,False,60.51625180244446,W4,api_error,
+ascii_data_d1_62,peak_label,True,45.12839341163635,"Q4''', Q1'''","Q4''', Q1'''
+
+The ASCII chart is a scatter plot with one data point (*) per quarterly label on the x-axis (15 points total, matching the 15 labels). Points align precisely with horizontal lines at Y-values 68, 85, 102, 119, 136, and 170 (no points at 153, 187, or other levels).
+
+The highest Y-value with data points is 170, where two (*) appear in the rightmost positions. These correspond to the final two x-axis labels, read left-to-right in sequence:
+
+- Positions 1–13: lower values (68 through 136)
+- Positions 14–15: 170
+
+Thus, the labels for the highest value are Q4''' and Q1'''.",
+ascii_data_d1_63,peak_label,False,60.49331593513489,"Q1'', Q2'', Q3'''",api_error,
+ascii_data_d1_64,peak_label,False,60.53794026374817,Aug,api_error,
+ascii_data_d1_65,peak_label,False,60.53640866279602,2024,api_error,
+ascii_data_d1_66,peak_label,False,60.541791915893555,Sep,api_error,
+ascii_data_d1_67,peak_label,False,60.53314542770386,"W3'', W5''",api_error,
+ascii_data_d1_68,peak_label,False,60.516183376312256,2023',api_error,
+ascii_data_d1_69,peak_label,False,60.59241533279419,2025,api_error,
+ascii_data_d1_70,peak_label,False,60.53598141670227,"Thu, Sun'",api_error,
+ascii_data_d1_71,peak_label,False,58.1069815158844,"Sep, Oct","Sep, Oct
+
+The ASCII chart is a scatter plot with one data point per month (8 points total across 8 months: Mar to Oct). The y-axis scale is linear (0 at bottom to 72 at top, marked in increments of 9). All symbols align exactly on horizontal lines corresponding to y-values of 45, 54, or 63 (no points between lines or above 63).
+
+- Leftmost 3 points (aligned earliest on x-axis, minimal indentation): at y=45 → correspond to Mar, Apr, May.
+- Middle 3 points (moderate indentation): at y=54 → correspond to Jun, Jul, Aug.
+- Rightmost 2 points (maximal indentation): at y=63 → correspond to Sep, Oct.
+
+The highest y-value is 63 (no points reach 72). This value appears for the two rightmost points, under Sep and Oct.",
+ascii_data_d1_72,peak_label,False,60.53044033050537,Q4'',api_error,
+ascii_data_d1_73,peak_label,False,60.53386998176575,Q3'',api_error,
+ascii_data_d1_74,peak_label,False,60.533362865448,Mon,api_error,
+ascii_data_d1_75,peak_label,False,60.48035144805908,"Thu', Fri'",api_error,
+ascii_data_d1_76,peak_label,False,60.533111810684204,"Apr, May",api_error,
+ascii_data_d1_77,peak_label,False,60.422908306121826,Q3'',api_error,
+ascii_data_d1_78,peak_label,False,60.81847262382507,Q4'',api_error,
+ascii_data_d1_79,peak_label,True,48.525904178619385,Q1''',Q1''',
+ascii_data_d1_80,peak_label,False,60.53279113769531,W1'',api_error,
+ascii_data_d1_81,peak_label,False,60.53590106964111,"Sun, Tue, Wed",api_error,
+ascii_data_d1_82,peak_label,True,55.51181960105896,"W1', W2', W3'","W1', W2', W3'
+
+The ASCII chart is a bar chart with 9 vertical bars corresponding to the x-axis labels W1, W2, W3, W4, W5, W6, W1', W2', W3' (left to right).
+
+- All 9 bars reach at least the 36 level (filled with ## across all positions from the 0 through 36 lines).
+- Only the rightmost 6 bars reach the 42 level (## present in the last 6 positions on the 42 line).
+- Only the rightmost 3 bars reach the 48 level (## present in the last 3 positions on the 48 line).
+- No bars reach the 54 level.
+
+The bars align with increasing height from left to right in three distinct groups:
+- W1, W2, W3 → height 36
+- W4, W5, W6 → height 42
+- W1', W2', W3' → height 48
+
+The highest value (48) corresponds to the three rightmost bars: W1', W2', W3'.",
+ascii_data_d1_83,peak_label,False,60.533973693847656,W1',api_error,
+ascii_data_d1_84,peak_label,False,60.53398871421814,2023',api_error,
+ascii_data_d1_85,peak_label,False,60.52350878715515,Jul,api_error,
+ascii_data_d1_86,peak_label,False,60.531646728515625,"W2, W3''",api_error,
+ascii_data_d1_87,peak_label,False,61.404173135757446,2020,api_error,
+ascii_data_d1_88,peak_label,False,60.53148913383484,Q1'',api_error,
+ascii_data_d1_89,peak_label,False,60.42613959312439,Sep,api_error,
+ascii_data_d1_90,peak_label,False,60.53590393066406,"W5', W3''",api_error,
+ascii_data_d1_91,peak_label,False,60.42091512680054,Thu',api_error,
+ascii_data_d1_92,peak_label,False,60.535380601882935,"Mon', Tue'",api_error,
+ascii_data_d1_93,peak_label,False,60.58533000946045,"Wed', Thu', Fri'",api_error,
+ascii_data_d1_94,peak_label,False,60.6046781539917,"Sun'', Mon''",api_error,
+ascii_data_d1_95,peak_label,False,60.534991979599,Tue',api_error,
+ascii_data_d1_96,peak_label,False,60.7597279548645,"Mon', Tue''",api_error,
+ascii_data_d1_97,peak_label,False,60.53369998931885,"Thu, Fri",api_error,
+ascii_data_d1_98,peak_label,False,60.472700119018555,W3'',api_error,
+ascii_data_d1_99,peak_label,False,60.5335910320282,"W6, W1, W2, W2', W3', W4'",api_error,
+ascii_data_d2_0,peak_label,False,60.50569152832031,Jul,api_error,
+ascii_data_d2_1,peak_label,False,60.421491861343384,"Fri', Mon'",api_error,
+ascii_data_d2_2,peak_label,False,60.536211013793945,Aug',api_error,
+ascii_data_d2_3,peak_label,False,60.506033420562744,Jul,api_error,
+ascii_data_d2_4,peak_label,False,60.53351020812988,Q2',api_error,
+ascii_data_d2_5,peak_label,False,60.53454852104187,2022',api_error,
+ascii_data_d2_6,peak_label,False,60.53701066970825,2025,api_error,
+ascii_data_d2_7,peak_label,False,60.53406572341919,W1'',api_error,
+ascii_data_d2_8,peak_label,False,60.6163592338562,"W5'', W6''",api_error,
+ascii_data_d2_9,peak_label,False,60.8056275844574,Fri,api_error,
+ascii_data_d2_10,peak_label,False,60.53429961204529,Q2',api_error,
+ascii_data_d2_11,peak_label,False,60.53334641456604,Sat,api_error,
+ascii_data_d2_12,peak_label,False,60.534274101257324,Q1'',api_error,
+ascii_data_d2_13,peak_label,False,60.533771991729736,"W6', W1'",api_error,
+ascii_data_d2_14,peak_label,False,60.533634424209595,2025,api_error,
+ascii_data_d2_15,peak_label,False,60.53512668609619,Q2,api_error,
+ascii_data_d2_16,peak_label,False,60.47391986846924,Mon,api_error,
+ascii_data_d2_17,peak_label,False,60.47329664230347,Sun',api_error,
+ascii_data_d2_18,peak_label,False,60.535876989364624,W4',api_error,
+ascii_data_d2_19,peak_label,False,60.534812450408936,2019,api_error,
+ascii_data_d2_20,peak_label,False,60.536680698394775,Tue',api_error,
+ascii_data_d2_21,peak_label,False,60.502439975738525,"Sat, Sat'",api_error,
+ascii_data_d2_22,peak_label,False,60.53077268600464,"W3', W4', W1''",api_error,
+ascii_data_d2_23,peak_label,False,60.53239178657532,Tue',api_error,
+ascii_data_d2_24,peak_label,False,60.53127932548523,W6,api_error,
+ascii_data_d2_25,peak_label,False,60.60606670379639,Jun,api_error,
+ascii_data_d2_26,peak_label,False,60.53498148918152,"Apr, May",api_error,
+ascii_data_d2_27,peak_label,False,60.5325231552124,"W3, W5'",api_error,
+ascii_data_d2_28,peak_label,False,60.53687906265259,"2021, 2022, 2023",api_error,
+ascii_data_d2_29,peak_label,False,60.49844002723694,"2018, 2019', 2021', 2022'",api_error,
+ascii_data_d2_30,peak_label,True,58.24385190010071,Q3,"Q3
+
+The ASCII chart shows eight data points marked by '*', one for each x-axis label (Q1, Q2, Q3, Q4, Q1', Q2', Q3', Q4'). The y-axis is scaled in increments with labeled lines at 74, 66, 58 (empty), 50, 42, 34 (empty), 26, 18, and 10.
+
+By precisely aligning the vertical positions of each '*' with the y-axis lines and their horizontal positions with the x-axis labels (columns spaced consistently every ~4 characters starting near the left edge):
+
+- Q1 → 50
+- Q2 → 66
+- Q3 → 74
+- Q4 → 66
+- Q1' → 42
+- Q2' → 26
+- Q3' → 18
+- Q4' → 26
+
+The maximum value is 74, occurring only at Q3. No other point reaches or exceeds this height.",
+ascii_data_d2_31,peak_label,False,60.53430438041687,"W3', W4'",api_error,
+ascii_data_d2_32,peak_label,False,60.53458881378174,"2024, 2025, 2018, 2024'",api_error,
+ascii_data_d2_33,peak_label,False,60.53298807144165,Q2,api_error,
+ascii_data_d2_34,peak_label,False,60.60142230987549,W2',api_error,
+ascii_data_d2_35,peak_label,False,60.53625559806824,2021,api_error,
+ascii_data_d2_36,peak_label,True,44.19747614860535,Thu',Thu',
+ascii_data_d2_37,peak_label,False,60.53204560279846,"W5, W1''",api_error,
+ascii_data_d2_38,peak_label,False,60.53404521942139,2019,api_error,
+ascii_data_d2_39,peak_label,False,60.47773623466492,Q4',api_error,
+ascii_data_d2_40,peak_label,False,60.49344825744629,"Q1, Q1', Q1'''",api_error,
+ascii_data_d2_41,peak_label,False,60.4934024810791,Wed,api_error,
+ascii_data_d2_42,peak_label,False,60.53427076339722,"Q2''', Q3''', Q4'''",api_error,
+ascii_data_d2_43,peak_label,False,60.45226693153381,"Sat, Sun', Mon', Tue', Wed'",api_error,
+ascii_data_d2_44,peak_label,False,60.60693025588989,Wed',api_error,
+ascii_data_d2_45,peak_label,False,60.48766374588013,"Mar, Nov",api_error,
+ascii_data_d2_46,peak_label,True,49.218358755111694,Q2''',Q2''',
+ascii_data_d2_47,peak_label,False,60.53320789337158,2024',api_error,
+ascii_data_d2_48,peak_label,False,60.53490948677063,"Aug, Apr'",api_error,
+ascii_data_d2_49,peak_label,False,60.535240173339844,Sep,api_error,
+ascii_data_d2_50,peak_label,False,60.535284996032715,2021',api_error,
+ascii_data_d2_51,peak_label,False,60.531516313552856,"Dec', Jan', Feb'",api_error,
+ascii_data_d2_52,peak_label,False,60.56999182701111,2023,api_error,
+ascii_data_d2_53,peak_label,False,60.53393507003784,"2022, 2022'",api_error,
+ascii_data_d2_54,peak_label,False,61.39187502861023,Fri',api_error,
+ascii_data_d2_55,peak_label,False,58.403730154037476,Q3'',"Q4'''
+
+The ASCII chart is a point plot with 13 data points (marked by *) corresponding to the 13 x-axis labels, which represent sequential quarters across multiple periods/years:
+
+- Oldest/leftmost: Q4  
+- Then: Q1, Q2, Q3, Q4', Q1', Q2', Q3', Q4'', Q1'', Q2'', Q3''  
+- Newest/rightmost: Q4'''
+
+The y-axis ranges from 0 to 320 in increments of 32. All data points align precisely with the horizontal grid lines, indicating exact values that are multiples of 32.
+
+Five points sit on the y=0 line (earlier quarters, mostly left side).  
+The remaining eight points rise progressively from left to right:  
+- y=32 (leftmost of the rising series)  
+- y=64  
+- y=96  
+- y=128  
+- y=224  
+- y=256  
+- y=288  
+- y=320 (rightmost point)
+
+The single point at y=320 is positioned farthest to the right, directly aligning with the final x-axis label Q4'''. No other point reaches this height (next highest is 288, positioned immediately left of it).
+
+Thus, the highest value (320) corresponds exclusively to the label **Q4'''**.",
+ascii_data_d2_56,peak_label,False,60.482434034347534,"May, Dec, Jan",api_error,
+ascii_data_d2_57,peak_label,False,60.42224907875061,"2023', 2024', 2025'",api_error,
+ascii_data_d2_58,peak_label,False,60.53642821311951,"Thu, Sat'",api_error,
+ascii_data_d2_59,peak_label,False,60.125001192092896,Jun,"Jun
+
+The chart is a scatter plot with points marked by different symbols (*, o, +, x) across months from Sep to Jun on the x-axis. The y-axis is linear, scaled from 7 (bottom) to 87 (top) in increments of 8.
+
+Data points are placed precisely on the horizontal grid lines, corresponding to exact y-values:
+- One * at the 87 line (rightmost position).
+- One + and one o at the 71 line.
+- Three x at the 63 line.
+- One o and two * at the 55 line.
+- One o at the 15 line.
+
+No other points reach or exceed the 87 line (the 79 line is empty). The single point at y=87 is the clear maximum value.
+
+Horizontal alignment places this * furthest right, directly corresponding to the final x-axis label (Jun). No other month has a point at this height.",
+ascii_data_d2_60,peak_label,False,60.3810019493103,Q3''',api_error,
+ascii_data_d2_61,peak_label,False,60.421568393707275,W4'',api_error,
+ascii_data_d2_62,peak_label,False,60.53177356719971,W2,api_error,
+ascii_data_d2_63,peak_label,False,60.48021984100342,Tue,api_error,
+ascii_data_d2_64,peak_label,False,60.8121337890625,2019,api_error,
+ascii_data_d2_65,peak_label,False,60.40579319000244,Q4',api_error,
+ascii_data_d2_66,peak_label,False,60.531903982162476,May,api_error,
+ascii_data_d2_67,peak_label,False,60.538334608078,2021',api_error,
+ascii_data_d2_68,peak_label,False,60.62118482589722,Sun',api_error,
+ascii_data_d2_69,peak_label,False,60.53740429878235,May',api_error,
+ascii_data_d2_70,peak_label,False,60.525532484054565,Q4',api_error,
+ascii_data_d2_71,peak_label,False,60.36978197097778,Q1''',api_error,
+ascii_data_d2_72,peak_label,False,60.53234815597534,May,api_error,
+ascii_data_d2_73,peak_label,False,60.47899508476257,"2023', 2024', 2025'",api_error,
+ascii_data_d2_74,peak_label,False,60.50256967544556,Mar,api_error,
+ascii_data_d2_75,peak_label,False,60.52361726760864,W2,api_error,
+ascii_data_d2_76,peak_label,False,60.53732395172119,"Mar, Apr, May",api_error,
+ascii_data_d2_77,peak_label,False,60.51212668418884,Q3',api_error,
+ascii_data_d2_78,peak_label,False,60.42363238334656,W4'',api_error,
+ascii_data_d2_79,peak_label,False,60.81555891036987,"Q4', Q1', Q4'', Q1''",api_error,
+ascii_data_d2_80,peak_label,False,60.53498959541321,Wed',api_error,
+ascii_data_d2_81,peak_label,False,60.534146785736084,Dec,api_error,
+ascii_data_d2_82,peak_label,False,60.53428101539612,Jul,api_error,
+ascii_data_d2_83,peak_label,False,60.50820732116699,"Q4'', Q1'', Q2''",api_error,
+ascii_data_d2_84,peak_label,False,60.491684436798096,"W4', W5'",api_error,
+ascii_data_d2_85,peak_label,False,60.53634977340698,Q1',api_error,
+ascii_data_d2_86,peak_label,False,60.53200888633728,W2',api_error,
+ascii_data_d2_87,peak_label,False,60.5332887172699,Q3,api_error,
+ascii_data_d2_88,peak_label,False,60.53255367279053,"Fri, Sat'",api_error,
+ascii_data_d2_89,peak_label,False,60.59159827232361,Nov,api_error,
+ascii_data_d2_90,peak_label,False,60.53335523605347,"Thu', Fri'",api_error,
+ascii_data_d2_91,peak_label,False,60.39280104637146,"2023, 2023'",api_error,
+ascii_data_d2_92,peak_label,False,60.53399658203125,"W1, W3''",api_error,
+ascii_data_d2_93,peak_label,False,60.519524335861206,Wed',api_error,
+ascii_data_d2_94,peak_label,False,60.53568959236145,2024,api_error,
+ascii_data_d2_95,peak_label,False,60.49444532394409,Sat,api_error,
+ascii_data_d2_96,peak_label,False,60.53419756889343,"Wed, Thu, Tue', Wed''",api_error,
+ascii_data_d2_97,peak_label,False,60.81972670555115,"Aug, Sep",api_error,
+ascii_data_d2_98,peak_label,False,60.42124390602112,Q2,api_error,
+ascii_data_d2_99,peak_label,False,60.533559799194336,W2',api_error,
+ascii_data_d3_0,peak_label,False,60.53257703781128,Thu',api_error,
+ascii_data_d3_1,peak_label,False,60.53387379646301,W4,api_error,
+ascii_data_d3_2,peak_label,False,60.53618359565735,W3'',api_error,
+ascii_data_d3_3,peak_label,False,60.53778839111328,"2020, 2024, 2019, 2021, 2025, 2022, 2025', 2018, 2023",api_error,
+ascii_data_d3_4,peak_label,False,60.53954029083252,W3,api_error,
+ascii_data_d3_5,peak_label,False,60.42301917076111,"2021, 2022, 2023, 2024, 2025, 2018, 2019, 2020, 2022', 2023', 2024'",api_error,
+ascii_data_d3_6,peak_label,False,60.53156900405884,Sat,api_error,
+ascii_data_d3_7,peak_label,False,60.53193759918213,"W2', W5",api_error,
+ascii_data_d3_8,peak_label,False,60.42371225357056,Tue',api_error,
+ascii_data_d3_9,peak_label,False,60.53382468223572,Q1'',api_error,
+ascii_data_d3_10,peak_label,False,60.81291103363037,"2019, 2020', 2022', 2021', 2019', 2023, 2018",api_error,
+ascii_data_d3_11,peak_label,False,60.569035053253174,"Jan, Feb, Mar, Apr, Jul, May, Jun, Dec",api_error,
+ascii_data_d3_12,peak_label,True,34.56561040878296,"Q4, Q3'', Q1', Q1'', Q4''', Q4', Q1, Q3''', Q4'', Q3, Q3', Q2, Q2', Q1''', Q2'', Q2'''","The provided ASCII chart uses a logarithmic Y-axis with marked levels at 1, 10, 100, and 1000. The plot area shows 16 data points, each represented by a single asterisk (*). All 16 asterisks are aligned horizontally on the exact row corresponding to the 100 level. There are no symbols on the 1000, 10, or 1 rows.
+
+This indicates that every data point has the identical value of 100 on the Y-axis scale. Since there is no variation in height, 100 is both the maximum and the only observed value.
+
+The X-axis contains 16 categorical labels, one aligned under each asterisk:
+
+Q4, Q3'', Q1', Q1'', Q4''', Q4', Q1, Q3''', Q4'', Q3, Q3', Q2, Q2', Q1''', Q2'', Q2'''
+
+Therefore, all labels correspond to the highest value.
+
+**Your answer:** Q4, Q3'', Q1', Q1'', Q4''', Q4', Q1, Q3''', Q4'', Q3, Q3', Q2, Q2', Q1''', Q2'', Q2'''",
+ascii_data_d3_13,peak_label,False,60.53113102912903,"2019, 2021, 2020",api_error,
+ascii_data_d3_14,peak_label,False,60.534377336502075,W2,api_error,
+ascii_data_d3_15,peak_label,False,60.5128059387207,Sat',api_error,
+ascii_data_d3_16,peak_label,False,60.534165382385254,"W6, W1, W2, W3, W4, W5, W6', W1', W2', W4'",api_error,
+ascii_data_d3_17,peak_label,False,60.53460955619812,"Q3, Q2'', Q3''",api_error,
+ascii_data_d3_18,peak_label,False,60.533469676971436,"Wed, Mon, Sat'",api_error,
+ascii_data_d3_19,peak_label,False,60.5329475402832,Oct,api_error,
+ascii_data_d3_20,peak_label,False,60.53392434120178,2021,api_error,
+ascii_data_d3_21,peak_label,False,60.53101325035095,Sep,api_error,
+ascii_data_d3_22,peak_label,False,61.76895022392273,"Nov', Dec', Jan'",api_error,
+ascii_data_d3_23,peak_label,False,60.53172326087952,"2020, 2021, 2022, 2023, 2024, 2025, 2018, 2019, 2020', 2021'",api_error,
+ascii_data_d3_24,peak_label,False,61.414955615997314,"Oct', Sep'",api_error,
+ascii_data_d3_25,peak_label,False,60.5280385017395,W1'',api_error,
+ascii_data_d3_26,peak_label,False,60.53583574295044,Mar,api_error,
+ascii_data_d3_27,peak_label,False,60.533907413482666,Oct,api_error,
+ascii_data_d3_28,peak_label,False,60.53695797920227,"Q3, Q1, Q2, Q4', Q2', Q3'''",api_error,
+ascii_data_d3_29,peak_label,True,60.1864230632782,"Q2, Q3, Q4, Q1, Q2', Q3', Q4', Q1', Q2'', Q3'', Q4'', Q1'', Q2'''","All data points are aligned on the same horizontal line, which corresponds to the **100** mark on the logarithmic y-axis (scale: 1 | 10 | 100 | 1000).
+
+No data points appear on the 1000 line, the 10 line, or the 1 line.
+
+There are exactly 13 data points (marked o, o, +, x, o, +, *, +, o, x, +, +, x), one for each x-axis label.
+
+Therefore, every data point has the value **100**, which is both the highest and the only value present.
+
+All labels correspond to the highest value.
+
+**Answer:** Q2, Q3, Q4, Q1, Q2', Q3', Q4', Q1', Q2'', Q3'', Q4'', Q1'', Q2'''",
+ascii_data_d3_30,peak_label,False,60.61112189292908,Sat',api_error,
+ascii_data_d3_31,peak_label,False,60.49399662017822,"Sun, Tue'",api_error,
+ascii_data_d3_32,peak_label,False,60.53481602668762,W6,api_error,
+ascii_data_d3_33,peak_label,False,60.47807812690735,"W5, W6, W1, W2, W3, W4, W5', W6', W1', W2', W3', W4', W5'', W6''",api_error,
+ascii_data_d3_34,peak_label,False,60.53627014160156,2021,api_error,
+ascii_data_d3_35,peak_label,False,61.408167600631714,Mar,api_error,
+ascii_data_d3_36,peak_label,False,60.386457204818726,2020,api_error,
+ascii_data_d3_37,peak_label,False,60.53935122489929,"Q2'', Q3''",api_error,
+ascii_data_d3_38,peak_label,False,60.53555655479431,Feb,api_error,
+ascii_data_d3_39,peak_label,False,60.51054406166077,Nov,api_error,
+ascii_data_d3_40,peak_label,False,60.423380851745605,"Q3, Q4, Q2'",api_error,
+ascii_data_d3_41,peak_label,False,60.53351879119873,"Oct, Nov, Dec, Jan",api_error,
+ascii_data_d3_42,peak_label,False,60.48078775405884,2024,api_error,
+ascii_data_d3_43,peak_label,False,60.53421187400818,Q4,api_error,
+ascii_data_d3_44,peak_label,False,60.53677701950073,"Sep, Oct, Nov, Dec, Feb, Apr",api_error,
+ascii_data_d3_45,peak_label,False,60.5324387550354,Q3'',api_error,
+ascii_data_d3_46,peak_label,False,60.53669857978821,"Q4'', Q3, Q3'', Q2''",api_error,
+ascii_data_d3_47,peak_label,False,60.53296875953674,"2018', 2019'",api_error,
+ascii_data_d3_48,peak_label,False,60.5324592590332,Q4',api_error,
+ascii_data_d3_49,peak_label,False,60.534897327423096,W5,api_error,
+ascii_data_d3_50,peak_label,False,60.5398383140564,Tue,api_error,
+ascii_data_d3_51,peak_label,False,60.53221106529236,"Feb', Jul",api_error,
+ascii_data_d3_52,peak_label,False,60.5337131023407,"Q4'', Q1, Q1', Q2', Q3, Q2, Q4', Q3', Q4",api_error,
+ascii_data_d3_53,peak_label,False,60.532132387161255,"May, Jun, Jul, Nov, Dec, Jan",api_error,
+ascii_data_d3_54,peak_label,False,61.42463731765747,"Sat, Sun'",api_error,
+ascii_data_d3_55,peak_label,False,60.48205208778381,"Q3'', Q4''', Q1'', Q2''",api_error,
+ascii_data_d3_56,peak_label,False,60.42259240150452,"2021, 2022, 2023, 2024",api_error,
+ascii_data_d3_57,peak_label,False,60.536800384521484,Aug,api_error,
+ascii_data_d3_58,peak_label,False,60.53178334236145,"W1', W4, W6', W5', W2, W3, W5",api_error,
+ascii_data_d3_59,peak_label,False,60.47661352157593,W6',api_error,
+ascii_data_d3_60,peak_label,False,60.535035610198975,"Q4, Q1, Q2",api_error,
+ascii_data_d3_61,peak_label,False,60.53213715553284,"Mon', Tue'",api_error,
+ascii_data_d3_62,peak_label,False,60.53391981124878,"2023, 2019, 2020, 2022, 2018', 2018, 2024, 2025'",api_error,
+ascii_data_d3_63,peak_label,False,60.534364223480225,"2024', 2025', 2018'",api_error,
+ascii_data_d3_64,peak_label,False,61.392839670181274,"Mon, Tue, Wed, Thu, Wed', Thu', Fri'",api_error,
+ascii_data_d3_65,peak_label,False,60.536088705062866,"2018', 2025'",api_error,
+ascii_data_d3_66,peak_label,False,60.5360381603241,"W6', W1', W3'",api_error,
+ascii_data_d3_67,peak_label,False,60.530773639678955,Q2',api_error,
+ascii_data_d3_68,peak_label,False,60.53656721115112,"Jun, Aug, Sep, Oct, Nov",api_error,
+ascii_data_d3_69,peak_label,False,60.812299966812134,"2018, 2020, 2021, 2019', 2020', 2021'",api_error,
+ascii_data_d3_70,peak_label,False,60.53252696990967,"2021, 2025'",api_error,
+ascii_data_d3_71,peak_label,False,60.60515213012695,W4'',api_error,
+ascii_data_d3_72,peak_label,False,60.60852360725403,"W6, W5', W6', W4', W4, W2''",api_error,
+ascii_data_d3_73,peak_label,False,46.89231324195862,Mon,"Mon
+
+The chart is a dot plot with 8 data points marked by `*`, corresponding to the 8 x-axis labels (from left to right: Mon, Thu, Fri, Sun, Tue', Wed, Sat, Tue).
+
+- The y-axis scale is linear from 0 (bottom) to 198 (top), in increments of 18.
+- There is exactly one `*` on the 198 line, positioned farthest left (immediately after the y-axis).
+- This leftmost position aligns directly under the leftmost x-axis label: **Mon**.
+- All other `*` are positioned lower (one at ~72, one at ~36, one at ~18, and four at 0), confirming 198 is the unique maximum value.
+
+Thus, only **Mon** corresponds to the highest value.",
+ascii_data_d3_74,peak_label,False,60.42289328575134,"Q2, Q3, Q1, Q2', Q3', Q4', Q2'', Q3'', Q4'', Q1'', Q2''', Q3''', Q4'''",api_error,
+ascii_data_d3_75,peak_label,False,60.53727650642395,Q3'',api_error,
+ascii_data_d3_76,peak_label,False,60.49043536186218,"2023, 2024",api_error,
+ascii_data_d3_77,peak_label,False,45.52841663360596,"Jul, Jan, Sep, Jun, Aug, Nov, Dec, Dec', May, Feb, Oct, Apr, Mar","The provided ASCII chart uses a logarithmic y-axis with marked levels at 1, 10, 100, and 1000. All data points are represented by the symbol ""*"" and are aligned exactly on the horizontal line labeled ""100"". There are no data points above this line (the 1000 level is empty) or below it (the 10 and 1 levels are empty).
+
+There are exactly 13 ""*"" symbols, evenly spaced, and 13 corresponding x-axis labels positioned beneath them:
+
+Jul, Jan, Sep, Jun, Aug, Nov, Dec, Dec', May, Feb, Oct, Apr, Mar
+
+Every data point sits at the y-value of 100, making 100 both the highest and only value present in the dataset.
+
+Therefore, all x-axis labels correspond to the highest value.
+
+**Answer:** Jul, Jan, Sep, Jun, Aug, Nov, Dec, Dec', May, Feb, Oct, Apr, Mar",
+ascii_data_d3_78,peak_label,False,60.52892208099365,2021,api_error,
+ascii_data_d3_79,peak_label,False,60.628445625305176,W1,api_error,
+ascii_data_d3_80,peak_label,False,54.66191577911377,Q4,Q2',
+ascii_data_d3_81,peak_label,False,60.534438371658325,Q3',api_error,
+ascii_data_d3_82,peak_label,True,46.33036684989929,"W1', W2', W6, W3', W4, W5, W2, W1, W3","W1', W2', W6, W3', W4, W5, W2, W1, W3
+
+The chart is a log-scale plot (y-axis: 1, 10, 100, 1000). All nine data points are marked with ""*"" exactly at the y=100 level, with no points above or below this line. Therefore, all points share the same value of 100, which is the highest value in the dataset. This corresponds to every x-axis label.",
+ascii_data_d3_83,peak_label,False,60.53179955482483,Sep',api_error,
+ascii_data_d3_84,peak_label,False,60.81329607963562,"W4, W4''",api_error,
+ascii_data_d3_85,peak_label,False,60.53393602371216,"Q4'', Q1'', Q1, Q4, Q2",api_error,
+ascii_data_d3_86,peak_label,False,60.508055210113525,"Sun', Thu', Wed', Fri', Mon', Tue'",api_error,
+ascii_data_d3_87,peak_label,False,60.52078437805176,Jan,api_error,
+ascii_data_d3_88,peak_label,False,60.422611236572266,W1'',api_error,
+ascii_data_d3_89,peak_label,False,60.534589767456055,2022,api_error,
+ascii_data_d3_90,peak_label,False,60.48019862174988,May,api_error,
+ascii_data_d3_91,peak_label,False,61.655081272125244,"Q2''', Q3'''",api_error,
+ascii_data_d3_92,peak_label,False,60.5973904132843,Tue',api_error,
+ascii_data_d3_93,peak_label,False,60.53717517852783,2022,api_error,
+ascii_data_d3_94,peak_label,False,60.531193256378174,"2021, 2019, 2025, 2023, 2018, 2024",api_error,
+ascii_data_d3_95,peak_label,False,60.53309178352356,"2022, 2023, 2024, 2025, 2018, 2019, 2020, 2021'",api_error,
+ascii_data_d3_96,peak_label,False,60.59229397773743,"W1, W2'",api_error,
+ascii_data_d3_97,peak_label,False,60.61709523200989,"Aug, Sep, Oct, Nov, Dec, Jan",api_error,
+ascii_data_d3_98,peak_label,False,83.51520681381226,Mar,api_error,
+ascii_data_d3_99,peak_label,False,60.53368616104126,"2021, 2024'",api_error,

@@ -1,0 +1,4344 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_balance_001,stability_prediction,False,60.1985867023468,stable,api_error,
+ascii_balance_002,stability_prediction,True,53.946845293045044,stable,"Let's analyze the tower block by block, from the top down, checking whether each level is properly supported by the level below it.
+
+We assume:
+- Each block has uniform density and width 1 unit.
+- The ground is fixed and level.
+- Blocks are stacked with no gaps or overlaps within a level.
+- A level is **stable** if the **center of mass (COM)** of all blocks above it lies **within the base of support** provided by the level below.
+
+---
+
+### Level 2: `CCCCCDDDDD` (10 blocks: 5 C's, 5 D's)
+
+This level is centered:  
+- Total width = 10 units  
+- Center of mass = at position 5 (midpoint)
+
+It rests on **Level 1**, which is:  
+`BBBBAAAAAA` (10 blocks: 4 B's, 6 A's)
+
+But note the **alignment**:
+
+```
+Level 2: CCCCCDDDDD
+Level 1:  BBBBAAAAAA
+```
+
+This implies **Level 2 is shifted 1 unit to the right** relative to Level 1.
+
+So:
+- Level 2 spans positions 1 to 10 (relative to Level 1's 0–9)
+- Level 1 spans positions 0 to 9
+
+Thus, **Level 2 overhangs 1 unit to the right**, and **1 unit of Level 2 is unsupported on the left** (position 0 of Level 1 is empty under Level 2's leftmost block).
+
+But more importantly:  
+**The center of mass of Level 2 is at position 5 (relative to itself), which corresponds to position 6 on Level 1.**
+
+Level 1 spans from 0 to 9 → its **rightmost edge is at 9**, so **position 6 is within Level 1**.
+
+✅ So **Level 2 is stable** on Level 1.
+
+---
+
+### Level 1: `BBBBAAAAAA` (10 blocks: 4 B's, 6 A's)
+
+This level rests on the **ground**, which is a solid base.
+
+We now check if the **combined center of mass** of **Level 1 + Level 2** lies **within the base of support** (the ground, which spans 0–9).
+
+#### Step 1: COM of Level 1
+- 4 B's on the left, 6 A's on the right
+- Assume B and A are uniform blocks
+- COM of Level 1:
+  - Left 4 blocks: positions 0–3 → COM = 1.5
+  - Right 6 blocks: positions 4–9 → COM = 6.5
+  - Weighted average:  
+    (4×1.5 + 6×6.5) / 10 = (6 + 39) / 10 = **4.5**
+
+#### Step 2: COM of Level 2
+- 10 uniform blocks → COM = 4.5 (relative to itself)
+- But Level 2 is shifted **1 unit right** relative to Level 1
+- So its COM is at **5.5** on Level 1's coordinate system
+
+#### Step 3: Combined COM of Levels 1 + 2
+- Assume each block has mass 1 unit → total mass = 20
+- Combined COM = (10×4.5 + 10×5.5) / 20 = (45 + 55) / 20 = **5.0**
+
+✅ This lies **within the ground base** (0–9), so **the entire tower is stable**.
+
+---
+
+### ✅ Final Answer:
+**stable**",
+ascii_balance_003,stability_prediction,True,26.633428812026978,stable,"Let's analyze the tower step by step.
+
+### Level 1:
+- There are two blocks: **BBBBBBBB** (8 units wide) and **AAAAAA** (6 units wide).
+- These are placed side by side on the **ground**, so together they span 8 + 6 = **14 units** wide.
+- Assuming they are placed **adjacent** with no gap, the **combined center of mass** of Level 1 is at the midpoint of the 14-unit span, which is at **7 units from the left end** of the combined base.
+
+### Level 2:
+- A single block **CCCC** (4 units wide) is placed **centered** on top of Level 1.
+- The **center of mass** of Level 2 is at the **center of CCCC**, which is **2 units from its own left edge**.
+
+Now, we need to determine **where** CCCC is placed on Level 1.
+
+Since CCCC is 4 units wide and Level 1 is 14 units wide, and the diagram shows CCCC **centered** over Level 1, then:
+- The **left edge** of CCCC is at (14 - 4)/2 = **5 units** from the left end of Level 1.
+- So the **center** of CCCC is at 5 + 2 = **7 units** from the left end of Level 1.
+
+### Conclusion:
+- The **center of mass** of **Level 2** is at **7 units** from the left end of Level 1.
+- The **center of mass** of **Level 1** is also at **7 units** from the left end.
+- Therefore, the **combined center of mass** of the **entire tower** is **directly above** the **center of the base**, which is fully supported by the ground.
+
+### Final Answer:
+**stable**",
+ascii_balance_004,stability_prediction,False,1.3370625972747803,unstable,tips right,
+ascii_balance_005,stability_prediction,True,18.545902729034424,stable,"Let's analyze the tower:
+
+**Ground level:**
+- The base spans from the leftmost 'B' to the rightmost 'D', which is a wide base.
+
+**Level 1:**
+- Has blocks: BBBBBAAAAAADDDDDDD
+- Total length: 5 B's + 5 A's + 7 D's = 17 units
+- The center of mass (COM) of Level 1 is at the midpoint of this continuous block row, which is at the 9th block (since 17 is odd, the center is the 9th block from either end).
+- The 9th block falls within the 'A' section (positions 6–10), so the COM of Level 1 is directly over the 'A' blocks.
+
+**Level 2:**
+- Has 3 C blocks centered over the A blocks (from Level 1), assuming they are placed symmetrically.
+- The COM of Level 2 is directly above the COM of Level 1.
+
+**Conclusion:**
+- The COM of the entire structure is vertically aligned over the base.
+- The base is wide and supports the COM.
+- No overhang or imbalance is present.
+
+**Answer: stable**",
+ascii_balance_006,stability_prediction,True,1.1233367919921875,stable,unstable,
+ascii_balance_007,stability_prediction,False,0.9968938827514648,stable,tips left,
+ascii_balance_008,stability_prediction,True,43.12713122367859,stable,"Let's analyze the stability step by step.
+
+### Level 1:
+- Blocks: BBBBBB, AAA, CCCCCCC
+- Total length: 6 + 3 + 7 = 16 units
+- But they are **not connected** — they are separate blocks.
+- The **BBBBBB** block is on the left (6 units), **AAA** is in the middle (3 units), and **CCCCCCC** is on the right (7 units).
+- The **ground** supports all of these blocks **only where they overlap**.
+
+### Level 2:
+- **DDDDDD** (6 units) is placed **on top** of Level 1.
+
+### Key Question:
+**Is DDDDDD fully supported by the blocks beneath it?**
+
+We need to know **where** DDDDDD is placed. Since the exact positioning isn't given, we must **assume** it is **centered** over the **combined support** beneath it.
+
+But here's the problem:
+
+- The **BBB**, **AAA**, and **CCCCCCC** blocks are **not connected** — they are **separate**.
+- So **DDDDDD** must be **fully supported by the blocks it rests on**, and **each of those blocks must be stable**.
+
+Let’s assume **DDDDDD** is placed **symmetrically** over the **entire Level 1 arrangement**, which spans from left to right:
+
+- Leftmost point: start of BBBBBB
+- Rightmost point: end of CCCCCCC
+- Total span: 16 units
+
+So **DDDDDD** (6 units) must be **placed somewhere** on this 16-unit span.
+
+But **unless DDDDDD is fully supported by a single continuous block**, we must check **whether it overhangs** any gap.
+
+Now, **between BBBBBB and AAA**, and **between AAA and CCCCCCC**, there are **gaps** — because the blocks are **not touching** (they are listed as separate).
+
+So **DDDDDD** cannot span **across** these gaps — it would **fall through**.
+
+Therefore, **DDDDDD must be fully supported by one of the blocks beneath it**.
+
+But we are **not told** where DDDDDD is placed.
+
+However, **since the blocks on Level 1 are separate**, and **DDDDDD is a single block**, it **must** be **fully supported by one of them**.
+
+So we must **assume** it is **placed entirely on one of them**.
+
+Now, **is the tower stable**?
+
+Yes — **as long as DDDDDD is fully supported by one of the blocks beneath it**, and **that block is stable**, then the tower is **stable**.
+
+Each block on Level 1 is **fully on the ground**, so they are **stable**.
+
+Therefore, **DDDDDD** is **stable** **if** it is **fully supported** — and we **must assume** it is (otherwise it would have fallen through).
+
+### Final Answer:
+**stable**",
+ascii_balance_009,stability_prediction,False,51.771347999572754,unstable,"Let's analyze the tower level by level, focusing on the center of mass and support.
+
+---
+
+**Ground Level (Base):**  
+The entire structure rests on the ground, so we assume the ground is a stable, flat support.
+
+---
+
+**Level 1 (Bottom layer of blocks):**  
+- Left block: AAAAAAA (7 units wide)
+- Right block: BBBBBBBB (8 units wide)
+
+These two blocks are adjacent and together span 15 units.  
+Assuming they are placed directly on the ground and aligned symmetrically or at least fully supported, **Level 1 is stable**.
+
+---
+
+**Level 2 (Top layer):**  
+- Left block: CCCCCC (6 units wide)
+- Right block: DDDDD (5 units wide)
+
+These are placed **on top of Level 1**, but we need to check **how they are supported**.
+
+Let’s assume the blocks are aligned **without gaps** and **centered** unless stated otherwise. But here, we must determine **whether the combined center of mass of Level 2 lies within the base of support provided by Level 1**.
+
+Let’s assign coordinates.  
+Let the left end of Level 1 be at position 0.  
+Then:
+- AAAAAAA spans from 0 to 7
+- BBBBBBBB spans from 7 to 15
+
+So Level 1 spans from 0 to 15.
+
+Now, Level 2:
+- CCCCCC (6 units) and DDDDD (5 units) are placed **side by side**, totaling 11 units.
+
+But **where** are they placed?
+
+The diagram shows:
+
+```
+Level 2:          CCCCCC  DDDDD
+Level 1:   AAAAAAA BBBBBBBB
+```
+
+This **alignment** suggests:
+- CCCCCC starts **after** AAAAAAA ends — so CCCCCC starts at position 7
+- DDDDD starts right after CCCCCC ends — at position 13
+
+So:
+- CCCCCC spans 7 to 13
+- DDDDD spans 13 to 18
+
+But **Level 1 only spans 0 to 15** — so **DDDDD extends from 13 to 18**, meaning **3 units of DDDDD (positions 15–18) are hanging off the right edge**.
+
+Thus, **the rightmost 3 units of DDDDD are unsupported**.
+
+---
+
+**Center of Mass of Level 2:**
+
+Let’s compute the center of mass of the **entire Level 2** (CCCCCC + DDDDD), assuming uniform density.
+
+- CCCCCC: 6 units, center at 7 + 3 = 10
+- DDDDD: 5 units, center at 13 + 2.5 = 15.5
+
+Total mass = 6 + 5 = 11 units
+
+Center of mass =  
+(6×10 + 5×15.5) / 11 =  
+(60 + 77.5) / 11 =  
+137.5 / 11 ≈ **12.5**
+
+So the center of mass of Level 2 is at **position 12.5**
+
+Level 1 spans from 0 to 15 — so **12.5 is within 0–15**, **but** the **right edge of DDDDD is at 18**, which is **3 units beyond the support**.
+
+Even though the **center of mass** is within the base (12.5 < 15), the **overhang** is significant — **3 units of DDDDD are unsupported**, and **no counterbalancing weight** exists on the left.
+
+This creates a **torque** that will cause the entire Level 2 to **rotate clockwise** — **tip to the right**.
+
+---
+
+**Answer: tips right**",
+ascii_balance_010,stability_prediction,False,1.600158929824829,unstable,tips left,
+ascii_balance_011,stability_prediction,True,51.61427688598633,stable,"Let's analyze the tower level by level.
+
+**Ground Level (Level 0):**  
+The base is the ground, which we treat as a solid, level surface.
+
+---
+
+**Level 1:**  
+Blocks: `CCCBBBBBAAAAAAAA`  
+This is a single row of blocks. Let's label positions for clarity:
+
+Positions: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16  
+Blocks:    C C C B B B B B A A A A A A A A  
+
+So:
+- C blocks occupy positions 1–3 (3 blocks)
+- B blocks occupy positions 4–8 (5 blocks)
+- A blocks occupy positions 9–16 (8 blocks)
+
+Total length: 16 units (assuming each block is 1 unit wide)
+
+We need to find the **center of mass (COM)** of Level 1.
+
+Each block has uniform mass, so we can treat each group as a uniform mass distribution.
+
+- C: mass = 3, center at position (1+3)/2 = 2
+- B: mass = 5, center at (4+8)/2 = 6
+- A: mass = 8, center at (9+16)/2 = 12.5
+
+Total mass = 3 + 5 + 8 = 16
+
+Center of mass of Level 1:
+\[
+COM_1 = \frac{(3)(2) + (5)(6) + (8)(12.5)}{16} = \frac{6 + 30 + 100}{16} = \frac{136}{16} = 8.5
+\]
+
+So the COM of Level 1 is at position **8.5**, which is **within the base** (positions 1–16), so **Level 1 is stable on its own**.
+
+---
+
+**Level 2:**  
+Blocks: `DDDD` — 4 D blocks in a row.
+
+They are placed **centered** above Level 1?
+
+But we need to know **where** on Level 1 the D blocks are sitting.
+
+The problem doesn't specify alignment, but since no offsets are given, we assume **Level 2 is centered over Level 1**.
+
+Level 1 spans positions 1 to 16 → center at 8.5  
+Level 2: 4 blocks → spans 4 units → center at 2.5 within its own length
+
+To center Level 2 over Level 1, we align centers:
+
+So Level 2 spans from:
+\[
+8.5 - 2 = 6.5 \text{ to } 8.5 + 2 = 10.5
+\Rightarrow \text{positions } 7 \text{ to } 10 \text{ (assuming integer positions)}
+\]
+
+So D blocks sit on positions 7–10 of Level 1.
+
+Now, check: **Does Level 2's center of mass lie within the support base?**
+
+Level 2: 4 identical blocks → uniform → COM at center = 8.5  
+Support base: positions 7–10 on Level 1 → spans 7 to 10 → center at 8.5 → **exactly aligned**
+
+So **Level 2's COM is directly above the center of its support**, which is fully within the supported area.
+
+---
+
+**Final Check: Is the entire tower stable?**
+
+- Level 1 is stable on the ground.
+- Level 2 is centered on Level 1, and its COM is within the supported area.
+- No overhangs or misalignments that would cause tipping.
+
+**Answer: stable**",
+ascii_balance_012,stability_prediction,True,32.347694635391235,unstable,"Let's analyze the stability block by block, starting from the top.
+
+**Level 2: EEEEEEDDDDDDD**
+
+- Total length: 13 units (E x 6 + D x 7)
+- Center of mass: Assume each block is 1 unit wide.
+  - E blocks: positions 0–5 → center at 2.5
+  - D blocks: positions 6–12 → center at 9
+  - Combined center of mass:  
+    (6×2.5 + 7×9) / 13 = (15 + 63)/13 = 78/13 = **6**
+
+So the center of mass of Level 2 is at position **6**.
+
+Now, check what supports Level 2:
+
+**Level 1: BBBB AAAA CCCC**
+
+- BBBB: positions 0–3
+- AAAA: positions 5–8
+- CCCC: positions 10–13
+
+So Level 2 (positions 0–12) is supported by:
+- BBBB (0–3): supports left part
+- AAAA (5–8): supports middle
+- CCCC (10–13): supports right part
+
+The center of mass of Level 2 is at **6**, which is **within** the AAAA block (5–8), so **Level 2 is stable**.
+
+Now check **Level 1**:
+
+We need to find the **combined center of mass** of BBBB, AAAA, and CCCC.
+
+- BBBB: 4 blocks, center at 1.5
+- AAAA: 4 blocks, center at 6.5
+- CCCC: 4 blocks, center at 11.5
+
+Total mass: 12 blocks  
+Combined center of mass:  
+(4×1.5 + 4×6.5 + 4×11.5) / 12 = (6 + 26 + 46)/12 = 78/12 = **6.5**
+
+So the center of mass of Level 1 is at **6.5**.
+
+Now check what supports Level 1:
+
+Ground is continuous, so Level 1 is fully supported — **no overhang**.
+
+Thus, **Level 1 is stable**.
+
+**Final Answer: stable**",
+ascii_balance_013,stability_prediction,False,28.86228084564209,stable,"Let's analyze the tower level by level, checking whether each level is fully supported by the one below it.
+
+---
+
+**Ground Level (Level 0):**
+- Full support, no issue.
+
+---
+
+**Level 1: AAABBBBBBCCCCCC**
+- This is a solid row of 15 blocks: 3 A's, 6 B's, 6 C's.
+- It spans from position 0 to 14 (assuming 1-block width per letter).
+- Center of mass is at the midpoint: (0 + 14)/2 = **position 7**.
+
+This level is fully supported by the ground, so it's **stable**.
+
+---
+
+**Level 2: Two separate segments**
+- **EEEE** (4 blocks) and **DDDDDDDD** (8 blocks)
+- These are **not connected**, so we must analyze **each segment separately**.
+
+Let’s determine their positions **relative to Level 1**.
+
+From the ASCII:
+```
+Level 2:    EEEE   DDDDDDDD
+Level 1:   AAABBBBBBCCCCCC
+```
+
+Aligning the characters:
+- Level 1 spans 15 positions: indices 0–14
+- Level 2:
+  - **EEEE** starts at index 3 (aligned under the 4th A)
+  - **DDDDDDDD** starts at index 8 (aligned under the 5th B)
+
+So:
+- **EEEE** occupies positions 3–6
+- **DDDDDDDD** occupies positions 8–15
+
+But **Level 1 only goes to position 14**, so **position 15 is unsupported**.
+
+Thus:
+- **EEEE** (3–6) is **fully supported** by Level 1
+- **DDDDDDDD** (8–15) has **position 15 hanging off** the right edge of Level 1
+
+---
+
+**Conclusion:**
+- The **DDDDDDDD** segment is **unsupported on the rightmost block**
+- This creates a **torque** that will cause the **right side to tip**
+
+**Answer: tips right**",
+ascii_balance_014,stability_prediction,False,0.9495527744293213,stable,tips right,
+ascii_balance_015,stability_prediction,False,14.508259057998657,stable,"Let's analyze the tower:
+
+**Level 2 (top):**  
+CCC — spans the center-right area (3 blocks wide)
+
+**Level 1:**  
+AAAA — spans the left area (4 blocks wide)  
+BBB — spans the center-right area (3 blocks wide)
+
+**Ground:**
+
+Now, check **support** and **center of mass** at each level.
+
+---
+
+### Level 2: CCC  
+- Sits on top of Level 1.  
+- CCC must be supported by blocks beneath it.  
+- The **right half** of CCC overlaps with BBB (Level 1), but the **left part** of CCC has **no support** from Level 1 — AAAA ends before reaching under CCC.
+
+So, **CCC is unsupported on the left**, and its center of mass is **to the right of the support edge**.
+
+---
+
+### Conclusion:  
+**Unstable** — the top level (CCC) is **not fully supported** and will **tip to the right**.
+
+**Answer: tips right**",
+ascii_balance_016,stability_prediction,True,36.7050359249115,stable,"Let's analyze the tower block by block, considering the center of mass (COM) and support at each level.
+
+---
+
+### Ground Level:
+- The ground is stable and provides full support.
+
+---
+
+### Level 1:  
+```
+   BBBBBBBCCCAAA
+```
+This is a single row of 13 blocks:
+- 7 B blocks (positions 0–6)
+- 3 C blocks (positions 7–9)
+- 3 A blocks (positions 10–12)
+
+Total length = 13 blocks.
+
+**Center of mass (COM) of Level 1**:
+- B: 7 blocks from 0 to 6 → midpoint at 3
+- C: 3 blocks from 7 to 9 → midpoint at 8
+- A: 3 blocks from 10 to 12 → midpoint at 11
+
+Weighted average:
+\[
+\text{COM} = \frac{7 \cdot 3 + 3 \cdot 8 + 3 \cdot 11}{13} = \frac{21 + 24 + 33}{13} = \frac{78}{13} = 6
+\]
+
+So the COM of Level 1 is at position **6**.
+
+Since the base (ground) supports the entire 13-block row, and the COM is at position 6 (within the 0–12 range), **Level 1 is stable on its own**.
+
+---
+
+### Level 2:
+```
+        DDDD
+```
+This is 4 D blocks placed **on top** of Level 1.
+
+We need to determine **where** on Level 1 the D blocks are sitting.
+
+The D blocks are **centered** above Level 1. Since Level 1 spans from 0 to 12, the center is at 6. The 4 D blocks are placed **symmetrically** around this center.
+
+So the D blocks occupy positions:
+- 5, 6, 7, 8
+
+These are **fully supported** by Level 1.
+
+**Center of mass (COM) of Level 2**:
+- 4 blocks centered at 6.5 → midpoint at 6.5
+
+This is **within** the support range of Level 1 (0–12), and **within** the actual support region (5–8), so **Level 2 is stable**.
+
+---
+
+### Final Check:
+- Level 1 is stable on the ground.
+- Level 2 is centered and fully supported by Level 1.
+- No overhang or imbalance exists.
+
+---
+
+**Your answer: stable**",
+ascii_balance_017,stability_prediction,True,19.239229679107666,stable,"Let  
+- each block be uniform and of width 1 unit  
+- the ground run from x = 0 to x = 8 (the eight C’s sit on it)
+
+Level 2: 8 blocks → center of mass at x = 4.5  
+Level 1: two separate stacks  
+ left stack (6 B’s) CM at x = 3  
+ right stack (6 A’s) CM at x = 7  
+Combined CM of Level 1 (equal mass in each stack)  
+(3 + 7)/2 = 5  
+
+The Level-2 slab (CM 4.5) is supported only where Level-1 blocks exist:  
+- left support zone x = 0–6  
+- right support zone x = 6–8  
+
+4.5 lies inside the left support zone (0–6), so that slab is stable.  
+Now treat the whole tower (mass concentrated at x = 4.5 above and x = 5 below) as a single rigid body on the ground 0–8.  
+Overall CM = (4.5 + 5)/2 = 4.75, which is within the base 0–8.  
+
+Therefore the entire tower stands.  
+
+stable",
+ascii_balance_018,stability_prediction,False,60.19968056678772,stable,api_error,
+ascii_balance_019,stability_prediction,True,20.9781494140625,stable,"Let  
+- each block be 1 unit wide and of uniform density;  
+- the ground run from x = 0 (left end) to x = 13 (right end).
+
+Level 1 (A-B-C)  
+- A: x = 0–4 → CM at 2  
+- B: x = 4–8 → CM at 6  
+- C: x = 8–12 → CM at 10  
+Combined CM = (4·2 + 4·6 + 4·10) / 12 = 6 (x = 6).
+
+Level 2 (D)  
+- D: x = 2–7 → CM at 4.5.
+
+Support check  
+- The D-block is supported only where it overlaps Level 1, i.e. from x = 2 to x = 7.  
+- Its CM (4.5) lies inside this 2-to-7 span, so it is fully supported.
+
+Overall CM of the whole tower  
+Total mass = 12 (Level 1) + 5 (Level 2) = 17.  
+Overall CM = (12·6 + 5·4.5) / 17 ≈ 5.56.
+
+This overall CM (≈ 5.56) is above the 0-to-12 footprint of Level 1, so the entire stack is balanced.
+
+stable",
+ascii_balance_020,stability_prediction,False,12.501510620117188,stable,"**Tips left**
+
+**Reasoning:**
+- Level 2 (top): 3 blocks (CCC) centered over the 6-block base (BBBBBB), so its center of mass is within the base.
+- Level 1: 9 blocks total (BBBBBBAAA). The left side has 6 blocks (BBBBBB), and the right has 3 (AAA). This makes the center of mass of Level 1 shifted **to the right** of center.
+- However, **Level 2 (CCC)** is centered over the **left 6 blocks (BBBBBB)**, not the full 9-block Level 1. This means the **combined center of mass** of Levels 1 and 2 is **left of the center** of the full 9-block base.
+- Since the **combined center of mass** is **left of the midpoint** of the ground support, the tower **tips left**.",
+ascii_balance_021,stability_prediction,True,31.285670280456543,unstable,"Let's analyze the tower block by block, checking the **center of mass** and **support** at each level.
+
+---
+
+### Level 1 (on ground):
+- Blocks: **BBBB AAAAAAACCC**
+- Total length: 4 (B) + 8 (A) + 3 (C) = **15 units**
+- Let's assign positions:  
+  - B: positions 0–3  
+  - A: 4–11  
+  - C: 12–14  
+- Center of mass (COM) of Level 1 is at the **middle of the 15-unit span**, so at position **7.5**
+
+This level is on the ground, so it's **stable**.
+
+---
+
+### Level 2 (on top of Level 1):
+- Blocks: **EEEEE DDDDDD**
+- Total length: 5 (E) + 6 (D) = 11 units
+- Let's assume they are placed **adjacent**, so:
+  - E: positions 0–4  
+  - D: 5–10  
+- So the **entire Level 2 spans positions 0–10**
+
+Now, check **what part of Level 2 is supported by Level 1**.
+
+Level 1 spans **0–14**, so **Level 2 (0–10) is fully within Level 1's span**.
+
+Thus, **Level 2 is fully supported** by Level 1.
+
+---
+
+### Check COM of Level 2:
+- E: 5 units, COM at 2.5  
+- D: 6 units, COM at 8  
+- Combined COM:  
+  (5×2.5 + 6×8) / 11 = (12.5 + 48) / 11 = **60.5 / 11 ≈ 5.5**
+
+So the **COM of Level 2 is at position 5.5**, which is **well within the support range (0–14)** of Level 1.
+
+---
+
+### Final Check:
+- Level 2 is **fully supported** by Level 1
+- COM of Level 2 is **within the support base**
+- No overhang or imbalance
+
+---
+
+**Answer: stable**",
+ascii_balance_022,stability_prediction,True,23.437967538833618,stable,"Let's analyze the stability of the two-level block tower.
+
+**Level 2:** DDDCCCCCC (9 blocks)
+**Level 1:** BBBBAAAAAAA (11 blocks)
+**Ground:** ---------------------
+
+We assume:
+- Each block has uniform mass and size.
+- Blocks are aligned side-by-side.
+- The base (Level 1) is centered on the ground.
+- Level 2 is placed on top of Level 1.
+
+---
+
+### Step 1: Determine the center of mass for each level
+
+Let’s assign positions numerically. Assume each block is 1 unit wide.
+
+**Level 1 (BBBBAAAAAAA):** 11 blocks → spans from position -5 to +5 (centered at 0)
+
+**Level 2 (DDDCCCCCC):** 9 blocks → spans from -4 to +4 (centered at 0)
+
+So **Level 2 is centered directly above Level 1**.
+
+---
+
+### Step 2: Check if Level 2 is fully supported
+
+Level 2 spans from -4 to +4  
+Level 1 spans from -5 to +5  
+
+→ **Level 2 is fully supported by Level 1**, and **centered**.
+
+---
+
+### Step 3: Check if the combined center of mass is within the base
+
+Since both levels are symmetric and centered, the **combined center of mass is at 0**, which is **within the base support** (Level 1 spans from -5 to +5).
+
+---
+
+### ✅ Conclusion:
+
+**stable**",
+ascii_balance_023,stability_prediction,False,60.149080991744995,stable,api_error,
+ascii_balance_024,stability_prediction,True,18.14463710784912,stable,"Let  
+- the width of one block = 1 unit  
+- the ground run from x = 0 (left end) to x = 10 (right end)
+
+Block positions  
+- Level-1 (bottom): A-blocks sit on x = 7-10, B-blocks sit on x 0-7 → whole level spans 0-10  
+- Level-2 (top): five C-blocks sit exactly centered on the A-blocks → their left edge is at 7, right edge at 12, so they project 2 units beyond the right end of the ground.
+
+Center of mass of the C-blocks is at x = 9.5, while the rightmost support is at x = 10.  
+Because 9.5 < 10, the C-blocks’ weight is still inside the base, so they do not tip by themselves.
+
+Now treat the combined “upper structure” (C-blocks + A-blocks) as one rigid body.  
+Its center of mass is at  
+x_cm = (5·9.5 + 3·8.5) / 8 = 9.125  
+which is again inside the ground (0-10), so the whole tower is stable.
+
+Answer: stable",
+ascii_balance_025,stability_prediction,False,1.5467851161956787,stable,tips left,
+ascii_balance_026,stability_prediction,False,0.9886729717254639,unstable,tips right,
+ascii_balance_027,stability_prediction,True,1.409949541091919,stable,stable,
+ascii_balance_028,stability_prediction,False,1.6870338916778564,stable,tips left,
+ascii_balance_029,stability_prediction,False,1.1806190013885498,stable,tips right,
+ascii_balance_030,stability_prediction,False,41.53182911872864,unstable,"Let's analyze the tower level by level, checking the **center of mass (COM)** and whether it's supported by the level below.
+
+---
+
+### **Level 1: BBBBBAAADDDDDDD**
+- Total length: 15 blocks
+- Assuming each letter is one unit wide, the COM is at the **center of the 15-block base**, which is at position **8** (counting from the left, starting at 1).
+
+So, **Level 1 COM is at position 8**.
+
+---
+
+### **Level 2: CCCCCC and EEEEEEEE**
+These are **two separate blocks** on the same level:
+- **CCCCCC** is 6 units wide
+- **EEEEEEEE** is 8 units wide
+
+We need to determine **where they are placed** on Level 1.
+
+From the alignment:
+```
+Level 2:    CCCCCC      EEEEEEEE
+Level 1:   BBBBBAAADDDDDDD
+```
+
+Visually:
+- **CCCCCC** starts at position 4 (overlaps BBB and AA)
+- **EEEEEEEE** starts at position 10 (overlaps AA and DDDDDDD)
+
+So:
+- **CCCCCC** spans positions 4–9
+- **EEEEEEEE** spans positions 10–17
+
+But **Level 1 only spans 1–15**, so **EEEEEEEE overhangs**:
+- **Positions 16–17 are unsupported**
+
+Thus, **the rightmost 2 units of EEEEEEEE are hanging in the air**.
+
+---
+
+### **Conclusion:**
+The **center of mass of Level 2** is **not fully supported** by Level 1. The **right side is overhanging**, and the **COM of the upper level is shifted right** of the support base.
+
+Therefore, the tower **tips right**.
+
+**Answer: tips right**",
+ascii_balance_031,stability_prediction,False,1.3562290668487549,stable,tips left,
+ascii_balance_032,stability_prediction,False,55.66460657119751,stable,"Let's analyze the tower level by level, considering the center of mass and support.
+
+---
+
+**Ground Level (Level 0):**  
+This is the base. The entire structure rests on it, so it's assumed to be fixed and stable.
+
+---
+
+**Level 1 (bottom block layer):**  
+Blocks:  
+- Left: EEEE (4 units wide)  
+- Center: AAAA (4 units wide)  
+- Right: BBBBBB (6 units wide)
+
+So, total blocks on Level 1:  
+`EEEEAAAA  BBBBBB` → spans from left to right with a gap between AAAA and BBBBBB.
+
+Let’s assign positions. Assume each character is 1 unit wide.
+
+Let’s define positions from left to right, starting at position 0.
+
+- EEEE: positions 0–3  
+- AAAA: positions 4–7  
+- BBBBBB: positions 10–15
+
+So the **leftmost block** starts at 0, **rightmost** ends at 15.
+
+Now, **Level 2** sits on top of Level 1:
+
+**Level 2:**  
+CCCCCCCC (8 units) and DDD (3 units), with a space between them.
+
+So:
+- CCCCCCCC: positions 8–15  
+- DDD: positions 17–19
+
+Now, check **support**:  
+Level 2 blocks must be supported by Level 1 blocks **directly below**.
+
+But CCCCCCCC (positions 8–15) is **fully supported** by BBBBBB (positions 10–15) — only the rightmost 6 units of CCCCCCCC overlap with BBBBBB.
+
+That means **the leftmost 2 units of CCCCCCCC (positions 8–9) are unsupported** — they hang over empty space.
+
+Similarly, DDD (positions 17–19) is **completely unsupported** — there's no block below it at all.
+
+---
+
+**Conclusion:**  
+Parts of Level 2 are **not supported** by Level 1. Specifically:
+- The left part of CCCCCCCC is unsupported.
+- All of DDD is unsupported.
+
+This creates **torque** and **instability**.
+
+The **center of mass** of Level 2 is shifted to the **right**, but the **unsupported left side** of CCCCCCCC and the **completely unsupported DDD** on the far right will cause the entire Level 2 to **tip to the right**.
+
+---
+
+**Answer:**  
+**tips right**",
+ascii_balance_033,stability_prediction,False,1.1180570125579834,unstable,tips right,
+ascii_balance_034,stability_prediction,True,29.616888999938965,unstable,"Let's analyze the tower level by level, checking if the center of mass of each level is supported by the level below it.
+
+---
+
+**Level 1 (bottom level):**
+- Blocks: **CCCAAAAAAA BBB**  
+  This is a continuous row of blocks: **CCCAAAAAAABBB** — 12 blocks wide.
+- It sits on the **ground**, so it's fully supported.
+
+---
+
+**Level 2 (top level):**
+- Blocks: **DDDDDDD EEEEE**  
+  This is **DDDDDDD** (7 blocks) and **EEEEE** (5 blocks), separated by a gap — total of 12 blocks, aligned **above** Level 1.
+
+But here's the key: **Level 2 is not a single solid block** — it's two separate segments: **DDDDDDD** and **EEEEE**, with a gap between them.
+
+Now, we must check **whether each segment of Level 2 is fully supported by Level 1 below it**.
+
+- **DDDDDDD** (7 blocks) — sits **entirely over the left part** of Level 1 (CCCAAAAAAA), which is 10 blocks wide. So **DDDDDDD** is fully supported.
+- **EEEEE** (5 blocks) — sits **entirely over the right part** of Level 1 (AAAAAAAABBB), which is 12 blocks wide. So **EEEEE** is also fully supported.
+
+Now, check **center of mass** of **each segment** of Level 2:
+
+- **DDDDDDD** is centered over the left side — no overhang beyond Level 1.
+- **EEEEE** is centered over the right side — also no overhang beyond Level 1.
+
+So **each segment of Level 2 is fully supported by Level 1**, and **no segment is tipping**.
+
+---
+
+**Conclusion:**  
+The tower is **stable**.
+
+**Answer: stable**",
+ascii_balance_035,stability_prediction,False,1.0899581909179688,stable,tips left,
+ascii_balance_036,stability_prediction,False,24.91993498802185,stable,"The tower is **unstable**.
+
+### Analysis:
+
+**Level 1 (bottom):**
+- Blocks: CCC AAA BBB
+- These are three separate segments: left (CCC), middle (AAA), right (BBB)
+- This means Level 1 has **gaps** between the segments — no continuous support across the full width.
+
+**Level 2:**
+- Blocks: EEEEEEEEDDDD
+- This is a **single long block** on top, spanning from left to right.
+- The ""E"" part is 8 blocks wide, and the ""D"" part is 4 blocks wide, totaling 12 blocks wide.
+
+### Key Issue:
+Level 2 (12 blocks wide) is **not fully supported** by Level 1. Specifically:
+- The **left part** of Level 2 (the EEEEEEEE segment) is only partially supported by the **CCC** block on the left.
+- The **right part** (DDDD) is only partially supported by the **BBB** block on the right.
+- The **middle part** of Level 2 (where E and D meet) is **not supported at all** — it’s over the **gap** between AAA and BBB in Level 1.
+
+### Center of Mass:
+- The center of mass of Level 2 is near the middle of the 12-block span — around the 6th block from either end.
+- This center of mass is **not aligned** over any supporting block in Level 1 — it's **over the gap** between AAA and BBB.
+
+### Conclusion:
+Since the center of mass of Level 2 is **not supported** from below, the structure **tips**.
+
+**Direction:** The heavier side (EEEEEEEE) is on the **left**, so the tower **tips left**.
+
+**Answer: tips left**",
+ascii_balance_037,stability_prediction,False,1.0328545570373535,stable,tips right,
+ascii_balance_038,stability_prediction,False,1.152517557144165,unstable,tips right,
+ascii_balance_039,stability_prediction,False,1.567990779876709,unstable,tips left,
+ascii_balance_040,stability_prediction,True,0.857219934463501,stable,stable,
+ascii_balance_041,stability_prediction,True,10.503357648849487,stable,"Let's analyze the tower:
+
+- **Level 2**: 5 blocks (BBBBB) — centered over Level 1.
+- **Level 1**: 8 blocks (AAAAAAAA) — centered over the ground.
+
+Assuming each block is of uniform size and mass, and the blocks are stacked symmetrically:
+
+- The **center of mass** of Level 2 is directly over the center of Level 1.
+- The **center of mass** of Level 1 is directly over the center of the ground base.
+
+Since both levels are centered and the overhang (if any) is symmetric and within safe limits (no block extends beyond half its length over the edge without support), the structure is **balanced**.
+
+**Answer: stable**",
+ascii_balance_042,stability_prediction,False,1.346184492111206,stable,tips left,
+ascii_balance_043,stability_prediction,True,20.0319881439209,stable,"Looking at this tower:
+
+Level 1: BBBBBBB AAACCCDDDDDDDD
+Ground: ----------------------------
+
+Let me analyze the center of mass:
+
+- Block B: 7 units wide (positions 1-7)
+- Block A: 3 units wide (positions 8-10)  
+- Block C: 3 units wide (positions 11-13)
+- Block D: 9 units wide (positions 14-22)
+
+The total span is 22 units. To find the center of mass:
+- B contributes: 7 units × average position 4 = 28
+- A contributes: 3 units × average position 9 = 27
+- C contributes: 3 units × average position 12 = 36
+- D contributes: 9 units × average position 18 = 162
+
+Total mass = 7 + 3 + 3 + 9 = 22 units
+Total moment = 28 + 27 + 36 + 162 = 253
+
+Center of mass = 253 ÷ 22 = 11.5 units
+
+Since the center of mass (11.5) is exactly at the midpoint of the 22-unit span, and the blocks appear to be sitting directly on the ground level without overhang, the structure is balanced.
+
+**stable**",
+ascii_balance_044,stability_prediction,False,1.1065645217895508,unstable,tips left,
+ascii_balance_045,stability_prediction,False,1.3943531513214111,unstable,tips right,
+ascii_balance_046,stability_prediction,False,1.1565277576446533,stable,tips left,
+ascii_balance_047,stability_prediction,True,8.204202651977539,stable,"The tower is:
+
+Level 1: AAAAACCCCBBBBB  
+Ground: -------------------
+
+Total length of the block row = 4 A’s + 4 C’s + 5 B’s = 13 units.  
+Center of mass of the entire row is at its geometric midpoint:  
+(13 – 1)/2 = 6 units from either end (counting from 0).  
+The supporting surface (ground) extends the full 13-unit length, so the center of mass is directly above the support.
+
+stable",
+ascii_balance_048,stability_prediction,True,30.537094831466675,stable,"Let's analyze the tower level by level, checking whether the center of mass of each upper level is supported by the level below it.
+
+---
+
+**Level 1 (AAAAAAAABBBBBBB):**
+
+- Total length: 7 A's + 7 B's = 14 units
+- Center of mass (COM) is at the midpoint: 7 units from either end
+- Supported directly on the ground (which is level and full width), so **stable**
+
+---
+
+**Level 2 (DDDDCCCCCCC):**
+
+- Total length: 4 D's + 7 C's = 11 units
+- COM is at the midpoint: 5.5 units from either end
+- This level sits on Level 1, which spans from position 0 to 14 (assuming A starts at 0)
+- So Level 2 is fully within the bounds of Level 1
+- **Stable**, as long as its COM is over Level 1
+
+---
+
+**Level 3 (EEEEEE):**
+
+- Total length: 6 units
+- COM is at 3 units from either end
+- This sits on Level 2, which spans 11 units
+- As long as the E block's COM is within the 11-unit span of Level 2, it's **stable**
+
+---
+
+Now, we need to check **alignment** — are the centers of mass vertically aligned enough to prevent tipping?
+
+Let’s assign positions:
+
+- Level 1: spans from 0 to 14
+- Level 2: spans from 1.5 to 12.5 (centered on 7)
+- Level 3: spans from 3 to 9 (centered on 6)
+
+Now check:
+
+- Level 2 COM (at 7) is within Level 1 (0–14) → **OK**
+- Level 3 COM (at 6) is within Level 2 (1.5–12.5) → **OK**
+
+All centers of mass are within the support below.
+
+**Answer: stable**",
+ascii_balance_049,stability_prediction,False,5.8814826011657715,stable,"**Tips left**
+
+**Reasoning:**
+- The tower has a large overhang on the left (the ""BBBBBBB"" block).
+- The combined center of mass of the entire tower is far to the left of the support base on the ground.
+- Since the center of mass is not above the base of support, the tower will rotate counterclockwise and tip to the left.",
+ascii_balance_050,stability_prediction,False,1.228374719619751,stable,tips right,
+ascii_balance_051,critical_block,False,60.19224691390991,false,api_error,
+ascii_balance_052,critical_block,False,47.96185255050659,false,"To determine if block A is critical, we need to analyze what happens if it is removed.
+
+Current structure:
+
+- Level 2: B B B (3 blocks)
+- Level 1: A A A A A A (6 blocks)
+- Ground: ----------------
+
+Each block is presumably of uniform size and mass.
+
+Let’s assume the blocks are aligned such that the 3 blocks on level 2 (B) are centered over the 6 blocks on level 1 (A). That would place the center of mass of the top level directly above the center of the base of level 1.
+
+Now, if we remove **block A**, we must clarify: which A block? Since the question refers to ""block A"" as a type, and asks whether removing **it** (singular) makes the tower unstable, we interpret this as: **is any single A block critical?** That is, **does removing any one A block cause the tower to tip?**
+
+But the key insight is: **level 1 has 6 A blocks**, and level 2 has 3 B blocks centered over them. The B blocks are likely centered over the middle of the A row, so their combined center of mass is over the middle of the A blocks.
+
+If we remove **one A block**, especially one on the end, we shift the support base. But since the B blocks are supported by multiple A blocks, and the overhang is symmetric, we need to check whether the **center of mass of the upper level** still lies within the base of support **after** removing one A block.
+
+However, the **B blocks are only on level 2**, and they rest on **level 1**. So the **entire weight** of the B blocks must be supported by the A blocks beneath them.
+
+Assuming the B blocks are centered over the A blocks, the center of mass of the B level is at the midpoint of the A row.
+
+The A row is 6 blocks wide — so its center is between the 3rd and 4th A block.
+
+If we remove **one A block**, say the leftmost one, the remaining A blocks still span from position 2 to 6 — still 5 blocks wide. The B blocks are still centered over the middle of the original 6-block base, so their center of mass is still above the base of support (which is now 5 blocks wide, but still covering the center).
+
+Thus, **the center of mass of the upper level still lies within the base of support**, even after removing one A block.
+
+Therefore, **removing one A block does not cause the tower to tip**.
+
+So, **block A is not a critical block**.
+
+Answer: **false**
+
+Now, considering the **current structure** (with all blocks in place), is it stable?
+
+Yes — the B blocks are centered over the A blocks, and the A blocks are fully supported on the ground.
+
+So the structure is **stable**.
+
+Your answer:  
+**false**  
+**stable**",
+ascii_balance_053,critical_block,False,0.9806609153747559,false,"false
+
+stable",
+ascii_balance_054,critical_block,False,1.1130850315093994,false,"true  
+tips right",
+ascii_balance_055,critical_block,False,5.742532014846802,false,"false
+
+Explanation (concise):  
+Removing C leaves the single block A on level-1. The level-2 row (BBBBB) is centered above A, so its center of mass is still directly over A and hence over the ground support. The tower therefore remains balanced; C is not critical.",
+ascii_balance_056,critical_block,False,1.6511569023132324,false,"true
+
+tips left",
+ascii_balance_057,critical_block,True,1.1647632122039795,false,false,
+ascii_balance_058,critical_block,True,1.6323795318603516,false,false,
+ascii_balance_059,critical_block,True,1.3373112678527832,false,false,
+ascii_balance_060,critical_block,False,3.776487112045288,false,"false  
+stable",
+ascii_balance_061,critical_block,True,1.2996890544891357,false,false,
+ascii_balance_062,critical_block,False,60.18398952484131,false,api_error,
+ascii_balance_063,critical_block,False,1.2048256397247314,false,"false  
+stable",
+ascii_balance_064,critical_block,False,27.27823829650879,false,"First decide whether the whole tower is stable as drawn, then decide if removing B would change that.
+
+1.  Level-1 (the only loaded level)  
+    Total length = 10 units (A A A A B B B B B B).  
+    Center of mass of level-1, measured from its left end, is  
+
+        x̄₁ = (4·0.5 + 6·2.5)/10 = 1.7 units.
+
+    The blocks rest on the ground along the whole 10-unit length, so the support polygon is 0–10.  
+    x̄₁ = 1.7 lies inside 0–10 ⇒ level-1 is stable.
+
+2.  Level-2  
+    Six C blocks sit exactly on the middle six positions of level-1 (they overlap the four A’s and the first two B’s).  
+    The C-pile’s own center is at its geometric center, 3 units from either end of the 6-block row.  
+    Relative to the left end of level-1 that point is at  
+
+        x̄₂ = 2 + 3 = 5 units.
+
+    Because 0 < 5 < 10, the C-pile is wholly above the support polygon of level-1, so level-2 is also stable.
+
+Hence the complete tower is stable.
+
+Now remove every B (the right-hand six blocks of level-1).  
+What remains of level-1 is only the four A blocks, length 4 units.  
+The C-pile still has its center 5 units from the original left end, but now the supporting polygon of level-1 is only 0–4.  
+Since 5 > 4, the C-pile’s center of mass is outside the support; the structure tips to the right.
+
+Because removing B turns a stable tower into one that tips right, B is a critical block.
+
+true",
+ascii_balance_065,critical_block,True,1.144639492034912,false,false,
+ascii_balance_066,critical_block,True,1.0433809757232666,false,false,
+ascii_balance_067,critical_block,True,35.52499532699585,false,"Let the ground be the x-axis, origin at the left end of the ground line.
+
+1. Convert every block to a uniform rectangular prism whose mass is proportional to its length.  
+   - C (5 units long) → mass 5, center at x = 2.5  
+   - A (5 units long) → mass 5, center at x = 7.5  
+   - B (5 units long) → mass 5, center at x = 12.5  
+   - D (3 units long) → mass 3, center at x = 1.5 (the three D’s are touching and act as one 3-unit block)
+
+2. Compute the center of mass (CM) of the whole tower.  
+   Total mass = 5 + 5 + 5 + 3 = 18  
+   CMx = (5·2.5 + 5·7.5 + 5·12.5 + 3·1.5) / 18  
+        = (12.5 + 37.5 + 62.5 + 4.5) / 18  
+        = 117 / 18 ≈ 6.5
+
+3. Find the support interval for the tower.  
+   The bottom-most blocks are C, A, B.  
+   - C spans [0, 5]  
+   - A spans [5, 10]  
+   - B spans [10, 15]  
+   Therefore the combined support is the interval [0, 15].
+
+4. Check stability.  
+   The CM (6.5) lies inside the support interval [0, 15], so the tower is stable.
+
+5. Remove B and recompute.  
+   New total mass = 18 – 5 = 13  
+   New CMx = (5·2.5 + 5·7.5 + 3·1.5) / 13  
+            = (12.5 + 37.5 + 4.5) / 13  
+            = 54.5 / 13 ≈ 4.19  
+   The new support interval is [0, 10] (only C and A remain).  
+   4.19 is still inside [0, 10], so the tower remains stable after B is removed.
+
+Since removing B does not make the tower unstable, B is NOT a critical block.
+
+Answer: false",
+ascii_balance_068,critical_block,True,1.322662115097046,false,false,
+ascii_balance_069,critical_block,False,20.662130117416382,false,"Let  
+- every block be uniform and of the same width (1 unit) and mass.  
+- the ground be the x-axis with its left end at 0.  
+- the centre of mass (CM) of each individual block coincide with its own midpoint.
+
+Level 1 (the only loaded level) contains the single row  
+CCCCAAAAAAABBBBBBBB  
+(4 C’s, 6 A’s, 8 B’s) → total 18 blocks, so its CM is at its own midpoint  
+x₁ = ½·18 = 9.
+
+That entire level rests on the ground, whose support runs from x = 0 to x = 18.  
+Because 0 ≤ 9 ≤ 18, the CM lies directly over the base; the level is stable.
+
+The Level-2 row (DDDDD) is centred exactly above Level 1, so its CM is also at x = 9, still over the same 0-to-18 support. Hence the whole tower is balanced.
+
+Now remove the six A blocks.  
+Level 1 becomes CCCCBBBBBBBB (4 + 8 = 12 blocks).  
+Its new midpoint (and therefore the new CM of the whole tower) is  
+x₁′ = ½·12 = 6, which is still between 0 and 18.  
+The CM remains over the base, so the structure does not tip.
+
+Since the tower stays upright without the A blocks, block A is NOT critical.
+
+false",
+ascii_balance_070,critical_block,True,1.1470615863800049,false,false,
+ascii_balance_071,critical_block,True,1.1188526153564453,false,false,
+ascii_balance_072,critical_block,False,1.0947792530059814,false,"false
+
+stable",
+ascii_balance_073,critical_block,True,1.2578458786010742,false,false,
+ascii_balance_074,critical_block,False,60.12742257118225,true,api_error,
+ascii_balance_075,critical_block,True,33.916229248046875,false,"Let the Ground be the x-axis, with its left end at x = 0.  
+All blocks are 1 unit high and each letter is one unit long.
+
+Level 0 (Ground)  
+-----------------------   span x = 0 … 24 (taken as 24 units wide)
+
+Level 1  
+CCCCCCCCCCCCCCCCAAAAAAAAA    (C occupies x = 0 … 15, A occupies x = 16 … 24)  
+BBBBBBB                    (B occupies x = 17 … 23)
+
+Level 2  
+DDDDDDDD                   (D occupies x = 9 … 16)
+
+Stability check while A is still present  
+- Level-1 left part (C) is supported directly on the Ground along its whole length 0–15 → stable.  
+- Level-1 right part (A+B) together span x = 16–24.  
+  Their common center of mass is at  
+  x̄ = (9·20 + 7·20)/16 = 20, i.e. exactly the mid-point of the 9-unit span 16–24.  
+  Hence the right half of Level 1 is balanced on the Ground.  
+- Level 2 (D) sits with its own center at 12.5 on the C-block (x = 9–16), so it is fully supported.  
+Therefore, with A in place the whole tower is stable.
+
+Remove A and re-check  
+After A disappears, the only block left on the right side of Level 1 is B (x = 17–23, length 7, c.m. at x = 20).  
+Its leftmost point (17) is 1 unit to the right of the Ground’s right edge (16), so 1/7 of its length overhangs.  
+The fraction overhanging is 1/7 ≈ 0.14 < 0.5, so by the rule for a single rigid block the remainder is still stable on the Ground.  
+Because Level 2 (D) still rests entirely on the unmoved C-block, nothing above Level 1 changes either.
+
+Conclusion  
+Removing A does not make the tower unstable; the structure remains balanced.  
+Hence A is NOT a critical block.
+
+Answer: false",
+ascii_balance_076,critical_block,True,1.3799424171447754,false,false,
+ascii_balance_077,critical_block,False,60.20898699760437,false,api_error,
+ascii_balance_078,critical_block,True,1.3715405464172363,false,false,
+ascii_balance_079,critical_block,True,1.3988540172576904,false,false,
+ascii_balance_080,critical_block,True,1.0017964839935303,false,false,
+ascii_balance_081,critical_block,True,1.0722687244415283,false,false,
+ascii_balance_082,critical_block,True,1.292757272720337,false,false,
+ascii_balance_083,critical_block,True,1.7257928848266602,false,false,
+ascii_balance_084,critical_block,True,1.5182106494903564,false,false,
+ascii_balance_085,critical_block,False,60.16459774971008,false,api_error,
+ascii_balance_086,critical_block,False,60.19788837432861,false,api_error,
+ascii_balance_087,critical_block,True,1.122800350189209,false,false,
+ascii_balance_088,critical_block,True,1.2911045551300049,false,false,
+ascii_balance_089,critical_block,True,1.4593138694763184,false,false,
+ascii_balance_090,critical_block,True,14.572497606277466,false,"The entire Level 1 is a single rigid plank 9 units long.  
+Its center of mass is at the middle of the plank, i.e. 4.5 units from either end.
+
+The ground supports the plank everywhere underneath it, so the support region is the full 9-unit length.  
+Because the center of mass (4.5) lies directly above this support region, the plank is stable.
+
+Removing any one block (including block B) leaves the remaining plank still centered at 4.5 units, still fully supported.  
+Hence block B is not critical.
+
+Answer: false",
+ascii_balance_091,critical_block,True,1.6641080379486084,false,false,
+ascii_balance_092,critical_block,True,1.6443555355072021,false,false,
+ascii_balance_093,critical_block,True,1.5663540363311768,false,False,
+ascii_balance_094,critical_block,True,1.3206684589385986,false,false,
+ascii_balance_095,critical_block,False,2.9836008548736572,false,"false  
+stable",
+ascii_balance_096,critical_block,False,2.200962781906128,false,"false  
+tips left",
+ascii_balance_097,critical_block,False,60.21939706802368,false,api_error,
+ascii_balance_098,critical_block,True,0.9931623935699463,false,false,
+ascii_balance_099,critical_block,False,60.19411778450012,false,api_error,
+ascii_balance_100,critical_block,False,33.23664426803589,false,"First decide whether removing B actually makes the tower collapse at all.
+
+1. What sits on B?  
+   Level-1 block C spans columns 1-4, A spans 5-8, B spans 9-16.  
+   Level-2 block D occupies 4-7, E occupies 8-12.  
+   Therefore every Level-2 block (D and E) has at least one foot on the A-B part of Level 1 (columns 5-16).  
+   Removing B leaves columns 9-16 of Level 1 empty, so the right half of every Level-2 block is left with no support underneath.  
+   Consequently the whole Level 2 will drop; the tower collapses.
+
+2. After the collapse, does the part that is still standing (Level 1) tip?  
+   The remaining Level-1 blocks are C (cols 1-4) and A (cols 5-8).  
+   Their common center of mass is at  
+   (4·2.5 + 4·6.5) / 8 = 4.5,  
+   i.e. exactly under the midpoint of the 8-column footprint (col 4.5).  
+   Hence that remaining assembly is perfectly balanced on the ground; it does not tip either way.
+
+Because the tower does fall when B is removed, B is a critical block.
+
+Answer: true",
+ascii_balance_101,stability_prediction,True,46.04353189468384,stable,"Let's analyze the tower level by level.
+
+**Level 2: CCC**  
+- 3 blocks wide, centered over Level 1.
+
+**Level 1: BBBB AAAAAA**  
+- This level has two segments:  
+  - Left: 4 blocks (BBBB)  
+  - Right: 6 blocks (AAAAAA)  
+- Total width: 10 blocks  
+- The center of mass of Level 1 must be calculated to determine if it's balanced.
+
+**Center of mass of Level 1:**  
+- Assume each block has unit mass and width.  
+- Place the origin at the left edge of BBBB (leftmost block is at position 0).  
+- BBBB spans positions 0 to 3  
+- AAAAAA spans positions 4 to 9  
+
+Center of mass =  
+(4 blocks × average position 1.5 + 6 blocks × average position 6.5) / 10  
+= (4×1.5 + 6×6.5) / 10  
+= (6 + 39) / 10  
+= 45 / 10 = 4.5  
+
+So the center of mass of Level 1 is at position 4.5.
+
+**Level 2 (CCC)** spans positions 3 to 5 (centered over Level 1).  
+Its center is at position 4.
+
+**Support for Level 2:**  
+Level 2 (center at 4) is supported by Level 1 (center at 4.5).  
+The center of mass of Level 2 (4) is **within** the base of support (Level 1 spans 0–9), so Level 2 is stable on Level 1.
+
+**Now check Level 1 on the ground:**  
+Level 1 spans 0–9, center at 4.5.  
+The ground supports the full span, and the center of mass (4.5) is directly above the base (centered), so Level 1 is balanced on the ground.
+
+**Conclusion:**  
+The entire structure is balanced.
+
+**Answer: stable**",
+ascii_balance_102,stability_prediction,True,27.75507926940918,stable,"Let the width of each block be 1 unit and label the columns of the ground 0,1,2,3… starting from the left.
+
+Positions of the blocks (left-most and right-most columns):
+
+Level 1  
+- BBBBB spans 3–7  
+- AAAAAAAA spans 8–15  
+- CCCCCC spans 16–21  
+
+Level 2  
+- DDD spans 4–6  
+- FFFFFFFF spans 7–14  
+
+Level 3  
+- EEEE spans 3–6  
+- HHHHH spans 7–11  
+- GGGG spans 12–15  
+
+Level 4  
+- IIIIIII spans 5–11  
+
+Check each level from the bottom up.
+
+Level 1 → Ground  
+The whole footprint is 3–21, so its center of mass is at column 12.  
+Ground support is continuous, so Level 1 is stable.
+
+Level 2 rests on Level 1  
+DDD (4–6) is fully supported by Level 1’s left block (3–7).  
+FFFFFFFF (7–14) is fully supported by Level 1’s middle block (8–15).  
+Thus Level 2 is stable.
+
+Level 3 rests on Level 2  
+EEEE (3–6) is fully supported by DDD (4–6).  
+HHHHH (7–11) is fully supported by FFFFFFFF (7–14).  
+GGGG (12–15) is fully supported by FFFFFFFF (7–14).  
+Thus Level 3 is stable.
+
+Level 4 rests on Level 3  
+IIIIIII (5–11) is fully supported by the combined top of EEEE (3–6) and HHHHH (7–11).  
+Thus Level 4 is stable.
+
+All levels are balanced; the tower does not tip.
+
+stable",
+ascii_balance_103,stability_prediction,True,38.42584681510925,stable,"To determine stability, we need to check whether the center of mass (COM) of the upper block(s) is supported by the block(s) below it, and then whether the overall COM of the entire structure is supported by the ground.
+
+Let’s assign positions numerically from left to right, with the ground spanning positions 1 to 12 (for reference).
+
+Ground: positions 1–12  
+Level 1: AAAAAAABBB → A blocks occupy positions 1–7, B blocks occupy 8–10  
+Level 2: CCCCC DDD → C blocks occupy positions 3–7, D blocks occupy 8–10
+
+Now analyze level by level:
+
+**Level 2 on Level 1:**
+
+- C block (positions 3–7) sits on A block (positions 1–7): C is fully supported by A.
+- D block (positions 8–10) sits on B block (positions 8–10): D is fully supported by B.
+
+So Level 2 is stable on Level 1.
+
+**Entire structure on ground:**
+
+Now consider the combined center of mass of the entire tower.
+
+Level 1: A (7 units) from 1–7, B (3 units) from 8–10  
+Level 2: C (5 units) from 3–7, D (3 units) from 8–10
+
+Compute the center of mass horizontally:
+
+- A: 7 blocks, center at position (1+7)/2 = 4
+- B: 3 blocks, center at (8+10)/2 = 9
+- C: 5 blocks, center at (3+7)/2 = 5
+- D: 3 blocks, center at (8+10)/2 = 9
+
+Now compute the overall center of mass:
+
+Total mass = 7 + 3 + 5 + 3 = 18 units  
+Weighted positions:  
+A: 7×4 = 28  
+B: 3×9 = 27  
+C: 5×5 = 25  
+D: 3×9 = 27  
+Total = 28 + 27 + 25 + 27 = 107  
+Center of mass = 107 / 18 ≈ 5.94
+
+The ground supports from position 1 to 10 (since Level 1 spans 1–10).  
+The center of mass at ~5.94 lies within the base (1–10), so the entire structure is balanced.
+
+**Answer: stable**",
+ascii_balance_104,stability_prediction,True,31.05008339881897,unstable,"Let's analyze each level from the top down, checking whether the center of mass of each block (or group of blocks) is supported by the blocks below.
+
+We’ll assign horizontal positions for clarity. Let’s assume each block is 1 unit wide, and the ground spans from position 0 to 30 (arbitrary units, just for reference).
+
+---
+
+**Level 3:**
+- FFFFF: 5 blocks → positions 3–7  
+- GGGGG: 5 blocks → positions 13–17  
+- HHHHHH: 6 blocks → positions 23–28  
+
+These are **not connected** to each other — they are separate groups. So we treat each group independently.
+
+---
+
+**Level 2:**
+- EEEEEEEE: 8 blocks → positions 5–12  
+- DDDDD: 5 blocks → positions 20–24  
+
+---
+
+**Level 1:**
+- BBBBBBBB: 8 blocks → positions 7–14  
+- CCCC: 4 blocks → positions 15–18  
+- AAAAAAAA: 8 blocks → positions 19–26  
+
+---
+
+**Ground:** spans all positions.
+
+---
+
+Now, check **support** from one level to the next.
+
+---
+
+### Level 3 → Level 2:
+
+**FFFFG group (positions 3–7):**
+- Center of mass at position 5  
+- Supported by EEEEEEEE (positions 5–12) → **fully supported**
+
+**GGGGG group (positions 13–17):**
+- Center of mass at position 15  
+- Not supported by anything below — **no support** → **unstable**
+
+**HHHHHH group (positions 23–28):**
+- Center of mass at position 25.5  
+- Supported by DDDDD (positions 20–24) → **only positions 23–24 are supported**, but 25–28 **overhang** → **unstable**
+
+---
+
+So **Level 3 is unstable** — parts of it are unsupported.
+
+---
+
+**Answer: unstable**",
+ascii_balance_105,stability_prediction,True,25.020716905593872,unstable,"Let's analyze the tower level by level, checking if each level's center of mass is supported by the level below it.
+
+---
+
+**Ground Level:**
+- Supports everything above.
+
+---
+
+**Level 1: EEEEEE and AAAAA**
+- EEEEEE spans from left to right (say positions 0–5), AAAAA spans (say positions 7–11).
+- There is a gap between EEEEEE and AAAAA (position 6 is empty).
+- So Level 1 is **not a continuous base** — it's two separate blocks with a gap.
+
+---
+
+**Level 2: CCCCCC and BBBBB**
+- These are placed **on top of Level 1**.
+- CCCCCC is likely over EEEEEE, and BBBBB is over AAAAA.
+- There is **no overlap or connection** between CCCCCC and BBBBB — they are separate.
+- So Level 2 is **two separate blocks**, not a continuous platform.
+
+---
+
+**Level 3: DDDDDDDD**
+- This is a **single long block** spanning across both CCCCCC and BBBBB.
+- But **Level 2 does not provide continuous support** — there's a **gap** between CCCCCC and BBBBB.
+- Therefore, **DDDDDDDD is bridging a gap** between two separate supports.
+
+---
+
+**Conclusion:**
+- Level 3 (DDDDDDDD) is **not fully supported** — it spans **unsupported** over a gap between CCCCCC and BBBBB.
+- This makes the **entire tower unstable**.
+
+**Answer: unstable**",
+ascii_balance_106,stability_prediction,False,19.974857091903687,stable,"To determine stability, we need to check whether the center of mass (CM) of each level is supported by the level below it, all the way down to the ground.
+
+We’ll treat each block as 1 unit wide and assume uniform density, so the CM of a row of blocks is at its geometric center.
+
+We work from the top down.
+
+------------------------------------------------
+Level 4: 8 H blocks (HHHHHHHH)
+- Span: positions 0–7 (leftmost block at 0, rightmost at 7)
+- CM = (0 + 7)/2 = 3.5  
+This entire level must be supported by Level 3.
+
+------------------------------------------------
+Level 3: FFFFDDDDDDD  
+- F blocks: positions 4–7 (4 blocks)  
+- D blocks: positions 8–12 (5 blocks)  
+- Whole row spans 4–12 (9 blocks)  
+- CM = (4 + 12)/2 = 8.0  
+
+Level 4’s CM (3.5) must lie within the footprint of Level 3 (4–12).  
+3.5 < 4 → **outside** to the left.  
+Therefore Level 4 is **not** fully supported; the tower will tip left.
+
+We don’t even need to check lower levels—once any level is unsupported, the structure fails.
+
+Answer: **tips left**",
+ascii_balance_107,stability_prediction,False,60.20533466339111,unstable,api_error,
+ascii_balance_108,stability_prediction,False,1.6906507015228271,stable,tips left,
+ascii_balance_109,stability_prediction,False,3.481896162033081,unstable,tips left,
+ascii_balance_110,stability_prediction,True,30.21314573287964,stable,"Let's analyze the tower level by level.
+
+**Ground level (Level 1):**
+- EEEEE (5 blocks) on the left
+- AAA (3 blocks) in the middle
+- BBBBBB (6 blocks) on the right
+- Total: 5 + 3 + 6 = 14 blocks wide
+- The base is symmetrically supported on the ground across this full width.
+
+**Level 2:**
+- DDD (3 blocks) placed on the left
+- CCC (3 blocks) placed on the right
+- There is a gap between DDD and CCC — they are not touching
+
+Now, we need to check **how Level 2 blocks are supported** by Level 1.
+
+- DDD (3 blocks) sits on the left part of Level 1. The leftmost part of Level 1 is EEEEE (5 blocks), so DDD is fully supported by EEEEE — no overhang.
+- CCC (3 blocks) sits on the right part of Level 1. The rightmost part is BBBBBB (6 blocks), so CCC is fully supported by BBBBBB — no overhang.
+
+There is **no overlap or shared support** between DDD and CCC — they are on separate parts of Level 1, and **nothing connects them**.
+
+But the key question is: **Is the entire structure stable?**
+
+Since Level 2 is **not a single connected layer**, and the two parts (DDD and CCC) are **not overlapping or bridging**, **each part is independently stable** on its own support on Level 1.
+
+So:
+- DDD is stable on EEEEE
+- CCC is stable on BBBBBB
+
+There is **no tipping force** between them — they are not connected, and each is centered over its support.
+
+**Answer: stable**",
+ascii_balance_111,stability_prediction,False,60.21167612075806,unstable,api_error,
+ascii_balance_112,stability_prediction,True,39.49543023109436,unstable,"Let the ground be the x-axis, with its left end at x = 0.
+
+1. Convert every block row into the x-interval it really occupies (each letter is one unit wide):
+
+   Row 4 (top): GGGGG → x = 2 … 6  
+   Row 3: DDDDIII → x = 2 … 8  
+   Row 2: HHHHH BBBBBBB EEEEEE → H 0-4, B 6-12, E 14-19  
+   Row 1: FFF AAAAAA CCCC → F 3-5, A 7-12, C 14-17  
+
+2. Find the centre of mass (CM) of every row:
+
+   Row 4 CM: (2+6)/2 = 4.0  
+   Row 3 CM: (2+8)/2 = 5.0  
+   Row 2 CM: weighted mean of the three separate blocks  
+             (4·2 + 6·9 + 5·16.5)/(4+6+5) = 9.1  
+   Row 1 CM: weighted mean of the three separate blocks  
+             (2·4 + 5·9.5 + 3·15.5)/(2+5+3) = 10.0  
+
+3. Compute the overall CM of the tower (treat each row as one mass unit):
+
+   CM_total = (4.0 + 5.0 + 9.1 + 10.0)/4 = 7.025  
+
+4. Check support.  
+   The only continuous support underneath the whole stack is Row 1, which spans x = 3 … 17.  
+   Because 3 ≤ 7.025 ≤ 17, the overall CM lies directly above the supporting base.
+
+Therefore the tower is stable.",
+ascii_balance_113,stability_prediction,False,1.283818006515503,stable,tips right,
+ascii_balance_114,stability_prediction,False,60.173903703689575,unstable,api_error,
+ascii_balance_115,stability_prediction,True,18.386824369430542,stable,"We model each block as a uniform rectangle of width 1 unit and height 1 unit.  
+The ground is level and rigid.
+
+Level 1 (bottom tier)  
+- Block B: 6 units long, placed with its right end at x = 0  
+  ⇒ B occupies x = –6 … 0  
+- Block A: 7 units long, placed with its left end at x = 0  
+  ⇒ A occupies x = 0 … 7  
+- Block C: 6 units long, placed with its left end at x = 7  
+  ⇒ C occupies x = 7 … 13  
+
+Hence Level 1 spans x = –6 … 13 (total 19 units) and rests fully on the ground, so it is stable by itself.
+
+Level 2 (single 7-unit block D)  
+- D is centered above the gap-free portion of Level 1, i.e. above x = 0 … 7  
+  ⇒ D’s center is at x = 3.5, which lies directly above the centroid of the supporting region (also 3.5).  
+
+Therefore the combined center of mass of the entire two-level stack projects inside the base (x = –6 … 13), and no overturning moment develops.
+
+stable",
+ascii_balance_116,stability_prediction,False,20.842955827713013,stable,"Let's analyze the tower block by block.
+
+### Level 1:
+- Blocks: `AAAAAAA` — 7 blocks wide.
+- Center of mass: directly above the **4th A block** (middle of the 7).
+
+This level sits **centered** on the ground, so it's stable on its own.
+
+### Level 2:
+- Blocks: `BBBBBBCCCCC` — 11 blocks wide.
+- This level sits **on top of Level 1**, which is only 7 blocks wide.
+- The 11-block level must be **centered** over the 7-block level to be stable.
+
+Let’s align them:
+
+- Level 1 spans positions 1–7 (assuming 1-based indexing).
+- Level 2 spans positions 1–11.
+- So Level 2 **overhangs** Level 1 by **2 blocks on each side**.
+
+### Center of mass of Level 2:
+- The center of the 11-block level is at position **6**.
+- The center of the 7-block level below is at position **4**.
+- So the **center of mass of Level 2 is 2 units to the right** of the center of Level 1.
+
+### Conclusion:
+The **center of mass of Level 2 is not aligned** with the support below — it is **offset to the right**, creating a **clockwise torque**.
+
+**Answer: tips right**",
+ascii_balance_117,stability_prediction,False,1.9271762371063232,unstable,tips right,
+ascii_balance_118,stability_prediction,False,60.154499530792236,unstable,api_error,
+ascii_balance_119,stability_prediction,False,60.13107132911682,unstable,api_error,
+ascii_balance_120,stability_prediction,False,60.14068675041199,stable,api_error,
+ascii_balance_121,stability_prediction,True,37.14819669723511,stable,"Let's analyze the tower level by level, focusing on **center of mass (CoM)** and **support** from the level below.
+
+---
+
+### Ground Level:
+- The ground is solid and supports everything above it.
+
+---
+
+### Level 1 (bottom layer of blocks):
+```
+  CCC EEEBBBAAAAA
+```
+This is a **single continuous row** of blocks:
+- 3 C's, 3 E's, 3 B's, 5 A's → total of 14 blocks.
+- All are in contact, forming a solid base.
+- The **entire Level 1 is supported by the ground**, so it's stable.
+
+---
+
+### Level 2:
+```
+DDDDD
+```
+- 5 D blocks, placed **centered** above the Level 1 blocks.
+- The D's are **only 5 blocks wide**, and they are **not spanning the full width** of Level 1.
+- But the key is: **are they fully supported?**
+
+Let’s assign positions for clarity.
+
+Assume each block is 1 unit wide.
+
+Let’s index the **Level 1** blocks from left to right as positions 1 to 14.
+
+So:
+- C: positions 1–3  
+- E: 4–6  
+- B: 7–9  
+- A: 10–14  
+
+Now, **Level 2 (DDDDD)** is placed **centered** above this — but we need to know **where** exactly it sits.
+
+The way it's written:
+```
+Level 2:   DDDDD
+Level 1:     CCC EEEBBBAAAAA
+```
+The **D's are indented**, suggesting they are **centered** over the middle of Level 1.
+
+Level 1 has 14 blocks → center is around position 7.5.
+
+So DDDDD (5 blocks) would span roughly positions **5 to 9** on Level 1.
+
+Check:
+- Positions 5–9 on Level 1 are:  
+  - 5: E  
+  - 6: E  
+  7: B  
+  8: B  
+  9: B  
+
+→ **All 5 D blocks are fully supported** by blocks below.
+
+So **Level 2 is fully supported**, and its **center of mass is within the base of support**.
+
+---
+
+### Final Check:
+- No overhangs beyond unsupported areas.
+- CoM of each level is within the support below.
+- No indication of imbalance or asymmetry.
+
+---
+
+**Answer: stable**",
+ascii_balance_122,stability_prediction,True,22.64524507522583,unstable,"Let's analyze the tower level by level.
+
+### Level 1:
+- Block **B** spans positions 1–3 (3 units wide)
+- Block **A** spans positions 6–11 (6 units wide)
+- There's a gap between B and A from positions 4–5
+
+So Level 1 has two separate blocks: B on the left, A on the right, with a gap in between.
+
+### Level 2:
+- Block **C** spans positions 1–8 (8 units wide), covering the entire width of Level 1 and the gap.
+
+### Ground:
+- The base is solid and level.
+
+### Stability Analysis:
+- Level 2 (C) is fully supported by Level 1, since C spans from 1–8 and Level 1 has support under positions 1–3 (B) and 6–11 (A). So C is supported on both ends and in the middle.
+- Now check Level 1: B and A are separate blocks. Each must be stable on its own.
+  - Block B (positions 1–3) is fully on the ground — stable.
+  - Block A (positions 6–11) is fully on the ground — stable.
+- There is **no overhang** or unsupported mass above the center of mass of any block.
+
+### Conclusion:
+All blocks are either fully supported by the ground or by other blocks below them. There is no tipping moment.
+
+**Answer: stable**",
+ascii_balance_123,stability_prediction,False,1.1357147693634033,unstable,tips right,
+ascii_balance_124,stability_prediction,True,40.7730758190155,stable,"Let each block have unit width and weight 1.
+
+1. Level 3 (top) – seven blocks FFFFEEE  
+   Center of mass (CM) measured from the left end of the row:  
+   CM₃ = (0+1+2+3+4+5+6)/7 = 21/7 = 3.0 units from its own left edge.
+
+2. Level 2 – four blocks DDDD  
+   Its row spans 4 units.  
+   CM₂ = (0+1+2+3)/4 = 6/4 = 1.5 units from its own left edge.
+
+3. Level 1 – eleven blocks AAAAAAABBBB (treat as one continuous row)  
+   CM₁ = (0+1+…+10)/11 = 55/11 = 5.0 units from its own left edge.
+
+Now check whether the CM of every upper assembly lies above its supporting base.
+
+Support check for Level 3 on Level 2  
+- Level 2’s footprint is 4 units wide.  
+- Level 3’s CM is 3.0 from its left edge; relative to Level 2’s left edge this is 3.0 − 0 = 3.0, which is inside [0,4].  
+→ Level 3 is stable on Level 2.
+
+Support check for the combined {Level 3 + Level 2} on Level 1  
+- Total weight above Level 1: 7 + 4 = 11.  
+- Moment about Level 1’s left edge:  
+  7·(3) + 4·(1.5) = 21 + 6 = 27.  
+- CM_above = 27 / 11 ≈ 2.45 units from Level 1’s left edge.  
+- Level 1’s footprint is 11 units wide [0,10], so 2.45 lies well inside.  
+→ The upper structure is stable on Level 1.
+
+Support check for the entire tower on the ground  
+- Total weight: 7 + 4 + 11 = 22.  
+- Moment about ground’s left edge (take Level 1’s left edge as 0):  
+  7·(3) + 4·(1.5) + 11·(5) = 21 + 6 + 55 = 82.  
+- CM_total = 82 / 22 ≈ 3.73 units from Level 1’s left edge.  
+- Level 1 spans from 0 to 10 on the ground, so 3.73 is inside the base.
+
+All centers of mass lie within their supporting bases; therefore the tower does not tip.
+
+stable",
+ascii_balance_125,stability_prediction,False,60.1827335357666,stable,api_error,
+ascii_balance_126,stability_prediction,False,47.882360219955444,unstable,"Let's analyze the stability of each level from the bottom up, focusing on whether the center of mass of each level is supported by the level below it.
+
+---
+
+### **Level 1 (bottom level):**
+Blocks:  
+- AAAAAA (6 blocks)  
+- BBBBBBBB (8 blocks)  
+Total: 14 blocks side by side on the ground.
+
+This level is directly on the ground, so it's **stable**.
+
+---
+
+### **Level 2:**
+Blocks:  
+- CCCCCC (6 blocks)  
+- FFFFF (5 blocks)  
+
+These are **not** connected — they are two separate segments.  
+They are placed **on top of Level 1**, which spans from left to right across the full 14-block width.
+
+- CCCCCC is centered above the left part of Level 1  
+- FFFFF is placed further to the right, with a gap between them
+
+Now, check if **each segment** is stable:
+
+- **CCCCCC**: spans 6 blocks, placed above Level 1. Level 1 supports it fully → **stable**
+- **FFFFF**: spans 5 blocks, also fully supported by Level 1 → **stable**
+
+So **Level 2 is stable**
+
+---
+
+### **Level 3:**
+Blocks:  
+- DDDDDDDD (8 blocks)  
+- EEEEEEE (7 blocks)  
+
+These are **side by side**, forming a continuous row of 15 blocks.
+
+Now, check **what is supporting Level 3**:
+
+- Level 2 has **two separate segments**: CCCCCC and FFFFF  
+- There is a **gap** between them
+
+Let’s align the positions:
+
+- Level 1: AAAAAABBBBBBBB (14 blocks)  
+- Level 2:      CCCCCC     FFFFF  
+- Level 3: DDDDDDDDEEEEEEE  
+
+Let’s assign positions (left to right, starting at 0):
+
+- Level 1: positions 0–13  
+- Level 2:  
+  - CCCCCC: positions 4–9  
+  - FFFFF: positions 11–15  
+- Level 3:  
+  - DDDDDDDD: positions 0–7  
+  - EEEEEEE: positions 8–14  
+
+Now check **what supports Level 3**:
+
+- DDDDDDDD (0–7): only supported by CCCCCC (4–9)  
+  - Overlap: positions 4–7 → 4 blocks supported, 4 blocks (0–3) **overhanging left**  
+- EEEEEEE (8–14): supported by CCCCCC (4–9) and FFFFF (11–15)  
+  - Overlap: 8–9 (from CCCCCC), 11–14 (from FFFFF)  
+  - Position 10 is **not supported** — it's in the gap between CCCCCC and FFFFF
+
+So **position 10 of Level 3 is unsupported** — a **gap** in support.
+
+---
+
+### **Conclusion:**
+Level 3 has **unsupported segments** — specifically, **block 10** is in mid-air between the two supports (Level 2 segments), and **blocks 0–3** are overhanging left.
+
+This causes **Level 3 to tip left**.
+
+**Answer: tips left**",
+ascii_balance_127,stability_prediction,True,16.678720474243164,stable,"Looking at this block tower, I need to analyze each level's stability.
+
+Level 1 analysis:
+- The base level has blocks with different lengths
+- AAA appears to be 3 units wide
+- CCCBBBBBBBB appears to be 3 + 9 = 12 units wide
+- Total span from leftmost to rightmost point needs to be determined
+
+Level 2 analysis:
+- DDDD (4 units) and FFFFFF (6 units) are shown
+- EEEEEEEE (8 units) appears to span between them
+- This creates a continuous upper level
+
+For stability, each level's center of mass must be supported by the level below it.
+
+Given the arrangement where:
+- Level 1 has a gap between AAA and CCCBBBBBBBB
+- Level 2's EEEEEEEE block appears to bridge across this gap
+- The upper level has continuous support across most of its span
+
+The structure appears to have adequate support where the center of mass of each level is positioned over supported areas of the level below.
+
+**stable**",
+ascii_balance_128,stability_prediction,True,36.59514379501343,stable,"Let's analyze the stability of the block tower step by step, focusing on **center of mass** and **support** at each level.
+
+---
+
+### Ground Level (Base Support)
+- The base is the ground, which is flat and provides full support.
+
+---
+
+### Level 1:  
+Blocks:  
+- **CCCCC** (5 units wide)  
+- **AAAAAA** (6 units wide)  
+- **BBBBB** (5 units wide)
+
+So, total arrangement on Level 1:
+- CCCCC AAAAAA BBBBB → total of 5 + 6 + 5 = **16 units** wide
+- Assuming they are all in contact and aligned with no gaps, this forms a solid base.
+
+Assuming uniform density and width, the **center of mass (COM)** of Level 1 is at the **center of the 16-unit span**, which is at **unit 8.5** (from the left edge of CCCCC).
+
+This level is fully supported by the ground, so it's **stable**.
+
+---
+
+### Level 2:
+Blocks:
+- **DDDDDD** (6 units wide)
+- **EEEEE** (5 units wide)
+
+Total width: 6 + 5 = **11 units**
+
+Assuming they are placed **centered** over the Level 1 blocks (as is typical in such problems unless offset), we need to check if the COM of Level 2 lies **within the base of support** provided by Level 1.
+
+The COM of Level 2 is at the **center of the 11-unit span**, which is at **unit 5.5** from the left edge of DDDDDD.
+
+Now, we must determine **where Level 2 is placed** relative to Level 1.
+
+Since the problem doesn't specify offsets, we assume **Level 2 is centered over Level 1**.
+
+- Level 1 spans 16 units → its center is at unit 8.5
+- Level 2 spans 11 units → its center is at unit 5.5 **relative to itself**, so if centered over Level 1, its **absolute center** is also at 8.5
+
+Thus, **Level 2 is centered over Level 1**, and its COM lies **directly above** the COM of Level 1.
+
+---
+
+### Conclusion:
+- Level 1 is stable on the ground.
+- Level 2 is centered over Level 1.
+- No overhang or offset is indicated.
+
+**Answer: stable**",
+ascii_balance_129,stability_prediction,False,60.20168113708496,unstable,api_error,
+ascii_balance_130,stability_prediction,False,60.19909858703613,unstable,api_error,
+ascii_balance_131,stability_prediction,True,58.57696485519409,stable,"Let's analyze the stability of the tower.
+
+We are given:
+
+**Level 2 (top):** `DDDBBBBB`  
+**Level 1 (middle):** `CCCCCAAAAAAA`  
+**Ground:** `------------------`
+
+We assume:
+- Each block is uniform and of equal size.
+- The blocks are aligned in a grid, so we can count positions.
+- The tower is stacked such that each level must be supported by the level below it.
+- Stability depends on whether the center of mass (CM) of the upper level is supported by the base level.
+
+Let’s assign positions. Assume each character represents one block unit, and we align the levels by their left edges as shown (i.e., the visual alignment matters).
+
+But note: the way it's written:
+
+```
+Level 2:        DDDBBBBB
+Level 1:   CCCCCAAAAAAA
+Ground: ------------------
+```
+
+We need to interpret the **horizontal alignment**.
+
+Let’s count the characters and see how they overlap.
+
+**Level 2:**  
+`DDDBBBBB` → 8 blocks  
+Starts at column 7 (after 6 spaces), so spans columns 7 to 14 (if we count from 0)
+
+**Level 1:**  
+`CCCCCAAAAAAA` → 5 C's + 7 A's = 12 blocks  
+Starts at column 3 (after 3 spaces), so spans columns 3 to 14
+
+**Ground:** spans the full width, but we care about support.
+
+Now, the key is: **Level 2 must be fully supported by Level 1**, and **Level 1 must be fully supported by the ground**.
+
+But more importantly: **the center of mass of Level 2 must lie over the base of support provided by Level 1**.
+
+Let’s find the **center of mass** of Level 2:
+
+It has 8 blocks: 3 D's and 5 B's — but since all blocks are uniform, the **mass distribution** is uniform across the 8-block segment.
+
+So the CM of Level 2 is at the **midpoint** of its span.
+
+It spans 8 blocks: from position 7 to 14 (inclusive), so:
+
+CM_level2 = (7 + 14) / 2 = 10.5
+
+Now, what part of Level 1 is **directly underneath** Level 2?
+
+Level 2 sits from column 7 to 14.
+
+Level 1 spans from column 3 to 14.
+
+So Level 1 **fully supports** Level 2 horizontally — every part of Level 2 is over Level 1.
+
+But stability isn't just about overlap — it's about **whether the center of mass of the upper level is over the supporting base**.
+
+Since Level 2 is entirely over Level 1, and Level 1 is a solid row of blocks (12 blocks), the **entire weight** of Level 2 is transmitted down.
+
+Now check **Level 1** — is it stable?
+
+We need to check if the **center of mass of the combined upper structure** (Level 2 + Level 1) is over the ground support.
+
+But Level 1 is resting on the ground, and we assume the ground is fully supportive under wherever Level 1 extends.
+
+Level 1 spans from column 3 to 14 — that’s 12 blocks, all on the ground.
+
+So **Level 1 is fully supported** by the ground.
+
+Now, even though Level 2 is offset to the right relative to Level 1’s left end, **its center of mass is at 10.5**, and Level 1 extends from 3 to 14 — so 10.5 is **well within** the support base (3 to 14).
+
+So **Level 2 is stable on Level 1**, and **Level 1 is stable on the ground**.
+
+No part is hanging off unsupported.
+
+Even though Level 2 is shifted to the right, it's **entirely above** Level 1, and its CM is over the support.
+
+Therefore, the **entire tower is stable**.
+
+Answer: **stable**",
+ascii_balance_132,stability_prediction,False,60.20620775222778,stable,api_error,
+ascii_balance_133,stability_prediction,False,60.1868200302124,unstable,api_error,
+ascii_balance_134,stability_prediction,True,6.079358100891113,stable,unstable,
+ascii_balance_135,stability_prediction,False,60.20889616012573,unstable,api_error,
+ascii_balance_136,stability_prediction,True,49.1136589050293,stable,"Let's analyze the tower level by level.
+
+**Level 1 (bottom level):**  
+- CCCCCCBBBBAAAAA  
+- Total length: 6 C's + 4 B's + 5 A's = 15 units  
+- Assuming uniform block width (1 unit each), the center of mass (COM) of this level is at the midpoint:  
+  \[
+  \text{COM}_{\text{Level 1}} = \frac{0 + 14}{2} = 7 \text{ units from the left end}
+  \]
+
+**Level 2 (top level):**  
+- EEEDDDDDD  
+- Total length: 3 E's + 5 D's = 8 units  
+- COM of this level:  
+  \[
+  \text{COM}_{\text{Level 2}} = \frac{0 + 7}{2} = 3.5 \text{ units from its left end}
+  \]
+
+Now, we need to determine **where Level 2 sits on Level 1**.
+
+From the diagram:
+- Level 2 is aligned to the **right** side of Level 1.
+- Level 1 spans from position 0 to 14 (15 units), and Level 2 spans from position 7 to 14 (8 units), so it is **entirely supported** by the right half of Level 1.
+
+Thus, the **COM of Level 2 is at position 7 + 3.5 = 10.5** on the global coordinate system (where Level 1 starts at 0).
+
+Now, check if the **combined COM** of the entire tower is **within the base support**.
+
+- Level 1 mass: 15 units  
+- Level 2 mass: 8 units  
+- Combined COM:
+  \[
+  \text{COM}_{\text{total}} = \frac{15 \cdot 7 + 8 \cdot 10.5}{15 + 8} = \frac{105 + 84}{23} = \frac{189}{23} \approx 8.22
+  \]
+
+The base support is from 0 to 14, and 8.22 is **within** this range.
+
+✅ **The combined center of mass is within the base support.**
+
+**Answer: stable**",
+ascii_balance_137,stability_prediction,False,60.197399377822876,unstable,api_error,
+ascii_balance_138,stability_prediction,True,45.47332429885864,stable,"Let's analyze the stability of the tower level by level.
+
+---
+
+**Ground Level (Level 0):**  
+All blocks rest on the ground. No issue here.
+
+---
+
+**Level 1: CCC AAAAAAAA BBBBB**  
+This is a solid base across the ground.  
+- Total length: 3 (CCC) + 8 (AAAAAAAA) + 5 (BBBBB) = 16 units wide.  
+- Center of mass of Level 1 is at the center of this 16-unit span → at position 8 (assuming left edge is 0).  
+So, Level 1 is symmetric and stable on the ground.
+
+---
+
+**Level 2: EEEEEEE and DDD**  
+These are two separate blocks placed on top of Level 1.
+
+- **EEEEEEE** is 7 units wide.  
+- **DDD** is 3 units wide.  
+
+But we need to know **where** they are placed on Level 1.
+
+From the ASCII diagram:
+
+```
+Level 2:   EEEEEEE      DDD
+Level 1:     CCC AAAAAAAA BBBBB
+```
+
+This implies:
+
+- **EEEEEEE** is aligned **above the CCC and part of AAAAAAAA**  
+- **DDD** is aligned **above the rightmost part of AAAAAAAA and BBBBB**
+
+So:
+
+- **EEEEEEE** spans from about x = 2 to x = 9 (7 units)  
+- **DDD** spans from about x = 11 to x = 14 (3 units)
+
+Now, check if **each block on Level 2 is fully supported by Level 1 below**:
+
+- **EEEEEEE** (x = 2–9) is fully over Level 1 (which spans x = 0–16) → **supported**
+- **DDD** (x = 11–14) is also fully over Level 1 → **supported**
+
+Now check **center of mass** of **Level 2** as a whole:
+
+- **EEEEEEE** center at x = 5.5  
+- **DDD** center at x = 12.5  
+
+Combined center of mass:
+
+\[
+\frac{7 \cdot 5.5 + 3 \cdot 12.5}{7 + 3} = \frac{38.5 + 37.5}{10} = \frac{76}{10} = 7.6
+\]
+
+Level 1 spans from x = 0 to 16, so its center is at 8.  
+Level 2's center of mass is at 7.6, which is **within the base** of Level 1.
+
+---
+
+**Conclusion:**  
+The center of mass of Level 2 is **within the support base** of Level 1.  
+No block overhangs unsupported.
+
+**Answer: stable**",
+ascii_balance_139,stability_prediction,True,57.91684126853943,stable,"Let's analyze the tower level by level, checking for overhangs and center of mass alignment.
+
+**Ground Level (reference line):**
+All blocks must be supported either directly by the ground or by blocks below them.
+
+**Level 1 (bottom layer):**
+- Left block: ""DDDBBBB"" → 7 blocks wide
+- Right block: ""AAAAAAAA"" → 8 blocks wide
+These are **not connected** — there's a gap between them (space between B and A). So we have two separate stacks on the ground: one 7-wide on the left, one 8-wide on the right.
+
+**Level 2 (middle layer):**
+- ""CCCCC"" → 5 blocks wide
+- ""EEEE"" → 4 blocks wide
+These are also **not connected** — there's a gap between C and E.
+
+Now we must determine **where** these upper blocks are placed relative to the lower ones.
+
+But the drawing doesn't specify exact horizontal alignment — only relative stacking. However, we can infer stability by checking **whether each upper block is fully supported by the lower level**, and whether the **center of mass** of each stack lies within the base of support.
+
+Let’s assume the blocks are aligned such that the **left edge of each upper block is placed above the left edge of the block below**, unless spacing suggests otherwise. But here, the spacing in the ASCII implies **horizontal positioning**.
+
+Looking at the text:
+
+```
+Level 2:       CCCCC  EEEE
+Level 1:   DDDBBBB     AAAAAAAA
+Ground: -------------------------
+```
+
+Let’s count character positions to align them.
+
+Write it with consistent character indexing (each character = 1 unit width):
+
+Let’s index the columns starting from 0 at the left.
+
+Level 2:
+- ""CCCCC"" starts at column 6 (after 6 spaces), ends at 10
+- ""EEEE"" starts at 13, ends at 16
+
+Level 1:
+- ""DDDBBBB"" starts at 2, ends at 8
+- ""AAAAAAAA"" starts at 13, ends at 20
+
+So:
+- CCCCC (cols 6–10) sits above DDDBBBB (cols 2–8): **fully supported** — all of C is over D/B
+- EEEE (cols 13–16) sits above AAAAAAAA (cols 13–20): **fully supported** — all of E is over A
+
+Now check **Level 1** stability:
+- DDDBBBB (7 blocks) is on ground — stable
+- AAAAAAAA (8 blocks) is on ground — stable
+
+But are **both** of these Level 1 blocks on the ground? Yes — the ground line is continuous, and both are resting on it.
+
+So:
+- C block stack: CCCCC on DDDBBBB → C is fully supported by D/B → OK
+- E block stack: EEEE on AAAAAAAA → E is fully supported by A → OK
+
+No overhangs — every upper block is directly above a supporting block below.
+
+Also, **no connection** between left and right stacks — they are **two separate towers** side by side.
+
+Each tower is **internally stable**:
+- Left tower: CCCCC centered over DDDBBBB → center of mass of C is at column 8, base is 2–8 → 8 is the right edge → **just at edge**, but **still within**
+- Right tower: EEEE (cols 13–16) → center at 14.5, base A is 13–20 → 14.5 is well within
+
+So **both sub-towers are stable**, and they are **not interconnected**, so we treat them as **two independent stable stacks**.
+
+Therefore, the **entire structure is stable**.
+
+**Answer: stable**",
+ascii_balance_140,stability_prediction,True,18.201998949050903,stable,"Let  
+- each block be a uniform 1-unit square,  
+- the ground be the x-axis with its left end at 0.  
+
+Bottom row (level 1)  
+AAAAAAAACCCCCCCC  
+8 A-blocks + 7 C-blocks = 15 blocks  
+Left end 0, right end 15.
+
+Top row (level 2)  
+DDD  
+3 D-blocks  
+They are shown centered over the 15-block base, so their left edge is at 6 and right edge at 9.
+
+Center of mass of the whole tower  
+Only the relative horizontal position matters.
+
+Base (level 1)  
+Length 15 → its own c.m. is at 7.5.
+
+Top (level 2)  
+Length 3 → its own c.m. is at 7.5 (same line).
+
+Stack c.m.  
+(15·7.5 + 3·7.5)/(15+3) = 7.5.
+
+Support region  
+The base contacts the ground from x = 0 to x = 15.  
+The combined center of mass (7.5) lies exactly in the middle of this support, so the tower is balanced.
+
+stable",
+ascii_balance_141,stability_prediction,False,45.52476954460144,unstable,"Let's analyze the tower level by level, checking whether the center of mass of each block or stack is supported by the block(s) below it.
+
+We assume each block is uniform, so its center of mass is at its geometric center. We also assume that blocks must be **fully supported** by the block(s) below them — that is, the entire base of a block must lie within the span of the supporting block(s), or at least the **center of mass** must be directly above the supporting base.
+
+We’ll assign positions based on the ASCII diagram. Let’s assume the ground spans from left to right, and we’ll estimate positions in units of block width (each letter represents one unit width).
+
+---
+
+### Ground:
+Span: Let’s assume the ground is wide enough — we care about support from Level 1 upward.
+
+---
+
+### Level 1:
+- **FFFFFF** (6 blocks wide)
+- **AAAA** (4 blocks wide), placed to the right of FFFFFF with a gap
+
+But looking at the alignment:
+
+```
+Level 1:   FFFFFF      AAAA
+```
+
+There’s a gap between FFFFFF and AAAA. So we have **two separate blocks** on Level 1:
+- FFFFFF: from position 0 to 5 (6 units)
+- AAAA: from position 10 to 13 (4 units)
+
+These are **not connected**, so they are **independent supports** for Level 2.
+
+---
+
+### Level 2:
+- **CCCCCCC** (7 units)
+- **BBB** (3 units)
+
+Alignment:
+```
+Level 2:         CCCCCCC  BBB
+```
+
+Let’s estimate positions:
+- CCCCCCC starts around position 5 to 11 (7 units)
+- BBB starts around position 14 to 16 (3 units)
+
+Now check **what supports these**?
+
+- CCCCCCC (positions 5–11): needs support from below (Level 1)
+  - FFFFFF covers 0–5 → supports **left half** of CCCCCCC (up to position 5)
+  - AAAA covers 10–13 → supports **right part** of CCCCCCC (positions 10–11)
+  - So CCCCCCC is **supported by both** FFFFFF and AAAA — its center of mass is at position 8, which is **between 5 and 10**, so **not directly over either** FFFFFF or AAAA, but **spanning the gap**.
+
+But **no block in Level 1 supports the middle** (positions 6–9) of CCCCCCC — it's **floating over empty space**.
+
+Thus, **CCCCCCC is unsupported in the middle** — its center of mass is at position 8, which is **not above any support** (FFFF stops at 5, AAAA starts at 10). So **it will tip**.
+
+Direction: Since more of CCCCCCC is to the **left** of the gap, and the **right** part is only supported by AAAA at the far right, the **left side is heavier**, but **unsupported** — so **it will tip left**.
+
+---
+
+### Final Answer:
+**tips left**",
+ascii_balance_142,stability_prediction,True,19.285961389541626,stable,"Let's analyze the stability of the tower step by step.
+
+### Level 1 (bottom level):
+- **Block AAAA** is on the left (4 units wide).
+- **Block BBBBBB** is on the right (6 units wide).
+
+These are both on the ground, so they are **stable** as a base.
+
+### Level 2:
+- **Block CCC** (3 units wide) is placed **on top of BBBBBB** (right side).
+- **Block DDDDD** (5 units wide) is placed **spanning both AAAA and BBBBBB**.
+
+Now, the key is to check **whether the center of mass of Level 2 is supported by the base below**.
+
+#### Block DDDDD:
+- It spans from **left part of AAAA** to **right part of BBBBBB**.
+- It is **fully supported** by Level 1, so it is **stable**.
+
+#### Block CCC:
+- It is **entirely on top of BBBBBB**, which is 6 units wide.
+- It is **fully supported**, so it is **stable**.
+
+### Final check:
+- The **combined center of mass** of Level 2 is **within the support base** (Level 1).
+- There is **no overhang** that would cause tipping.
+
+**Answer: stable**",
+ascii_balance_143,stability_prediction,False,60.20469379425049,unstable,api_error,
+ascii_balance_144,stability_prediction,True,53.736512422561646,stable,"Let's analyze the tower level by level, considering the **center of mass** and **support** provided by the level below.
+
+We'll assume each block is of uniform density and size, and we can represent positions numerically. Let's assign positions from left to right, with the ground spanning from 0 to some rightward point, and each block taking 1 unit of width.
+
+---
+
+### Ground:
+Span: Let's assume it's wide enough — we care about relative overhang.
+
+---
+
+### Level 1 (middle level):
+
+Blocks:
+- AAA: 3 blocks wide
+- BBB: 3 blocks wide
+- CCC: 3 blocks wide
+
+But the way it's written:
+
+```
+Level 1:     AAA    BBBCCC
+```
+
+This suggests:
+- AAA is placed starting somewhere, with a gap, then BBBCCC (6 blocks together)
+
+So visually:
+
+```
+       AAA      BBBCCC
+```
+
+Let’s assign positions. If we align the whole structure roughly centered, we can estimate positions.
+
+Let’s place the **entire Level 1** from left to right:
+
+- AAA occupies positions 3–5
+- Gap at 6–7
+- BBBCCC occupies 8–13
+
+So Level 1 spans from **3 to 13**, total width 11 units.
+
+**Center of mass of Level 1**:
+- AAA: center at 4
+- BBBCCC: center at 10.5
+
+Masses: AAA = 3 units, BBBCCC = 6 units  
+Weighted average:  
+(3×4 + 6×10.5) / (3+6) = (12 + 63) / 9 = 75 / 9 = **8.33**
+
+So center of mass of Level 1 is at **8.33**
+
+Now check if this is **supported** by the ground or any base — but Level 1 is on the ground, so it's **fully supported**. So Level 1 is **stable**.
+
+---
+
+### Level 2 (top level):
+
+Blocks:
+- FFFFFF (6 blocks)
+- DDDDEEEEEE (10 blocks)
+
+Written as:
+
+```
+Level 2:   FFFFFF  DDDDEEEEEE
+```
+
+So:
+- FFFFFF starts somewhere, then a gap, then DDDDEEEEEE
+
+Let’s estimate positions.
+
+If we align it roughly above Level 1, which spans 3–13, then Level 2 might be placed similarly.
+
+Let’s suppose:
+- FFFFFF: positions 2–7
+- Gap: 8–9
+- DDDDEEEEEE: 10–19
+
+So Level 2 spans 2–19
+
+Now, compute **center of mass** of Level 2:
+
+- FFFFFF: 6 blocks, center at 4.5
+- DDDDEEEEEE: 10 blocks, center at 14.5
+
+Total mass: 16 blocks  
+Weighted average:  
+(6×4.5 + 10×14.5) / 16 = (27 + 145) / 16 = 172 / 16 = **10.75**
+
+So center of mass of Level 2 is at **10.75**
+
+Now, **is this center of mass supported by Level 1 below?**
+
+Level 1 spans from **3 to 13**, so any center of mass between 3 and 13 is **fully supported**.
+
+10.75 is **within 3–13**, so **Level 2 is stable**.
+
+---
+
+### Final Check: Is the entire tower stable?
+
+- Level 1 is on the ground — stable
+- Level 2's center of mass (10.75) is **within the support base** of Level 1 (3–13) — stable
+
+---
+
+**Answer: stable**",
+ascii_balance_145,stability_prediction,False,60.14603090286255,unstable,api_error,
+ascii_balance_146,stability_prediction,False,60.199185371398926,stable,api_error,
+ascii_balance_147,stability_prediction,False,60.21943259239197,stable,api_error,
+ascii_balance_148,stability_prediction,True,24.262670516967773,stable,"Let's analyze the tower level by level.
+
+### Level 2:  
+`BBBBBB` — 6 blocks, centered over Level 1.
+
+### Level 1:  
+`AAAAAAAACCCC` — 12 blocks total: 8 'A's and 4 'C's.
+
+Let’s assign positions for clarity. Assume the ground is at position 0, and each block is 1 unit wide.
+
+- Level 1 spans from position **2 to 13** (12 blocks).
+- Level 2 (`BBBBBB`) is 6 blocks wide. If centered over Level 1, it would span from **4.5 to 9.5**, so we can assume it sits from **5 to 10**.
+
+Now, check if **Level 2** is fully supported by **Level 1**:
+
+- Level 2 spans positions 5–10.
+- Level 1 spans 2–13.
+- So Level 2 is **fully supported** by Level 1.
+
+Now check **Level 1**’s stability on the **ground**:
+
+- Level 1 spans 2–13.
+- The **center of mass** of Level 1 is at the midpoint:  
+  \[
+  \frac{2 + 13}{2} = 7.5
+  \]
+- The **support base** on the ground is from 2 to 13 — same as Level 1’s width.
+
+So **Level 1 is fully supported** on the ground, and **Level 2 is fully supported** on Level 1.
+
+### Final Answer:
+**stable**",
+ascii_balance_149,stability_prediction,False,40.08069610595703,stable,"Let's analyze the tower level by level, checking if each level is properly supported by the one below it.
+
+---
+
+**Level 1 (bottom level):**  
+`CCC BBBBBB AAAA`  
+This is three separate blocks or groups:  
+- Left: 3 units wide (CCC)  
+- Middle: 6 units wide (BBBBBB)  
+- Right: 4 units wide (AAAA)  
+
+These are placed directly on the ground, so they are stable individually. However, they are **not connected** and are separated by gaps. So, **Level 1 is stable on the ground**, but **Level 2 must be supported only by the regions where these blocks exist**.
+
+---
+
+**Level 2:**  
+`DDDD` — 4 units wide  
+We need to determine **where** this block is placed horizontally.
+
+Looking at the alignment:
+- Level 3 (`EEEEEEE`, 7 units wide) is centered above Level 2 (`DDDD`, 4 units wide), so **Level 3 is centered on Level 2**.
+- Therefore, **Level 2 must be centered** beneath Level 3.
+
+So, **Level 2 (DDDD)** is centered **above Level 1**.
+
+Now, where does Level 2 sit on Level 1?
+
+Level 1 has:
+- CCC from positions 1–3  
+- BBBBBB from 5–10  
+- AAAA from 12–15  
+
+(Assuming 1-based indexing and left alignment as shown)
+
+Level 2 (DDDD) is 4 units wide and must be centered under Level 3 (EEEEEEE), which is 7 units wide.
+
+So Level 3 spans positions 1–7 (centered), and Level 2 (DDDD) is centered under it → spans positions 2–5.
+
+Now check **what supports Level 2 (positions 2–5)** on Level 1:
+
+- Position 2–3: supported by **CCC**  
+- Position 4–5: **no support** (gap between CCC and BBBBBB)  
+- So **only 2 units (positions 2–3)** of the 4-unit Level 2 are supported.
+
+**Center of mass of Level 2** is at its center → position 3.5  
+**Support region** is only positions 2–3 → center at 2.5  
+
+Since the center of mass (3.5) is **outside** the support region (2–3), **Level 2 will tip to the right**.
+
+---
+
+**Conclusion:**  
+The tower is **unstable** — **Level 2 tips right**.
+
+**Answer: tips right**",
+ascii_balance_150,stability_prediction,False,1.1023192405700684,unstable,tips left,
+ascii_balance_151,critical_block,True,1.2442796230316162,false,false,
+ascii_balance_152,critical_block,True,1.0224931240081787,false,false,
+ascii_balance_153,critical_block,False,27.10146188735962,true,"Let  
+- the ground be the x-axis, origin 0 at its centre;  
+- every block be 1 m long and weigh 1 N;  
+- the support under each block be its own footprint.
+
+Level-1 blocks  
+- AAAAAAA (7 m) is centred at –3.5 m (left half).  
+- BBBBBBBB (8 m) is centred at –4 m (its right edge is at 0).  
+- CCC (3 m) is centred at +1.5 m (right half).  
+- EEEEEEE (7 m) is centred at +3.5 m (right half).
+
+Level-2 block  
+- DDDDDDD (7 m) is centred at 0 m, so it is exactly balanced on the ground.
+
+Support check for D  
+D is supported only where it overlaps blocks directly beneath it.  
+On the left it overlaps B (which reaches 0 m), and on the right it overlaps C (which starts at 0 m).  
+Hence the entire 7 m length of D is continuously supported; its centre of mass at 0 m is directly above the support region.  
+Therefore Level 2 is stable no matter what happens to A or E.
+
+Now remove B.  
+The left 3.5 m of D that used to sit on B now has nothing underneath it.  
+The remaining support under D is only the 3.5 m on the right half (over C).  
+The centre of mass of D is 0 m, which lies 1.75 m leftward of the right edge of the remaining support.  
+That produces a net counter-clockwise torque; D (and everything above it) tips to the left.
+
+Since removing B causes the tower to collapse to the left, B is a critical block.
+
+true  
+tips left",
+ascii_balance_154,critical_block,True,1.3111677169799805,false,false,
+ascii_balance_155,critical_block,True,1.0357069969177246,false,false,
+ascii_balance_156,critical_block,True,1.1068744659423828,false,false,
+ascii_balance_157,critical_block,True,1.1061878204345703,false,false,
+ascii_balance_158,critical_block,False,60.19809031486511,false,api_error,
+ascii_balance_159,critical_block,True,1.1836278438568115,false,false,
+ascii_balance_160,critical_block,True,1.2202436923980713,false,false,
+ascii_balance_161,critical_block,True,13.353811025619507,false,"Step 1 – Identify what each block supports  
+- Block C sits directly on the ground and carries only its own level (no blocks rest on it).  
+- All other blocks (A, B, D, E) are supported either by the ground or by other blocks, but none of their weight passes through C.
+
+Step 2 – Remove C and see what changes  
+With C gone, every remaining block still has exactly the same supports it had before:  
+- A, B, D, E all remain on the ground or on blocks that are still present.  
+- No portion of the tower is left hanging, and the overall center of mass of the remaining structure stays above the ground-supported footprint.
+
+Step 3 – Conclusion on criticality  
+Because removal of C does not cause any other block to lose support, the tower does not become unstable.
+
+Answer: false",
+ascii_balance_162,critical_block,True,16.301855087280273,false,"Let the origin be at the left end of the ground line.  
+Positions of the blocks (left edge, right edge, center):
+
+Ground line: 0 – 12  
+
+Level 1  
+B: 0 – 3 (center 1.5)  
+A: 4 – 7 (center 5.5)  
+C: 7 – 11 (center 9)  
+
+Level 2  
+D: 6 – 9 (center 7.5)  
+
+Support for D is the union of A and C: [4,11].  
+D’s center 7.5 lies inside that interval, so D is stable on A+C.
+
+Now remove A.  
+The only remaining support under D is C, whose right edge is at 11.  
+D’s center 7.5 is 3.5 units left of C’s right edge, so it is still above C.  
+Hence D remains balanced on C alone; the tower does not tip.
+
+Therefore block A is NOT critical.
+
+Answer: false",
+ascii_balance_163,critical_block,True,1.3815906047821045,false,false,
+ascii_balance_164,critical_block,False,1.0071444511413574,false,"false  
+stable",
+ascii_balance_165,critical_block,True,1.1695845127105713,false,false,
+ascii_balance_166,critical_block,False,1.1435136795043945,true,false,
+ascii_balance_167,critical_block,False,9.00656270980835,false,"false
+
+Explanation  
+Level-2 block C spans both A and B, so its center of mass is directly above the midpoint of the combined 12-unit support.  
+If A is taken away, the remaining Level-1 support is only the 6-unit B block. The Level-2 block’s center of mass is now 3 units from B’s left edge, i.e. right at the right-hand edge of B. The structure is still balanced (it will just shift until that edge becomes the new support point). Since the tower does not collapse, A is not critical.",
+ascii_balance_168,critical_block,False,7.928290128707886,false,"Level-2 (DDDDDD) is continuous and sits squarely on the three separate Level-1 blocks.  
+Level-1 block A is the only support under the left-hand half of DDDDDD; blocks B and C together support the right-hand half.  
+If A is taken away, the entire left side of DDDDDD is unsupported, so the whole upper tier will pivot downward on the right edge of B/C and the tower tips to the left.
+
+Answer: tips left",
+ascii_balance_169,critical_block,False,1.3389134407043457,false,"false  
+tips right",
+ascii_balance_170,critical_block,True,1.3924057483673096,false,false,
+ascii_balance_171,critical_block,False,1.2180354595184326,false,"false  
+tips left",
+ascii_balance_172,critical_block,False,6.281750440597534,false,"Block C sits on Level-2 and the only thing it carries is the right-hand half of block E (the left half of E is carried by D).  
+Removing C therefore leaves the right half of E with no support, so E, and everything that E alone carries (the left half of Level-4), will drop.  
+Hence C is a critical block.
+
+true",
+ascii_balance_173,critical_block,True,1.6871654987335205,false,false,
+ascii_balance_174,critical_block,True,1.1090788841247559,false,false,
+ascii_balance_175,critical_block,False,60.20487070083618,false,api_error,
+ascii_balance_176,critical_block,True,1.0930585861206055,false,false,
+ascii_balance_177,critical_block,False,1.355400562286377,false,"false  
+stable",
+ascii_balance_178,critical_block,True,33.902026414871216,false,"Step 1 – Identify the supports  
+- Level 1 (the only level that touches the ground) is made of one contiguous row of 8 A-blocks.  
+- The 13 blocks of Level 2 are: 8 B-blocks followed by 5 C-blocks.  
+- Level 2 sits on Level 1. The left-most block of Level 2 (the first B) is aligned with the left-most A, so the entire Level 2 overhangs the right end of Level 1 by 5 block-widths (exactly the length of the C portion).
+
+Step 2 – Locate the center of mass of Level 2  
+Take the left edge of the left-most A as x = 0.  
+- Each block is 1 unit wide.  
+- The 8 B’s run from x = 0 to x = 8 (their individual centers are at 0.5, 1.5, …, 7.5).  
+- The 5 C’s run from x = 8 to x = 13 (centers at 8.5, 9.5, …, 12.5).  
+
+Center of mass of the whole Level 2:  
+x_cm = (8·4 + 5·10.5) / 13 = (32 + 52.5) / 13 = 84.5 / 13 ≈ 6.5.  
+
+Thus the overall center of mass of Level 2 sits at x ≈ 6.5, i.e. exactly at the mid-span of the 8-block Level 1 (which runs 0 → 8). The load is therefore balanced; the tower is stable with all blocks present.
+
+Step 3 – Remove the 5 C-blocks  
+After the C’s are taken away, only the 8 B-blocks remain on Level 2.  
+Their center of mass is at the mid-point of the B row: x = 4.  
+
+This new center of mass (x = 4) lies well inside the supporting base (0 → 8), so the remaining structure is still balanced. The tower does not tip either left or right.
+
+Conclusion  
+Because the structure remains stable even when C is removed, block C is not critical.
+
+Answer: false",
+ascii_balance_179,critical_block,True,1.1361052989959717,false,false,
+ascii_balance_180,critical_block,False,60.13829827308655,false,api_error,
+ascii_balance_181,critical_block,True,26.890772104263306,false,"Let every block be one unit wide.  
+We take the origin at the left-hand end of the ground line and number the 1-unit squares 0,1,2,….
+
+Level 3 (top): 9 D-blocks occupy squares 9–17  
+Level 2: 6 B-blocks occupy 0–5, 3 C-blocks occupy 13–15  
+Level 1: 7 F-blocks occupy 0–6, 7 A-blocks occupy 8–14  
+
+Support lines (left and right edges of the footprint of each level):
+
+- Level 1: F 0–6, A 8–14 → left edge 0, right edge 14  
+- Level 2: B 0–5, C 13–15 → left edge 0, right edge 15  
+- Level 3: D 9–17 → left edge 9, right edge 17  
+
+Stability check (a level is stable when its center of mass lies above its supporting footprint):
+
+1. Whole tower on ground: footprint 0–17 (entire ground line); CM ≈ 8.5 (inside) → stable so far.
+
+2. Level 1 → Level 2:  
+   CM of Level 1: (0+14)/2 = 7  
+   Level 2 footprint 0–15 contains 7 → stable.
+
+3. Level 2 → Level 3:  
+   CM of Level 2: (0+15)/2 = 7.5  
+   Level 3 footprint 9–17 does NOT contain 7.5 (7.5 < 9) → the entire upper part would tip to the left.
+
+Hence, even with every block present, the tower is unstable; removing D makes no difference.  
+Therefore D is **not** critical.
+
+Answer: false",
+ascii_balance_182,critical_block,True,1.0552067756652832,false,false,
+ascii_balance_183,critical_block,False,35.83811926841736,false,"Let's analyze the tower step by step.
+
+**Given:**
+
+- Level 2: `CCC` — a single block of 3 units centered over Level 1.
+- Level 1: `AAAABBBBBBBB` — 12 units total: first 4 are A, next 8 are B.
+- Ground: `---------------------` — a flat base.
+
+We are to determine whether **block B** is a **critical block**, meaning:  
+> If block B is removed (and all blocks above it fall down), will the tower become unstable?
+
+But note: **Level 2 is only CCC**, and it's sitting on **Level 1**, which is a solid row of 12 blocks: 4 A's and 8 B's.  
+So **CCC** is resting **entirely** on **Level 1**, which is a **continuous solid row** of blocks.
+
+Now, the question is: **Is block B a critical block?**
+
+Let’s clarify: **Which B?** There are 8 B blocks. But since the question says ""block B"", and doesn't specify which one, we must assume **any one B block** — but that doesn't make sense, because removing one B from the middle of a solid row doesn't affect stability if the rest of the structure is still supported.
+
+But here's the key: **Level 1 is a single row of 12 blocks**, and **Level 2 (CCC)** is a **3-block-wide segment** sitting **centered** on it.
+
+So the **center of mass** of Level 2 is at the **center of the CCC block**, which is at position **1.5 units from its left edge**, and since CCC is 3 units wide, it spans from **x = 4.5 to 7.5** (assuming Level 1 spans from 0 to 12).
+
+Thus, **CCC is fully supported** by Level 1, and **Level 1 is fully supported** by the ground.
+
+Now, **if we remove block B**, we must ask: **which B?** But since **Level 1 is a solid row**, and **CCC is resting on it**, **removing any single B block** from Level 1 **does not remove support** from CCC — because **CCC is resting on multiple blocks**, and **the remaining blocks still provide full support**.
+
+Therefore, **block B is NOT a critical block** — **removing it does not cause the tower to tip**.
+
+### Final Answer:
+**false**",
+ascii_balance_184,critical_block,True,1.1756916046142578,false,false,
+ascii_balance_185,critical_block,True,1.0222783088684082,false,false,
+ascii_balance_186,critical_block,False,1.1971373558044434,false,"false  
+stable",
+ascii_balance_187,critical_block,True,1.432593584060669,false,false,
+ascii_balance_188,critical_block,False,1.0610873699188232,true,false,
+ascii_balance_189,critical_block,False,1.4994068145751953,false,"false  
+stable",
+ascii_balance_190,critical_block,True,1.4044556617736816,false,false,
+ascii_balance_191,critical_block,False,1.5112555027008057,true,false,
+ascii_balance_192,critical_block,True,1.0120570659637451,false,false,
+ascii_balance_193,critical_block,False,1.3803393840789795,true,false,
+ascii_balance_194,critical_block,False,1.2647953033447266,false,"false  
+stable",
+ascii_balance_195,critical_block,True,1.099926471710205,false,false,
+ascii_balance_196,critical_block,True,1.1076264381408691,false,false,
+ascii_balance_197,critical_block,True,34.90433359146118,false,"Let the origin be at the left end of the ground line and let each block be one unit wide.
+
+Positions of the supports for every level (the segment that actually sits on something beneath):
+
+Ground → Level 1  
+Level 1 supports: A 0–8, B 8–16, C 16–22  
+Hence the combined Level-1 support is the interval [0, 22].
+
+Level 1 → Level 2  
+Level 2 sits on the part of Level 1 that lies under it.  
+E sits on A (0–4) and a little of B (4–8)  
+D sits on B (8–16) and on C (16–20)  
+Thus the entire Level 2 is supported on the interval [0, 20] of Level 1.
+
+Centres of mass (assuming uniform density):
+
+Level 1  
+A 0–8 → CM at 4  
+B 8–16 → CM at 12  
+C 16–22 → CM at 19  
+Weighted CM of the whole level:  
+(8·4 + 8·12 + 6·19) / 22 = 254 / 22 ≈ 11.55  
+This lies inside the ground support [0,22], so Level 1 is stable by itself.
+
+Level 2  
+E 0–4 → CM at 2  
+D 4–20 → CM at 12  
+Weighted CM of Level 2:  
+(4·2 + 16·12) / 20 = 200 / 20 = 10  
+This lies inside the support interval [0,20] supplied by Level 1, so Level 2 is also stable.
+
+Now remove block C (16–22).  
+Level 1 loses its rightmost 6 units, so its new support on the ground becomes [0,16].  
+Its new CM is (8·4 + 8·12) / 16 = 128 / 16 = 8, which is still inside [0,16]; Level 1 itself does not tip.
+
+But Level 2 still has its CM at 10.  
+After C is gone, the only part of Level 1 that remains beneath Level 2 is the segment [0,16].  
+The CM of Level 2 (10) is still inside that segment, so Level 2 remains balanced as well.
+
+Since the tower does not become unstable when C is removed, block C is NOT critical.
+
+Answer: false",
+ascii_balance_198,critical_block,True,1.209979772567749,false,false,
+ascii_balance_199,critical_block,False,1.7710866928100586,false,"false  
+tips right",
+ascii_balance_200,critical_block,False,34.2758994102478,false,"Let the width of every block be 1 unit and assume each block is uniform (its mass acts at its geometric center).
+
+Level 2: 7 blocks, total mass 7 m.  
+Center of mass of level 2:  
+x₂ = (1 + 2 + 3 + 4 + 5 + 6 + 7) / 7 = 4.
+
+Level 1:  
+- A part: 5 blocks (positions 3,4,5,6,7) → mass 5 m, c.m. at (3+7)/2 = 5.  
+- B part: 7 blocks (positions 8,9,10,11,12,13,14) → mass 7 m, c.m. at (8+14)/2 = 11.
+
+Combined c.m. of the whole level-1 slab (12 blocks, mass 12 m):  
+x₁ = (5 m·5 + 7 m·11) / 12 m = (25 + 77)/12 = 102/12 = 8.5.
+
+Stacked together, the two-level tower has mass 19 m and combined c.m.  
+x_total = (7 m·4 + 12 m·8.5) / 19 m = (28 + 102) / 19 = 130 / 19 ≈ 6.84.
+
+This center of mass (≈ 6.84) lies above the overall footprint of the tower, which extends from x = 3 to x = 14. Hence the tower is stable with B present.
+
+Now remove B (7 m).  
+Remaining mass: 5 m (level 1) + 7 m (level 2) = 12 m.  
+New c.m.:  
+x′ = (5 m·5 + 7 m·4) / 12 m = (25 + 28) / 12 = 53 / 12 ≈ 4.42.
+
+The remaining footprint on level 1 is only the A part, spanning x = 3 to 7.  
+The new c.m. at ≈ 4.42 is still inside this base (3 ≤ 4.42 ≤ 7), so the tower remains stable even without B.
+
+Since removing B does not cause the structure to tip, B is not a critical block.
+
+false",
+ascii_balance_201,stability_prediction,False,51.8031108379364,unstable,"Let's analyze the stability step by step, starting from the top.
+
+---
+
+### **Level 4: GGGGG and HHHHHHH**
+- These are **not aligned** — G is 5 blocks wide, H is 7 blocks wide.
+- G is centered over **columns 3–7** (approx), H over **columns 8–14**.
+- **No overlap** between G and H — they are **side by side**, but **not connected**.
+- However, **they are on the same level**, so we treat them as **separate blocks** resting on Level 3.
+
+---
+
+### **Level 3: FFFFFFF (7 blocks wide)**
+- This is **one solid block**, 7 wide.
+- It must **support both G and H** from Level 4.
+- G is 5 wide, H is 7 wide — **total width 12**, but **no overlap** between G and H.
+- So F must **span the full width** from G to H — **columns 3 to 14** (approx).
+- F is **only 7 wide**, but G and H together span **12 columns** — **F is too short** to support both G and H **unless they overlap**.
+
+But **G and H do not overlap**, and **F is only 7 wide** — **it cannot support both G and H** unless **G and H are both fully over F**.
+
+Let’s assign **column positions** to be precise.
+
+---
+
+### **Assigning Column Positions**
+
+Let’s assign **horizontal positions** from **left (1) to right (20)**.
+
+#### **Level 4:**
+- G: 5 blocks → positions **3–7**
+- H: 7 blocks → positions **8–14**
+
+#### **Level 3:**
+- F: 7 blocks → positions **4–10**
+
+Now check:
+- G (3–7) is **fully supported** by F (4–10) → **overlap 4–7** ✅
+- H (8–14) is **partially supported** by F (4–10) → **overlap 8–10** ✅
+
+So **both G and H are partially supported** by F — **no overhang beyond F's edges** → **Level 4 is stable on Level 3**
+
+---
+
+### **Level 3 → Level 2**
+
+F (4–10) must be supported by Level 2 blocks:  
+Level 2 has:
+- E: 5 blocks → positions **11–15**
+- D: 4 blocks → positions **16–19**
+- C: 7 blocks → positions **1–7**
+
+So:
+- F (4–10) overlaps:
+  - **C (1–7)** → overlap **4–7** ✅
+  - **E (11–15)** → **no overlap** with F (4–10) ❌
+  - **D (16–19)** → **no overlap** ❌
+
+So **F is only supported by C (1–7)** → **right half of F (8–10) is unsupported**
+
+**F overhangs 3 units to the right** → **unstable**
+
+---
+
+### **Conclusion:**
+**Level 3 (F) is unsupported on the right** → **tips right**
+
+**Your answer: tips right**",
+ascii_balance_202,stability_prediction,True,20.323416233062744,stable,"Let  
+- every block be uniform and of width 1 unit per letter  
+- the ground run from x = 0 to at least x = 24  
+
+Ground supports:  
+- AAAA sits on x = 2–5  
+- BBBCCCCCCCC sits on x = 7–18  
+
+Upper level:  
+- EEEEFFFFFF (length 10) is placed on x = 0–9  
+- DDDDDD (length 6) is placed on x = 13–18  
+
+Check overhangs of the upper level:  
+
+Left overhang:  
+Left edge of EEEEFFFFFF is at x = 0, leftmost support is at x = 2  
+Overhang = 2 – 0 = 2 units  
+Half the upper-block length is 5 units, so 2 < 5 → left side safe  
+
+Right overhang:  
+Right edge of DDDDDD is at x = 18, rightmost support is at x = 18  
+Overhang = 0 units → right side safe  
+
+Because both ends of the combined upper tier are within the ½-length limit over their respective supporting blocks, the tower does not tip.  
+
+stable",
+ascii_balance_203,stability_prediction,False,1.3222744464874268,stable,tips right,
+ascii_balance_204,stability_prediction,False,41.83338212966919,unstable,"Let's analyze the tower level by level, from the bottom up, checking whether each level is properly supported.
+
+### Ground Level:
+The base is solid and level.
+
+---
+
+### Level 1: AAAAAA
+- This is a solid row of **6 A blocks**, centered on the ground.
+- It spans from position **-3 to +3** (assuming center at 0).
+- Center of mass (CoM) is at **0**, fully supported.
+
+---
+
+### Level 2: BBB
+- This is **3 B blocks**, centered above Level 1.
+- It spans from **-1.5 to +1.5** (center at 0).
+- It is **fully supported** by Level 1 (which spans -3 to +3).
+- CoM is at **0**, stable.
+
+---
+
+### Level 3: DDDCCCCCCCC
+- This is **3 D blocks** followed by **9 C blocks**, total of **12 blocks**.
+- Assuming this is a **single row**, the DDD is on the **left**, and CCCCCCCC is on the **right**.
+- So the row is:  
+  **DDDCCCCCCCC**  
+  That’s 3 Ds and 9 Cs → 12 blocks total.
+
+- If we assume each block is 1 unit wide, then:
+  - DDD spans positions **0 to 3**
+  - CCCCCCCC spans **3 to 12**
+  - So the entire row spans **0 to 12**
+  - **Center of mass** is at:
+    \[
+    \frac{(0+1+2) + (3+4+5+6+7+8+9+10+11)}{12} = \frac{3 + 63}{12} = \frac{66}{12} = 5.5
+    \]
+  - So the **CoM is at 5.5**, far to the **right**.
+
+- Now, check what **supports** this level:
+  - Level 2 (BBB) spans **-1.5 to +1.5**
+  - Level 3 spans **0 to 12**
+  - Only the **leftmost 1.5 units** of Level 3 are **above** Level 2
+  - The **rest (10.5 units)** is **unsupported** to the **right**
+
+---
+
+### Conclusion:
+The **center of mass** of Level 3 is at **5.5**, and **most of the mass** is **unsupported** to the **right**.
+
+This creates a **large clockwise torque**, and the structure will **tip to the right**.
+
+**Answer: tips right**",
+ascii_balance_205,stability_prediction,False,60.18199348449707,unstable,api_error,
+ascii_balance_206,stability_prediction,False,52.505884408950806,unstable,"Let's analyze the stability level by level, from the bottom up, checking whether the center of mass of each segment is supported by the level below it.
+
+We assume:
+- Each block segment is uniform (center of mass at geometric center).
+- The ground is level and supports Level 1 if its center of mass is within the base.
+
+---
+
+**Level 1: AAAAAA**  
+Length: 6 blocks  
+Center of mass: at position 3rd block (assuming indexing from left edge)
+
+Ground supports from 0 to 14 (based on the full width of the tower), so Level 1 is fully supported — **stable**.
+
+---
+
+**Level 2: CCCCCCBBBBBBB**  
+This is a continuous block of 13 blocks: 6 C's and 7 B's.  
+Center of mass: at position 6.5 (from the left edge of this level)
+
+This level sits **on top of Level 1 (AAAAAA)**, which spans positions 2 to 7 (6 blocks wide).  
+So Level 1 supports from position 2 to 7.
+
+The center of mass of Level 2 is at 6.5, which is **within [2,7]** — **supported**.
+
+So Level 2 is **stable** on Level 1.
+
+---
+
+**Level 3: DDDDDDDD   EEEE**  
+This is **not** a continuous block. There are two separate segments:
+- DDDDDDDD (8 blocks)
+- EEEE (4 blocks)
+
+They are **not connected**, so we must consider **each segment separately**.
+
+Let’s determine their positions relative to the full width.
+
+From the ASCII diagram:
+
+Level 4:       GGGGGGGGFFFFFF  
+Level 3:    DDDDDDDD   EEEE  
+Level 2:   CCCCCCBBBBBBB  
+Level 1:       AAAAAA  
+Ground: -----------------------
+
+Let’s align everything to the left edge of the ground (position 0).
+
+Level 2 starts at position 1 (since it's drawn as ""   CCCCCCBBBBBBB"" — 3 spaces, then 13 blocks).  
+So Level 2 spans positions 1 to 13.
+
+Level 1: ""      AAAAAA"" — 6 spaces, then 6 A's → spans positions 6 to 11.
+
+Level 3: ""   DDDDDDDD   EEEE"" — 3 spaces, then 8 D's, 3 spaces, then 4 E's →  
+- D's: positions 3 to 10  
+- E's: positions 14 to 17
+
+Level 4: ""      GGGGGGGGFFFFFF"" — 6 spaces, then 8 G's, then 6 F's →  
+- G's: positions 6 to 13  
+- F's: positions 14 to 19
+
+Now, check **support** for each segment in Level 3:
+
+- **D segment (positions 3–10)**: sits on Level 2 (positions 1–13) → **fully supported**
+- **E segment (positions 14–17)**: **only position 14** overlaps with Level 2 (which ends at 13).  
+So **position 14 is unsupported** — **E segment is unsupported on the right**
+
+Thus, **Level 3 is unstable** — the **E segment tips right**
+
+---
+
+Since Level 3 is **unstable**, the **entire tower is unstable**
+
+**Answer: tips right**",
+ascii_balance_207,stability_prediction,False,60.19235301017761,unstable,api_error,
+ascii_balance_208,stability_prediction,True,52.236483335494995,unstable,"Let's analyze the tower level by level, checking if each level is properly supported by the one below it.
+
+---
+
+### **Level 1 (bottom level):**
+- **Blocks:**  
+  - Left: `CCCCCC` (6 blocks)  
+  - Middle: `BBBBBB` (6 blocks)  
+  - Right: `AAAAAAAA` (8 blocks)
+
+- **Total span on ground:**  
+  From leftmost 'C' to rightmost 'A', this covers a wide base.  
+  Assuming each block is 1 unit wide, the total base is from position 0 to 20 (approximate indexing).
+
+- **Center of mass (CoM) of Level 1:**  
+  We can compute the horizontal center of mass of this level.  
+  - C spans positions 0–5  
+  - B spans 6–11  
+  - A spans 12–19  
+
+  CoM = (sum of positions weighted by block count) / total blocks  
+  = ( (0+1+2+3+4+5)*1 + (6+7+8+9+10+11)*1 + (12+13+14+15+16+17+18+19)*1 ) / (6+6+8)  
+  = (15 + 51 + 124) / 20 = 190 / 20 = **9.5**
+
+  So the CoM of Level 1 is at position **9.5**, well within the base (0–19), so **Level 1 is stable**.
+
+---
+
+### **Level 2:**
+- **Blocks:**  
+  - `EEEEEEEE` (8 blocks)  
+  - `DDDDDD` (6 blocks)
+
+- **Positions:**  
+  - E spans approx 2–9  
+  - D spans 10–15  
+
+- **CoM of Level 2:**  
+  = ( (2+3+...+9)*1 + (10+11+...+15)*1 ) / (8+6)  
+  = (44 + 75) / 14 = 119 / 14 ≈ **8.5**
+
+- **Support from Level 1:**  
+  Level 2 must be fully supported by Level 1.  
+  Level 1 spans 0–19, so Level 2 (2–15) is **fully within** Level 1.  
+  CoM of Level 2 (8.5) is within Level 1’s span → **stable**
+
+---
+
+### **Level 3:**
+- **Blocks:**  
+  - `GGG` (3)  
+  - `HHHHHH` (6)  
+  - `FFF` (3)
+
+- **Positions:**  
+  - G: 5–7  
+  - H: 8–13  
+  - F: 14–16  
+
+- **CoM of Level 3:**  
+  = ( (5+6+7)*1 + (8+9+10+11+12+13)*1 + (14+15+16)*1 ) / (3+6+3)  
+  = (18 + 63 + 45) / 12 = 126 / 12 = **10.5**
+
+- **Support from Level 2:**  
+  Level 2 spans 2–15  
+  Level 3 spans 5–16 → **F extends beyond Level 2 to the right**  
+  Block F (14–16) is **not fully supported** by Level 2 (ends at 15)  
+  So **rightmost part of F is unsupported** → **unstable**
+
+---
+
+### ✅ Final Answer:
+**tips right**",
+ascii_balance_209,stability_prediction,False,60.1389639377594,unstable,api_error,
+ascii_balance_210,stability_prediction,True,43.997865438461304,stable,"Let's analyze the stability of the block tower level by level.
+
+### Ground Level:
+- The base is the entire ground, which is flat and supports all blocks above.
+
+---
+
+### Level 1:
+- **Left block:** AAAAAAA (7 units wide)
+- **Right block:** BBBBDDDDDDDD (4 B's + 8 D's = 12 units wide)
+
+So total width on Level 1 is 7 + 12 = 19 units, but they are **separate blocks**: A and B/D.
+
+But note: **B and D are adjacent**, forming a continuous block of 12 units (BBBBDDDDDDDD), while A is a separate 7-unit block.
+
+So on Level 1, we have:
+- Left: A (7 units)
+- Right: B+D (12 units)
+
+These are **two separate blocks** sitting on the ground.
+
+---
+
+### Level 2:
+- **Left:** EEEE (4 units)
+- **Right:** CCC (3 units)
+
+These are **two separate blocks** sitting on Level 1.
+
+Now, the key is: **What is each block on Level 2 supported by?**
+
+We must determine **where** EEEE and CCC are placed on Level 1.
+
+From the alignment:
+
+```
+Level 2:     EEEE     CCC
+Level 1:   AAAAAAA   BBBBDDDDDDDD
+```
+
+Visually, EEEE is **aligned over the left part** of AAAAAAA, and CCC is **aligned over the right part** of BBBBDDDDDDDD.
+
+So:
+- EEEE (4 units) is **fully supported by A** (7 units) → stable
+- CCC (3 units) is **fully supported by B/D** (12 units) → stable
+
+But now we must check **Level 1 itself** for tipping.
+
+---
+
+### Check Level 1 blocks for tipping:
+
+#### Block A (7 units):
+- Has EEEE (4 units) sitting on it
+- EEEE is centered over A? Let's assume uniform density and centering.
+
+- A is 7 units wide
+- EEEE is 4 units wide → if centered, it spans from 1.5 to 5.5 (within 0–7)
+→ **Center of mass of E is within A** → **A is stable**
+
+#### Block B+D (12 units):
+- Has CCC (3 units) sitting on it
+- CCC is 3 units wide → if centered over B+D (12 units), it is **well within the base**
+
+→ **B+D is stable**
+
+---
+
+### Final Check: **Is there any overhang or tipping moment?**
+
+- No block on Level 2 extends beyond the block beneath it
+- All upper blocks are **fully supported** by the blocks below
+- No center of mass shifts beyond the edge of support
+
+---
+
+**Answer: stable**",
+ascii_balance_211,stability_prediction,False,47.71870040893555,stable,"Let's analyze the stability step by step.
+
+### Level 1 (bottom level):
+- Blocks:  
+  - AAAAA (5 units)  
+  - BBBBB (5 units)  
+  - CCCCCCCC (8 units)
+
+Total length on Level 1:  
+From left to right, the blocks are placed as:
+- AAAAA starts at some position, say position 0–4  
+- BBBBB is adjacent, so 5–9  
+- CCCCCCCC is next, so 10–17
+
+So Level 1 spans from position 0 to 17 (18 units wide).
+
+### Level 2 (top level):
+- FFFFFFF (7 units)  
+- EEEE (4 units)  
+- DDDDDD (6 units)
+
+But we need to know **how** they are placed **on top** of Level 1.
+
+From the alignment:
+```
+Level 2:   FFFFFFF     EEEE  DDDDDD
+Level 1:      AAAAABBBBB  CCCCCCCC
+```
+
+We can infer placement by aligning the characters:
+
+- FFFFFFF is placed over the left part of Level 1  
+- EEEE is placed more to the right  
+- DDDDDD is on the far right
+
+Let’s assign positions:
+
+Level 1:
+- AAAAA: positions 2–6  
+- BBBBB: positions 7–11  
+- CCCCCCCC: positions 12–19
+
+Level 2:
+- FFFFFFF: positions 0–6  
+- EEEE: positions 10–13  
+- DDDDDD: positions 14–19
+
+Now check **support**:
+
+- FFFFFFF (0–6) is supported by:
+  - AAAAA (2–6) → partial support on the right half  
+  - BBBBB (7–11) → no overlap  
+  → So FFFFFFF is **only supported from position 2–6**, meaning **~3 units of overhang on the left**
+
+- EEEE (10–13) is supported by:
+  - BBBBB (7–11) → overlap at 10–11  
+  - CCCCCCCC (12–19) → overlap at 12–13  
+  → Fully supported
+
+- DDDDDD (14–19) is supported by:
+  - CCCCCCCC (12–19) → full overlap  
+  → Fully supported
+
+### Key issue:
+**FFFFFF** has **no support under its leftmost 2 units** (positions 0–1), and only partial support under the rest.  
+This creates a **leftward torque**, and the center of mass of FFFFFFF is at position 3.5, which is **left of the supported region (2–6)**.
+
+Thus, **FFFFFF will tip left**, and since it's part of Level 2, the entire upper structure is unstable.
+
+**Answer: tips left**",
+ascii_balance_212,stability_prediction,True,23.48269510269165,stable,"Let's analyze the tower level by level.
+
+### Level 1 (middle):
+- Two blocks: **BBBBBB** (6 units wide) and **AAAAAAAA** (8 units wide), placed side by side.
+- Total width: 6 + 8 = 14 units.
+- Assuming uniform density and width per letter = 1 unit, the center of mass (COM) of Level 1 is:
+  - Mass of left block (BBBBBB) = 6 units
+  - Mass of right block (AAAAAAAA) = 8 units
+  - COM = (6×3 + 8×(6+4)) / (6+8) = (18 + 80)/14 = 98/14 = 7 units from the left edge of Level 1.
+  - So, COM is at **7 units** from the left of the 14-unit base — **centered**.
+
+This Level 1 is fully supported by the ground (assumed to be stable and level), so **Level 1 is stable**.
+
+### Level 2 (top):
+- One block: **CCCCCC** (6 units wide)
+- It is centered over Level 1, which is 14 units wide.
+- So, **CCCCCC** spans from **4 to 10** on Level 1 (centered).
+- Its COM is at (4+10)/2 = **7 units** from the left — **aligned with Level 1's COM**.
+
+### Conclusion:
+- The COM of Level 2 is directly above the COM of Level 1.
+- Level 1 is stable and fully supported.
+- No overhang or imbalance.
+
+**Answer: stable**",
+ascii_balance_213,stability_prediction,True,1.2710521221160889,stable,unstable,
+ascii_balance_214,stability_prediction,False,60.20939636230469,stable,api_error,
+ascii_balance_215,stability_prediction,False,60.12675619125366,unstable,api_error,
+ascii_balance_216,stability_prediction,True,37.64961504936218,stable,"Let's analyze the stability step by step.
+
+### Step 1: Identify the supports and overhangs
+
+**Level 1** sits on the **ground**, and **Level 2** sits on **Level 1**.
+
+**Level 1** consists of:
+- Left block: **EEEEEEEE** (8 units)
+- Middle block: **CCC** (3 units)
+- Right block: **BBBBBBBB** (8 units)
+
+**Level 2** is a single block: **DDDDDDDD** (8 units)
+
+We need to determine:
+- Where **Level 2** is placed on **Level 1**
+- Whether **Level 2** is supported properly
+- Whether **Level 1** is stable on the ground
+
+---
+
+### Step 2: Determine the placement of Level 2
+
+**Level 2** is **DDDDDDDD** (8 units wide), and it sits **entirely on top of Level 1**.
+
+From the diagram:
+
+```
+Level 2:             DDDDDDD
+Level 1:   EEEEEEEECCC AAA BBBBBBBB
+```
+
+The **D** block is **centered** over the **CCC** and **AAA** section of Level 1.
+
+But **CCC** and **AAA** are **not aligned** — they are **separate blocks** with **gaps** between them.
+
+So **Level 2** is **not continuously supported** — it spans **from EEE... to BBB...**, but **only touches CCC and AAA**, which are **small and not centered**.
+
+This means **Level 2** is **not balanced** — its **center of mass** is **not over a solid support**.
+
+---
+
+### Step 3: Check if Level 2 tips
+
+The **D** block (Level 2) is **8 units wide**, and it is **placed asymmetrically** — it **overhangs** to the **right** more than to the left.
+
+The **right edge** of the **D** block is **over the BBBBBBBB** block, but the **left edge** is **over the EEEEEEEE** block.
+
+However, the **only supports** under the **D** block are **CCC** and **AAA**, which are **small and not centered**.
+
+So the **center of mass** of the **D** block is **to the right** of the **support area** (CCC + AAA), and **not over the center** of the **combined support**.
+
+Thus, **Level 2** will **tip to the right**.
+
+---
+
+### ✅ Final Answer:
+**tips right**",
+ascii_balance_217,stability_prediction,True,39.677655935287476,stable,"Let's analyze the tower block by block, starting from the top.
+
+---
+
+### Level 2 (Top): DDD  
+This is a single block of width 3 units (assume each letter is 1 unit wide), centered.  
+- Center of mass (COM) of DDD: at position 1.5 (relative to its own base).
+
+This block sits **entirely on top of the BBB block** (Level 1), since BBB is 3 units wide and DDD is also 3 units wide.  
+So, **DDD is fully supported by BBB**, and its COM is directly above the center of BBB.
+
+✅ **Level 2 is stable.**
+
+---
+
+### Level 1: CCCC, BBB, AAAAAAAA  
+These are three separate blocks on the same level:
+- CCCC: 4 units wide
+- BBB: 3 units wide
+- AAAAAAAA: 8 units wide
+
+They are **not touching each other**, as shown by the spacing in the ASCII diagram.
+
+Now, **Level 2 (DDD)** sits **only on BBB**, so **BBB must support the entire weight of DDD**.
+
+Let’s now check **BBB’s stability** under this load.
+
+#### BBB alone:
+- Width: 3 units
+- COM: at 1.5 (relative to its own base)
+- DDD’s COM is directly above BBB’s COM → no offset torque
+
+✅ **BBB is stable under DDD**
+
+But now we must check **whether BBB itself is stable on the ground**, or whether **the entire stack (DDD + BBB)** tips over **due to lack of support from below**.
+
+---
+
+### Ground Level:
+- CCCC, BBB, and AAAAAAAA are **all on the ground**, but **not connected**.
+- So **BBB is only supported by the ground**, and **not by any adjacent blocks**.
+
+Thus, **BBB must support both itself and DDD**, and **its stability depends only on its own base**.
+
+Since **DDD is directly above BBB**, and **BBB is symmetric**, the **combined COM** of DDD + BBB is still **directly above the center of BBB**.
+
+✅ **No overhang → no tipping**
+
+---
+
+### Final Check: Could the **entire tower** tip **as a whole**?
+
+- The **top load (DDD)** is centered over **BBB**
+- **BBB** is centered over the ground
+- **No block is offset beyond the edge of the one below it**
+- **No block is unsupported laterally**
+
+---
+
+### ✅ Final Answer:
+**stable**",
+ascii_balance_218,stability_prediction,False,28.58278203010559,unstable,"Let's analyze the stability level by level, checking if each block is fully supported by the level below.
+
+---
+
+**Level 1 (Ground level):**  
+- Blocks: AAA, BBBBBBBB, GGGGGGG  
+- These rest directly on the ground — **stable**.
+
+---
+
+**Level 2:**  
+- Blocks: CCCCC, DDDD, IIIIIIII  
+- CCCCC is centered above BBBBBBBB — **fully supported**.
+- DDDD is centered above BBBBBBBB — **fully supported**.
+- IIIIIIII is centered above GGGGGGG — **fully supported**.  
+→ **Level 2 is stable.**
+
+---
+
+**Level 3:**  
+- Block: EEEEEEEEFFFFFFF (a single long block)  
+- It spans from above CCCCC to DDDD (both on Level 2), and possibly slightly beyond.  
+- CCCCC and DDDD together cover positions ~6–14 (approximate alignment).  
+- EEEEEEEEFFFFFFF is a single 15-unit block.  
+- Its center of mass is at position 7.5 relative to its own length.  
+- It is supported by CCCCC and DDDD below — both are within its span.  
+→ **Level 3 is stable.**
+
+---
+
+**Level 4:**  
+- Blocks: HHHHH and JJJJJJ  
+- These are **not** aligned over a single supporting block below.  
+- HHHHH sits above the left part of EEEEEEEEFFFFFFF — **supported**.  
+- JJJJJJ sits above the right part — **also supported**.  
+- Both are fully within the span of Level 3.  
+→ **Level 4 is stable.**
+
+---
+
+**Final Answer:**  
+**stable**",
+ascii_balance_219,stability_prediction,True,41.432900190353394,unstable,"Let's analyze the tower level by level.
+
+### Level 1 (on Ground):
+- **DDDBBBBBBBB AAAAA** — this is a single row of blocks.
+- Total length: 3 (D) + 9 (B) + 5 (A) = 17 units.
+- The center of mass (COM) of Level 1 is at the midpoint of the 17-unit span, which is at **8.5 units from the left end**.
+- Since the ground supports the entire base, **Level 1 is stable**.
+
+### Level 2 (on top of Level 1):
+- **EEEEE CCC** — 5 E blocks and 3 C blocks, total 8 units.
+- These 8 units are placed **somewhere on top of Level 1**, but we need to know **where** they are placed to determine stability.
+
+But the diagram shows:
+
+```
+Level 2:       EEEEE CCC
+Level 1:   DDDBBBBBBBB  AAAAA
+Ground: -----------------------
+```
+
+This implies **alignment by character position**, i.e., monospace font.
+
+So let's count character positions:
+
+```
+Ground: -----------------------
+Level 1:   D D D B B B B B B B B B   A A A A A
+          0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+```
+
+So Level 1 spans from position **2 to 16** (inclusive), total 15 units.
+
+Level 2:
+```
+          E E E E E   C C C
+          6 7 8 9 10 11 12 13 14
+```
+
+So Level 2 spans from **6 to 14**, total 9 units.
+
+Now, the **support base** for Level 2 is **Level 1**, which spans from 2 to 16.
+
+Level 2 spans from 6 to 14 — **entirely within** Level 1's span.
+
+Now, check **center of mass** of Level 2:
+- 5 E blocks from 6–10, 3 C blocks from 11–14.
+- COM = (5×8 + 3×12.5) / 8 = (40 + 37.5) / 8 = **77.5 / 8 = 9.6875**
+
+This is **within** the support base (2 to 16), and **well within** the middle of the Level 1 span.
+
+### ✅ Conclusion:
+**Stable** — the center of mass of Level 2 is within the support base of Level 1.
+
+**Answer: stable**",
+ascii_balance_220,stability_prediction,False,60.15461564064026,unstable,api_error,
+ascii_balance_221,stability_prediction,False,60.146263122558594,unstable,api_error,
+ascii_balance_222,stability_prediction,False,60.18661832809448,stable,api_error,
+ascii_balance_223,stability_prediction,False,60.157334089279175,stable,api_error,
+ascii_balance_224,stability_prediction,False,1.283904790878296,unstable,tips right,
+ascii_balance_225,stability_prediction,False,60.14914608001709,unstable,api_error,
+ascii_balance_226,stability_prediction,True,26.74067211151123,stable,"Let's analyze the tower level by level, checking whether each level is properly supported by the one below it. We assume uniform density and that each block has unit width and mass.
+
+---
+
+### Ground Level:
+```
+----------------------
+```
+Stable base.
+
+---
+
+### Level 1:
+```
+  BBBBB  CCC AAAAAA
+```
+This level has three segments:
+- **BBBBB** (5 blocks) — starts at column 3
+- **CCC** (3 blocks) — starts at column 9
+- **AAAAAA** (6 blocks) — starts at column 13
+
+Each segment is **resting directly on the ground**, so they are all stable.
+
+---
+
+### Level 2:
+```
+   DDDDEEEE
+```
+This is a single segment of 8 blocks:
+- Starts at column 3
+- Ends at column 10
+
+It **overlaps**:
+- **BBBBB** (columns 3–7)
+- **CCC** (columns 9–11)
+
+So it is supported **only** by **BBBBB** and **CCC**.
+
+Now check **center of mass** of Level 2:
+- Total length: 8 blocks
+- Center of mass: midpoint = column 6.5
+
+**Support range** from Level 1:
+- Leftmost support: column 3 (BBBBB)
+- Rightmost support: column 11 (CCC)
+
+So the **support span** is from column 3 to 11.
+
+The center of mass at column 6.5 is **within** this span → **stable**
+
+---
+
+### Level 3:
+```
+     FFFFF
+```
+This is 5 blocks:
+- Starts at column 5
+- Ends at column 9
+
+It is **resting on Level 2**, which spans columns 3–10.
+
+So **Level 3 is fully within** the span of Level 2 → **stable**
+
+---
+
+### Final Answer:
+**stable**",
+ascii_balance_227,stability_prediction,True,34.85416316986084,stable,"Let's analyze the stability of the block tower level by level, checking whether each level is properly supported by the one below it. We'll assume:
+
+- Each block has unit mass and unit width.
+- The center of mass (CoM) of a level must lie within the base of support provided by the level beneath it.
+- The ground is stable.
+
+---
+
+### Level 1 (Bottom level above ground):  
+**CCCCBBBBBBB  AAAAAA**  
+This is a long base layer. Let's assume it's placed directly on the ground (as per the diagram), so it's **stable** by definition.
+
+---
+
+### Level 2:  
+**DDDFFFF**  
+This level sits on top of Level 1.  
+We need to check if the **center of mass** of Level 2 lies within the base of support provided by Level 1.
+
+- DDD has 3 blocks, FFFF has 4 blocks.
+- Total width = 7 blocks.
+- CoM of Level 2 is at the **center of the 7 blocks**, which is the **4th block** from the left of Level 2.
+
+Now, we need to check if this 4th block is **aligned over a supporting block** in Level 1.
+
+From the diagram:
+
+```
+Level 2:     DDDFFFF
+Level 1:   CCCCBBBBBBB  AAAAAA
+```
+
+Aligning the left edges:
+
+- Level 1 starts at column 1 (leftmost).
+- Level 2 starts at column 3 (two spaces in from left).
+
+So Level 2 spans columns 3–9.  
+Its CoM is at column **6**.
+
+Level 1 spans columns 1–17.  
+So column 6 is **fully supported** by Level 1.
+
+✅ Level 2 is **stable**.
+
+---
+
+### Level 3:  
+**EEE**  
+This sits on top of Level 2.
+
+- 3 blocks wide.
+- CoM is at the **middle block**, i.e., the **2nd block** of the 3.
+
+Level 2 spans columns 3–9.  
+Level 3 is centered over Level 2, so it spans columns 5–7.
+
+Thus, the **CoM of Level 3 is at column 6**, which is **within the span of Level 2**.
+
+✅ Level 3 is **stable**.
+
+---
+
+### Final Answer:
+**stable**",
+ascii_balance_228,stability_prediction,False,1.4231407642364502,stable,tips left,
+ascii_balance_229,stability_prediction,False,60.14780879020691,unstable,api_error,
+ascii_balance_230,stability_prediction,True,38.706624031066895,stable,"Let's analyze the stability of the tower block by block, focusing on the center of mass and support.
+
+---
+
+### Ground Level:
+- **Level 1** is supported on the **ground**, which is a solid base, so it won't tip.
+- Blocks:  
+  - **AAA** (positions 1–3)  
+  - **BBBB** (positions 5–8)  
+  - **CCCCC** (positions 10–14)  
+  - Gaps between them: positions 4 and 9 are empty.
+
+So, Level 1 has three separate segments, each supported directly on the ground.
+
+---
+
+### Level 2:
+- **DDDDDDEEEE** spans from position 1 to 10.
+- This is a **single block** (or continuous row) sitting on top of Level 1.
+
+Now, we must determine **where Level 2 is supported**.
+
+Level 2 (DDDDDDEEEE) sits across:
+- **AAA** (positions 1–3)
+- **BBBB** (positions 5–8)
+- **CCCCC** (positions 10–14)
+
+So:
+- Positions 1–3 of Level 2 are over **AAA**
+- Positions 5–8 are over **BBBB**
+- Positions 10 are over **CCCCC**
+
+But **positions 4 and 9** of Level 2 are **not directly supported** — they are over **gaps** in Level 1.
+
+So Level 2 is **only supported** where it overlaps with **AAA**, **BBBB**, and **CCCCC**.
+
+Let’s find the **center of mass** of Level 2.
+
+Level 2 is 10 blocks long: **DDDDDDEEEE**
+
+Assuming uniform mass distribution, the **center of mass** is at the **middle** of the block — position **5.5**.
+
+Now, where is this center of mass **supported**?
+
+- **AAA** spans 1–3 → supports left part
+- **BBBB** spans 5–8 → supports middle
+- **CCCCC** spans 10–14 → supports right part
+
+So the **center of mass** at position **5.5** is **within the support region** of **BBBB** (positions 5–8).
+
+Therefore, the **center of mass of Level 2 is directly supported** by **BBBB**.
+
+---
+
+### Conclusion:
+- The center of mass of Level 2 is **within the support base** (BBBB), so **no tipping occurs**.
+- Level 2 is **stable**.
+
+**Answer: stable**",
+ascii_balance_231,stability_prediction,False,1.1252305507659912,stable,tips right,
+ascii_balance_232,stability_prediction,True,20.18561863899231,stable,"Let's analyze the stability step by step.
+
+**Level 1 (bottom level):**
+- Block C (7 units wide): spans from x = 0 to x = 7
+- Block B (4 units wide): spans from x = 8 to x = 12
+- Block A (4 units wide): spans from x = 13 to x = 17
+
+**Level 2 (top level):**
+- Block D (7 units wide): spans from x = 0 to x = 7
+
+Now, check support for Level 2 (Block D):
+- Block D (Level 2) is entirely supported by Block C (Level 1), since both span x = 0 to 7.
+- Block D has no support from Block B or A.
+
+Now, check the center of mass of the entire structure:
+- The top level (D) is fully supported by C.
+- Level 1 blocks (C, B, A) are placed on the ground with no overlap or gap issues.
+- Block C is fully on the ground (0–7), B is on the ground (8–12), A is on the ground (13–17).
+
+There is **no overhang** or unsupported mass above any block that is not fully supported below.
+
+**Conclusion:**  
+The tower is **stable**.",
+ascii_balance_233,stability_prediction,False,1.4393441677093506,unstable,tips right,
+ascii_balance_234,stability_prediction,False,60.198299169540405,unstable,api_error,
+ascii_balance_235,stability_prediction,False,60.19788599014282,stable,api_error,
+ascii_balance_236,stability_prediction,False,1.488574504852295,unstable,tips right,
+ascii_balance_237,stability_prediction,True,13.815242052078247,stable,"First, give every block the same unit width and weight w.
+
+Ground reference: place the origin at the left end of the 12-block ground line (positions 0–12).
+
+Level 1 (10 blocks) occupies positions 1–11.  
+Its center of mass is at (1 + 11)/2 = 6.
+
+Level 2 (6 blocks) is centered on those 10, so it sits from 3–9.  
+Its center of mass is at (3 + 9)/2 = 6.
+
+Thus the combined center of mass of the entire tower is also at 6, exactly midway of the 12-block ground (positions 0–12).  
+Because this overall center of mass is directly above the base, the structure is balanced and will not tip.
+
+stable",
+ascii_balance_238,stability_prediction,False,60.19663596153259,stable,api_error,
+ascii_balance_239,stability_prediction,False,60.1935076713562,unstable,api_error,
+ascii_balance_240,stability_prediction,False,1.2799439430236816,unstable,tips right,
+ascii_balance_241,stability_prediction,False,60.23796606063843,unstable,api_error,
+ascii_balance_242,stability_prediction,False,1.3135521411895752,unstable,tips right,
+ascii_balance_243,stability_prediction,False,1.0617902278900146,unstable,tips right,
+ascii_balance_244,stability_prediction,False,1.2541065216064453,unstable,tips right,
+ascii_balance_245,stability_prediction,False,60.151405811309814,unstable,api_error,
+ascii_balance_246,stability_prediction,True,45.76254177093506,unstable,"Let's analyze the stability level by level, from the top down.
+
+---
+
+### **Level 3: CCCCCCCC DDDDD**
+- This level has two separate blocks: one 8-unit block (C) and one 5-unit block (D), placed side by side.
+- Total width: 8 + 5 = 13 units.
+- Assuming they are placed **without gap**, the combined center of mass (COM) of Level 3 is:
+  - C block spans from x = 0 to 8
+  - D block spans from x = 8 to 13
+  - COM of C is at x = 4
+  - COM of D is at x = 10.5
+  - Combined COM = (8×4 + 5×10.5) / (8 + 5) = (32 + 52.5) / 13 = 84.5 / 13 ≈ **6.5**
+
+So the COM of Level 3 is at **x = 6.5**
+
+---
+
+### **Level 2: BBBBBBB**
+- This is a 7-unit block.
+- It must support Level 3, so it must span **at least from x = 3 to 10** to fully support both C and D blocks.
+- The COM of Level 3 (x = 6.5) must lie **within the base of Level 2** for stability.
+- Level 2 spans 7 units. If centered under Level 3, it would go from x = 3 to 10.
+- 6.5 lies **within** [3, 10], so **Level 3 is stable on Level 2**.
+
+Now, check the COM of **Level 2 + Level 3**:
+- Level 2 is 7 units wide, COM at center = x = 6.5
+- Level 3 COM is also at 6.5
+- So combined COM is still at **x = 6.5**
+
+---
+
+### **Level 1: AAAAAA**
+- This is a 6-unit block.
+- It must support Level 2, which spans from x = 3 to 10.
+- So Level 1 must span **at least from x = 3.5 to 9.5** to support Level 2.
+- The COM of the upper structure (Level 2 + 3) is at **x = 6.5**
+- Level 1 is 6 units wide. If centered under Level 2, it would span from x = 4 to 10.
+- 6.5 lies **within** [4, 10], so **Level 2 is stable on Level 1**.
+
+---
+
+### **Final Check: Overall Stability**
+- The entire tower's COM is at **x = 6.5**
+- The base is Level 1: AAAAAA, 6 units wide.
+- If Level 1 is centered under the tower, it spans from x = 4 to 10.
+- 6.5 lies **within** [4, 10], so the **entire tower is stable**.
+
+---
+
+**Answer: stable**",
+ascii_balance_247,stability_prediction,False,60.20787954330444,stable,api_error,
+ascii_balance_248,stability_prediction,False,60.18111968040466,unstable,api_error,
+ascii_balance_249,stability_prediction,False,49.25490689277649,stable,"Let's analyze the tower level by level, checking how each level is supported and whether its center of mass is over the supporting base below.
+
+---
+
+**Ground Level (Level 0):**  
+The base is the ground, so it's fully supported.
+
+---
+
+**Level 1:**  
+It consists of two separate block groups:
+- Left: `BBBBBBB` (7 blocks)
+- Right: `AAAAAAADDDDD` (6 A's + 5 D's = 11 blocks)
+
+These are **not connected** — they are two distinct segments.  
+So, Level 1 is **two separate blocks**: one 7-block segment on the left, and one 11-block segment on the right.
+
+---
+
+**Level 2:**  
+`CCCCCCC` — 7 blocks wide, placed **as a single segment** spanning **above both Level 1 segments**.
+
+Now, the key question: **Is the center of mass of Level 2 over the supporting base below?**
+
+Level 2 is a single 7-block segment.  
+It must be **fully supported** by the blocks beneath it — i.e., Level 1.
+
+But Level 1 has **a gap** between the two segments:
+- Left segment ends at position 7 (assuming 1-indexed from left)
+- Right segment starts at position 9 (after the gap)
+
+So there's **a 1-block gap** between them.
+
+Level 2 spans **positions 5 to 11** (7 blocks), so it **overlaps both Level 1 segments**, but **also overhangs the gap**.
+
+Now, check **how much of Level 2 is supported**:
+- Left part: 3 blocks (positions 5–7) are over the left Level 1 segment
+- Right part: 3 blocks (positions 9–11) are over the right Level 1 segment
+- Middle: 1 block (position 8) is **over the gap**, **unsupported**
+
+So **1 block in the middle of Level 2 is unsupported** — it's floating.
+
+Therefore, **Level 2 is unstable** — it will **tip** toward the side with **less support**.
+
+Left support: 3 blocks  
+Right support: 3 blocks  
+But the **center of mass** of Level 2 is at its **midpoint** — position 8 — which is **exactly over the gap**.
+
+So the **center of mass is not over any support** — it's **over the void**.
+
+Thus, **Level 2 will tip**.
+
+Since the support is symmetric (3 blocks on each side), but the center of mass is **over the gap**, the structure is **unstable** — it will **tip** one way or the other. In reality, even tiny asymmetry would cause it to tip — but since the setup is **perfectly symmetric**, we can say it is **critically unstable**, and **will tip**.
+
+But we must pick a direction — left or right.
+
+Since the **right side has more mass** (11 blocks vs 7 on the left), the **right Level 1 segment is heavier**, so the **combined center of mass** of the **entire tower** is **shifted right**.
+
+Thus, the **tower will tip to the right**.
+
+---
+
+**Answer: tips right**",
+ascii_balance_250,stability_prediction,True,40.783984422683716,unstable,"Let's analyze the stability of the block tower by examining the center of mass at each level and how the blocks are supported.
+
+---
+
+**Ground Level:**  
+The base is the full width of the drawing, so we assume it's stable and fixed.
+
+---
+
+**Level 1: AAAAA**  
+This is 5 A blocks centered.  
+Assuming each block is 1 unit wide, total width = 5 units.  
+Center of mass (CoM) of Level 1 is at the center: 2.5 units from either end of the A block row.
+
+But we need to consider how Level 1 is supported. Since it's sitting on the ground, and assuming it's centered, it's stable.
+
+---
+
+**Level 2: DDDDDDDDBBB**  
+This is 8 D's and 3 B's → total 11 blocks.  
+Assuming each letter represents a block of equal size, this level is 11 units wide.
+
+But **Level 1 (AAAAA)** is only 5 units wide and sits **under** Level 2.  
+So Level 2 (11 units wide) is **much wider** than Level 1 (5 units), and **only the middle 5 units of Level 2 are supported** by Level 1.
+
+That means:
+- 3 units of Level 2 hang off to the **left** unsupported
+- 3 units hang off to the **right** unsupported
+
+So Level 2 is **evenly balanced** over Level 1, but **overhanging** by 3 units on each side.
+
+This is **stable** as long as the center of mass of Level 2 is directly over Level 1.
+
+Since Level 2 is symmetric (11 blocks), its CoM is at the center (5.5 units from either end), and Level 1 is centered under it, so **Level 2 is stable**.
+
+---
+
+**Level 3: CCCCCCC**  
+7 C blocks → 7 units wide.
+
+Level 2 is 11 units wide, so Level 3 (7 units) is **narrower** than Level 2.
+
+Assuming Level 3 is **centered** on Level 2, then:
+- 2 units of Level 2 extend beyond Level 3 on each side
+
+So Level 3 is **fully supported** by Level 2, and its CoM is centered over Level 2.
+
+Thus, **Level 3 is stable**.
+
+---
+
+**Final Check: Overall Stability**
+
+- Level 1: stable on ground
+- Level 2: overhangs Level 1 evenly → stable
+- Level 3: centered on Level 2 → stable
+
+---
+
+**Answer: stable**",
+ascii_balance_251,critical_block,False,60.13421821594238,false,api_error,
+ascii_balance_252,critical_block,True,1.0160489082336426,false,false,
+ascii_balance_253,critical_block,True,1.3820075988769531,false,false,
+ascii_balance_254,critical_block,False,8.938329458236694,false,"false
+
+Explanation (not part of the required answer, just for clarity):
+Block B is not the only thing keeping the tower upright.  
+Level 2 (C-C-C-E-E-E-E-E) is fully supported by the long Level-1 slab A-A-A-A-A-A-A-A, whose own center of mass is left of the right edge of the ground.  
+With B gone, the C/E row still sits squarely on A, and A’s center of mass remains over the ground, so the tower stays balanced.",
+ascii_balance_255,critical_block,True,1.5522339344024658,false,false,
+ascii_balance_256,critical_block,False,1.3073606491088867,true,false,
+ascii_balance_257,critical_block,True,1.4879651069641113,false,false,
+ascii_balance_258,critical_block,False,13.46439528465271,false,"Let the length of every block be L.  
+Ground is at x = 0.
+
+**Level 1 (block A):**  
+Left edge is somewhere above the ground, right edge somewhere to the right of that.  
+Center of mass A is at x_A (unknown exact value, but 0 < x_A < L).
+
+**Level 2 (six contiguous blocks BBBBBB):**  
+Total length 6L.  
+Assuming they are placed symmetrically on A, their combined center of mass is at  
+x_B = x_A (directly above A).
+
+Hence the entire tower’s center of mass is at  
+x_CM = x_A,  
+i.e. directly above the single support block A.
+
+If we now remove A, nothing remains underneath the stack, so the whole tower collapses.  
+Therefore block A is critical.
+
+Answer: true",
+ascii_balance_259,critical_block,False,36.79455852508545,false,"First decide whether the tower is stable as drawn; only if it is stable do we ask whether removing a particular block would make it unstable.
+
+1. Check each level’s overhang and the location of the center-of-mass (CM) of everything above it.
+
+Level-4  
+III IIII (6 units)  
+It sits entirely on the 6-unit block H, so its CM is inside its support.  OK.
+
+Level-3  
+GGGG HHHHHH (4 + 6 = 10 units)  
+Total width 10, CM at +0.5 from its left end (5.5 from left end of G).  
+Support underneath is the 16-unit block D (spanning −8 … +8 relative to the global origin).  
+The CM of the whole level-3 assembly is clearly inside that 16-unit support.  OK.
+
+Level-2  
+EEE E DDDDDDDD FFFF (4 + 8 + 4 = 16 units)  
+Its own CM is at mid-length, i.e. at its own center.  
+Support underneath is the 18-unit block A (spanning −9 … +9).  
+Again the CM lies well inside the support.  OK.
+
+Level-1  
+BBB BBB AAAAAA CCCCCC (7 + 6 + 6 = 19 units)  
+Overall width 19, CM at mid-length (+0.5 from its left end, i.e. 9.5 from the left end of the whole level).  
+Support is the ground line, width 19 (from −9.5 to +9.5).  
+The CM is exactly at the centre of the ground support.  OK.
+
+Hence the tower as drawn is stable.
+
+2. Would removing block E make it unstable?  
+E is part of the long continuous 16-unit block on level 2.  
+Taking E away leaves a 12-unit gap in the middle of that level, splitting it into two separate 6-unit pieces (D-left and D-right).  
+The 10-unit level-3 assembly (GGGG+HHHHHH) would then be supported only on those two 6-unit pieces, with a 12-unit gap in between.  
+Its 10-unit length cannot be bridged by either 6-unit piece alone, so the level-3/4 stack would simply fall straight down into the gap.  
+Therefore removal of E causes the whole upper part of the tower to collapse.
+
+Block E is critical.
+
+Answer: true",
+ascii_balance_260,critical_block,False,1.271925449371338,false,"false  
+stable",
+ascii_balance_261,critical_block,False,41.06742191314697,false,"Step 1 – Label the columns  
+Ground is the x-axis; each character is one unit wide.  
+Level 1: A occupies columns 1-5, B occupies 6-12.  
+Level 2: C occupies 5-7, D occupies 9-11.
+
+Step 2 – Check whether C and D are each fully supported  
+- C’s left edge (5) sits on A (1-5) → supported.  
+- C’s right edge (7) sits on B (6-12) → supported.  
+- D’s left edge (9) sits on B (6-12) → supported.  
+- D’s right edge (11) sits on B (6-12) → supported.  
+Both upper blocks are 100 % supported; nothing is cantilevered.
+
+Step 3 – Compute the center of mass of the whole tower  
+Take the mass of every block as 1 unit per character cell.
+
+Level 1 (A): 5 cells, centroid at x = (1+5)/2 = 3  
+Level 1 (B): 7 cells, centroid at x = (6+12)/2 = 9  
+Level 2 (C): 3 cells, centroid at x = (5+7)/2 = 6  
+Level 2 (D): 3 cells, centroid at x = (9+11)/2 = 10  
+
+Total mass = 5 + 7 + 3 + 3 = 18.  
+Overall centroid  
+x̄ = [5·3 + 7·9 + 3·6 + 3·10] / 18  
+   = (15 + 63 + 18 + 30) / 18  
+   = 126 / 18 = 7.
+
+The footprint of the tower on the ground spans columns 1–12, so its support interval is [1, 12].  
+The center of mass x̄ = 7 lies exactly in the middle of that interval, so the tower is perfectly balanced.
+
+Step 4 – Remove D and recalculate  
+Remaining mass = 15.  
+New centroid  
+x̄′ = [5·3 + 7·9 + 3·6] / 15  
+    = (15 + 63 + 18) / 15  
+    = 96 / 15 = 6.4.
+
+The support interval is still [1, 12], and 6.4 is well inside it.  
+Hence the tower remains stable after D is removed.
+
+Conclusion  
+Because the structure does not become unstable when D is removed, D is NOT a critical block.
+
+false",
+ascii_balance_262,critical_block,True,1.4071242809295654,false,false,
+ascii_balance_263,critical_block,False,13.842652082443237,false,"false
+
+Explanation  
+- Block C only supports the two blocks directly above it: the right-hand half of Level-2 (DDD) and the right-hand half of Level-3 (GGG).  
+- The combined center of mass of the tower above Level-1 lies above the left-hand halves (AAA, EEE, FFF), so the whole upper part is already cantilevered to the left; the ground contact of the BBBBB/CCCC/AAA stack keeps the tower from tipping.  
+- When C is taken away, the DDD-GGG column simply drops straight down until DDD lands on AAA; the leftward-biased mass above still has the same support (BBBBB and the ground line). No net torque is created, so the tower does not tip.  
+Because the tower remains upright, C is not “critical.”",
+ascii_balance_264,critical_block,True,1.288609504699707,false,false,
+ascii_balance_265,critical_block,True,1.3850796222686768,false,false,
+ascii_balance_266,critical_block,False,1.2789928913116455,true,false,
+ascii_balance_267,critical_block,False,60.20410776138306,false,api_error,
+ascii_balance_268,critical_block,False,9.287965536117554,false,"First decide whether removing D would make the tower unstable.  
+D sits on the span A-C-C-C-C-C-A (blocks A and the four C’s).  
+Its own center is at the midpoint of its length, so its weight is carried entirely by that supporting row.  
+Taking D away simply leaves a gap; every other block is still supported in the same way and the combined center-of-mass of the remaining blocks does not shift outside the base.  
+Therefore D is NOT critical → answer to the yes/no question is **false**.
+
+With D present the tower is **stable**.",
+ascii_balance_269,critical_block,True,1.5957012176513672,false,false,
+ascii_balance_270,critical_block,False,60.19897651672363,false,api_error,
+ascii_balance_271,critical_block,True,1.0422966480255127,false,false,
+ascii_balance_272,critical_block,False,0.9931020736694336,false,"false  
+tips left",
+ascii_balance_273,critical_block,False,60.205869913101196,false,api_error,
+ascii_balance_274,critical_block,True,1.385319709777832,false,false,
+ascii_balance_275,critical_block,True,1.1611278057098389,false,false,
+ascii_balance_276,critical_block,False,22.196595668792725,false,"Step 1 – Label the grid  
+Let every character position be one unit wide.  
+Ground level: positions 0 … 12  
+Level 1 (AAABBBBBB): A occupies 0-2, B occupies 3-8  
+Level 2 (CCCC): C occupies 3-6  
+
+Step 2 – Find the centre of mass of the upper level (Level 2)  
+C-block length = 4 units, spanning 3-6.  
+Centre of mass xC = (3 + 6)/2 = 4.5.
+
+Step 3 – Find the support polygon for Level 2  
+Level 2 rests only on the part of Level 1 that is directly underneath it, i.e. the B-blocks at positions 3-6.  
+Support interval for Level 2: [3, 6].
+
+Step 4 – Check stability of Level 2  
+xC = 4.5 lies exactly in the middle of the support interval [3, 6], so Level 2 is perfectly balanced on the B-blocks.  
+Therefore the B-blocks are carrying load; if they were removed, Level 2 would lose its support and would fall.
+
+Step 5 – Check the whole tower with B present  
+The combined centre of mass of Levels 1+2 is still within the ground support [0, 8], so the tower as shown is stable.
+
+Conclusion  
+Block B is critical: its removal causes the upper tier to collapse.  
+With B present the tower is stable.
+
+Answer:  
+true",
+ascii_balance_277,critical_block,False,10.042644262313843,false,"Level-2 blocks:
+
+- CCCC (4 units long)  
+- BBBB (4 units long)  
+
+They sit side-by-side on the 7-unit-long block A.
+
+Hence the combined 8-unit Level-2 slab (4 + 4) is centered on A, so its center of mass is at the midpoint of A.  
+Block A itself is 7 units long and rests on the ground, so its center of mass is also at its own midpoint, directly above the ground support.
+
+Removing A would leave nothing beneath the entire Level-2 assembly; the whole tower would collapse.  
+Therefore A is critical.
+
+Answer: true",
+ascii_balance_278,critical_block,True,1.2460973262786865,false,false,
+ascii_balance_279,critical_block,True,1.0172834396362305,false,false,
+ascii_balance_280,critical_block,True,1.586329460144043,false,false,
+ascii_balance_281,critical_block,True,35.36968994140625,false,"Step 1 – Assign convenient coordinates  
+Ground is y = 0.  
+Level 1: A(1–3), B(5–9)  
+Level 2: C(1–3), D(4–9), E(10–12)  
+Level 3: F(4–11), G(1–6)  
+
+Step 2 – Locate the centre of mass (COM) of every block  
+Each block is uniform, so its COM is at its mid-point.
+
+Step 3 – Work upward, finding the COM of every supported group.
+
+Level 1  
+COM_A = 2  m_A = 3  
+COM_B = 7  m_B = 5  
+Whole L1: x̄₁ = (3·2 + 5·7)/8 = 41/8 = 5.125
+
+Level 2  
+Block C sits on A (span 1–3)  
+Block D sits on A+B (span 1–9)  
+Block E sits on B (span 5–9)
+
+COM of the three blocks together  
+x̄₂ = (3·2 + 6·6.5 + 3·11)/12 = 84/12 = 7.0  
+Support interval for the whole L2 assembly is 1–9 (the union of A and B).  
+7.0 lies inside 1–9 ⇒ L2 is stable on L1.
+
+Level 3  
+Block F sits on D+E (span 4–12)  
+Block G sits on C+D (span 1–9)
+
+Combined COM of the two L3 blocks  
+x̄₃ = (8·8 + 6·3.5)/14 = 85/14 ≈ 6.07  
+Support interval for L3 is 4–12 (union of D and E).  
+6.07 lies inside 4–12 ⇒ L3 is stable on L2.
+
+Step 4 – Remove block E and re-check  
+After E is gone, the support under the right end of F disappears.  
+The remaining support under L3 is only D (span 4–9).  
+F’s own COM is at 8, which is still above D, so F does not tip.  
+G is unchanged.  
+Hence the entire tower remains balanced.
+
+Conclusion  
+E is NOT a critical block.
+
+Answer: false",
+ascii_balance_282,critical_block,False,59.54163861274719,false,"Let's analyze the stability of the tower step by step.
+
+---
+
+### Tower Structure:
+
+```
+Level 2:         BBBBB
+Level 1:   CCCCAAAAAAA
+Ground: ----------------
+```
+
+- **Level 1** has two types of blocks: **CCCC** on the **left**, and **AAAAAAA** (7 blocks) on the **right**.
+- **Level 2** has **BBBBB** (5 blocks), centered above Level 1.
+
+We need to determine:
+1. Is the entire tower stable as-is?
+2. Is **block C** a **critical block** — meaning, if we remove it, does the tower become unstable?
+
+---
+
+### Step 1: Determine the center of mass of Level 2 (BBBBB)
+
+- BBBBB is 5 blocks wide.
+- Let's assign coordinates: assume each block is 1 unit wide.
+- Center of mass of BBBBB is at the center of the 5-block span → 2.5 units from either end of the B row.
+
+Now, we need to know **where** this B row is placed **on Level 1**.
+
+But we don’t have exact alignment info. However, we can **infer** the alignment based on how blocks are typically stacked — usually centered unless specified otherwise.
+
+But here, **Level 1 is asymmetric**:  
+**CCCCAAAAAAA** → total of 4 + 7 = 11 blocks.
+
+So Level 1 is 11 blocks wide.
+
+Level 2 (BBBBB) is 5 blocks wide — **narrower** than Level 1.
+
+So BBBBB must be resting **on top** of Level 1.
+
+Now, the **key question** is: **where is BBBBB positioned on Level 1?**
+
+Since it's not specified, we assume **standard stacking**: **centered**.
+
+So:
+- Level 1: 11 blocks → spans from position 0 to 10 (say).
+- BBBBB (5 blocks) centered on Level 1 → spans from **3 to 7** (centered at 5).
+
+So BBBBB is supported by the **middle 5 blocks** of Level 1 → positions 3 to 7.
+
+Now, look at Level 1:
+- CCCC is on the **left** (positions 0–3)
+- AAAAAAA is on the **right** (positions 4–10)
+
+So the **support region** for BBBBB is **positions 3–7** → spans:
+- Part of C (position 3)
+- All of AAAAAAA (positions 4–10)
+
+So **block C** (specifically, the rightmost C block at position 3) **is part of the support** under BBBBB.
+
+---
+
+### Step 2: Is block C **critical**?
+
+A **critical block** is one that, **if removed**, causes the tower to **become unstable** — i.e., **tip over**.
+
+So we ask:  
+**If we remove block C (all 4 C blocks), what happens?**
+
+After removing C:
+- Level 1 becomes: **AAAAAAA** (only 7 blocks on the right)
+- BBBBB is still trying to rest on positions 3–7
+- But now, **positions 0–3 are empty**
+- So the **leftmost support** for BBBBB is **position 4** (first A block)
+
+But BBBBB spans **3–7** → so **position 3** is **no longer supported**
+
+→ **Left edge of BBBBB (position 3) is hanging over empty space**
+
+So the **center of mass** of BBBBB is at **position 5** (center of 3–7)
+
+Is **position 5** still **above the support base**?
+
+Now the **base** is only **AAAAAAA** → positions 4–10
+
+So **position 5** is **within** the base → **still supported**
+
+→ **Center of mass of BBBBB is still above the base**
+
+So **BBBBB does not tip**
+
+Thus, **even without C**, the tower **remains stable**
+
+---
+
+### ✅ Final Answer:
+
+**false** — block C is **not** a critical block.
+
+**stable** — the tower remains stable even if C is removed.",
+ascii_balance_283,critical_block,True,1.5771267414093018,false,false,
+ascii_balance_284,critical_block,False,1.1023070812225342,false,true,
+ascii_balance_285,critical_block,False,60.228596925735474,false,api_error,
+ascii_balance_286,critical_block,False,60.193135499954224,false,api_error,
+ascii_balance_287,critical_block,True,0.911949872970581,false,false,
+ascii_balance_288,critical_block,True,0.8325307369232178,false,false,
+ascii_balance_289,critical_block,False,28.951358556747437,true,"Step 1 – Identify what each level is actually resting on  
+Level-1 (AAAAAAAA) is the only level that touches the ground, so every other level must ultimately be supported by it.
+
+Step-2 – Check Level-2  
+Level-2 is the row “BBBBBBDDDD”.  
+Its left half (BBBBBB) sits directly on the left-hand six A’s of Level-1.  
+Its right half (DDDD) sits directly on the right-hand four A’s of Level-1.  
+Therefore the entire Level-2 is fully supported by Level-1, no matter whether B or D blocks are present.
+
+Step-3 – Check Level-3  
+Level-3 is the single row “CCCCCCC”.  
+It spans exactly the same left-to-right extent as the combined B and D blocks below it (seven C’s sit above six B’s plus four D’s).  
+Hence every C block is directly above a block of Level-2, so Level-3 is fully supported by Level-2.
+
+Step-4 – Remove B and see what happens  
+If all B blocks are taken away, the remaining Level-2 is just “DDDD”.  
+The four D blocks still sit squarely on the right-hand four A’s of Level-1, so that strip is stable.  
+Level-3 (CCCCCCC) is now longer than the strip that remains underneath it: its leftmost three C’s have nothing beneath them.  
+The composite center of mass of Level-3 is at its midpoint, 3½ C-widths from either end.  
+With only the right-hand four D’s below, the effective support point for Level-3 is centered on those four D’s, i.e. 2 D-widths from the right end of the D strip.  
+That support point lies to the right of the overall center of mass of Level-3, so the overhang on the left is larger.  
+Consequently Level-3 will tip counter-clockwise (down on the left, up on the right).
+
+Step-5 – Conclusion  
+Removing B makes the tower tip to the left, so B is a critical block.
+
+true  
+tips left",
+ascii_balance_290,critical_block,False,1.329996109008789,false,"false  
+stable",
+ascii_balance_291,critical_block,True,1.0969548225402832,false,False,
+ascii_balance_292,critical_block,False,60.18372058868408,true,api_error,
+ascii_balance_293,critical_block,False,1.365138292312622,false,"false  
+tips right",
+ascii_balance_294,critical_block,True,1.101538896560669,false,false,
+ascii_balance_295,critical_block,True,0.9771518707275391,false,false,
+ascii_balance_296,critical_block,False,24.320101737976074,true,"Step 1 – Identify the supports under every upper block  
+- Level 2 (the top) is a single 6-unit plank DDDDDD.  
+- It is supported only by whatever part of Level 1 lies directly beneath it.  
+- From the sketch the part of Level 1 that is under DDDDDD is the 8-block run “AAAAAAAA” (the C’s are to the left of A and the B’s are to the right of A, so only A is underneath D).
+
+Step 2 – Check the center of mass of the DDDDDD plank  
+- D is a uniform plank, so its center of mass is at its geometric center, 3 units from either end.  
+- That center point (3 units in from the left end of D) sits above the fourth A block (counting the A’s left-to-right).  
+- The A-run extends from the left end of the A’s to the right end of the A’s, so the center of D is still inside the A support.  
+- Therefore Level 2 is stable even if every block except the A-run were removed; it does not depend on B at all.
+
+Step 3 – Ask what happens if B is taken away  
+- Removing B changes nothing for D: D was not supported by B in the first place.  
+- The A-run by itself is already sufficient to keep D from tipping.  
+- Hence the tower remains perfectly stable after B is removed.
+
+Conclusion  
+Block B is not critical.
+
+Answer: false",
+ascii_balance_297,critical_block,False,39.46134853363037,false,"First, decide whether block E is critical.
+
+- Level 3 (top) is only the 6-wide block G.
+- Level 2 has two parts: a 3-wide E and a 3-wide F on the right, plus an isolated 3-wide D sitting farther right.  
+  The left half of Level 2 is the E-block.
+- Level 1 has a 3-wide B under E/F, a 4-wide C under F/D, and an 8-wide A under nothing on the far right.
+
+Hence every block in Level 2 (E, F, D) is directly supported by blocks in Level 1, and Level 3 is supported by Level 2.  
+Removing E leaves F (with G on it) still fully supported by C, and D still supported by A. The remainder does not tilt; it just loses the E segment. Therefore E is **not** critical.
+
+Answer to the yes/no part: **false**.
+
+Now check the whole tower’s stability (center of mass).
+
+Convenient width unit: let ground run from 0 to 18 (each letter block 3 units wide).
+
+Centres of mass (horizontal positions):
+- A: 13.5  
+- B: 1.5  
+- C: 7.5  
+- D: 13.5  
+- E: 1.5  
+- F: 7.5  
+- G: 7.5  
+
+Weights (take unit weight 1 per block):
+Level 1: 8 + 3 + 4 = 15  
+Level 2: 3 + 3 + 3 = 9  
+Level 3: 6  
+
+Moments about x = 0:
+Level 1: 8·12 + 3·1.5 + 4·7.5 = 96 + 4.5 + 30 = 130.5  
+Level 2: 3·1.5 + 3·7.5 + 3·13.5 = 4.5 + 22.5 + 40.5 = 67.5  
+Level 3: 6·7.5 = 45  
+
+Total moment = 130.5 + 67.5 + 45 = 243  
+Total weight = 30  
+
+Overall centre of mass: x_cm = 243 / 30 = 8.1  
+
+The ground supports from 0 to 18, so the centre of mass at 8.1 lies well inside the base (0–18).  
+Therefore the tower stands without tipping.
+
+Final required verdict: **stable**",
+ascii_balance_298,critical_block,False,60.22099161148071,false,api_error,
+ascii_balance_299,critical_block,True,1.7388722896575928,false,false,
+ascii_balance_300,critical_block,False,60.16496133804321,false,api_error,

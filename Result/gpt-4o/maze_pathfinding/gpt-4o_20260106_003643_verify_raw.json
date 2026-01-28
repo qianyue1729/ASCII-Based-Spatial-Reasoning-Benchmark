@@ -1,0 +1,150 @@
+{
+  "evaluation_info": {
+    "llm_provider": "yunwu",
+    "llm_model": "gpt-4o",
+    "total_samples": 10,
+    "evaluation_time": "2026-01-06 00:37:12"
+  },
+  "statistics": {
+    "overall": {
+      "total_samples": 10,
+      "correct_samples": 7,
+      "accuracy": 0.7,
+      "avg_response_time": 2.9207661628723143
+    },
+    "by_scenario": {
+      "maze_pathfinding": {
+        "total": 10,
+        "correct": 7,
+        "accuracy": 0.7,
+        "avg_response_time": 2.9207661628723143
+      }
+    },
+    "by_difficulty": {
+      "1": {
+        "total": 10,
+        "correct": 7,
+        "accuracy": 0.7
+      }
+    },
+    "by_question_type": {
+      "reachability": {
+        "total": 10,
+        "correct": 7,
+        "accuracy": 0.7
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "sample_id": "maze_001",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "No",
+      "is_correct": false,
+      "response_time": 3.1149330139160156,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_002",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "No",
+      "is_correct": false,
+      "response_time": 1.8365974426269531,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_003",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.684788465499878,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_004",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "No",
+      "is_correct": false,
+      "response_time": 5.692220687866211,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_005",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "Yes",
+      "is_correct": true,
+      "response_time": 3.3975830078125,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_006",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "Yes",
+      "is_correct": true,
+      "response_time": 6.331935405731201,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_007",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.6133153438568115,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_008",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "Yes",
+      "is_correct": true,
+      "response_time": 2.0169565677642822,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_009",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "Yes",
+      "correct_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.769054651260376,
+      "error_message": ""
+    },
+    {
+      "sample_id": "maze_010",
+      "scenario": "maze_pathfinding",
+      "difficulty": 1,
+      "question_type": "reachability",
+      "predicted_answer": "No",
+      "correct_answer": "No",
+      "is_correct": true,
+      "response_time": 1.750277042388916,
+      "error_message": ""
+    }
+  ]
+}

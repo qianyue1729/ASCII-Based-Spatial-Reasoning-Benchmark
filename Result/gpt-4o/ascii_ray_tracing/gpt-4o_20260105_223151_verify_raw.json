@@ -1,0 +1,150 @@
+{
+  "evaluation_info": {
+    "llm_provider": "yunwu",
+    "llm_model": "gpt-4o",
+    "total_samples": 10,
+    "evaluation_time": "2026-01-05 22:32:22"
+  },
+  "statistics": {
+    "overall": {
+      "total_samples": 10,
+      "correct_samples": 3,
+      "accuracy": 0.3,
+      "avg_response_time": 3.013771080970764
+    },
+    "by_scenario": {
+      "ascii_ray_tracing": {
+        "total": 10,
+        "correct": 3,
+        "accuracy": 0.3,
+        "avg_response_time": 3.013771080970764
+      }
+    },
+    "by_difficulty": {
+      "1": {
+        "total": 10,
+        "correct": 3,
+        "accuracy": 0.3
+      }
+    },
+    "by_question_type": {
+      "direct_visibility": {
+        "total": 10,
+        "correct": 3,
+        "accuracy": 0.3
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "sample_id": "ascii_ray_001",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "blocked",
+      "correct_answer": "visible",
+      "is_correct": false,
+      "response_time": 1.3520047664642334,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_002",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "blocked",
+      "correct_answer": "visible",
+      "is_correct": false,
+      "response_time": 1.64133620262146,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_003",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "To determine if target T is directly visible from source S, we need to analyze the straight line path between these two points and check if any obstacles ('#') block this path.\n\nStarting from the grid:\n\n```\n##############################\n#                            #\n#                            #\n#   #                        #\n#   #    # #    S            #\n# # #    # #                 #\n# # #  #####                 #\n# # ###    #                 #\n# # #      #                 #\n# # #                        #\n#   #                        #\n#         T     #####        #\n#               #######      #\n#                            #\n##############################\n```\n\nThe position of 'S' is in row 4, column 17, and the position of 'T' is in row 11, column 9.\n\nTo determine visibility, draw a straight line between (4, 17) and (11, 9). We need to check each cell along this line to see if it contains a '#' character, indicating an obstacle.\n\nThe line can be analyzed using the Bresenham's line algorithm or checked manually:\n\n- From (4, 17) to (5, 16) is clear.\n- From (5, 16) to (6, 15) is clear.\n- From (6, 15) to (7, 14) is clear.\n- From (7, 14) to (8, 13) is clear.\n- From (8, 13) to (9, 12) is clear.\n- From (9, 12) to (10, 11) is clear.\n- From (10, 11) to (11, 10) is clear.\n- Finally, from (11, 10) to (11, 9) is clear.\n\nThroughout this path, no obstacles ('#') are encountered; thus, the target T is directly visible from S.\n\nTherefore, the answer is:\n\nvisible",
+      "correct_answer": "visible",
+      "is_correct": false,
+      "response_time": 6.453878402709961,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_004",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "To determine if target T is directly visible from S, we need to analyze the straight line path between S and T and check for any obstacles ('#') that might block this line.\n\nLet's identify the coordinates:\n- Source S is located at (11, 5).\n- Target T is located at (17, 12).\n\nWe need to trace the line from (11, 5) to (17, 12) and check for any intersections with obstacles. Using Bresenham's line algorithm or similar method would be appropriate for this analysis.\n\nPlotting the line, we have:\n- Start at (11, 5).\n- The line progresses diagonally to (12, 6), (13, 7), (14, 8), (15, 9), (16, 10), (17, 11), and finally (17, 12).\n\nLet's check each of these grid points:\n- (11, 5) is empty.\n- (12, 6) is empty.\n- (13, 7) is empty.\n- (14, 8) is empty.\n- (15, 9) is empty.\n- (16, 10) is empty.\n- (17, 11) is empty.\n- (17, 12) is the target.\n\nNone of these points intersect with any obstacles ('#'), meaning there is a clear straight line from S to T.\n\nTherefore, the target T is directly visible from S.\n\nYour answer: visible",
+      "correct_answer": "visible",
+      "is_correct": true,
+      "response_time": 6.946969270706177,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_005",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "blocked",
+      "correct_answer": "blocked",
+      "is_correct": true,
+      "response_time": 1.2534492015838623,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_006",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "blocked",
+      "correct_answer": "visible",
+      "is_correct": false,
+      "response_time": 1.1514244079589844,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_007",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "visible",
+      "correct_answer": "blocked",
+      "is_correct": false,
+      "response_time": 1.547889232635498,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_008",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "To determine if target T is directly visible from S, we need to analyze the grid and check for any obstacles ('#') in the straight line path from S to T.\n\nThe grid can be represented as follows, where each character corresponds to a cell:\n\n```\n##############################\n#                            #\n#                            #\n#      #                     #\n#      #         T #######   #\n#      #  ########           #\n#      #         ########    #\n# #    #                     #\n# #                          #\n# #       #                  #\n# #       #                  #\n# #   ########               #\n# #       #                  #\n#                S           #\n##############################\n```\n\nFirst, identify the coordinates of S and T:\n- S is located at (16, 13)\n- T is located at (12, 4)\n\nNow, check if there's a straight line between S and T that doesn't pass through any obstacles. A straight line from (16, 13) to (12, 4) must be evaluated based on the slope and intercept, considering integer grid lines.\n\nCalculate the slope (m) of the line connecting S to T:\n\\[ m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{4 - 13}{12 - 16} = \\frac{-9}{-4} = \\frac{9}{4} \\]\n\nWith this slope, calculate the line equation. The line equation is \\( y = mx + c \\).\n\nUsing S (16, 13) to find c:\n\\[ 13 = \\frac{9}{4} \\times 16 + c \\]\n\\[ 13 = 36 + c \\]\n\\[ c = 13 - 36 = -23 \\]\n\nThe line equation is:\n\\[ y = \\frac{9}{4}x - 23 \\]\n\nTo check visibility, evaluate if this line crosses any obstacle positions. Trace the line through each x-coordinate from 12 to 16 and check corresponding y-values:\n- For x = 12, y = \\(\\frac{9}{4} \\times 12 - 23\\) = 4 (T position)\n- For x = 13, y = \\(\\frac{9}{4} \\times 13 - 23\\) = 5.25\n- For x = 14, y = \\(\\frac{9}{4} \\times 14 - 23\\) = 7.5\n- For x = 15, y = \\(\\frac{9}{4} \\times 15 - 23\\) = 9.75\n- For x = 16, y = \\(\\frac{9}{4} \\times 16 - 23\\) = 13 (S position)\n\nSince the line passes through y-values corresponding to empty spaces for each x-coordinate, and no integer y-value directly intersects with '#' for these x-values, the path from S to T does not encounter any obstacles.\n\nTherefore, the target T is \"visible\" from S.\n\nYour answer: visible",
+      "correct_answer": "blocked",
+      "is_correct": false,
+      "response_time": 7.5184855461120605,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_009",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "blocked",
+      "correct_answer": "visible",
+      "is_correct": false,
+      "response_time": 1.1449265480041504,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_ray_010",
+      "scenario": "ascii_ray_tracing",
+      "difficulty": 1,
+      "question_type": "direct_visibility",
+      "predicted_answer": "blocked",
+      "correct_answer": "blocked",
+      "is_correct": true,
+      "response_time": 1.1273472309112549,
+      "error_message": ""
+    }
+  ]
+}

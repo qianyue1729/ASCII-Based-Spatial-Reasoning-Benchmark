@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "yunwu",
+    "model": "gemini-2.5-pro",
+    "timestamp": "20260105_200716",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "ascii_mech_001",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.606168031692505,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_002",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.831475019454956,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_003",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.8512043952941895,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_004",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 5.334287405014038,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_005",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.28917932510376,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_006",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.247258424758911,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_007",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 9.407409906387329,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_008",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.119912624359131,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_009",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.623155117034912,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_010",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.852073431015015,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_011",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.670054197311401,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_012",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.677226781845093,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_013",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.45142388343811,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_014",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.872209310531616,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_015",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.32245135307312,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_016",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 6.067789793014526,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_017",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 9.829167127609253,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_018",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.912135601043701,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_019",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.324990272521973,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_020",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.151519298553467,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_021",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.624505043029785,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_022",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 5.872579097747803,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_023",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.3304057121276855,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_024",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 8.327975749969482,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_025",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.953871250152588,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_026",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.408560514450073,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_027",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 5.662756443023682,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_028",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.1020729541778564,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_029",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 6.82887864112854,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_030",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.631344318389893,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_031",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.153903484344482,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_032",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 10.283641815185547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_033",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.737151145935059,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_034",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.548135995864868,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_035",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 7.445366144180298,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_036",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.3671722412109375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_037",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 9.198198795318604,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_038",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.25520396232605,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_039",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.4027345180511475,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_040",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 5.511708736419678,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_041",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.980792045593262,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_042",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 8.565775394439697,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_043",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.246013641357422,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_044",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 5.244792938232422,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_045",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 11.353430986404419,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_046",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 5.673844575881958,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_047",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.954300880432129,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_048",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.972064733505249,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_049",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.6720640659332275,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_050",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 5.705455303192139,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_051",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 6.44019889831543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_052",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.0931196212768555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_053",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 8.137304782867432,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_054",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.3334503173828125,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_055",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 6.868686199188232,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_056",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 4.723284721374512,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_057",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-Clockwise",
+      "is_correct": false,
+      "response_time": 8.380728244781494,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_058",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.585970163345337,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_059",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 5.712605714797974,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_060",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.640585422515869,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_061",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 6.605165719985962,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_062",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.62542200088501,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_063",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.2143003940582275,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_064",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.069957733154297,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_065",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 7.2772698402404785,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_066",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 8.417863845825195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_067",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 5.506170272827148,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_068",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.726415157318115,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_069",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.693327188491821,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_070",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.7410805225372314,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_071",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.133303880691528,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_072",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.987199068069458,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_073",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.119917392730713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_074",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.849367141723633,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_075",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 10.263150930404663,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_076",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.941603899002075,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_077",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.349564075469971,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_078",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.717362403869629,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_079",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 7.011677026748657,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_080",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.345503330230713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_081",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-Clockwise",
+      "is_correct": false,
+      "response_time": 5.543735980987549,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_082",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 7.094213008880615,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_083",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.590761184692383,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_084",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 4.807221174240112,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_085",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.260380744934082,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_086",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.885589599609375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_087",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.638985633850098,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_088",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.872761487960815,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_089",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Your answer:\nCounter-clockwise",
+      "is_correct": false,
+      "response_time": 9.135489463806152,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_090",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.841509580612183,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_091",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.531891345977783,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_092",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.966073989868164,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_093",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 6.256232261657715,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_094",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.257021903991699,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_095",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.0898332595825195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_096",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 5.36564826965332,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_097",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 5.366320848464966,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_098",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.528418779373169,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_099",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.113436937332153,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_100",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.798356533050537,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_101",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.709729671478271,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_102",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.684664487838745,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_103",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.331398248672485,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_104",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.139536619186401,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_105",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.825873374938965,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_106",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.474300622940063,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_107",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 8.010011196136475,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_108",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.133764028549194,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_109",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.648398160934448,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_110",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 9.16929817199707,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_111",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.120398998260498,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_112",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Your answer: Counter-Clockwise",
+      "is_correct": false,
+      "response_time": 9.212112188339233,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_113",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.564290285110474,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_114",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.479527950286865,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_115",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 9.311594724655151,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_116",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.89907693862915,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_117",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.589202642440796,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_118",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.948155403137207,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_119",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.784977436065674,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_120",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.226839303970337,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_121",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.659939765930176,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_122",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.545589208602905,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_123",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.507087230682373,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_124",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 5.602095127105713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_125",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.910630464553833,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_126",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.471057176589966,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_127",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.728308200836182,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_128",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Your answer:\nClockwise",
+      "is_correct": true,
+      "response_time": 9.117098093032837,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_129",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.101530075073242,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_130",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.6375815868377686,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_131",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.595885992050171,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_132",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.7388083934783936,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_133",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 8.119479179382324,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_134",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 8.004992246627808,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_135",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.48048996925354,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_136",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "Your answer:\nsame",
+      "is_correct": true,
+      "response_time": 7.555050849914551,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_137",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 9.714555501937866,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_138",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.42649245262146,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_139",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 10.213536024093628,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_140",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.1934802532196045,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_141",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.936233520507812,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_142",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.946178197860718,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_143",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.290038585662842,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_144",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.241447687149048,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_145",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.838668823242188,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_146",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 7.225892066955566,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_147",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.478501319885254,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_148",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 8.175151109695435,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_149",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.542186975479126,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_150",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.608567237854004,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_151",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.216986656188965,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_152",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.9773478507995605,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_153",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.59909963607788,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_154",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.020069360733032,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_155",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.939392805099487,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_156",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 8.454275608062744,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_157",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.594969511032104,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_158",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.508326053619385,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_159",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.226123809814453,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_160",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.967121839523315,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_161",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.224674463272095,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_162",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 6.665786266326904,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_163",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 8.053940296173096,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_164",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 6.978214979171753,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_165",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.439181566238403,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_166",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.100040912628174,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_167",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.2800140380859375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_168",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.365774154663086,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_169",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.7086615562438965,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_170",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.755703687667847,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_171",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.125702142715454,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_172",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.325231552124023,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_173",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 9.014548778533936,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_174",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.298491477966309,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_175",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.32432222366333,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_176",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.769619941711426,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_177",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.5335533618927,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_178",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.545966386795044,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_179",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 8.475295782089233,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_180",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 8.034294843673706,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_181",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.908487319946289,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_182",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.164814949035645,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_183",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.936957120895386,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_184",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.285519361495972,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_185",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.542168855667114,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_186",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.786454200744629,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_187",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.702035427093506,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_188",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.605181455612183,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_189",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.390743732452393,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_190",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.923497438430786,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_191",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.976751327514648,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_192",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.982552528381348,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_193",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.762097358703613,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_194",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.502280950546265,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_195",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 7.974595785140991,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_196",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.859833002090454,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_197",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "same",
+      "is_correct": false,
+      "response_time": 8.23601484298706,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_198",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.817136764526367,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_199",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.748191833496094,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_200",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.358450174331665,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_201",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 9.726447582244873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_202",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 13.337353706359863,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_203",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.609910249710083,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_204",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "opposite",
+      "is_correct": false,
+      "response_time": 7.638240098953247,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_205",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.105756759643555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_206",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.478623151779175,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_207",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 5.995110273361206,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_208",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.80045223236084,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_209",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.614603757858276,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_210",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.970441818237305,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_211",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.640373945236206,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_212",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 8.203820705413818,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_213",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.6447837352752686,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_214",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.911026477813721,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_215",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.949626684188843,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_216",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.371885776519775,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_217",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.23611831665039,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_218",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 6.744355201721191,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_219",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.238653182983398,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_220",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.254791259765625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_221",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.805667877197266,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_222",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.209535598754883,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_223",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 7.477056980133057,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_224",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.436491012573242,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_225",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 9.309898376464844,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_226",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.469073057174683,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_227",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.100237607955933,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_228",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.350151062011719,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_229",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.644182443618774,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_230",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 9.389234066009521,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_231",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": false,
+      "response_time": 8.629985094070435,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_232",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.891056299209595,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_233",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.491297721862793,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_234",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 8.001098871231079,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_235",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.73206090927124,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_236",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.36811113357544,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_237",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 8.79278016090393,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_238",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.130764961242676,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_239",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 8.174062728881836,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_240",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.2664453983306885,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_241",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.448195457458496,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_242",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.816242933273315,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_243",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.6084301471710205,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_244",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.246829986572266,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_245",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.936306953430176,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_246",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.493695259094238,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_247",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 6.854565382003784,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_248",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.814713478088379,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_249",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.646536827087402,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_250",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-Clockwise",
+      "is_correct": false,
+      "response_time": 10.060207843780518,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_251",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.487640619277954,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_252",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.609773874282837,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_253",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.785784006118774,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_254",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 5.768434762954712,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_255",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 6.949760437011719,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_256",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.048096179962158,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_257",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.514606475830078,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_258",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.754140377044678,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_259",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.846215724945068,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_260",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 5.45578145980835,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_261",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 9.164927005767822,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_262",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 10.124324321746826,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_263",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 9.387786865234375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_264",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 8.133922576904297,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_265",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.9926605224609375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_266",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.546494007110596,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_267",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 9.084737539291382,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_268",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.2308714389801025,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_269",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.275161266326904,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_270",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.731224536895752,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_271",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 9.347089290618896,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_272",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 9.577979326248169,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_273",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 9.916749000549316,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_274",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counter-clockwise",
+      "is_correct": false,
+      "response_time": 6.1341447830200195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_275",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 9.317940473556519,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_276",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 11.199459552764893,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_277",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Counterclockwise",
+      "is_correct": true,
+      "response_time": 8.182125329971313,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_278",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.783058881759644,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_279",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.717140436172485,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_280",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.118869543075562,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_281",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.011335134506226,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_282",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 8.824279546737671,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_283",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.64762020111084,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_284",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.816861152648926,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_285",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.941746234893799,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_286",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.48046875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_287",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 8.352569580078125,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_288",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "Clockwise",
+      "is_correct": false,
+      "response_time": 7.841259717941284,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_289",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 8.553710699081421,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_290",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 8.999873399734497,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_291",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 6.007331132888794,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_292",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.998118877410889,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_293",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "opposite",
+      "model_answer": "opposite",
+      "is_correct": true,
+      "response_time": 7.4659998416900635,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_294",
+      "question_type": "relation",
+      "question": null,
+      "expected_answer": "same",
+      "model_answer": "same",
+      "is_correct": true,
+      "response_time": 7.419276714324951,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_295",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.209279775619507,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_296",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.006088972091675,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_297",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 7.619255781173706,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_298",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "counterclockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 10.543292760848999,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_299",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 9.15085482597351,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_mech_300",
+      "question_type": "direction",
+      "question": null,
+      "expected_answer": "clockwise",
+      "model_answer": "Clockwise",
+      "is_correct": true,
+      "response_time": 5.5431976318359375,
+      "error": null
+    }
+  ]
+}

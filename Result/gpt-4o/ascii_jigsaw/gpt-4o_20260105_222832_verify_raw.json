@@ -1,0 +1,150 @@
+{
+  "evaluation_info": {
+    "llm_provider": "yunwu",
+    "llm_model": "gpt-4o",
+    "total_samples": 10,
+    "evaluation_time": "2026-01-05 22:28:51"
+  },
+  "statistics": {
+    "overall": {
+      "total_samples": 10,
+      "correct_samples": 3,
+      "accuracy": 0.3,
+      "avg_response_time": 1.9578922033309936
+    },
+    "by_scenario": {
+      "ascii_jigsaw": {
+        "total": 10,
+        "correct": 3,
+        "accuracy": 0.3,
+        "avg_response_time": 1.9578922033309936
+      }
+    },
+    "by_difficulty": {
+      "1": {
+        "total": 10,
+        "correct": 3,
+        "accuracy": 0.3
+      }
+    },
+    "by_question_type": {
+      "jigsaw_fill": {
+        "total": 10,
+        "correct": 3,
+        "accuracy": 0.3
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "sample_id": "ascii_jigsaw_001",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "To find the correct piece to fit the missing area in the ASCII art character '4', let's examine the pattern and style of the given character and compare it to the options provided.\n\nThe missing area is marked with '***' in the following lines:\n```\n|██╗  ***|\n|██║  ***|\n|█████***|\n```\n\nWe need to find an option that matches the style and alignment of these lines. Here's the analysis:\n\n1. The existing parts of the character use wide block patterns:\n   - The first two lines are aligned with '██╗' and '██║', suggesting the missing piece also starts with '██'.\n\n2. The existing pattern suggests a continuation of the '█' character:\n   - The third line ends with '█████', indicating the missing piece should continue along this line with '█' characters.\n\nNow, let's compare each option:\n\n- **Option A**:\n  ```\n  |███|\n  |╔══|\n  |███|\n  ```\n  - Starts with '███', which aligns well with the needed pattern.\n  - Contains '███' in the third line, continuing the '█' characters.\n\n- **Option B**:\n  ```\n  |███|\n  |█╔═|\n  |█║ |\n  ```\n  - Similar to Option A but does not match the existing pattern of the second line with '╔═'.\n\n- **Option C**:\n  ```\n  |███|\n  |╔══|\n  |║  |\n  ```\n  - The third line does not continue with '█', making it inconsistent with the pattern.\n\n- **Option D**:\n  ```\n  |██╗|\n  |██║|\n  |██║|\n  ```\n  - Starts with '██', but the third line is inconsistent with '█████'.\n\nConsidering alignment and pattern consistency, **Option A** fits best:\n- The start with '███' matches the wide block pattern.\n- The continuation of '███' in the third line aligns with '█████'.\n\nThus, the correct answer is:\n\n**A**",
+      "correct_answer": "D",
+      "is_correct": false,
+      "response_time": 6.367700815200806,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_002",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "response_time": 2.6251156330108643,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_003",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "B",
+      "correct_answer": "A",
+      "is_correct": false,
+      "response_time": 1.5025389194488525,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_004",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "A",
+      "correct_answer": "C",
+      "is_correct": false,
+      "response_time": 1.0681352615356445,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_005",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "C",
+      "correct_answer": "D",
+      "is_correct": false,
+      "response_time": 1.807255506515503,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_006",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "response_time": 1.156841516494751,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_007",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "C",
+      "correct_answer": "A",
+      "is_correct": false,
+      "response_time": 1.3248848915100098,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_008",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "B",
+      "correct_answer": "C",
+      "is_correct": false,
+      "response_time": 1.1214921474456787,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_009",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "D",
+      "correct_answer": "A",
+      "is_correct": false,
+      "response_time": 1.4870214462280273,
+      "error_message": ""
+    },
+    {
+      "sample_id": "ascii_jigsaw_010",
+      "scenario": "ascii_jigsaw",
+      "difficulty": 1,
+      "question_type": "jigsaw_fill",
+      "predicted_answer": "D",
+      "correct_answer": "D",
+      "is_correct": true,
+      "response_time": 1.1179358959197998,
+      "error_message": ""
+    }
+  ]
+}

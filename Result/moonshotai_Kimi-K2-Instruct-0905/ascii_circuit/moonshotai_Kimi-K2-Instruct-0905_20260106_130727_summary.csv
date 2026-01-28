@@ -1,0 +1,1290 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_circuit_d1_0,eval,True,1.4042942523956299,19,19,
+ascii_circuit_d1_1,eval,True,1.102220058441162,15,15,
+ascii_circuit_d1_2,eval,False,1.197148323059082,20,2,
+ascii_circuit_d1_3,eval,False,1.1772594451904297,5,22,
+ascii_circuit_d1_4,eval,True,1.5406599044799805,3,3,
+ascii_circuit_d1_5,eval,True,0.787208080291748,24,24,
+ascii_circuit_d1_6,eval,True,1.0808651447296143,1,1,
+ascii_circuit_d1_7,eval,False,0.9610354900360107,5,25,
+ascii_circuit_d1_8,eval,True,1.3611950874328613,9,9,
+ascii_circuit_d1_9,path,True,6.284543514251709,Case3,"Follow the path:
+
+1. Start → diamond “res < 5?”  
+   res = 25 → 25 < 5? No → go down.
+
+2. Next diamond “res < 17?”  
+   25 < 17? No → go down.
+
+3. Lands in [Case3]
+
+Answer: 3",
+ascii_circuit_d1_10,path,True,1.4690513610839844,Case2,2,
+ascii_circuit_d1_11,eval,False,4.425698280334473,38,"Start: res = 19  
+Check: 13 ? → 19 > 13 ⇒ No path  
+Operation: res *= 8 → 19 * 8 = 152  
+End.  
+
+152",
+ascii_circuit_d1_12,eval,True,1.0362741947174072,23,23,
+ascii_circuit_d1_13,eval,True,1.296820878982544,7,7,
+ascii_circuit_d1_14,eval,True,1.0596754550933838,8,8,
+ascii_circuit_d1_15,eval,False,1.005293369293213,18,25,
+ascii_circuit_d1_16,path,True,4.210134029388428,Case1,"We start with res = 1.
+
+1. First diamond: res < 6?  
+   1 < 6 → Yes  
+   → Follow the Yes branch to [Case1]
+
+Final Case reached: 1",
+ascii_circuit_d1_17,path,False,3.5352776050567627,Case3,"Start  
+↓  
+Is a < 7 ? 30 < 7 → No  
+↓  
+Is a < 19 ? 30 < 19 → No  
+↓  
+Else → Case3  
+
+3",
+ascii_circuit_d1_18,eval,False,1.1694014072418213,-1,1,
+ascii_circuit_d1_19,eval,False,2.392021894454956,11,19 → 19 > 7? Yes → a = 19 - 8 = 11,
+ascii_circuit_d1_20,eval,True,1.2549748420715332,6,6,
+ascii_circuit_d1_21,eval,True,1.4088611602783203,9,9,
+ascii_circuit_d1_22,path,False,3.6761834621429443,Case2,"Start → diamond “z?”  
+z = 13  
+First test: 13 < 7 ? → No  
+Second test: 13 < 19 ? → Yes → Case 2  
+
+2",
+ascii_circuit_d1_23,eval,True,1.032111644744873,9,9,
+ascii_circuit_d1_24,eval,True,1.2013425827026367,189,189,
+ascii_circuit_d1_25,eval,False,4.142853260040283,12,"Start with res = 7  
+1. res *= 3 → res = 7 * 3 = 21  
+2. res -= 9 → res = 21 – 9 = 12  
+
+Final res = 12",
+ascii_circuit_d1_26,eval,False,1.1222736835479736,4,18,
+ascii_circuit_d1_27,validity,False,10.163929462432861,No,"The flowchart is **not valid** because it contains an infinite loop:
+
+1. Start →  
+2. Test `x > 16`  
+3. If “Yes”, set `x = 1` and flow back to the same test.  
+4. With `x = 1`, the condition `x > 16` is always false, so the “No” branch returns to the same test again.  
+5. No path ever reaches [End]; the logic circles forever.
+
+Therefore, no final numerical value can be produced.",
+ascii_circuit_d1_28,eval,False,1.1371653079986572,21,15,
+ascii_circuit_d1_29,eval,True,1.2518572807312012,27,27,
+ascii_circuit_d1_30,eval,False,1.4443490505218506,5,2,
+ascii_circuit_d1_31,eval,False,4.06393837928772,4,"Start → a=22  
+Decision: 22>18? → Yes  
+Flow to [ a*=2 ]  
+Compute: a = 22 × 2 = 44  
+→ [End]  
+
+44",
+ascii_circuit_d1_32,eval,True,1.1471381187438965,16,16,
+ascii_circuit_d1_33,eval,False,3.9406752586364746,9,"Start with a = 1  
+Condition: a > 5? → 1 > 5? → No  
+Follow No branch: a *= 9 → a = 1 × 9 = 9  
+Reach End.
+
+Final a: 9",
+ascii_circuit_d1_34,eval,False,5.406435251235962,288,"We start with b = 9.
+
+Step 1: Execute b *= 4 → b = 9 × 4 = 36  
+Step 2: Execute b *= 8 → b = 36 × 8 = 288  
+
+Final value: 288",
+ascii_circuit_d1_35,eval,False,1.1146576404571533,14,28,
+ascii_circuit_d1_36,eval,False,4.903055191040039,6,"Follow the path:
+
+1. Start with y = 2  
+2. Evaluate 2 > 7 → No  
+3. Take the No branch and execute y *= 3 → y = 2 * 3 = 6  
+4. Proceed to End  
+
+Final y = 6",
+ascii_circuit_d1_37,eval,False,6.03308629989624,54,"Let's trace step by step:
+
+1. Start with x = 9  
+2. Check: x > 18? → 9 > 18 is **No**  
+3. Follow the **No** branch to [x *= 6]  
+4. Compute: x = 9 * 6 = 54  
+5. Flow continues to [End]
+
+Final x = **54**",
+ascii_circuit_d1_38,eval,True,0.8936986923217773,2,2,
+ascii_circuit_d1_39,eval,False,1.3528029918670654,17,21,
+ascii_circuit_d1_40,eval,True,1.217991590499878,18,18,
+ascii_circuit_d1_41,eval,True,1.2286794185638428,0,0,
+ascii_circuit_d1_42,eval,True,0.8838381767272949,7,7,
+ascii_circuit_d1_43,eval,True,1.8643245697021484,19,19,
+ascii_circuit_d1_44,path,True,1.2768611907958984,Case1,1,
+ascii_circuit_d1_45,path,True,1.6632869243621826,Case3,3,
+ascii_circuit_d1_46,eval,False,5.194363117218018,42,"Follow the flowchart:
+
+1. Start with y = 14
+2. Evaluate condition: 14 > 13? → YES
+3. Take YES branch → execute y *= 3 → y = 14 * 3 = 42
+4. Flow to End
+
+Final y = 42",
+ascii_circuit_d1_47,eval,True,1.3156795501708984,3,3,
+ascii_circuit_d1_48,eval,False,1.0127179622650146,5,3,
+ascii_circuit_d1_49,eval,True,1.192737102508545,48,48,
+ascii_circuit_d1_50,eval,True,1.1347382068634033,12,12,
+ascii_circuit_d1_51,path,True,1.0771119594573975,Case2,2,
+ascii_circuit_d1_52,path,False,5.105262279510498,Case3,"The first diamond tests “z < 6 ?”  
+30 < 6 → No, move to the next test.
+
+The second diamond tests “z < 20 ?”  
+30 < 20 → No, take the Else path.
+
+This leads to Case3.
+
+3",
+ascii_circuit_d1_53,eval,True,1.1673130989074707,10,10,
+ascii_circuit_d1_54,eval,False,4.902023792266846,7,"We start with val = 3.
+
+Check the condition: val > 20?  
+3 > 20 is false → take the ""No"" branch → execute val += 4 → val = 3 + 4 = 7.
+
+Final val: 7",
+ascii_circuit_d1_55,eval,True,5.191610336303711,16,16,
+ascii_circuit_d1_56,eval,True,1.0586140155792236,2,2,
+ascii_circuit_d1_57,path,False,1.9765331745147705,Case2,10 < 20 → Yes → Case C2,
+ascii_circuit_d1_58,eval,True,7.407336711883545,5,"We start with res = 5.
+
+At the diamond “<res>20 ?” we test:  
+5 > 20 → False → take the “No” branch → execute [res*=1].
+
+res *= 1 means: res = 5 × 1 = 5.
+
+Then proceed to [End].
+
+Final res = 5",
+ascii_circuit_d1_59,eval,True,5.198578596115112,138,138,
+ascii_circuit_d1_60,eval,True,1.3662693500518799,3,3,
+ascii_circuit_d1_61,eval,False,1.1515462398529053,2,19,
+ascii_circuit_d1_62,validity,False,5.635277986526489,No,"The flowchart has an infinite loop: after the diamond test you either add 3 to res (Yes branch) or loop straight back to the same diamond (No branch). Because you never leave the loop once you enter it, the process never terminates, so no final value of res can be reached.",
+ascii_circuit_d1_63,eval,False,4.322277784347534,6,"We start with b = 1.
+
+At the decision diamond:  
+Is b > 11?  
+1 > 11 → No → take the N branch.
+
+Execute the N branch box:  
+b = 6
+
+Reach [End].",
+ascii_circuit_d1_64,eval,False,0.955805778503418,5,7,
+ascii_circuit_d1_65,eval,True,4.270338773727417,7,"We start with cnt = 7.
+
+1. Diamond: cnt > 15?  7 > 15 → No → take N path
+2. N path bypasses the cnt+=1 box and goes straight to End.
+
+Final cnt remains 7",
+ascii_circuit_d1_66,eval,False,1.4417619705200195,9,20,
+ascii_circuit_d1_67,eval,True,0.9543814659118652,13,13,
+ascii_circuit_d1_68,eval,False,0.9595141410827637,4,11,
+ascii_circuit_d1_69,eval,True,1.1869957447052002,16,16,
+ascii_circuit_d1_70,eval,False,1.322174310684204,-1,2,
+ascii_circuit_d1_71,eval,False,0.9518074989318848,12,17,
+ascii_circuit_d1_72,eval,False,1.1299829483032227,9,14,
+ascii_circuit_d1_73,eval,True,1.2481715679168701,6,6,
+ascii_circuit_d1_74,eval,False,7.08235764503479,9,"Let's trace step-by-step:
+
+1. Start with b = 9  
+2. Check the condition ""b > 11?"" → 9 > 11 is **No**  
+3. Follow the No branch to the right, which bypasses the operation `b *= 6`  
+4. Proceed to [End] without changing b  
+
+Final b = 9",
+ascii_circuit_d1_75,eval,True,1.4155349731445312,6,6,
+ascii_circuit_d1_76,eval,False,4.8424108028411865,-3,"Let’s trace the flow:
+
+1. Start with z = 2  
+2. z -= 3  →  z = 2 − 3 = −1  
+3. z *= 3  →  z = −1 × 3 = −3  
+
+Final z = −3",
+ascii_circuit_d1_77,eval,False,6.191693067550659,48,"Let's walk through the flowchart step by step.
+
+Start: b = 6  
+1. b *= 9 → b = 6 × 9 = 54  
+2. b -= 6 → b = 54 − 6 = 48  
+
+End: final b = 48",
+ascii_circuit_d1_78,eval,True,1.029024362564087,13,13,
+ascii_circuit_d1_79,path,True,1.0537471771240234,Case1,1,
+ascii_circuit_d1_80,path,False,2.7881524562835693,Case3,"Start → check y ?  
+25 is NOT < 8 → take the “Else” path → [Case3]",
+ascii_circuit_d1_81,eval,True,1.041602611541748,5,5,
+ascii_circuit_d1_82,eval,True,1.0839035511016846,23,23,
+ascii_circuit_d1_83,eval,False,1.3320012092590332,20,10,
+ascii_circuit_d1_84,eval,False,5.0164806842803955,-4,"Let's trace through the flowchart step by step:
+
+Start with val = 5  
+First operation: val -= 2 → val = 5 - 2 = 3  
+Second operation: val -= 7 → val = 3 - 7 = -4  
+
+Final val = -4",
+ascii_circuit_d1_85,eval,True,0.7807531356811523,4,4,
+ascii_circuit_d1_86,path,False,0.995079517364502,Case2,1,
+ascii_circuit_d1_87,path,True,1.1069865226745605,Case1,1,
+ascii_circuit_d1_88,eval,False,8.412898540496826,2,"Let's trace the flowchart step by step with cnt = 0.
+
+1. Start with cnt = 0.
+2. Check the condition: Is cnt > 16?  
+   0 > 16? → No.
+3. Follow the ""No"" branch to [cnt += 2].
+4. Execute: cnt = cnt + 2 → cnt = 0 + 2 = 2.
+5. Proceed to [End].
+
+Final cnt = 2",
+ascii_circuit_d1_89,eval,True,1.1116676330566406,18,18,
+ascii_circuit_d1_90,eval,False,3.3710126876831055,-2,"- a = 0  
+- a += 6  →  a = 6  
+- a -= 8  →  a = –2  
+
+Final a: –2",
+ascii_circuit_d1_91,eval,False,1.0762238502502441,5,10,
+ascii_circuit_d1_92,path,False,2.313673973083496,Case3,"22 is greater than 19, so it takes the ""Else"" branch → Case C3",
+ascii_circuit_d1_93,eval,False,5.104961633682251,7,"We start with y = 15.
+
+1. Evaluate the condition: 15 > 9 → True (Yes branch).
+2. Take the Yes path to the operation y -= 4.
+3. Compute y = 15 − 4 = 11.
+
+End of flowchart.
+
+Final y: 11",
+ascii_circuit_d1_94,eval,True,1.2842130661010742,63,63,
+ascii_circuit_d1_95,eval,True,1.342930555343628,2,2,
+ascii_circuit_d1_96,eval,True,1.5810489654541016,16,16,
+ascii_circuit_d1_97,validity,False,4.420590162277222,No,"The flowchart contains an infinite loop: after the decision “a > 5?” the “No” branch returns to the same multiply-by-2 box, so the process never reaches [End]. Therefore, no final numerical value is produced.",
+ascii_circuit_d1_98,eval,False,0.7885541915893555,22,16,
+ascii_circuit_d1_99,eval,False,0.7731020450592041,7,1,
+ascii_circuit_d2_0,path,False,3.356410264968872,EndA,"res=4  
+1. Start → diamond “res>8?” → 4>8? No → arrow to EndA  
+
+EndA",
+ascii_circuit_d2_1,path,True,5.412735223770142,EndC,"Start → x=21  
+First diamond: “x > 6?” → 21 > 6 is Yes, go down the Yes branch  
+Second diamond: “x > 15?” → 21 > 15 is Yes, go down the Yes branch  
+Reach [EndC]
+
+Answer: EndC",
+ascii_circuit_d2_2,path,False,5.264302730560303,EndC,"Start → y=15  
+First diamond: 15 > 7? Yes → go down  
+Second diamond: 15 > 11? Yes → go down → [EndC]
+
+EndC",
+ascii_circuit_d2_3,eval,False,2.9090824127197266,8,"res starts at 10  
+10 < 19 → Yes branch  
+res += 6 → 10 + 6 = 16  
+
+16",
+ascii_circuit_d2_4,path,True,1.474987506866455,Case2,2,
+ascii_circuit_d2_5,path,False,7.1528167724609375,EndB,"Let's trace the flowchart step by step with b = 9:
+
+1. Start at [Start]
+2. First condition: **b > 5?**  
+   Since 9 > 5 → **Yes**
+3. Follow the ""Yes"" branch to the next condition: **b > 12?**  
+   Since 9 > 12 → **No**
+4. Follow the ""No"" branch to [EndB]
+
+**Final answer: EndB**",
+ascii_circuit_d2_6,eval,True,1.1507341861724854,5,5,
+ascii_circuit_d2_7,eval,True,1.4504847526550293,7,7,
+ascii_circuit_d2_8,path,False,1.1832268238067627,EndC,25,
+ascii_circuit_d2_9,path,False,2.9090867042541504,EndB,"10 > 7 → Yes  
+10 > 11 → No  
+→ EndB",
+ascii_circuit_d2_10,path,False,4.481882333755493,EndC,"Start with val = 23.
+
+1. 5 ? → 23 > 5 → Yes → follow Yes arrow  
+2. 16 ? → 23 > 16 → Yes → follow Yes arrow  
+
+Reaches [EndC].
+
+Answer: 3",
+ascii_circuit_d2_11,eval,False,1.0788860321044922,20,19,
+ascii_circuit_d2_12,path,False,7.014469146728516,EndA,"Let's trace the flowchart step by step with `cnt = 9`:
+
+1. Start at `[Start]`.
+2. First condition: `<cnt> 9 ?>`  
+   - `cnt = 9`, so `cnt > 9` is **No**  
+   - Follow the **No** branch → go to `[EndA]`
+
+The flow stops at `[EndA]`.
+
+**Answer: EndA**",
+ascii_circuit_d2_13,path,True,12.273536443710327,Case2,"We are given a flowchart with the following structure:
+
+```
+[Start]
+  |
+  +--   < 8 ? --> [C1]
+  |
+  +--   <20 ? --> [C2]
+  |
+  +- Else  -----> [C3]
+```
+
+And the value of `y` is **19**.
+
+We follow the logic step by step:
+
+1. Start
+2. First condition: **Is y < 8?**
+   - y = 19 → 19 < 8 is **False**
+   → Do **not** go to [C1]
+3. Next condition: **Is y < 20?**
+   - y = 19 → 19 < 20 is **True**
+   → Go to [C2]
+
+So, the correct Case is **C2**.
+
+**Answer: C2**",
+ascii_circuit_d2_14,eval,True,1.4889850616455078,5,5,
+ascii_circuit_d2_15,path,False,2.2412242889404297,EndC,"20 > 5 → Yes  
+20 > 19 → Yes  
+→ EndC",
+ascii_circuit_d2_16,path,False,2.4880781173706055,EndA,"Start → a = 4  
+Is a > 9? → 4 > 9? No → go to EA  
+End reached: EA",
+ascii_circuit_d2_17,path,False,2.4451992511749268,EndB,"15 is not > 9, so the first test answers ""No"" → path to [EA].
+
+End = EA",
+ascii_circuit_d2_18,eval,False,2.676546096801758,2,"Start → check 23 > 7 → Yes → x = 2 → End  
+Final x: 2",
+ascii_circuit_d2_19,eval,True,1.065171718597412,20,20,
+ascii_circuit_d2_20,path,False,5.302883625030518,EndB,"Start  
+│  
+├─ cnt > 6 ? → 16 > 6 is True → continue downward  
+│  
+└─ cnt > 18 ? → 16 > 18 is False → take the “No” branch to [EndB]  
+
+EndB",
+ascii_circuit_d2_21,path,False,3.627692222595215,EndC,"15  
+|  
+val > 6? → YES  
+|  
+val > 13? → YES (because 15 > 13)  
+|  
+[EndC]",
+ascii_circuit_d2_22,eval,True,1.2126562595367432,3,3,
+ascii_circuit_d2_23,path,True,4.192345857620239,Case3,"From [S] we test y=30 against the three-way branch:
+
+- 30 < 1 ? No  
+- 30 < 2 ? No  
+- Else → Case C
+
+Answer: 3",
+ascii_circuit_d2_24,eval,True,0.9797496795654297,88,88,
+ascii_circuit_d2_25,eval,True,5.332579851150513,1,"Let's trace with b = 1:
+
+1. Start with b = 1
+2. Check condition: b > 6? → 1 > 6 → False (0)
+3. Since it's False, we skip the [b+=8] box and go directly to [End]
+
+Final b = 1",
+ascii_circuit_d2_26,path,True,3.0089974403381348,EndC,"19 ≥ 7 → Yes  
+19 ≥ 14 → Yes  
+Flow reaches [EndC]
+
+Answer: EndC",
+ascii_circuit_d2_27,eval,False,6.145361661911011,-1,"We start with the given value:  
+cnt = 4  
+
+Step 1: [cnt=5]  
+This box assigns 5 to cnt.  
+Now cnt = 5  
+
+Step 2: [cnt-=6]  
+This subtracts 6 from cnt.  
+cnt = 5 − 6 = −1  
+
+Final value: −1",
+ascii_circuit_d2_28,path,False,4.249070405960083,EndA,"Let's trace the flowchart with x = 4:
+
+1. Start at [S]
+2. First condition: < x >10?> → Is 4 > 10? → No → go to [EA]
+
+Final End: EA",
+ascii_circuit_d2_29,eval,False,4.571204423904419,9,"Start with res = 13.
+
+Diamond: ""res > 17?"" → 13 > 17? → No → take the right branch.
+
+Right rectangle: res = 9 → res is now 9.
+
+Flow merges and reaches End.
+
+Final res: 9",
+ascii_circuit_d2_30,path,False,2.8593082427978516,EndA,"val=4  
+First diamond: val>9? → 4>9? → No → go to left branch → EndA",
+ascii_circuit_d2_31,eval,False,4.8743979930877686,-2,"- Start with the given value z = 10
+- First box: z = 7 → overwrite, z becomes 7
+- Second box: z -= 9 → 7 − 9 = -2
+- End reached
+
+-2",
+ascii_circuit_d2_32,path,False,4.286741495132446,EndA,"We start at [Start] with a = 7.
+
+1. First diamond: “a > 7?”  
+   7 > 7 → No → follow the N branch → reach [EndA].
+
+Final answer: 1",
+ascii_circuit_d2_33,loop,False,1.6044492721557617,5,1,
+ascii_circuit_d2_34,eval,False,1.0750625133514404,14,28,
+ascii_circuit_d2_35,path,False,4.180105209350586,EndB,"cnt = 12  
+1st test: 12 > 9? → Yes → go down  
+2nd test: 12 > 19? → No → branch to EndB  
+
+EndB",
+ascii_circuit_d2_36,path,False,3.6440794467926025,EndC,"Start  
+↓  
+Is y > 5?  (16 > 5) → Yes  
+↓  
+Is y > 13? (16 > 13) → Yes  
+↓  
+[EndC]",
+ascii_circuit_d2_37,path,False,5.656078338623047,EndA,"Let's trace the flowchart with b = 3:
+
+1. Start
+2. First condition: b > 7?
+   - 3 > 7? → No → go down the ""No"" branch
+3. Second condition: b > 20?
+   - 3 > 20? → No → go to [EndB]
+
+Final answer: EndB",
+ascii_circuit_d2_38,eval,False,1.2518463134765625,115,23,
+ascii_circuit_d2_39,path,False,3.145930051803589,Case1,"Start → (cnt < 9 ?)  
+cnt = 2 → 2 < 9 is true → take the “Yes” branch → Case1",
+ascii_circuit_d2_40,path,False,7.851385593414307,EndA,"We are given the flowchart and the initial value of `b = 5`.
+
+Let’s trace through the flowchart step by step:
+
+1. Start at [Start]
+2. Move to the first decision: `< b > 6 ?>`
+   - This checks if `b > 6`
+   - Since `b = 5`, this is **false** → take the **No** branch
+3. Follow the No arrow down to [EndA]
+
+We reach [EndA] without hitting any other decisions.
+
+Final answer: **EndA**",
+ascii_circuit_d2_41,eval,False,1.2088892459869385,40,20,
+ascii_circuit_d2_42,eval,True,1.300572156906128,7,7,
+ascii_circuit_d2_43,path,False,2.7409873008728027,EndA,Start → a>7? (0>7? No) → EndA,
+ascii_circuit_d2_44,path,False,6.035311698913574,EndB,"We start at [Start] with y = 8.
+
+1. First decision: “y > 7?”  
+   8 > 7 → Yes → follow the Yes arrow.
+
+2. Next decision: “y > 19?”  
+   8 > 19 → No → follow the No arrow.
+
+3. Arrives at [EndB].
+
+Final answer: 2",
+ascii_circuit_d2_45,path,False,3.4974422454833984,EndB,"y = 8  
+First test: 8 > 7 → Yes → go right  
+Second test: 8 > 12 → No → go left  
+
+Reached EndB",
+ascii_circuit_d2_46,eval,True,1.5434455871582031,50,50,
+ascii_circuit_d2_47,path,False,4.224219083786011,EndB,"Start  
+│  
+├─ y > 6 ? 9 > 6 → Yes  
+│  
+├─ y > 19 ? 9 > 19 → No  
+│  
+└─ EndB",
+ascii_circuit_d2_48,path,False,2.407611846923828,Case2,"15 < 7 ? → No  
+15 < 18 ? → Yes  
+
+Therefore the path leads to [C2].
+
+2",
+ascii_circuit_d2_49,eval,False,4.918065309524536,7,"Starting with y = 4.
+
+Decision: y > 13? → 4 > 13? → No.
+
+Path: N branch → execute [y += 3] → y = 4 + 3 = 7.
+
+No further conditions or loops; proceed to End.
+
+Final y = 7",
+ascii_circuit_d2_50,path,False,6.9109814167022705,EndC,"Let's trace the flowchart step by step with val = 20.
+
+1. Start at [Start]
+2. First condition: val > 10? → 20 > 10 → True → take the ""Y"" branch
+3. Move to the next diamond: val > 16? → 20 > 16 → True → take the ""Y"" branch
+4. Arrive at [EndC]
+
+Final answer: 3",
+ascii_circuit_d2_51,path,False,3.8551433086395264,EndA,"x = 0  
+First decision: 0 > 9? → No → go to EA  
+Final End: EA",
+ascii_circuit_d2_52,path,False,5.96181845664978,EndC,"Let's trace the flowchart step by step with y = 20:
+
+1. Start at [S]
+2. Check if y > 6 → 20 > 6 → Yes → go down
+3. Check if y > 16 → 20 > 16 → Yes → go down
+4. Reach [EC]
+
+Final answer: EC",
+ascii_circuit_d2_53,eval,False,1.1077535152435303,56,9,
+ascii_circuit_d2_54,eval,False,1.57779860496521,40,20,
+ascii_circuit_d2_55,path,False,2.2845823764801025,EndC,"24 > 10 → Yes branch  
+24 > 16 → Yes branch  
+→ EndC",
+ascii_circuit_d2_56,path,False,0.992516040802002,EndA,1,
+ascii_circuit_d2_57,eval,True,0.7767455577850342,13,13,
+ascii_circuit_d2_58,path,False,1.0288944244384766,Case3,1,
+ascii_circuit_d2_59,eval,False,0.9593517780303955,9,4,
+ascii_circuit_d2_60,eval,False,2.010373115539551,6,2,
+ascii_circuit_d2_61,path,False,6.127805709838867,EndA,"Let me trace through the flowchart step by step:
+
+1. Start at [Start]
+2. First condition: <cnt>10 ?> (Is cnt > 10?)
+   - cnt = 7, so 7 > 10 is False (N)
+   - Follow the N arrow to [EndA]
+
+The flowchart terminates at EndA.
+
+**Answer: EndA**",
+ascii_circuit_d2_62,eval,True,1.4470746517181396,17,17,
+ascii_circuit_d2_63,path,False,4.220839738845825,EndA,"Let me trace the flowchart with y = 2:
+
+1. Start at [S]
+2. First decision: ""y > 10?"" → 2 > 10? → No
+3. Follow the No branch → reaches [EA]
+
+Final answer: EA",
+ascii_circuit_d2_64,eval,False,1.0576894283294678,160,20,
+ascii_circuit_d2_65,path,False,3.8860485553741455,EndB,"Start → diamond “val>5?”  
+val=9 → 9>5 is true → take the Yes branch → next diamond “val>19?”  
+9>19 is false → take the No branch → reaches [EndC]",
+ascii_circuit_d2_66,eval,True,1.086205244064331,14,14,
+ascii_circuit_d2_67,path,False,4.116565942764282,EndA,"We start at [Start] with val = 7.
+
+1. First decision: val > 10?  
+   7 > 10 → No → go to EndA.
+
+Final End reached: EndA",
+ascii_circuit_d2_68,loop,False,1.1377167701721191,6,3,
+ascii_circuit_d2_69,eval,True,1.493685007095337,6,6,
+ascii_circuit_d2_70,path,False,1.0428061485290527,EndA,2,
+ascii_circuit_d2_71,path,False,4.584007740020752,EndB,"Start → x=10  
+First diamond: x > 7? → 10 > 7 is Yes → follow Yes arrow  
+Second diamond: x > 16? → 10 > 16 is No → follow No arrow  
+
+Reaches [EndB]
+
+EndB",
+ascii_circuit_d2_72,path,False,3.8892509937286377,EndB,"Start → y=12  
+First diamond: y > 8? 12 > 8 → Yes → go down  
+Second diamond: y > 16? 12 > 16 → No → branch to [EndB]
+
+EndB",
+ascii_circuit_d2_73,eval,False,1.6291399002075195,-2,4,
+ascii_circuit_d2_74,path,False,2.251551866531372,Case3,"23 is not < 9 → No  
+23 is not < 20 → No  
+→ Else → Case3",
+ascii_circuit_d2_75,path,False,1.8042101860046387,EndC,20 > 19 → Yes → EndC,
+ascii_circuit_d2_76,eval,True,1.362159252166748,19,19,
+ascii_circuit_d2_77,eval,True,1.210089921951294,13,13,
+ascii_circuit_d2_78,path,True,7.992128133773804,EndB,"Let's trace the flowchart step by step with z = 9.
+
+1. Start at [Start].
+2. First condition: ""z > 8?""
+   - z = 9, so 9 > 8 → Yes.
+   - Follow the ""Yes"" branch.
+3. Next condition: ""z > 11?""
+   - z = 9, so 9 > 11 → No.
+   - Follow the ""No"" branch.
+4. Reach [EndB].
+
+Final answer: EndB",
+ascii_circuit_d2_79,path,False,7.040476560592651,EndA,"We are given the flowchart and the value `a = 3`.
+
+Let's trace through step by step:
+
+1. Start at [Start]
+2. First decision: `a > 6?`
+   - Since `a = 3`, this is `3 > 6` → No
+   - Follow the ""No"" arrow → leads to [EndA]
+
+No further steps are needed because the path ends at [EndA].
+
+**Answer: EndA**",
+ascii_circuit_d2_80,path,False,7.056823968887329,EndB,"We start at [Start].
+
+1. First decision: z > 10?  
+   z = 11 → 11 > 10 is **Yes** → follow the Yes arrow down.
+
+2. Next decision: z > 15?  
+   z = 11 → 11 > 15 is **No** → follow the No arrow to [EndB].
+
+Final answer: **EndB**",
+ascii_circuit_d2_81,eval,False,0.9875388145446777,17,22,
+ascii_circuit_d2_82,path,True,6.191431522369385,EndB,"We start at [Start].
+
+1. First test: z > 8?  
+   z = 19 ⇒ 19 > 8 is true, so we take the Yes path (downward).
+
+2. Next test: z > 20?  
+   19 > 20 is false, so we take the No path to [EndB].
+
+Final answer: EndB",
+ascii_circuit_d2_83,path,True,6.2718493938446045,Case3,"We start with res = 28.
+
+1. Check first condition: res < 10 → 28 < 10 → No  
+   → skip C1 path
+
+2. Check second condition: res < 15 → 28 < 15 → No  
+   → skip C2 path
+
+3. Fall into Else branch → C3
+
+Final answer: 3",
+ascii_circuit_d2_84,eval,True,1.9312729835510254,7,7,
+ascii_circuit_d2_85,path,False,7.060736179351807,EndC,"Let's trace through the flowchart step by step with cnt = 17:
+
+1. Start at [Start].
+2. First condition: Is cnt > 5?
+   - 17 > 5 → Yes → follow the Y arrow down.
+3. Second condition: Is cnt > 15?
+   - 17 > 15 → Yes → follow the Y arrow down.
+4. Reach [EndC].
+
+Final answer: 3",
+ascii_circuit_d2_86,path,False,4.653581380844116,EndC,"Start →  
+z = 23  
+
+First diamond: z > 7?  
+23 > 7 → Yes → go right  
+
+Second diamond: z > 15?  
+23 > 15 → Yes → go right  
+
+Reach [EC]  
+
+Answer: 3",
+ascii_circuit_d2_87,path,False,3.2704203128814697,EndA,"Start: a = 2  
+First decision: 2 > 8? → No → branch to [EA]  
+
+End: EA",
+ascii_circuit_d2_88,eval,False,4.346476316452026,16,"Start: y = 7  
+Check y > 16? → 7 > 16? → No → follow N branch  
+Execute y += 9 → y = 7 + 9 = 16  
+End  
+
+Final y: 16",
+ascii_circuit_d2_89,eval,False,1.4764740467071533,64,16,
+ascii_circuit_d2_90,path,True,5.116154909133911,EndB,"Let's trace the flowchart step by step with cnt = 11.
+
+1. Start
+2. Check: cnt > 6? → 11 > 6 → Yes → continue
+3. Check: cnt > 16? → 11 > 16 → No → go to [EndB]
+
+Final answer: EndB",
+ascii_circuit_d2_91,path,False,6.80736780166626,EndC,"Let's trace the flowchart step by step with **y = 13**:
+
+1. **Start**
+2. Check condition: **y > 6?** → 13 > 6 → **Yes**
+3. Move to the next condition: **y > 12?** → 13 > 12 → **Yes**
+4. Follow the ""Yes"" branch to **[EndC]**
+
+**Final answer: EndC**",
+ascii_circuit_d2_92,eval,True,1.0954186916351318,0,0,
+ascii_circuit_d2_93,path,False,3.4574060440063477,Case2,"12 is greater than 2, so the “>2” path is taken.  
+Hence the flow reaches Case C.
+
+3",
+ascii_circuit_d2_94,eval,True,4.458264112472534,26,"We start with a = 22.
+
+1. Check the condition: 22 > 14? → Yes (Y)
+2. Take the Y branch to [ a += 4 ]
+3. Execute: a = 22 + 4 = 26
+
+Final answer: 26",
+ascii_circuit_d2_95,eval,True,1.1370916366577148,0,0,
+ascii_circuit_d2_96,eval,True,0.895272970199585,1,1,
+ascii_circuit_d2_97,path,False,3.9246809482574463,EndC,"Start → res = 20  
+Check “res > 9?” → 20 > 9 is Yes → move to next diamond  
+Check “res > 14?” → 20 > 14 is Yes → branch to EC  
+
+End EC",
+ascii_circuit_d2_98,eval,False,1.1924629211425781,25,18,
+ascii_circuit_d2_99,path,False,4.3849663734436035,EndB,"Start → check x > 10?  
+x = 19 → 19 > 10 is true → move to the right branch  
+Next check x > 19?  
+19 > 19 is false → take the No branch → [EndB]",
+ascii_circuit_d3_0,loop,False,1.2723042964935303,5,1,
+ascii_circuit_d3_1,loop,True,0.9781169891357422,7,7,
+ascii_circuit_d3_2,loop,True,1.4871525764465332,4,4,
+ascii_circuit_d3_3,loop,False,10.608929872512817,2,"Let's trace the flowchart step by step:
+
+1. Start → i = 0 (i is now 0)
+2. Check if i < 2 → 0 < 2 is True → follow ""Yes"" branch
+3. Execute i += 1 → i becomes 1
+4. Loop back to the condition check
+5. Check if i < 2 → 1 < 2 is True → follow ""Yes"" branch again
+6. Execute i += 1 → i becomes 2
+7. Loop back to the condition check
+8. Check if i < 2 → 2 < 2 is False → follow ""No"" branch to End
+
+Final value of i: 2",
+ascii_circuit_d3_4,loop,True,0.9169847965240479,4,4,
+ascii_circuit_d3_5,validity,False,1.4994370937347412,No,z = 0,
+ascii_circuit_d3_6,loop,True,1.3819060325622559,5,5,
+ascii_circuit_d3_7,validity,False,4.835785388946533,No,"We start with a = 0.
+
+At the decision “a < 0?” the condition is false (0 is not < 0), so the “No” branch is taken straight to End.
+
+No operation changes a, so it remains 0.
+
+Final value: 0",
+ascii_circuit_d3_8,loop,False,15.056966304779053,6,"Let's trace through the flowchart step by step:
+
+1. **Start** → x is initialized to 2
+2. **x += 1** → x becomes 3
+3. **Check x < 6?** → 3 < 6 is **Yes**
+   - Follow the **Yes** branch back up
+4. **x += 1** → x becomes 4
+5. **Check x < 6?** → 4 < 6 is **Yes**
+   - Follow the **Yes** branch back up
+6. **x += 1** → x becomes 5
+7. **Check x < 6?** → 5 < 6 is **Yes**
+   - Follow the **Yes** branch back up
+8. **x += 1** → x becomes 6
+9. **Check x < 6?** → 6 < 6 is **No**
+   - Follow the **No** branch to **End**
+
+**Final value of x: 6**",
+ascii_circuit_d3_9,validity,False,9.169812440872192,No,"Follow the path:
+
+1. Start → x = 14  
+2. x = 14 > 0? Yes → x -= 1 → x = 13  
+3. Jump back to the test: x = 13 > 0? Yes → x -= 1 → x = 12  
+...  
+The loop repeats while x keeps decreasing by 1.  
+When x becomes 0, the test “x > 0?” is false, so the flow exits to End.
+
+Thus the loop terminates and the final value stored in x is:
+
+0",
+ascii_circuit_d3_10,validity,False,0.9460594654083252,No,0,
+ascii_circuit_d3_11,loop,True,1.570136308670044,3,3,
+ascii_circuit_d3_12,validity,False,1.333559513092041,No,0,
+ascii_circuit_d3_13,loop,True,1.7757530212402344,6,The loop runs 6 times.,
+ascii_circuit_d3_14,termination,False,0.8031485080718994,No,1,
+ascii_circuit_d3_15,termination,False,0.9645438194274902,No,1,
+ascii_circuit_d3_16,validity,False,10.182447910308838,No,"Let's trace the flowchart step by step:
+
+1. [S] → [x = 1]  
+   Initialize x = 1
+
+2. Check condition: x > 0?  
+   x = 1 → 1 > 0 is **Yes (Y)**
+
+3. Follow the Y branch:  
+   x -= 1 → x = 1 - 1 = 0
+
+4. Loop back to the condition: x > 0?  
+   x = 0 → 0 > 0 is **No (N)**
+
+5. Follow the N branch → [E] (End)
+
+Final value of x: **0**",
+ascii_circuit_d3_17,loop,False,1.2123315334320068,3,0,
+ascii_circuit_d3_18,validity,False,10.007916688919067,No,"Let's trace the flowchart step by step:
+
+1. Start at [Start]
+2. Set y = 0
+3. Check condition: y < 5? (0 < 5) → Yes
+4. Execute y += 1 → y = 1
+5. Loop back to check condition again: y < 5? (1 < 5) → Yes
+6. Execute y += 1 → y = 2
+7. Continue this loop until y = 5
+8. When y = 5, check condition: y < 5? (5 < 5) → No
+9. Exit loop and go to [End]
+
+Final value of y is 5.",
+ascii_circuit_d3_19,loop,False,1.470107078552246,4,0,
+ascii_circuit_d3_20,loop,True,0.9899678230285645,3,3,
+ascii_circuit_d3_21,loop,True,1.2811193466186523,5,5,
+ascii_circuit_d3_22,loop,True,0.9812557697296143,4,4,
+ascii_circuit_d3_23,validity,False,4.910666227340698,No,"The decision “y < 11?” is tested before y is ever given a value, so the first comparison is undefined.  
+Hence the flowchart is not valid.",
+ascii_circuit_d3_24,validity,False,7.29817008972168,No,"Let’s walk through the chart exactly once, beginning at [Start].
+
+1. [Start] → set z = 0  
+   z is now 0.
+
+2. Next node is the diamond “z < 0?”  
+   0 < 0 is false, so we take the “No” branch.
+
+3. “No” branch leads straight to [End].
+
+No further operations occur, so the variable z is never modified after its initial assignment.
+
+Final value of z: 0",
+ascii_circuit_d3_25,validity,False,0.9280145168304443,No,9,
+ascii_circuit_d3_26,validity,False,4.180135011672974,No,"Starting with val = 0  
+Test “val < 0 ?” → 0 < 0 is false (No)  
+Flow goes straight to End without changing val.
+
+Final value: 0",
+ascii_circuit_d3_27,loop,True,1.2385883331298828,5,5,
+ascii_circuit_d3_28,validity,False,1.2375190258026123,No,0,
+ascii_circuit_d3_29,termination,False,1.3735883235931396,No,1,
+ascii_circuit_d3_30,validity,False,9.513920307159424,No,"Let’s walk through what the diagram actually does.
+
+1. Start ([S])  
+   y is set to 1.
+
+2. Test “y > 0?”  
+   y is 1, so the answer is Yes.
+
+3. Follow the Yes branch, which immediately loops back to the same test—without ever changing y again.  
+   y is still 1, so the test is again Yes … and again … forever.
+
+The flowchart therefore contains an infinite loop; it never reaches the [E] box.  
+Since it never terminates, no final numerical value of y is produced.",
+ascii_circuit_d3_31,validity,False,14.640642642974854,No,"Let's trace the flowchart step by step:
+
+1. Start at [Start]
+2. Set b = 0
+3. Check if b < 5? → Yes (0 < 5)
+4. Execute b += 1 → b becomes 1
+5. Loop back to the condition b < 5? → Yes (1 < 5)
+6. Execute b += 1 → b becomes 2
+7. Loop back to the condition b < 5? → Yes (2 < 5)
+8. Execute b += 1 → b becomes 3
+9. Loop back to the condition b < 5? → Yes (3 < 5)
+10. Execute b += 1 → b becomes 4
+11. Loop back to the condition b < 5? → Yes (4 < 5)
+12. Execute b += 1 → b becomes 5
+13. Loop back to the condition b < 5? → No (5 is not < 5)
+14. Exit to [End]
+
+Final value of b: 5",
+ascii_circuit_d3_32,validity,False,7.637066841125488,No,"The flowchart is an infinite loop:
+
+1. Start → x = 0  
+2. 0 < 17 is true → execute x += 1 (x becomes 1)  
+3. flow jumps back to the same test  
+4. 1 < 17 is true → x becomes 2  
+...  
+the condition is always true, so the loop never exits and the [End] node is unreachable.
+
+Therefore the flowchart is not valid (it never terminates).",
+ascii_circuit_d3_33,validity,False,5.264172554016113,No,"The flowchart is looping on itself when z is negative.  
+After the first operation z is set to 0, so the condition z < 0 is never true, the loop is never entered, and execution proceeds directly to End.  
+Thus the final value of z is 0.",
+ascii_circuit_d3_34,validity,False,8.182738065719604,No,"The flowchart shows an infinite loop:
+
+1. Start with val = 10  
+2. Check val > 0 → true  
+3. Decrement val to 9  
+4. Flow returns to the same test (val > 0) with the new value 9  
+5. Check val > 0 → true  
+6. Decrement val to 8  
+7. … and so on forever
+
+Because the loop never exits, the program never reaches [End] and therefore never produces a final numerical value.",
+ascii_circuit_d3_35,validity,False,7.730498552322388,No,"Let’s simulate the run:
+
+1. Start  
+2. res = 0  
+3. Test: res < 0 ?  
+   0 < 0 → false (No)  
+4. Flow follows the “No” branch … which leads directly back to the same test.  
+5. The loop never changes res, so the condition will always be false.
+
+The machine spins forever in that tight loop and never reaches [End]; therefore the flowchart is logically invalid (infinite loop).",
+ascii_circuit_d3_36,validity,False,3.6413965225219727,No,The flowchart is not valid because the diamond condition “< z < 10>” is not a syntactically valid test; it appears to be a garbled comparison.,
+ascii_circuit_d3_37,termination,False,1.1418826580047607,No,1,
+ascii_circuit_d3_38,validity,False,9.169720888137817,No,"Let's trace the flowchart step by step:
+
+1. [S] -> [cnt=1]  
+   Initialize cnt = 1
+
+2. Check condition: cnt > 0?  
+   cnt = 1 → 1 > 0 is **Yes**
+
+3. Follow Yes branch:  
+   Execute cnt -= 1 → cnt becomes 0
+
+4. Loop back to condition check: cnt > 0?  
+   cnt = 0 → 0 > 0 is **No**
+
+5. Follow No branch → [E] (End)
+
+The flowchart is logically valid and terminates.
+
+Final numerical answer: 0",
+ascii_circuit_d3_39,validity,False,0.989666223526001,No,1,
+ascii_circuit_d3_40,validity,False,0.8343806266784668,No,1,
+ascii_circuit_d3_41,validity,False,4.702763319015503,No,"The first box sets y = 0.  
+The diamond tests y < 0 → 0 < 0 is False, so the “No” path is taken directly to [End].  
+No other operation is executed, so y remains 0.
+
+Answer: 0",
+ascii_circuit_d3_42,validity,False,1.0635812282562256,No,6,
+ascii_circuit_d3_43,validity,False,8.516843795776367,No,"Let’s trace it once, assuming we enter with the usual implicit initial state (all variables are 0 unless otherwise set).
+
+1. Start  
+2. b = 0  
+3. Test b < 0 → 0 < 0 is False (No)  
+4. Flow goes to “End”
+
+The loop body [b += 1] is never executed, so b never changes.  
+The flowchart is therefore valid (it terminates), and the final value of b is
+
+0",
+ascii_circuit_d3_44,validity,False,3.204864978790283,No,The flowchart is not valid because the decision “< a < 10?” has no left operand; it is syntactically incomplete (missing the first comparison value).,
+ascii_circuit_d3_45,validity,False,1.2411108016967773,No,1,
+ascii_circuit_d3_46,validity,False,7.073186159133911,No,"Trace  
+1. Start → res = 0  
+2. Test: res < 5? → 0 < 5 is true (Y)  
+3. res += 1 → res = 1  
+4. Arrow loops back to the same test: 1 < 5 → true …  
+The loop repeats until res becomes 5.  
+When res = 5 the test fails (N) and the flow exits to End.
+
+Final value of res: 5",
+ascii_circuit_d3_47,validity,False,11.467992782592773,No,"Let’s trace it step by step.
+
+1. Start  
+2. res = 0  
+3. Is res < 6 ?  → 0 < 6 is true (Yes)  
+4. res += 1  → res = 1  
+5. Loop back to the test: 1 < 6 → Yes → res = 2  
+6. 2 < 6 → Yes → res = 3  
+7. 3 < 6 → Yes → res = 4  
+8. 4 < 6 → Yes → res = 5  
+9. 5 < 6 → Yes → res = 6  
+10. 6 < 6 ? → No → exit loop to End
+
+Final value of res: 6",
+ascii_circuit_d3_48,validity,False,5.130405426025391,No,"The flowchart is **not valid**.
+
+Reason: the decision diamond contains the expression  
+`< z < 0 ?>`  
+which is syntactically meaningless (an unmatched “<” at the left).  
+Because the condition cannot be evaluated, the control-flow path is undefined and the chart cannot be executed to yield any numerical result.",
+ascii_circuit_d3_49,validity,False,9.347087860107422,No,"We start with y = 12.
+
+1. Check y > 0 → 12 > 0 is true → follow “Yes” arrow.  
+2. Execute y -= 1 → y becomes 11.  
+3. Loop back to the same test: 11 > 0 → true → subtract 1 again …  
+This loop repeats, decrementing y by 1 each time, until y reaches 0.  
+When y becomes 0, the test 0 > 0 is false → follow “No” arrow → reach [End].
+
+Thus the flowchart terminates with y = 0.
+
+0",
+ascii_circuit_d3_50,validity,False,1.0540285110473633,No,0,
+ascii_circuit_d3_51,validity,False,1.1520264148712158,No,1,
+ascii_circuit_d3_52,termination,False,1.3308539390563965,No,1,
+ascii_circuit_d3_53,validity,False,5.7329652309417725,No,"Let val = 1 (initial assignment).
+
+Check condition: val > 0? → 1 > 0 is true → take Yes branch.
+
+Execute val -= 1 → val becomes 0.
+
+Loop back to condition: val > 0? → 0 > 0 is false → take No branch → reach End.
+
+Final value of val: 0",
+ascii_circuit_d3_54,validity,False,1.0437307357788086,No,1,
+ascii_circuit_d3_55,validity,False,9.278800010681152,No,"Let’s trace it step-by-step:
+
+1. Start → x = 0  
+2. Test x < 12 → 0 < 12 is true (Yes)  
+3. x += 1 → x = 1  
+4. Loop back to the test  
+5. Repeat …  
+6. Each iteration increments x by 1, so after 12 iterations x becomes 12  
+7. Now 12 < 12 is false (No) → exit loop  
+8. Flow to End  
+
+Final value of x: 12",
+ascii_circuit_d3_56,validity,False,1.0516555309295654,No,0,
+ascii_circuit_d3_57,validity,False,9.699662446975708,No,"Let’s trace it step-by-step.
+
+1. Start  
+2. z = 14  
+3. Check z > 0 → 14 > 0 is true (Yes branch)  
+4. z -= 1 → z becomes 13  
+5. Loop back to the same check  
+6. 13 > 0 → true → z becomes 12  
+   ...this continues until  
+7. z becomes 0 → 0 > 0 is false (No branch)  
+8. Flow goes to End  
+
+The loop terminates when z reaches 0, so the final value of z is:
+
+0",
+ascii_circuit_d3_58,validity,False,8.916332006454468,No,"The flowchart contains an infinite loop:
+
+1. Start with x = 0  
+2. Test x < 0 → false (0 is not less than 0)  
+3. Flow goes to “No” branch → should reach End  
+4. BUT the “No” arrow is incorrectly routed: it points back to the same test node instead of to [End].
+
+Because the “No” path never actually exits, control re-enters the test forever and the process never terminates.  
+Hence no final numerical value is produced; the flowchart is logically invalid.",
+ascii_circuit_d3_59,validity,False,1.3097131252288818,No,0,
+ascii_circuit_d3_60,validity,False,6.146421670913696,No,"Let y = 1  
+Check y > 0 → 1 > 0 is true (Y)  
+Execute y -= 1 → y = 0  
+Loop back and check y > 0 → 0 > 0 is false (N)  
+Exit to [E]
+
+Final y value: 0",
+ascii_circuit_d3_61,validity,False,1.6640467643737793,No,val = 5,
+ascii_circuit_d3_62,validity,False,11.421740293502808,No,"The flowchart is valid because every decision point has both Yes and No exits leading somewhere, and every path eventually reaches End.
+
+Tracing the control flow:
+
+1. Start  
+2. y = 0  
+3. Check y < 17 → 0 < 17 is true, so take the Yes branch  
+4. y += 1 ⇒ y = 1  
+5. Loop back to the check  
+6. Steps 3–5 repeat until y becomes 17  
+7. At y = 17 the condition 17 < 17 is false, so take the No branch  
+8. End
+
+Final value of y: 17",
+ascii_circuit_d3_63,validity,False,5.209099531173706,No,"Let  
+val = 0 at the start.
+
+Diamond test: val < 0 ?  
+0 < 0 → False → take the “No” branch straight to [End].
+
+Final value of val: 0",
+ascii_circuit_d3_64,validity,False,8.588585138320923,No,"Let’s trace it step-by-step.
+
+1. Start  
+2. res = 10  
+3. Test res > 0 → 10 > 0 is true (Yes)  
+4. res -= 1 → res = 9  
+5. Loop back to the test  
+6. Repeat the loop: each iteration subtracts 1 while res > 0  
+7. When res becomes 0, the test res > 0 is false (No)  
+8. Exit to End  
+
+Final value of res: 0",
+ascii_circuit_d3_65,validity,False,1.4710278511047363,No,0,
+ascii_circuit_d3_66,validity,False,12.428996801376343,No,"Let's trace the flowchart step by step:
+
+1. Start at [Start]
+2. Set a = 0
+3. Check condition: a < 10?
+   - 0 < 10 → True → Yes
+4. Execute a += 1 → a = 1
+5. Loop back to condition check
+6. Repeat: 1 < 10 → True → a = 2
+7. Continue looping: a increments to 3, 4, 5, 6, 7, 8, 9, 10
+8. When a = 10: 10 < 10 → False → No
+9. Exit loop and reach [End]
+
+Final value of a: 10",
+ascii_circuit_d3_67,validity,False,6.7223358154296875,No,"Let z = 1 initially.
+
+1. Check condition “z > 0?” → 1 > 0 is Yes.
+2. Follow Yes arrow: execute z -= 1 → z becomes 0.
+3. Flow returns to the same diamond again.
+4. Check “z > 0?” → 0 > 0 is No.
+5. Follow No arrow to [End].
+
+Final value: z = 0",
+ascii_circuit_d3_68,validity,False,1.5486359596252441,No,1,
+ascii_circuit_d3_69,validity,False,4.6622233390808105,No,"The flowchart never reaches [End] because the loop increments `a` by 1 each iteration while the condition `a < 16` is always true (starting from 0). Therefore, the flowchart is **not valid**; it contains an infinite loop.",
+ascii_circuit_d3_70,validity,False,5.020970106124878,No,"Starting value: z = 0
+
+Check the condition “z < 0”: 0 < 0 → False → take the “No” branch.
+
+This branch leads directly to [End], never touching the “z += 1” box.
+
+Final value of z remains 0.",
+ascii_circuit_d3_71,validity,False,12.955290079116821,No,"Let’s trace it step-by-step:
+
+1. Start  
+2. cnt = 10  
+3. Is cnt > 0? → 10 > 0 is true → follow “Yes” branch  
+4. cnt -= 1 → cnt becomes 9  
+5. Arrow loops back up to the diamond  
+6. Is cnt > 0? → 9 > 0 is true → “Yes”  
+7. cnt -= 1 → cnt = 8  
+...  
+This loop continues, decrementing cnt by 1 each iteration.
+
+When cnt reaches 1:  
+- 1 > 0 is true → cnt becomes 0  
+Loop again:  
+- 0 > 0 is false → follow “No” branch → reach End.
+
+Thus the loop terminates and the flowchart is logically valid.
+
+Final value of cnt when the flowchart stops: 0",
+ascii_circuit_d3_72,validity,False,1.499436616897583,No,0,
+ascii_circuit_d3_73,validity,False,4.259593725204468,No,"The flowchart never shows any initialization of y before the first test “y < 10?”, so y is undefined at that point.  
+Because the comparison cannot be performed with an undefined value, the flowchart is invalid.",
+ascii_circuit_d3_74,validity,False,1.0578601360321045,No,1,
+ascii_circuit_d3_75,validity,False,11.776620149612427,No,"Let a = 0  
+Check a < 5 → 0 < 5 is true → do a += 1 → a = 1  
+Check a < 5 → 1 < 5 is true → do a += 1 → a = 2  
+Check a < 5 → 2 < 5 is true → do a += 1 → a = 3  
+Check a < 5 → 3 < 5 is true → do a += 1 → a = 4  
+Check a < 5 → 4 < 5 is true → do a += 1 → a = 5  
+Check a < 5 → 5 < 5 is false → exit to End  
+
+Final value: 5",
+ascii_circuit_d3_76,validity,False,4.524534463882446,No,"The loop increments `a` while `a < 16`.  
+Starting at 0, the last iteration sets `a = 16`, at which point the condition fails and the loop exits.  
+
+Final value: 16",
+ascii_circuit_d3_77,validity,False,6.412204027175903,No,"Let's trace the flowchart step by step:
+
+1. Start
+2. b = 0
+3. Check condition: b < 0 ?
+   - b is 0, so b < 0 is False
+   - Take the ""No"" branch
+4. Go to [End]
+
+The flowchart is valid and terminates immediately after the condition check.
+
+Final value of b: 0",
+ascii_circuit_d3_78,validity,False,8.167902708053589,No,"The flowchart represents an infinite loop:
+
+1. Start with y = 10.
+2. Check y > 0 → true (10 > 0).
+3. Decrement y by 1 → y = 9.
+4. Flow returns to the check y > 0 → true (9 > 0).
+5. Repeat steps 3–4 forever, because y will always be ≥ 0 and the loop never exits.
+
+Therefore, the program never reaches [End]; it loops indefinitely.",
+ascii_circuit_d3_79,validity,False,9.113550662994385,No,"The flowchart is **not valid** because it contains an infinite loop.  
+Starting with `b = 0`, the condition `b < 0` is false, so the “No” branch is taken and the program reaches `[End]`.  
+However, the “Yes” branch forms a cycle:  
+`[b +=1]` increments `b`, but since `b` begins at 0 and is only ever increased, it can never become negative again; thus the loop guard `b < 0` will never be satisfied, and control would spin forever in that cycle.",
+ascii_circuit_d3_80,validity,False,1.0489966869354248,No,0,
+ascii_circuit_d3_81,validity,False,1.0698599815368652,No,0,
+ascii_circuit_d3_82,validity,False,1.1238389015197754,No,1,
+ascii_circuit_d3_83,validity,False,6.438426733016968,No,"The flowchart is valid and represents a simple loop that increments x from 0 to 8.  
+Starting with x = 0, the loop continues while x < 8, executing x += 1 each iteration.  
+When x reaches 8, the condition x < 8 becomes false, exiting the loop and ending the flowchart.  
+
+Final value of x: 8",
+ascii_circuit_d3_84,validity,False,1.0873751640319824,No,0,
+ascii_circuit_d3_85,validity,False,8.32079005241394,No,"1. Start with res = 15.  
+2. Test res > 0 → 15 > 0 is true → follow “Yes” branch.  
+3. Execute res -= 1 → res = 14.  
+4. Loop back to the test.  
+5. Repeat the loop, decrementing res by 1 each time.  
+6. When res becomes 0, the test 0 > 0 is false → follow “No” branch to End.
+
+Final value of res: 0",
+ascii_circuit_d3_86,validity,False,5.864502191543579,No,"The flowchart is logically valid, but no matter how many times you go around the loop the test a < 0 is never true (a starts at 0 and is only increased), so the loop body never executes.  
+Thus a never changes from its initial value.
+
+Final value of a: 0",
+ascii_circuit_d3_87,validity,False,10.799978971481323,No,"Let's trace through the flowchart step by step:
+
+1. Start at [Start].
+2. Set z = 0.
+3. Check the condition: is z < 10?
+   - Yes, 0 < 10 → follow the ""Yes"" branch.
+4. Execute z += 1 → z becomes 1.
+5. Loop back to the condition: is z < 10?
+   - Yes, 1 < 10 → continue looping.
+6. Each iteration increments z by 1.
+7. The loop continues until z = 10.
+8. When z = 10, the condition z < 10 is false → follow the ""No"" branch.
+9. Reach [End].
+
+Final value of z: 10",
+ascii_circuit_d3_88,validity,False,7.422726154327393,No,"Let's trace the flowchart step by step.
+
+Start at [S] with x = 1.
+
+Check condition: x > 0?  
+x = 1 → 1 > 0 is true → take the Yes branch.
+
+Execute x -= 1 → x becomes 0.
+
+Loop back to the same condition: x > 0?  
+x = 0 → 0 > 0 is false → take the No branch to [E].
+
+Flowchart ends.
+
+Final numerical answer: 0",
+ascii_circuit_d3_89,validity,False,1.0275006294250488,No,1,
+ascii_circuit_d3_90,validity,False,1.0136451721191406,No,0,
+ascii_circuit_d3_91,validity,False,8.0853750705719,No,"The flowchart is **not valid** because it contains an impossible condition.
+
+Step-by-step:
+
+1. Start → val = 0  
+2. Test “val < 0 ?” → 0 < 0 is **No**  
+3. Flow goes along the “No” branch directly to [End]
+
+The “Yes” branch is never taken, so the instruction `val += 1` is unreachable.  
+Since no valid path can change val, the final value remains:
+
+0",
+ascii_circuit_d3_92,validity,False,0.9097878932952881,No,12,
+ascii_circuit_d3_93,validity,False,1.1510207653045654,No,0,
+ascii_circuit_d3_94,validity,False,9.48440170288086,No,"Let's trace the flow:
+
+1. [Start] → res = 0  
+2. Check: 0 < 10? → Yes  
+3. res += 1 → res = 1  
+4. Loop back to check: 1 < 10? → Yes  
+5. res += 1 → res = 2  
+...  
+This repeats until res = 9 → 9 < 10? → Yes → res = 10  
+Now 10 < 10? → No → exit loop → [End]
+
+Final value: 10",
+ascii_circuit_d3_95,validity,False,3.9830126762390137,No,"Let x = 1  
+Is x > 0? → Yes  
+x = x – 1 → x = 0  
+Is x > 0? → No → [End]
+
+Final value: 0",
+ascii_circuit_d3_96,validity,False,1.2407593727111816,No,0,
+ascii_circuit_d3_97,validity,False,9.051915645599365,No,"Let's trace the flow step-by-step:
+
+1. Start → initialize cnt = 0  
+2. Check: cnt < 14?  
+   - 0 < 14 → Yes  
+3. cnt += 1 → cnt = 1  
+4. Loop back to the check: 1 < 14 → Yes  
+5. cnt += 1 → cnt = 2  
+...  
+The loop repeats until cnt becomes 14.
+
+After cnt reaches 14, the test 14 < 14 fails (No branch), so the flow exits the loop and reaches End.
+
+Therefore, the final value of cnt is:
+
+14",
+ascii_circuit_d3_98,validity,False,7.266566276550293,No,"The flowchart’s control flow is circular: after “val += 1” the arrow loops back to the same test “val < 0 ?”.  
+Since val starts at 0, the test is false; the “No” path is taken and the chart exits immediately.  
+No infinite loop ever actually executes, so the flowchart is valid (though the loop is dead code).  
+Following the only reachable path, val is never changed.
+
+Final value: 0",
+ascii_circuit_d3_99,validity,False,1.254929542541504,No,15,

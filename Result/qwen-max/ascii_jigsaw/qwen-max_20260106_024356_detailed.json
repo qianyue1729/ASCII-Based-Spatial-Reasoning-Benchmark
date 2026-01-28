@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "yunwu",
+    "model": "qwen-max",
+    "timestamp": "20260106_024356",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "ascii_jigsaw_001",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "D",
+      "is_correct": true,
+      "response_time": 1.895350456237793,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_002",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.0480711460113525,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_003",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 4.421026706695557,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_004",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.352996587753296,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_005",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.295274257659912,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_006",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4180314540863037,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_007",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.523115634918213,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_008",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.1202702522277832,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_009",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.3880813121795654,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_010",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.528669834136963,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_011",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.9217209815979004,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_012",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4032909870147705,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_013",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3422515392303467,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_014",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3912997245788574,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_015",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.1558868885040283,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_016",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.768498420715332,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_017",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4324061870574951,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_018",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.362581491470337,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_019",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.616332769393921,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_020",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3270864486694336,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_021",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3224601745605469,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_022",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.4150564670562744,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_023",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3322889804840088,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_024",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5083363056182861,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_025",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3589985370635986,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_026",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.6343793869018555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_027",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.024271249771118,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_028",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4129104614257812,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_029",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3407299518585205,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_030",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4178252220153809,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_031",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.0928943157196045,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_032",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.6244499683380127,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_033",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4946343898773193,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_034",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.1514110565185547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_035",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.340770959854126,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_036",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.0671436786651611,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_037",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.2809982299804688,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_038",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.4480376243591309,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_039",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3940479755401611,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_040",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 2.3632771968841553,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_041",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.51759934425354,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_042",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4044904708862305,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_043",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5690739154815674,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_044",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4061472415924072,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_045",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.3032255172729492,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_046",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3385837078094482,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_047",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.1227881908416748,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_048",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.8427395820617676,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_049",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.5559570789337158,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_050",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4271190166473389,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_051",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.5440905094146729,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_052",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.0282742977142334,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_053",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3497798442840576,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_054",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4328186511993408,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_055",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3788509368896484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_056",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.4023983478546143,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_057",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3811824321746826,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_058",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.313645362854004,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_059",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.0752432346343994,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_060",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.8247544765472412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_061",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4090650081634521,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_062",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3579580783843994,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_063",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4558014869689941,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_064",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3510940074920654,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_065",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.381969690322876,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_066",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.9463837146759033,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_067",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4073855876922607,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_068",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.5551390647888184,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_069",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.031811475753784,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_070",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.35390305519104,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_071",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.9481770992279053,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_072",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4240031242370605,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_073",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.387648105621338,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_074",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.9569065570831299,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_075",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.539959192276001,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_076",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.2195680141448975,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_077",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4198260307312012,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_078",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.384488821029663,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_079",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.370485782623291,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_080",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4095611572265625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_081",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3504164218902588,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_082",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.5570228099822998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_083",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.6481695175170898,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_084",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.104248523712158,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_085",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4386134147644043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_086",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.360065221786499,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_087",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.0278868675231934,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_088",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3684561252593994,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_089",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3563048839569092,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_090",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.892667293548584,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_091",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.9573214054107666,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_092",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.5157678127288818,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_093",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "D",
+      "is_correct": true,
+      "response_time": 1.5243444442749023,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_094",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "A",
+      "is_correct": true,
+      "response_time": 1.0780949592590332,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_095",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3852488994598389,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_096",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3620121479034424,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_097",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.472400426864624,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_098",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.4046149253845215,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_099",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.1292967796325684,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_100",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.915689468383789,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_101",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.392399549484253,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_102",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4586923122406006,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_103",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4001555442810059,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_104",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.351041555404663,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_105",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.302131175994873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_106",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4074676036834717,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_107",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5363547801971436,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_108",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3787131309509277,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_109",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.376802682876587,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_110",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4555888175964355,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_111",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 2.2830517292022705,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_112",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.5884590148925781,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_113",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4067745208740234,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_114",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4187729358673096,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_115",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.0522408485412598,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_116",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4097461700439453,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_117",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3061723709106445,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_118",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4877021312713623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_119",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.075052499771118,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_120",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "D",
+      "is_correct": true,
+      "response_time": 1.5379307270050049,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_121",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.463928461074829,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_122",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4053149223327637,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_123",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3517208099365234,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_124",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "D",
+      "is_correct": true,
+      "response_time": 1.724921703338623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_125",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.5234007835388184,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_126",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.1811835765838623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_127",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4002621173858643,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_128",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.292677402496338,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_129",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5367674827575684,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_130",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.3722243309020996,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_131",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.5768673419952393,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_132",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3981142044067383,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_133",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.0218274593353271,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_134",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3993940353393555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_135",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3728561401367188,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_136",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5551400184631348,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_137",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4575941562652588,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_138",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.408928632736206,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_139",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.336683750152588,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_140",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5815198421478271,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_141",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.0352981090545654,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_142",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5528321266174316,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_143",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.452469825744629,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_144",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.6542599201202393,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_145",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4776668548583984,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_146",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.404041051864624,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_147",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.7844300270080566,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_148",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.415449857711792,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_149",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.646155834197998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_150",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3908348083496094,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_151",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4459869861602783,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_152",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "D",
+      "is_correct": true,
+      "response_time": 1.419886827468872,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_153",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4106345176696777,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_154",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.7747952938079834,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_155",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4023759365081787,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_156",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.3428702354431152,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_157",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.6567139625549316,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_158",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3672735691070557,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_159",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.0982332229614258,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_160",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4354674816131592,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_161",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.563798189163208,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_162",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4564704895019531,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_163",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5188469886779785,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_164",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 2.0593087673187256,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_165",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.200284957885742,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_166",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4461965560913086,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_167",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.626479148864746,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_168",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.4648385047912598,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_169",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.02756667137146,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_170",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.581592321395874,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_171",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3861072063446045,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_172",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 2.1982765197753906,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_173",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3803822994232178,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_174",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4067728519439697,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_175",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.3067212104797363,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_176",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.0797157287597656,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_177",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.443331003189087,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_178",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3941318988800049,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_179",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4560809135437012,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_180",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3601515293121338,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_181",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.5198395252227783,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_182",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.3771727085113525,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_183",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.8792648315429688,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_184",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.5356340408325195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_185",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3458726406097412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_186",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3799967765808105,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_187",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "A",
+      "is_correct": true,
+      "response_time": 1.0931930541992188,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_188",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4511165618896484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_189",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.0541467666625977,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_190",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.48287034034729,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_191",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3844666481018066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_192",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4409425258636475,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_193",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.064742088317871,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_194",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.3927185535430908,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_195",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.0571284294128418,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_196",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4234504699707031,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_197",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4895777702331543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_198",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.2496142387390137,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_199",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "D",
+      "is_correct": true,
+      "response_time": 1.4393858909606934,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_200",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.9492154121398926,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_201",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.598949670791626,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_202",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.9263203144073486,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_203",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.468787431716919,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_204",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.3301377296447754,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_205",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3647205829620361,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_206",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.2625739574432373,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_207",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4986584186553955,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_208",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.879091501235962,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_209",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4206385612487793,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_210",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.5925261974334717,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_211",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4861624240875244,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_212",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4529247283935547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_213",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3631706237792969,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_214",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.3806369304656982,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_215",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.662588357925415,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_216",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5302975177764893,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_217",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4980180263519287,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_218",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.8454020023345947,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_219",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 1.429548978805542,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_220",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.475755214691162,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_221",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.804166555404663,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_222",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.651630163192749,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_223",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.6364469528198242,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_224",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3935163021087646,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_225",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.134465456008911,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_226",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4164369106292725,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_227",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5644593238830566,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_228",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.150101661682129,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_229",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.386584758758545,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_230",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3992292881011963,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_231",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4889006614685059,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_232",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3719384670257568,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_233",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.1471657752990723,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_234",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4373219013214111,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_235",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4576148986816406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_236",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4493188858032227,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_237",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.582615613937378,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_238",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4498815536499023,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_239",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.5280249118804932,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_240",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.2677607536315918,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_241",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.6582343578338623,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_242",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.0215270519256592,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_243",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.702113389968872,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_244",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.8362886905670166,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_245",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.7005078792572021,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_246",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.480128288269043,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_247",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.344587802886963,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_248",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.7255761623382568,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_249",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3986468315124512,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_250",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 2.42863130569458,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_251",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.8411474227905273,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_252",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4387328624725342,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_253",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4765598773956299,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_254",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 2.0265870094299316,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_255",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5747437477111816,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_256",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.5836052894592285,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_257",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4290204048156738,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_258",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3974874019622803,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_259",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4811441898345947,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_260",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.366882085800171,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_261",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3529467582702637,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_262",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3993425369262695,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_263",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.0749166011810303,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_264",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.7978427410125732,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_265",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.5052943229675293,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_266",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "B",
+      "is_correct": true,
+      "response_time": 1.3906033039093018,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_267",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4424338340759277,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_268",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4821040630340576,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_269",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.1977601051330566,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_270",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3884763717651367,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_271",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4277031421661377,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_272",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4098169803619385,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_273",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4167330265045166,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_274",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.5592856407165527,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_275",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 2.48586106300354,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_276",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "A",
+      "is_correct": false,
+      "response_time": 1.5919597148895264,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_277",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.3891284465789795,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_278",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4547419548034668,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_279",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 2.3920836448669434,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_280",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.6565868854522705,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_281",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3800420761108398,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_282",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.4973535537719727,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_283",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4222769737243652,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_284",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3869857788085938,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_285",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.1430823802947998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_286",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4734015464782715,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_287",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.4338030815124512,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_288",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4699475765228271,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_289",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3722288608551025,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_290",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.4243371486663818,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_291",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "D",
+      "is_correct": false,
+      "response_time": 1.6173532009124756,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_292",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.3867368698120117,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_293",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.392763614654541,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_294",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.3545539379119873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_295",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.6914422512054443,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_296",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 2.2741570472717285,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_297",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.3895623683929443,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_298",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "C",
+      "is_correct": false,
+      "response_time": 1.610537052154541,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_299",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "C",
+      "is_correct": true,
+      "response_time": 1.4535763263702393,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_jigsaw_300",
+      "question_type": "jigsaw_fill",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "B",
+      "is_correct": false,
+      "response_time": 1.4535300731658936,
+      "error": null
+    }
+  ]
+}

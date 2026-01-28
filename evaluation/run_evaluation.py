@@ -67,6 +67,11 @@ def run_full_evaluation(provider: str, model: str, max_samples: int = None,
     
     evaluator = ASCIIEvaluator(provider, model)
     
+    stream_summary = os.environ.get("STREAM_SUMMARY_PATH")
+    stream_detailed = os.environ.get("STREAM_DETAILED_PATH")
+    if stream_summary or stream_detailed:
+        evaluator.enable_streaming(stream_summary, stream_detailed)
+    
     # Determine scenarios to evaluate
     if scenarios:
         scenarios_to_eval = scenarios

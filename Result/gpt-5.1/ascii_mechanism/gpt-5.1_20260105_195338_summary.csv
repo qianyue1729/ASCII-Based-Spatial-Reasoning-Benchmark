@@ -1,0 +1,447 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_mech_001,direction,True,1.5571320056915283,counterclockwise,Gear X rotates counterclockwise.,
+ascii_mech_002,relation,True,1.429286241531372,same,same,
+ascii_mech_003,relation,True,11.124544382095337,opposite,opposite,
+ascii_mech_004,direction,True,2.004631519317627,clockwise,Clockwise,
+ascii_mech_005,direction,False,1.5051357746124268,clockwise,Gear S rotates **counterclockwise**.,
+ascii_mech_006,relation,True,1.4162039756774902,opposite,opposite,
+ascii_mech_007,direction,True,1.5256404876708984,clockwise,Clockwise,
+ascii_mech_008,direction,True,1.5477399826049805,clockwise,Gear J rotates clockwise.,
+ascii_mech_009,relation,True,1.7125310897827148,opposite,"Gear D: opposite  
+Gear V: opposite",
+ascii_mech_010,relation,False,1.6534490585327148,opposite,"S: opposite  
+P: same",
+ascii_mech_011,direction,True,1.9330782890319824,counterclockwise,"If gear T rotates clockwise, gear K rotates counterclockwise.",
+ascii_mech_012,relation,False,70.57277369499207,opposite,api_error,
+ascii_mech_013,direction,False,11.49738621711731,counterclockwise,api_error,
+ascii_mech_014,direction,False,10.574169874191284,counterclockwise,api_error,
+ascii_mech_015,relation,False,11.233702659606934,opposite,api_error,
+ascii_mech_016,direction,False,16.716718912124634,counterclockwise,api_error,
+ascii_mech_017,direction,True,10.626522064208984,clockwise,Clockwise,
+ascii_mech_018,relation,False,4.957390308380127,same,"Gear F (CCW) → meshes with J (reverses) → J rotates clockwise.  
+J (CW) is belt-connected (==) to U → U rotates clockwise (same as J).
+
+So, relative to F (which is CCW), both J and U rotate in the **opposite** direction.",
+ascii_mech_019,direction,True,3.1220717430114746,clockwise,Clockwise,
+ascii_mech_020,direction,True,2.162447929382324,counterclockwise,"If gear H rotates clockwise, then gear S rotates **counterclockwise**.",
+ascii_mech_021,relation,True,1.7189252376556396,same,same,
+ascii_mech_022,relation,True,1.504899501800537,opposite,opposite,
+ascii_mech_023,direction,True,1.819465160369873,counterclockwise,Gear R rotates counterclockwise.,
+ascii_mech_024,direction,True,1.4373753070831299,clockwise,Gear V rotates clockwise.,
+ascii_mech_025,direction,False,1.8344030380249023,counterclockwise,Gear D rotates **clockwise**.,
+ascii_mech_026,direction,True,1.404301404953003,counterclockwise,Gear P rotates counterclockwise.,
+ascii_mech_027,relation,False,1.3614792823791504,opposite,"Gear C: opposite  
+Gear A: same",
+ascii_mech_028,relation,True,1.4433774948120117,opposite,opposite,
+ascii_mech_029,direction,True,1.3952515125274658,counterclockwise,"If gear C rotates clockwise, gear W rotates counterclockwise.",
+ascii_mech_030,relation,True,1.4624180793762207,opposite,opposite,
+ascii_mech_031,relation,False,1.3948705196380615,same,"Gear J: opposite  
+Gear M: opposite",
+ascii_mech_032,direction,True,3.7129905223846436,clockwise,Clockwise,
+ascii_mech_033,relation,True,1.3682115077972412,opposite,opposite,
+ascii_mech_034,relation,True,1.6405279636383057,opposite,opposite,
+ascii_mech_035,direction,True,1.6617696285247803,counterclockwise,Gear M rotates counterclockwise.,
+ascii_mech_036,direction,True,1.535862922668457,counterclockwise,Gear K rotates counterclockwise.,
+ascii_mech_037,direction,True,1.5968830585479736,counterclockwise,Gear S rotates counterclockwise.,
+ascii_mech_038,direction,True,1.7855522632598877,counterclockwise,Gear Y rotates counterclockwise.,
+ascii_mech_039,relation,True,1.6271369457244873,same,same,
+ascii_mech_040,direction,True,1.4405901432037354,clockwise,Gear L rotates **clockwise**.,
+ascii_mech_041,direction,True,1.5018982887268066,counterclockwise,Gear S rotates counterclockwise.,
+ascii_mech_042,direction,True,1.461756706237793,clockwise,Clockwise,
+ascii_mech_043,relation,False,1.6797230243682861,opposite,"V: opposite  
+T: same",
+ascii_mech_044,relation,False,1.526254415512085,opposite,"Gear Z: opposite  
+Gear G: same",
+ascii_mech_045,relation,False,1.473588466644287,opposite,same,
+ascii_mech_046,direction,False,1.7388617992401123,counterclockwise,Counter-clockwise,
+ascii_mech_047,relation,True,1.7543964385986328,opposite,opposite,
+ascii_mech_048,relation,True,1.789799690246582,opposite,"Y: opposite  
+F: opposite",
+ascii_mech_049,relation,True,1.2751579284667969,opposite,opposite,
+ascii_mech_050,relation,True,1.3418865203857422,same,same,
+ascii_mech_051,direction,False,1.402519941329956,counterclockwise,Clockwise,
+ascii_mech_052,relation,True,1.9635603427886963,same,same,
+ascii_mech_053,direction,True,2.2158639430999756,clockwise,Gear E rotates clockwise.,
+ascii_mech_054,direction,True,1.5354664325714111,counterclockwise,Counterclockwise,
+ascii_mech_055,direction,False,1.9647915363311768,counterclockwise,Clockwise,
+ascii_mech_056,direction,True,1.341939926147461,clockwise,"If gear F rotates counterclockwise, gear A rotates clockwise.",
+ascii_mech_057,direction,False,1.5380465984344482,counterclockwise,Gear E rotates clockwise.,
+ascii_mech_058,relation,True,1.5462098121643066,same,same,
+ascii_mech_059,relation,False,1.5847406387329102,same,opposite,
+ascii_mech_060,direction,True,1.750103235244751,clockwise,Gear G rotates **clockwise**.,
+ascii_mech_061,direction,False,1.5212116241455078,counterclockwise,Gear S rotates clockwise.,
+ascii_mech_062,direction,False,1.5894770622253418,clockwise,Gear X rotates **counterclockwise**.,
+ascii_mech_063,relation,False,1.345590353012085,opposite,same,
+ascii_mech_064,relation,True,1.526024580001831,opposite,opposite,
+ascii_mech_065,direction,False,1.335474967956543,counterclockwise,Gear A rotates clockwise.,
+ascii_mech_066,direction,False,1.3274564743041992,clockwise,"If gear U rotates clockwise, gear R rotates counterclockwise.",
+ascii_mech_067,relation,True,1.492574691772461,opposite,opposite,
+ascii_mech_068,direction,True,2.0131359100341797,counterclockwise,Counterclockwise,
+ascii_mech_069,direction,True,1.553539514541626,clockwise,Clockwise,
+ascii_mech_070,relation,True,1.479997158050537,opposite,opposite,
+ascii_mech_071,relation,True,1.574310541152954,same,same,
+ascii_mech_072,relation,True,1.2359142303466797,same,same,
+ascii_mech_073,relation,True,2.515730619430542,opposite,opposite,
+ascii_mech_074,relation,False,1.114814281463623,opposite,same,
+ascii_mech_075,direction,True,1.4983210563659668,counterclockwise,"If gear C rotates clockwise, gear R rotates counterclockwise.",
+ascii_mech_076,relation,False,1.968637228012085,same,opposite,
+ascii_mech_077,relation,False,1.1902134418487549,same,opposite,
+ascii_mech_078,direction,False,2.0507800579071045,counterclockwise,Gear Y rotates clockwise.,
+ascii_mech_079,direction,False,1.3589799404144287,counterclockwise,clockwise,
+ascii_mech_080,direction,True,1.702751874923706,clockwise,Gear W rotates clockwise.,
+ascii_mech_081,direction,False,1.380627155303955,counterclockwise,Gear L rotates **clockwise**.,
+ascii_mech_082,relation,True,1.3424453735351562,opposite,opposite,
+ascii_mech_083,relation,False,14.115837574005127,opposite,api_error,
+ascii_mech_084,direction,False,9.263869524002075,clockwise,api_error,
+ascii_mech_085,direction,True,3.501110315322876,clockwise,Clockwise,
+ascii_mech_086,direction,False,11.641173601150513,counterclockwise,api_error,
+ascii_mech_087,direction,False,9.970299482345581,counterclockwise,api_error,
+ascii_mech_088,direction,False,8.086071968078613,clockwise,api_error,
+ascii_mech_089,direction,False,9.82487440109253,counterclockwise,api_error,
+ascii_mech_090,relation,False,8.505688667297363,opposite,api_error,
+ascii_mech_091,direction,False,8.292808532714844,counterclockwise,api_error,
+ascii_mech_092,direction,False,3.8898468017578125,counterclockwise,Gear F rotates clockwise.,
+ascii_mech_093,direction,True,1.4612679481506348,counterclockwise,Gear F rotates counterclockwise.,
+ascii_mech_094,relation,False,1.718980312347412,same,opposite,
+ascii_mech_095,direction,True,1.4740562438964844,counterclockwise,Counterclockwise,
+ascii_mech_096,direction,True,2.281198024749756,clockwise,Clockwise,
+ascii_mech_097,direction,False,1.4721674919128418,clockwise,"If gear G rotates clockwise, gear M rotates counterclockwise.",
+ascii_mech_098,direction,True,1.4182116985321045,clockwise,Clockwise,
+ascii_mech_099,direction,True,1.6091837882995605,clockwise,Gear B rotates clockwise.,
+ascii_mech_100,relation,True,2.4732959270477295,opposite,opposite,
+ascii_mech_101,relation,True,1.5941824913024902,opposite,opposite,
+ascii_mech_102,direction,False,1.483557939529419,clockwise,Gear C rotates counterclockwise.,
+ascii_mech_103,direction,True,1.8069205284118652,counterclockwise,Gear L rotates counterclockwise.,
+ascii_mech_104,relation,False,1.5049428939819336,opposite,same,
+ascii_mech_105,relation,False,1.6078970432281494,opposite,"E: opposite  
+F: same",
+ascii_mech_106,relation,False,1.2162482738494873,opposite,same,
+ascii_mech_107,direction,True,1.5527265071868896,counterclockwise,Gear R rotates counterclockwise.,
+ascii_mech_108,direction,True,1.4986913204193115,counterclockwise,Gear T rotates counterclockwise.,
+ascii_mech_109,relation,True,1.621659278869629,opposite,"E: same  
+B: opposite",
+ascii_mech_110,direction,False,1.6601536273956299,counterclockwise,Clockwise,
+ascii_mech_111,relation,True,1.610027551651001,opposite,opposite,
+ascii_mech_112,direction,True,1.2739577293395996,counterclockwise,Gear T rotates counterclockwise.,
+ascii_mech_113,relation,False,1.2546825408935547,same,opposite,
+ascii_mech_114,relation,False,1.4588069915771484,opposite,same,
+ascii_mech_115,relation,False,1.313694953918457,opposite,same,
+ascii_mech_116,relation,True,1.8071298599243164,opposite,"Gear M: opposite  
+Gear S: opposite",
+ascii_mech_117,relation,False,1.5268125534057617,opposite,"G: opposite  
+S: same",
+ascii_mech_118,direction,False,1.7958173751831055,counterclockwise,Gear F rotates **clockwise**.,
+ascii_mech_119,direction,False,1.6282124519348145,clockwise,Gear Y rotates counterclockwise.,
+ascii_mech_120,direction,True,2.2483057975769043,counterclockwise,Counterclockwise,
+ascii_mech_121,relation,False,2.210141897201538,same,"Gear V: opposite  
+Gear A: opposite",
+ascii_mech_122,relation,True,1.3379709720611572,same,"Gear Z: opposite  
+Gear K: same",
+ascii_mech_123,relation,True,2.1845531463623047,opposite,"Gear K rotates counterclockwise.
+
+- K meshes with B (`><`), so B rotates clockwise (opposite K).
+- B meshes with F (`><`), so F rotates counterclockwise (opposite B).
+
+Therefore, gears B and F rotate in the **opposite** direction.",
+ascii_mech_124,relation,True,1.3043088912963867,opposite,opposite,
+ascii_mech_125,direction,True,1.4945790767669678,clockwise,Gear F rotates **clockwise**.,
+ascii_mech_126,relation,True,1.643568754196167,same,"Gear W: opposite  
+Gear Z: same",
+ascii_mech_127,direction,True,1.5635950565338135,counterclockwise,Gear K rotates counterclockwise.,
+ascii_mech_128,direction,True,1.296055555343628,clockwise,Gear Z rotates clockwise.,
+ascii_mech_129,direction,True,1.5021281242370605,clockwise,Gear V rotates **clockwise**.,
+ascii_mech_130,relation,False,2.290041446685791,opposite,Same,
+ascii_mech_131,direction,True,1.2300727367401123,clockwise,Clockwise,
+ascii_mech_132,relation,True,1.7249665260314941,same,"Gear X (CW) → Gear S (CCW) → Gear T (CW)  
+Gear X (CW) → Gear U (CCW) → Gear P (CW)
+
+So gears T and P rotate in the **same** direction.",
+ascii_mech_133,direction,False,1.5417418479919434,counterclockwise,Gear C rotates clockwise.,
+ascii_mech_134,direction,True,1.5139544010162354,counterclockwise,Gear M rotates counterclockwise.,
+ascii_mech_135,relation,False,1.7698564529418945,same,"Gear U rotates in the **same** direction as P (counterclockwise), and gear C rotates in the **opposite** direction to P (clockwise).",
+ascii_mech_136,relation,True,1.4031908512115479,same,same,
+ascii_mech_137,direction,True,1.4046556949615479,counterclockwise,Counterclockwise,
+ascii_mech_138,relation,False,2.5739595890045166,opposite,"S: opposite  
+C: same",
+ascii_mech_139,relation,True,1.725633144378662,same,"S: opposite  
+J: same",
+ascii_mech_140,relation,False,1.4757306575775146,opposite,same,
+ascii_mech_141,relation,True,1.4865009784698486,opposite,opposite,
+ascii_mech_142,direction,False,1.5979416370391846,counterclockwise,Gear H rotates **clockwise**.,
+ascii_mech_143,direction,True,1.462864637374878,clockwise,Gear G rotates clockwise.,
+ascii_mech_144,relation,False,1.305546760559082,opposite,"Gear V: opposite  
+Gear P: same",
+ascii_mech_145,relation,True,1.5338802337646484,same,"K: opposite  
+W: same",
+ascii_mech_146,direction,True,1.3477344512939453,counterclockwise,Counterclockwise,
+ascii_mech_147,relation,False,1.382901906967163,opposite,"Gear K: opposite  
+Gear M: same",
+ascii_mech_148,direction,True,1.455963134765625,counterclockwise,Gear L rotates counterclockwise.,
+ascii_mech_149,relation,True,1.8737680912017822,opposite,opposite,
+ascii_mech_150,direction,True,2.1784541606903076,clockwise,Clockwise,
+ascii_mech_151,direction,True,1.3076450824737549,clockwise,"If gear R rotates counterclockwise, then gear J rotates **clockwise**.",
+ascii_mech_152,direction,True,1.7077295780181885,clockwise,Gear X rotates **clockwise**.,
+ascii_mech_153,relation,False,5.8305504322052,same,opposite,
+ascii_mech_154,relation,False,9.35537075996399,same,api_error,
+ascii_mech_155,direction,False,10.172959089279175,counterclockwise,api_error,
+ascii_mech_156,direction,False,8.665122032165527,counterclockwise,api_error,
+ascii_mech_157,relation,False,9.417019605636597,same,api_error,
+ascii_mech_158,relation,False,1.6601264476776123,same,opposite,
+ascii_mech_159,relation,False,11.188510417938232,opposite,api_error,
+ascii_mech_160,relation,False,3.1040172576904297,same,"Gear X: opposite  
+Gear K: opposite",
+ascii_mech_161,direction,True,1.4301846027374268,clockwise,"If gear Y rotates counterclockwise, gear B rotates clockwise.",
+ascii_mech_162,direction,False,1.560668706893921,counterclockwise,Gear M rotates clockwise.,
+ascii_mech_163,direction,True,2.2733356952667236,clockwise,Clockwise,
+ascii_mech_164,relation,False,1.3724524974822998,opposite,same,
+ascii_mech_165,direction,True,1.3855154514312744,clockwise,Clockwise,
+ascii_mech_166,relation,True,1.328385591506958,same,same,
+ascii_mech_167,relation,False,1.5249977111816406,same,"R: opposite  
+T: opposite",
+ascii_mech_168,relation,False,1.5296194553375244,same,"L: same  
+B: opposite",
+ascii_mech_169,direction,False,1.5217092037200928,counterclockwise,Gear B rotates clockwise.,
+ascii_mech_170,relation,True,1.4688794612884521,opposite,opposite,
+ascii_mech_171,direction,False,1.5406906604766846,counterclockwise,"If gear F rotates clockwise, then gear L also rotates clockwise.",
+ascii_mech_172,relation,False,1.4866242408752441,same,"Gear A: opposite  
+Gear F: opposite",
+ascii_mech_173,relation,True,1.2184650897979736,opposite,opposite,
+ascii_mech_174,direction,True,1.5202505588531494,counterclockwise,Gear S rotates **counterclockwise**.,
+ascii_mech_175,direction,False,2.103898525238037,clockwise,Gear D rotates counterclockwise.,
+ascii_mech_176,direction,False,1.323460340499878,counterclockwise,Clockwise,
+ascii_mech_177,relation,False,1.5664329528808594,opposite,"Gear B: opposite  
+Gear E: same",
+ascii_mech_178,direction,False,11.945976734161377,clockwise,api_error,
+ascii_mech_179,relation,False,17.63697338104248,opposite,same,
+ascii_mech_180,relation,True,1.781508207321167,opposite,opposite,
+ascii_mech_181,relation,True,1.5749566555023193,same,"Y: opposite  
+V: same",
+ascii_mech_182,direction,False,1.5835657119750977,clockwise,Gear K rotates counterclockwise.,
+ascii_mech_183,direction,True,2.3818435668945312,clockwise,"Gear S meshes with gear Z and gear W, both reversing S’s direction. W then meshes upward with gear J (reversing direction again), and J meshes with gear G (reversing once more).
+
+Clockwise (S)  
+→ Z: counterclockwise  
+→ J: counterclockwise  
+→ G: clockwise  
+
+Gear G rotates clockwise.",
+ascii_mech_184,direction,True,2.1515886783599854,clockwise,Gear K rotates **clockwise**.,
+ascii_mech_185,relation,True,1.7323250770568848,opposite,"D: opposite  
+Y: opposite",
+ascii_mech_186,relation,False,1.6004743576049805,opposite,"Gear H: opposite  
+Gear C: same",
+ascii_mech_187,relation,False,1.5914435386657715,same,"P: opposite  
+V: opposite",
+ascii_mech_188,direction,True,1.5170600414276123,clockwise,Gear F rotates **clockwise**.,
+ascii_mech_189,direction,False,1.4642560482025146,counterclockwise,Gear G rotates **clockwise**.,
+ascii_mech_190,relation,False,1.8447425365447998,opposite,"Gear A: opposite  
+Gear K: same",
+ascii_mech_191,direction,True,1.51627516746521,counterclockwise,Gear M rotates counterclockwise.,
+ascii_mech_192,relation,True,1.3346731662750244,same,same,
+ascii_mech_193,relation,False,1.4794456958770752,opposite,"L: opposite  
+K: same",
+ascii_mech_194,relation,True,1.4841556549072266,opposite,"U: opposite  
+E: opposite",
+ascii_mech_195,direction,True,1.7608997821807861,counterclockwise,Gear A rotates **counterclockwise**.,
+ascii_mech_196,direction,False,1.4201278686523438,clockwise,Counterclockwise,
+ascii_mech_197,relation,True,1.3908135890960693,opposite,"Gear F: same  
+Gear Z: opposite",
+ascii_mech_198,relation,True,1.4937114715576172,same,"T: opposite  
+V: same",
+ascii_mech_199,direction,True,1.6325595378875732,counterclockwise,Gear L rotates counterclockwise.,
+ascii_mech_200,relation,False,2.3416895866394043,opposite,"Gear U → K:
+
+- U meshes vertically with K using `v/^`  
+- Meshed gears reverse direction  
+
+So K rotates in the **opposite** direction to U.
+
+Gear U → H → F:
+
+- U meshes horizontally with H using `><` → reverse  
+- H meshes horizontally with F using `><` → reverse again  
+
+Two reversals → F rotates in the **same** direction as U.
+
+Therefore:
+- Gear K: **opposite**
+- Gear F: **same**",
+ascii_mech_201,relation,False,1.4553871154785156,same,"H: same  
+B: opposite",
+ascii_mech_202,direction,True,1.3728256225585938,clockwise,Clockwise,
+ascii_mech_203,relation,False,1.5404472351074219,same,"H: opposite  
+P: opposite",
+ascii_mech_204,relation,True,1.6400301456451416,same,"Gear X: opposite  
+Gear H: same",
+ascii_mech_205,direction,True,1.3373291492462158,clockwise,Clockwise,
+ascii_mech_206,relation,False,1.3503777980804443,opposite,same,
+ascii_mech_207,direction,True,1.5388500690460205,counterclockwise,"If gear W rotates clockwise, gear A rotates counterclockwise.",
+ascii_mech_208,relation,True,1.6177361011505127,same,"W: opposite  
+S: same",
+ascii_mech_209,direction,True,2.0918850898742676,clockwise,"If gear U rotates counterclockwise, then gear W rotates clockwise.",
+ascii_mech_210,relation,True,1.390773057937622,same,same,
+ascii_mech_211,relation,True,1.3740527629852295,same,"Gear D: opposite  
+Gear H: same",
+ascii_mech_212,direction,True,1.500751256942749,clockwise,Gear C rotates clockwise.,
+ascii_mech_213,relation,False,1.5287063121795654,opposite,"Gear K: opposite  
+Gear H: same",
+ascii_mech_214,direction,True,1.7004566192626953,clockwise,Gear X rotates clockwise.,
+ascii_mech_215,relation,True,1.470088005065918,same,"Gear K: opposite  
+Gear E: same",
+ascii_mech_216,relation,False,1.4829738140106201,opposite,"T: opposite  
+X: same",
+ascii_mech_217,relation,False,1.4615941047668457,opposite,"Z: opposite  
+F: same",
+ascii_mech_218,direction,True,1.527435541152954,counterclockwise,Gear Z rotates counterclockwise.,
+ascii_mech_219,relation,False,1.408590316772461,opposite,"R: opposite  
+P: same",
+ascii_mech_220,direction,True,1.4394395351409912,counterclockwise,Gear P rotates counterclockwise.,
+ascii_mech_221,relation,False,2.4637038707733154,opposite,"D: opposite  
+R: same",
+ascii_mech_222,relation,False,1.5871288776397705,opposite,same,
+ascii_mech_223,direction,True,1.8682689666748047,counterclockwise,Gear L rotates **counterclockwise**.,
+ascii_mech_224,direction,True,1.4758801460266113,counterclockwise,Gear U rotates counterclockwise.,
+ascii_mech_225,direction,True,1.6775810718536377,counterclockwise,Gear K rotates counterclockwise.,
+ascii_mech_226,relation,False,1.4821429252624512,opposite,same,
+ascii_mech_227,direction,False,1.3464157581329346,clockwise,Counterclockwise,
+ascii_mech_228,relation,False,2.383988857269287,same,opposite,
+ascii_mech_229,direction,False,1.5253098011016846,clockwise,Counterclockwise,
+ascii_mech_230,direction,True,1.2757019996643066,clockwise,Clockwise,
+ascii_mech_231,direction,True,1.303236722946167,clockwise,Gear V rotates **clockwise**.,
+ascii_mech_232,relation,False,1.9089438915252686,same,"Gear V meshes with Z (via v/^), so Z rotates opposite V.
+
+Z meshes with R (via v/^), so R rotates opposite Z and therefore the same as V.
+
+Answer:
+- R: same  
+- Z: opposite",
+ascii_mech_233,direction,True,1.5846374034881592,counterclockwise,"If gear D rotates clockwise, then gear B rotates counterclockwise.",
+ascii_mech_234,direction,False,1.9231226444244385,counterclockwise,Gear A rotates clockwise.,
+ascii_mech_235,direction,False,1.4620723724365234,clockwise,Gear M rotates counterclockwise.,
+ascii_mech_236,direction,False,1.4983859062194824,counterclockwise,"If gear W rotates clockwise, gear M rotates clockwise.",
+ascii_mech_237,direction,True,1.4742321968078613,counterclockwise,Counterclockwise,
+ascii_mech_238,direction,True,1.852393627166748,clockwise,"If gear R rotates clockwise, gear J rotates clockwise.",
+ascii_mech_239,direction,False,1.4225945472717285,clockwise,Counterclockwise,
+ascii_mech_240,relation,True,1.1703581809997559,same,same,
+ascii_mech_241,direction,False,3.816502809524536,clockwise,"Gear R rotates counterclockwise.
+
+Chain of connections:
+- R meshes with X (via v/^): X rotates clockwise  
+- X meshes with B (via ><): B rotates counterclockwise  
+- B meshes with Z (via v/^): Z rotates clockwise  
+- R also drives A, J, Y, then T similarly through meshed pairs (each mesh reverses direction an additional time).
+
+Counting the number of meshed connections from R to T gives an even number of reversals, so T ends up rotating in the same direction as R.
+
+Therefore, gear T rotates counterclockwise.",
+ascii_mech_242,direction,True,1.5864841938018799,counterclockwise,"If gear L rotates clockwise, then gear B rotates counterclockwise.",
+ascii_mech_243,direction,True,1.6538455486297607,counterclockwise,Gear X rotates counterclockwise.,
+ascii_mech_244,relation,False,1.5419576168060303,same,"V: opposite  
+A: opposite",
+ascii_mech_245,relation,False,1.4759860038757324,opposite,"L: opposite  
+B: same",
+ascii_mech_246,relation,False,1.3448965549468994,opposite,same,
+ascii_mech_247,relation,False,3.437324047088623,opposite,"- Gear H → Gear G (meshed “><”): opposite  
+- Gear G → Gear K (meshed “v/^”): opposite relative to G  
+
+So from H to K: opposite of opposite → **same** direction as H.
+
+- Gear H → Gear Y (meshed “><”): opposite  
+- Gear Y → Gear B (meshed “v/^”): opposite relative to Y  
+
+So from H to B: opposite of opposite → **same** direction as H.
+
+Therefore:
+- Gear K rotates in the **same** direction as H  
+- Gear B rotates in the **same** direction as H",
+ascii_mech_248,relation,False,1.3822569847106934,same,opposite,
+ascii_mech_249,relation,True,1.834068775177002,same,"Gear C: opposite  
+Gear W: same",
+ascii_mech_250,direction,True,1.4441862106323242,counterclockwise,Gear P rotates **counterclockwise**.,
+ascii_mech_251,relation,False,1.3829634189605713,same,opposite,
+ascii_mech_252,relation,True,1.411125898361206,opposite,"Y: same  
+B: opposite",
+ascii_mech_253,relation,False,2.3507235050201416,opposite,"Gear J: opposite  
+Gear E: same",
+ascii_mech_254,direction,True,1.7949509620666504,counterclockwise,Gear U rotates counterclockwise.,
+ascii_mech_255,direction,False,1.3090298175811768,clockwise,Gear U rotates **counterclockwise**.,
+ascii_mech_256,relation,False,1.6454598903656006,opposite,"Z: opposite  
+T: same",
+ascii_mech_257,relation,False,2.299564838409424,same,"S: opposite  
+E: opposite",
+ascii_mech_258,relation,True,1.4377484321594238,same,"P: opposite  
+R: same",
+ascii_mech_259,direction,True,2.136777639389038,clockwise,"Gear F (CCW)
+→ meshed with T (`><`) ⇒ T rotates CW  
+→ T belt to G (`==`) ⇒ G rotates CW  
+
+**Answer: Gear G rotates clockwise.**",
+ascii_mech_260,direction,True,1.523813009262085,counterclockwise,"If gear E rotates clockwise, then gear D rotates counterclockwise.",
+ascii_mech_261,relation,True,1.4351227283477783,opposite,"S: same  
+Y: opposite",
+ascii_mech_262,direction,True,1.4516637325286865,clockwise,Gear F rotates **clockwise**.,
+ascii_mech_263,direction,True,1.5459153652191162,clockwise,Gear F rotates clockwise.,
+ascii_mech_264,relation,False,1.3469812870025635,same,"D: opposite  
+S: opposite",
+ascii_mech_265,relation,True,1.358821153640747,same,same,
+ascii_mech_266,relation,False,1.4003965854644775,opposite,"Gear D: opposite  
+Gear V: same",
+ascii_mech_267,direction,False,2.2047157287597656,counterclockwise,Gear Z rotates clockwise.,
+ascii_mech_268,direction,True,1.740096092224121,clockwise,Gear K rotates **counter-clockwise**.,
+ascii_mech_269,relation,False,1.699026346206665,opposite,"R: opposite  
+Z: same",
+ascii_mech_270,relation,True,1.2924509048461914,same,same,
+ascii_mech_271,direction,False,1.407712697982788,clockwise,Gear K rotates **counterclockwise**.,
+ascii_mech_272,relation,True,2.0312283039093018,same,same,
+ascii_mech_273,relation,False,1.5160655975341797,same,opposite,
+ascii_mech_274,direction,True,1.663771152496338,counterclockwise,Gear T rotates **counterclockwise**.,
+ascii_mech_275,direction,True,1.5744922161102295,clockwise,Gear X rotates clockwise.,
+ascii_mech_276,relation,True,1.6271586418151855,opposite,opposite,
+ascii_mech_277,direction,False,1.5177807807922363,counterclockwise,Gear L rotates clockwise.,
+ascii_mech_278,relation,False,1.4641938209533691,opposite,"R: opposite  
+W: same",
+ascii_mech_279,relation,True,2.4489376544952393,same,"- Gear W → Gear G (meshed, `><`): opposite  
+- Gear G → Gear X (meshed, `><`): opposite  
+- Gear X → Gear H (meshed, `><`): opposite  
+  - So H rotates **same** direction as W.
+
+- Gear W → Gear K (meshed, `*v*` / `*^*`): opposite  
+- Gear K → Gear J (belt, `==`): same  
+- Gear J → Gear Y (vertical mesh, `*v*` / `*^*`): opposite  
+  - So Y rotates **same** direction as W.
+
+Therefore:
+- Gear H: **same**  
+- Gear Y: **same**",
+ascii_mech_280,direction,False,1.688328742980957,clockwise,"If gear T rotates clockwise, gear V rotates counterclockwise.",
+ascii_mech_281,direction,True,2.022662878036499,clockwise,Clockwise,
+ascii_mech_282,direction,True,1.6535687446594238,counterclockwise,Counterclockwise,
+ascii_mech_283,direction,True,1.5557434558868408,clockwise,Gear F rotates clockwise.,
+ascii_mech_284,relation,False,11.437656164169312,opposite,api_error,
+ascii_mech_285,relation,False,10.076131582260132,opposite,api_error,
+ascii_mech_286,relation,False,12.657403469085693,opposite,api_error,
+ascii_mech_287,direction,True,6.017470598220825,clockwise,"If gear W rotates counterclockwise, then gear Z rotates **clockwise**.",
+ascii_mech_288,direction,False,6.6111438274383545,counterclockwise,Gear X rotates **clockwise**.,
+ascii_mech_289,relation,False,4.0935962200164795,opposite,"M: opposite  
+Y: same",
+ascii_mech_290,direction,False,1.5019736289978027,counterclockwise,Clockwise,
+ascii_mech_291,relation,False,2.351210594177246,same,opposite,
+ascii_mech_292,relation,False,6.643101692199707,opposite,"Gear K: opposite  
+Gear E: same",
+ascii_mech_293,relation,True,1.763728141784668,opposite,"U: same  
+W: opposite",
+ascii_mech_294,relation,False,1.647458553314209,same,"H: opposite  
+Y: opposite",
+ascii_mech_295,direction,False,2.462843418121338,counterclockwise,Counter-clockwise,
+ascii_mech_296,direction,True,2.763500213623047,counterclockwise,"Gear L rotates counterclockwise.
+
+Chain of connections:
+- L is belted (==) to S → S rotates counterclockwise (same direction).
+- S is meshed (v/^ contact) with F → F rotates clockwise (reverse direction).
+- F is meshed (v/^ contact) with P → P rotates counterclockwise (reverse direction again).
+
+Therefore, gear P rotates counterclockwise.",
+ascii_mech_297,direction,True,2.080061912536621,clockwise,Gear W rotates clockwise.,
+ascii_mech_298,direction,False,1.7353665828704834,counterclockwise,Gear M rotates clockwise.,
+ascii_mech_299,direction,False,1.5856022834777832,clockwise,Counterclockwise,
+ascii_mech_300,direction,False,1.1626863479614258,clockwise,Counterclockwise,

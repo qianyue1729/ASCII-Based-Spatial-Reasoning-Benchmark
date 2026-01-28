@@ -1,0 +1,8214 @@
+[
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "     [Start]",
+      "        |",
+      "    < b >12 ?>",
+      " Yes /     \\ No",
+      "    ↓       ↓",
+      "[ b-=3 ]  [ b*=7 ]",
+      "    \\       /",
+      "     +--+--+",
+      "        |",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=22, what is final b?",
+        "answer": "19"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "5880504252669727394"
+    },
+    "id": "ascii_circuit_d1_0"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "        < y >20 ?>",
+      "   +--------+--------+",
+      "Yes|                 |No",
+      "   v                 v",
+      "[ y*=6 ]           [ y-=5 ]",
+      "   |                 |",
+      "   +--------+--------+",
+      "            |",
+      "          [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=20, what is final y?",
+        "answer": "15"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-8186722186268625166"
+    },
+    "id": "ascii_circuit_d1_1"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<cnt> 8 ?> --No--> [cnt=2 ] ----+",
+      "   | Yes                        |",
+      "   v                            |",
+      "[cnt-=5]                        |",
+      "   |                            |",
+      "   +----------------------------+",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=25, what is final cnt?",
+        "answer": "20"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-3927102841168890716"
+    },
+    "id": "ascii_circuit_d1_2"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "  < y >12 ?>",
+      " Yes/    \\",
+      "   /      \\ No",
+      "[ y=5  ]   |",
+      "   |       v",
+      "   |    [ y-=2 ]",
+      "   |       |",
+      "   +-------+",
+      "       |",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=22, what is final y?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-7918148110620713745"
+    },
+    "id": "ascii_circuit_d1_3"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< x >6?> --No--+",
+      "   | Yes         |",
+      "   v             |",
+      "[ x-=5 ]         |",
+      "   |             |",
+      "   +<------------+",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=8, what is final x?",
+        "answer": "3"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_4"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   < y > 7 ?>",
+      "   | Yes   \\",
+      "   v        \\ No",
+      "[ y+=3 ]     \\",
+      "   |          \\",
+      "   +-----------+",
+      "         |",
+      "       [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=21, what is final y?",
+        "answer": "24"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_5"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start] -> [ a+=7 ] -> [ a=1  ] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=3, what is final a?",
+        "answer": "1"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_6"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ b*=5 ]",
+      "   |",
+      "[ b=5  ]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=0, what is final b?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_7"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ y*=2 ] --+",
+      "           |",
+      "+----------+",
+      "|",
+      "+-> [ y-=1 ] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=5, what is final y?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_8"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<res<5?> --Yes--> [Case1]",
+      "   | No",
+      "   v",
+      "<res<17?> --Yes--> [Case2]",
+      "   | No",
+      "   v",
+      " [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If res=25, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_9"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--< y ?>--+",
+      "   |     |    |",
+      "   <7   <20  Else",
+      "   |     |    |",
+      "   v     v    v",
+      "[Case1] [Case2] [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=12, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_10"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "    [S]",
+      "     |",
+      "   <res>13 ?>",
+      "   Y/   \\N",
+      "   /     \\",
+      "[res*=2] [res*=8]",
+      "   \\     /",
+      "    \\   /",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=19, what is final res?",
+        "answer": "38"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-183322711663371017"
+    },
+    "id": "ascii_circuit_d1_11"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      " [S]",
+      "  |",
+      "<res>14 ?>-N-+",
+      " Y|          |",
+      "[res*=1]     |",
+      "  |          |",
+      "  +----------+",
+      "     |",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=23, what is final res?",
+        "answer": "23"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_12"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "      (Start)",
+      "         |",
+      "      <cnt>11?>",
+      "     /       \\",
+      "   Yes       No",
+      "   /           \\",
+      "(cnt=7 )   (cnt=7 )",
+      "   \\           /",
+      "    \\         /",
+      "       (End)"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=13, what is final cnt?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "2296462880127415157"
+    },
+    "id": "ascii_circuit_d1_13"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[cnt=1 ]",
+      "   |",
+      "[cnt=8 ]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=9, what is final cnt?",
+        "answer": "8"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_14"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<val>18 ?> --Yes--> [val+=7] ---+",
+      "   | No                         |",
+      "   +----------------------------+",
+      "                 |",
+      "               [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If val=18, what is final val?",
+        "answer": "18"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_15"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<res< 6 ?> -Y-> [Case1]",
+      "   | N",
+      "   +-> <res<16?> -Y-> [Case2]",
+      "          | N",
+      "          +-> [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If res=1, which Case?",
+        "answer": "Case1"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_16"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "            [Start]",
+      "               |",
+      "    +----------+----------+",
+      "(< 7 ?)     (<19 ?)      Else",
+      "    |          |          |",
+      " [Case1]    [Case2]    [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=30, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_17"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "            |",
+      "        < y >12?>",
+      "     Yes |    | No",
+      "   +-----+    +-----+",
+      "   |                |",
+      "   v                v",
+      "[ y+=9 ]          [ y-=6 ]",
+      "   |                |",
+      "   v                v",
+      "   +-------+--------+",
+      "           |",
+      "           v",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=5, what is final y?",
+        "answer": "-1"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-560462992736519017"
+    },
+    "id": "ascii_circuit_d1_18"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "       [S]",
+      "        |",
+      "     < a >7?>",
+      "   Y/       \\N",
+      "[ a-=8 ]   [ a*=7 ]",
+      "      \\     /",
+      "        [E]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=19, what is final a?",
+        "answer": "11"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "3886673882143534050"
+    },
+    "id": "ascii_circuit_d1_19"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "  \\",
+      "  [ a*=8 ]",
+      "      \\",
+      "      [ a=6  ]",
+      "          \\",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=2, what is final a?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_20"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< a >19 ?>===No===+",
+      "   | Yes          |",
+      "   v              |",
+      "[ a-=9 ]          |",
+      "   |              |",
+      "   +==============+",
+      "          |",
+      "        [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=9, what is final a?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_21"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   +--[Start]--+",
+      "   |           |",
+      "   +--< z ?>---+",
+      "   |     |     |",
+      "(< 7 ?)(<19 ?) Else",
+      "   |     |     |",
+      "  [C1]  [C2]  [C3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If z=13, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_22"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   < x > 9 ?>",
+      "   /     \\",
+      "[ x=9  ] [ x-=6 ]",
+      "   \\     /",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=12, what is final x?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-4331767255279038474"
+    },
+    "id": "ascii_circuit_d1_23"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<cnt>16 ?> ..No...+",
+      "   | Yes          .",
+      "   v              .",
+      "[cnt*=9]          .",
+      "   |              .",
+      "   +..............+",
+      "          |",
+      "        [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=21, what is final cnt?",
+        "answer": "189"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_24"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "   V",
+      "[res*=3]",
+      "   |",
+      "   V",
+      "[res-=9]",
+      "   |",
+      "   V",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=7, what is final res?",
+        "answer": "12"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_25"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "         <res>16?>",
+      "    Yes            No",
+      "    |               |",
+      "[res=4 ]         [res-=3]",
+      "    |               |",
+      "    +-------+-------+",
+      "            |",
+      "          [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=18, what is final res?",
+        "answer": "4"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8648932778732630718"
+    },
+    "id": "ascii_circuit_d1_26"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "   |",
+      "< x >16 ?>",
+      "   |",
+      "   | Yes",
+      "   v",
+      "[ x=1  ] <--- No --+",
+      "   |               |",
+      "   |               |",
+      "   +---------------+",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d1_27"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "     [Start]",
+      "        |",
+      "     <res>17 ?>",
+      "  Y /        \\ N",
+      "[res-=2]    [res+=6]",
+      "    \\        /",
+      "     \\      /",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=15, what is final res?",
+        "answer": "21"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "2948803929542436519"
+    },
+    "id": "ascii_circuit_d1_28"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "||  [Start]   ||",
+      "||     |      ||",
+      "|| < y > 5 ?> ||",
+      "||  /     \\   ||",
+      "[ y*=3 ]   [ y-=4 ] ",
+      "||  \\     /   ||",
+      "||   [End]    ||"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=9, what is final y?",
+        "answer": "27"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8282609714784215262"
+    },
+    "id": "ascii_circuit_d1_29"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "*  [Start]   *",
+      "*     |      *",
+      "*  <res> 6 ?>*",
+      "*  |Y     \\N *",
+      "* [res=2 ] \\ *",
+      "*  |       | *",
+      "*  +-------+ *",
+      "*     |      *",
+      "*   [End]    *"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=5, what is final res?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_30"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      " (  [Start]  )",
+      "       |",
+      "   < a >18?>",
+      "   /       \\",
+      "[ a=4  ][ a*=2 ]",
+      "   \\       /",
+      "    ( [End] )"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=22, what is final a?",
+        "answer": "4"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-6765412643528872386"
+    },
+    "id": "ascii_circuit_d1_31"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "  / [Start]    /",
+      " /    |       /",
+      "/ <val>13 ?> /",
+      "  |Y     |N",
+      "[val*=1] |",
+      "  |      |",
+      "  +------+",
+      "    |",
+      "  [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If val=16, what is final val?",
+        "answer": "16"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_32"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[S]-< a >5?>",
+      "     |Y   |N",
+      "[ a*=6 ] [ a*=9 ]",
+      "     |    |",
+      "     +----+-[E]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=1, what is final a?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-7310128264434181190"
+    },
+    "id": "ascii_circuit_d1_33"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      " [Start]",
+      "   |",
+      "[ b*=4 ]",
+      "   \\",
+      "   /",
+      "[ b*=8 ]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=9, what is final b?",
+        "answer": "288"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_34"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "     [Start]",
+      "        |",
+      "    <cnt>16 ?>",
+      " Yes /     \\ No",
+      "    ↓       ↓",
+      "[cnt*=2]  [cnt*=1]",
+      "    \\       /",
+      "     +--+--+",
+      "        |",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=14, what is final cnt?",
+        "answer": "14"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "5880504252669727394"
+    },
+    "id": "ascii_circuit_d1_35"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "        < y > 7 ?>",
+      "   +--------+--------+",
+      "Yes|                 |No",
+      "   v                 v",
+      "[ y-=5 ]           [ y*=3 ]",
+      "   |                 |",
+      "   +--------+--------+",
+      "            |",
+      "          [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=2, what is final y?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-8186722186268625166"
+    },
+    "id": "ascii_circuit_d1_36"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< x >18 ?> --No--> [ x*=6 ] ----+",
+      "   | Yes                        |",
+      "   v                            |",
+      "[ x-=6 ]                        |",
+      "   |                            |",
+      "   +----------------------------+",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=9, what is final x?",
+        "answer": "54"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-3927102841168890716"
+    },
+    "id": "ascii_circuit_d1_37"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "  < x > 9 ?>",
+      " Yes/    \\",
+      "   /      \\ No",
+      "[ x=8  ]   |",
+      "   |       v",
+      "   |    [ x+=2 ]",
+      "   |       |",
+      "   +-------+",
+      "       |",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=0, what is final x?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-7918148110620713745"
+    },
+    "id": "ascii_circuit_d1_38"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< a >20?> --No--+",
+      "   | Yes         |",
+      "   v             |",
+      "[ a-=4 ]         |",
+      "   |             |",
+      "   +<------------+",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=21, what is final a?",
+        "answer": "17"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_39"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   < x >20 ?>",
+      "   | Yes   \\",
+      "   v        \\ No",
+      "[ x-=9 ]     \\",
+      "   |          \\",
+      "   +-----------+",
+      "         |",
+      "       [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=18, what is final x?",
+        "answer": "18"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_40"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start] -> [ a-=9 ] -> [ a+=9 ] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=0, what is final a?",
+        "answer": "0"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_41"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[res+=8]",
+      "   |",
+      "[res=7 ]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=7, what is final res?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_42"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ b+=6 ] --+",
+      "           |",
+      "+----------+",
+      "|",
+      "+-> [ b+=8 ] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=5, what is final b?",
+        "answer": "19"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_43"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<val<10?> --Yes--> [Case1]",
+      "   | No",
+      "   v",
+      "<val<17?> --Yes--> [Case2]",
+      "   | No",
+      "   v",
+      " [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=3, which Case?",
+        "answer": "Case1"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_44"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--< a ?>--+",
+      "   |     |    |",
+      "   <5   <15  Else",
+      "   |     |    |",
+      "   v     v    v",
+      "[Case1] [Case2] [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=17, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_45"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "    [S]",
+      "     |",
+      "   < y >13 ?>",
+      "   Y/   \\N",
+      "   /     \\",
+      "[y*=3] [y-=7]",
+      "   \\     /",
+      "    \\   /",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=14, what is final y?",
+        "answer": "42"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-183322711663371017"
+    },
+    "id": "ascii_circuit_d1_46"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      " [S]",
+      "  |",
+      "<val> 9 ?>-N-+",
+      " Y|          |",
+      "[val*=7]     |",
+      "  |          |",
+      "  +----------+",
+      "     |",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If val=3, what is final val?",
+        "answer": "3"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_47"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "      (Start)",
+      "         |",
+      "      < a >8?>",
+      "     /       \\",
+      "   Yes       No",
+      "   /           \\",
+      "( a-=9 )   ( a+=2 )",
+      "   \\           /",
+      "    \\         /",
+      "       (End)"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=3, what is final a?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "2296462880127415157"
+    },
+    "id": "ascii_circuit_d1_48"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ z=6  ]",
+      "   |",
+      "[ z*=8 ]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If z=7, what is final z?",
+        "answer": "48"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_49"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< y >20 ?> --Yes--> [ y*=7 ] ---+",
+      "   | No                         |",
+      "   +----------------------------+",
+      "                 |",
+      "               [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=12, what is final y?",
+        "answer": "12"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_50"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<cnt< 6 ?> -Y-> [Case1]",
+      "   | N",
+      "   +-> <cnt<17?> -Y-> [Case2]",
+      "          | N",
+      "          +-> [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=16, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_51"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "            [Start]",
+      "               |",
+      "    +----------+----------+",
+      "(< 6 ?)     (<20 ?)      Else",
+      "    |          |          |",
+      " [Case1]    [Case2]    [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If z=30, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_52"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "            |",
+      "        < b >9?>",
+      "     Yes |    | No",
+      "   +-----+    +-----+",
+      "   |                |",
+      "   v                v",
+      "[ b-=5 ]          [ b+=9 ]",
+      "   |                |",
+      "   v                v",
+      "   +-------+--------+",
+      "           |",
+      "           v",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=1, what is final b?",
+        "answer": "10"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-560462992736519017"
+    },
+    "id": "ascii_circuit_d1_53"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "       [S]",
+      "        |",
+      "     <val>20?>",
+      "   Y/       \\N",
+      "[val*=4]   [val+=4]",
+      "      \\     /",
+      "        [E]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If val=3, what is final val?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "3886673882143534050"
+    },
+    "id": "ascii_circuit_d1_54"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "  \\",
+      "  [ a+=7 ]",
+      "      \\",
+      "      [ a+=6 ]",
+      "          \\",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=3, what is final a?",
+        "answer": "16"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_55"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< z >12 ?>===No===+",
+      "   | Yes          |",
+      "   v              |",
+      "[ z*=5 ]          |",
+      "   |              |",
+      "   +==============+",
+      "          |",
+      "        [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If z=2, what is final z?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_56"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   +--[Start]--+",
+      "   |           |",
+      "   +--< a ?>---+",
+      "   |     |     |",
+      "(< 5 ?)(<20 ?) Else",
+      "   |     |     |",
+      "  [C1]  [C2]  [C3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=10, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_57"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   <res>20 ?>",
+      "   /     \\",
+      "[res=9 ] [res*=1]",
+      "   \\     /",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=5, what is final res?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-4331767255279038474"
+    },
+    "id": "ascii_circuit_d1_58"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<cnt>19 ?> ..No...+",
+      "   | Yes          .",
+      "   v              .",
+      "[cnt*=6]          .",
+      "   |              .",
+      "   +..............+",
+      "          |",
+      "        [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=23, what is final cnt?",
+        "answer": "138"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_59"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "   V",
+      "[ b*=3 ]",
+      "   |",
+      "   V",
+      "[ b+=3 ]",
+      "   |",
+      "   V",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=0, what is final b?",
+        "answer": "3"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_60"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "         < x >14?>",
+      "    Yes            No",
+      "    |               |",
+      "[ x=2  ]         [ x*=8 ]",
+      "    |               |",
+      "    +-------+-------+",
+      "            |",
+      "          [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=19, what is final x?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8648932778732630718"
+    },
+    "id": "ascii_circuit_d1_61"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "   |",
+      "<res>14 ?>",
+      "   |",
+      "   | Yes",
+      "   v",
+      "[res+=3] <--- No --+",
+      "   |               |",
+      "   |               |",
+      "   +---------------+",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d1_62"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "     [Start]",
+      "        |",
+      "     < b >11 ?>",
+      "  Y /        \\ N",
+      "[ b+=7 ]    [ b=6  ]",
+      "    \\        /",
+      "     \\      /",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=1, what is final b?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "2948803929542436519"
+    },
+    "id": "ascii_circuit_d1_63"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "||  [Start]   ||",
+      "||     |      ||",
+      "|| < y >12 ?> ||",
+      "||  /     \\   ||",
+      "[ y=7  ]   [ y-=6 ] ",
+      "||  \\     /   ||",
+      "||   [End]    ||"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=11, what is final y?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8282609714784215262"
+    },
+    "id": "ascii_circuit_d1_64"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "*  [Start]   *",
+      "*     |      *",
+      "*  <cnt>15 ?>*",
+      "*  |Y     \\N *",
+      "* [cnt+=1] \\ *",
+      "*  |       | *",
+      "*  +-------+ *",
+      "*     |      *",
+      "*   [End]    *"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=7, what is final cnt?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_65"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      " (  [Start]  )",
+      "       |",
+      "   < x >17?>",
+      "   /       \\",
+      "[ x=9  ][ x=6  ]",
+      "   \\       /",
+      "    ( [End] )"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=20, what is final x?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-6765412643528872386"
+    },
+    "id": "ascii_circuit_d1_66"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "  / [Start]    /",
+      " /    |       /",
+      "/ < z > 9 ?> /",
+      "  |Y     |N",
+      "[ z-=7 ] |",
+      "  |      |",
+      "  +------+",
+      "    |",
+      "  [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If z=20, what is final z?",
+        "answer": "13"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_67"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[S]-< b >19?>",
+      "     |Y   |N",
+      "[ b+=5 ] [ b=4  ]",
+      "     |    |",
+      "     +----+-[E]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=6, what is final b?",
+        "answer": "4"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-7310128264434181190"
+    },
+    "id": "ascii_circuit_d1_68"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      " [Start]",
+      "   |",
+      "[ x+=2 ]",
+      "   \\",
+      "   /",
+      "[ x+=9 ]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=5, what is final x?",
+        "answer": "16"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_69"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "     [Start]",
+      "        |",
+      "    < a > 8 ?>",
+      " Yes /     \\ No",
+      "    ↓       ↓",
+      "[ a+=3 ]  [ a-=8 ]",
+      "    \\       /",
+      "     +--+--+",
+      "        |",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=7, what is final a?",
+        "answer": "-1"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "5880504252669727394"
+    },
+    "id": "ascii_circuit_d1_70"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "        <cnt> 9 ?>",
+      "   +--------+--------+",
+      "Yes|                 |No",
+      "   v                 v",
+      "[cnt-=5]           [cnt=1 ]",
+      "   |                 |",
+      "   +--------+--------+",
+      "            |",
+      "          [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=17, what is final cnt?",
+        "answer": "12"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-8186722186268625166"
+    },
+    "id": "ascii_circuit_d1_71"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< x >17 ?> --No--> [ x-=5 ] ----+",
+      "   | Yes                        |",
+      "   v                            |",
+      "[ x-=8 ]                        |",
+      "   |                            |",
+      "   +----------------------------+",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=14, what is final x?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-3927102841168890716"
+    },
+    "id": "ascii_circuit_d1_72"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "  < b >15 ?>",
+      " Yes/    \\",
+      "   /      \\ No",
+      "[ b=6  ]   |",
+      "   |       v",
+      "   |    [ b-=2 ]",
+      "   |       |",
+      "   +-------+",
+      "       |",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=8, what is final b?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-7918148110620713745"
+    },
+    "id": "ascii_circuit_d1_73"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< b >11?> --No--+",
+      "   | Yes         |",
+      "   v             |",
+      "[ b*=6 ]         |",
+      "   |             |",
+      "   +<------------+",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=9, what is final b?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_74"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   <res>16 ?>",
+      "   | Yes   \\",
+      "   v        \\ No",
+      "[res+=7]     \\",
+      "   |          \\",
+      "   +-----------+",
+      "         |",
+      "       [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=6, what is final res?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_75"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start] -> [ z-=3 ] -> [ z*=3 ] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If z=2, what is final z?",
+        "answer": "-3"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_76"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ b*=9 ]",
+      "   |",
+      "[ b-=6 ]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=6, what is final b?",
+        "answer": "48"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_77"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[res=4 ] --+",
+      "           |",
+      "+----------+",
+      "|",
+      "+-> [res+=9] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=4, what is final res?",
+        "answer": "13"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_78"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< x <7?> --Yes--> [Case1]",
+      "   | No",
+      "   v",
+      "< x <20?> --Yes--> [Case2]",
+      "   | No",
+      "   v",
+      " [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If x=4, which Case?",
+        "answer": "Case1"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_79"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--< y ?>--+",
+      "   |     |    |",
+      "   <8   <16  Else",
+      "   |     |    |",
+      "   v     v    v",
+      "[Case1] [Case2] [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=25, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_80"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "    [S]",
+      "     |",
+      "   < z >13 ?>",
+      "   Y/   \\N",
+      "   /     \\",
+      "[z=5] [z+=1]",
+      "   \\     /",
+      "    \\   /",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If z=4, what is final z?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-183322711663371017"
+    },
+    "id": "ascii_circuit_d1_81"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      " [S]",
+      "  |",
+      "< a >13 ?>-N-+",
+      " Y|          |",
+      "[ a+=8 ]     |",
+      "  |          |",
+      "  +----------+",
+      "     |",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=15, what is final a?",
+        "answer": "23"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_82"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "      (Start)",
+      "         |",
+      "      < b >12?>",
+      "     /       \\",
+      "   Yes       No",
+      "   /           \\",
+      "( b-=1 )   ( b*=2 )",
+      "   \\           /",
+      "    \\         /",
+      "       (End)"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=10, what is final b?",
+        "answer": "20"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "2296462880127415157"
+    },
+    "id": "ascii_circuit_d1_83"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[val-=2]",
+      "   |",
+      "[val-=7]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If val=5, what is final val?",
+        "answer": "-4"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_84"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< z >12 ?> --Yes--> [ z+=8 ] ---+",
+      "   | No                         |",
+      "   +----------------------------+",
+      "                 |",
+      "               [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If z=4, what is final z?",
+        "answer": "4"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_85"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< z < 9 ?> -Y-> [Case1]",
+      "   | N",
+      "   +-> < z <18?> -Y-> [Case2]",
+      "          | N",
+      "          +-> [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If z=9, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_86"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "            [Start]",
+      "               |",
+      "    +----------+----------+",
+      "(<10 ?)     (<17 ?)      Else",
+      "    |          |          |",
+      " [Case1]    [Case2]    [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If res=2, which Case?",
+        "answer": "Case1"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_87"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "            |",
+      "        <cnt>16?>",
+      "     Yes |    | No",
+      "   +-----+    +-----+",
+      "   |                |",
+      "   v                v",
+      "[cnt*=2]          [cnt+=2]",
+      "   |                |",
+      "   v                v",
+      "   +-------+--------+",
+      "           |",
+      "           v",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=0, what is final cnt?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-560462992736519017"
+    },
+    "id": "ascii_circuit_d1_88"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "       [S]",
+      "        |",
+      "     <res>16?>",
+      "   Y/       \\N",
+      "[res*=5]   [res*=2]",
+      "      \\     /",
+      "        [E]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=9, what is final res?",
+        "answer": "18"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "3886673882143534050"
+    },
+    "id": "ascii_circuit_d1_89"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "  \\",
+      "  [ a+=6 ]",
+      "      \\",
+      "      [ a-=8 ]",
+      "          \\",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=0, what is final a?",
+        "answer": "-2"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_90"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< b > 5 ?>===No===+",
+      "   | Yes          |",
+      "   v              |",
+      "[ b+=5 ]          |",
+      "   |              |",
+      "   +==============+",
+      "          |",
+      "        [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=5, what is final b?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_91"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   +--[Start]--+",
+      "   |           |",
+      "   +--< b ?>---+",
+      "   |     |     |",
+      "(< 6 ?)(<19 ?) Else",
+      "   |     |     |",
+      "  [C1]  [C2]  [C3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If b=22, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d1_92"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   < y > 9 ?>",
+      "   /     \\",
+      "[ y=7  ] [ y-=4 ]",
+      "   \\     /",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=15, what is final y?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-4331767255279038474"
+    },
+    "id": "ascii_circuit_d1_93"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< y >19 ?> ..No...+",
+      "   | Yes          .",
+      "   v              .",
+      "[ y*=3 ]          .",
+      "   |              .",
+      "   +..............+",
+      "          |",
+      "        [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=21, what is final y?",
+        "answer": "63"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d1_94"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "   V",
+      "[val-=3]",
+      "   |",
+      "   V",
+      "[val=2 ]",
+      "   |",
+      "   V",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If val=9, what is final val?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d1_95"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "         [Start]",
+      "            |",
+      "         < x >11?>",
+      "    Yes            No",
+      "    |               |",
+      "[ x-=5 ]         [ x*=1 ]",
+      "    |               |",
+      "    +-------+-------+",
+      "            |",
+      "          [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=21, what is final x?",
+        "answer": "16"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8648932778732630718"
+    },
+    "id": "ascii_circuit_d1_96"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "   |",
+      "< a > 5 ?>",
+      "   |",
+      "   | Yes",
+      "   v",
+      "[ a*=2 ] <--- No --+",
+      "   |               |",
+      "   |               |",
+      "   +---------------+",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d1_97"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "     [Start]",
+      "        |",
+      "     < b >20 ?>",
+      "  Y /        \\ N",
+      "[ b-=4 ]    [ b+=6 ]",
+      "    \\        /",
+      "     \\      /",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=16, what is final b?",
+        "answer": "22"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "2948803929542436519"
+    },
+    "id": "ascii_circuit_d1_98"
+  },
+  {
+    "difficulty": 1,
+    "flowchart": [
+      "||  [Start]   ||",
+      "||     |      ||",
+      "|| < y > 5 ?> ||",
+      "||  /     \\   ||",
+      "[ y-=4 ]   [ y+=4 ] ",
+      "||  \\     /   ||",
+      "||   [End]    ||"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=3, what is final y?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8282609714784215262"
+    },
+    "id": "ascii_circuit_d1_99"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<res>8?> --No--> [EndA]",
+      "   | Yes",
+      "   v",
+      "<res>16?> --Yes-> [EndC]",
+      "   | No",
+      "   v",
+      " [EndB]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If res=4, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_0"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "          [Start]",
+      "             |",
+      "          < x >6?>",
+      "         / Yes     \\ No",
+      "        v           v",
+      "     < x >15?>      [EndA]",
+      "    / Yes     \\ No",
+      "   v           v",
+      "[EndC]       [EndB]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If x=21, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_1"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< y > 7 ?> --No---------------+",
+      "   | Yes                      |",
+      "   v                          v",
+      "< y >11 ?> --No-> [EndB]    [EndA]",
+      "   | Yes",
+      "   v",
+      " [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=15, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_2"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "            [Start]",
+      "               |",
+      "          <res>19 ?>",
+      "   +----Yes----+----No----+",
+      "   |                      |",
+      "   v                      v",
+      "[res+=6]                  [res=8 ]",
+      "   |                      |",
+      "   +-----------+----------+",
+      "               |",
+      "             [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=10, what is final res?",
+        "answer": "8"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8421163412597173198"
+    },
+    "id": "ascii_circuit_d2_3"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +-----+-----+",
+      "   |     |     |",
+      "(<10 ?)(<20 ?)Else",
+      "   |     |     |",
+      "   v     v     v",
+      "[Case1] [Case2] [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=13, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_4"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "  < b > 5 ?>",
+      " No /     \\ Yes",
+      "   v       v",
+      "[EndA]   < b >12 ?>",
+      "        No /     \\ Yes",
+      "          v       v",
+      "       [EndB]   [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If b=9, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_5"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      "    v",
+      " <res>8?>",
+      "Yes /     \\ No",
+      "   v       v",
+      "[res=4 ]   |",
+      "   |       |",
+      "   +---+---+",
+      "       |",
+      "       v",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=5, what is final res?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_6"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start] -> [ b*=8 ]",
+      "               |",
+      "               v",
+      "           [ b=7  ] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=5, what is final b?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_7"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<val>6?> --No--> [EndA]",
+      "   | Yes",
+      "   |",
+      "   +-> <val>12?> --No--> [EndB]",
+      "          | Yes",
+      "          v",
+      "        [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=25, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_8"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--< x > 7 ?>-----+",
+      "   | No              | Yes",
+      "   v                 v",
+      "[EndA]         +--< x >11?>------+",
+      "               | No              | Yes",
+      "               v                 v",
+      "            [EndB]            [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If x=10, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_9"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   +--[Start]--+",
+      "   |           |",
+      "   | <val> 5 ?>|",
+      "   | No/   \\Yes|",
+      "   v       v",
+      "[EndA]  <val>16 ?>",
+      "        No/   \\Yes",
+      "        v      v",
+      "     [EndB] [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=23, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_10"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   < x >9?>",
+      "   |      |",
+      "Process1 Process2",
+      "   |      |",
+      "[ x+=1 ] [ x*=9 ]",
+      "   |      |",
+      "   +--+---+",
+      "      |",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=19, what is final x?",
+        "answer": "20"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "7455428163029768859"
+    },
+    "id": "ascii_circuit_d2_11"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "|--[Start]--+",
+      "            |",
+      "            +--<cnt> 9 ?>--(No)--[EndA]",
+      "            |",
+      "            +--<cnt>15 ?>--(No)--[EndB]",
+      "            |",
+      "            +--(Yes)------------------[EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=9, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_12"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "  +--   < 8 ? --> [C1]",
+      "  |",
+      "  +--   <20 ? --> [C2]",
+      "  |",
+      "  +- Else  -----> [C3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=19, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_13"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [Start]",
+      "       |",
+      "    < x >8?>",
+      "   Y/     \\N",
+      "   /       \\",
+      "[ x=7  ]   [ x-=1 ]",
+      "   \\       /",
+      "    +--+--+",
+      "       |",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=6, what is final x?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-5824938039777034212"
+    },
+    "id": "ascii_circuit_d2_14"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "< x > 5 ?>-N->[EndA]",
+      "  |Y",
+      "  v",
+      "< x >19 ?>-N->[EndB]",
+      "  |Y",
+      "  v",
+      "[EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If x=20, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_15"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [S]",
+      "    |",
+      "< a > 9 ?>",
+      "  N/  \\Y",
+      "[EA] < a >11 ?>",
+      "      N/ \\Y",
+      "    [EB] [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=4, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_16"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[S]->< b > 9 ?>-N->[EA]",
+      "        |Y",
+      "        v",
+      "     < b >19 ?>-N->[EB]",
+      "        |Y",
+      "        v",
+      "      [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If b=15, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_17"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "##################",
+      "#    [Start]     #",
+      "#       |        #",
+      "#   < x > 7 ?>   #",
+      "#   Y/     \\N    #",
+      "#[ x=2  ][ x*=6 ]#",
+      "#    \\     /     #",
+      "#     [End]      #",
+      "##################"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=23, what is final x?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-8237647585057041134"
+    },
+    "id": "ascii_circuit_d2_18"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "     < b >10 ?>",
+      "    / Yes   \\ No",
+      "[ b-=3 ]     \\",
+      "   |          |",
+      "   +----------+",
+      "        |",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=23, what is final b?",
+        "answer": "20"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_19"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "  +-- <cnt>6?> --No--> [EndA]",
+      "  |",
+      "  +-- <cnt>18?> --No--> [EndB]",
+      "  |",
+      "  +-- Yes --> [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=16, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_20"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [Start]",
+      "       |",
+      "    <val>6?>",
+      "   /       \\",
+      "[EndA]    <val>13?>",
+      "          /       \\",
+      "       [EndB]    [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=15, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_21"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      " [Start]",
+      "   |",
+      "   v",
+      "[ a-=6 ]",
+      "   |",
+      "   v",
+      "[ a+=9 ]",
+      "   |",
+      "   v",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=0, what is final a?",
+        "answer": "3"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_22"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [S]",
+      "    |",
+      "  < y ?>",
+      " <1 <2 El",
+      " v  v  v",
+      "[A][B][C]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=30, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_23"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   +=======+",
+      "   |[Start]|",
+      "   +===+===+",
+      "       |",
+      "   < y > 6 ?>",
+      "   Y/     \\N",
+      "   v       v",
+      "[ y*=8 ] [ y*=6 ]",
+      "    \\     /",
+      "     \\   /",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=11, what is final y?",
+        "answer": "88"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8553418789617346867"
+    },
+    "id": "ascii_circuit_d2_24"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "In: [Start]",
+      "      |",
+      "    < b > 6 ?> -1-> [ b+=8 ]",
+      "      |0               |",
+      "      +----------------+",
+      "      |",
+      "Out:[End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=1, what is final b?",
+        "answer": "1"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_25"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      " |",
+      " +-> <val> 7 ?> -N-> [EndA]",
+      "       | Y",
+      "       +-> <val>14 ?> -N-> [EndB]",
+      "             | Y",
+      "             +-> [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=19, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_26"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[cnt=5 ]",
+      "   |",
+      "   |",
+      "[cnt-=6]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=4, what is final cnt?",
+        "answer": "-1"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_27"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [S]",
+      "     |",
+      "  < x >10?>",
+      "  N/   \\Y",
+      "[EA]  < x >14?>",
+      "      N/   \\Y",
+      "    [EB]  [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If x=4, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_28"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--<res>17 ?>----+",
+      "   |                |",
+      "   v                v",
+      "[res-=2]         [res=9 ]",
+      "   |                |",
+      "   +----------------+",
+      "           |",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=13, what is final res?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "7278945141155087339"
+    },
+    "id": "ascii_circuit_d2_29"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "@@@ [Start] @@@",
+      "      |",
+      "   <val>9?>",
+      "   /     \\",
+      "[EndA]  <val>15?>",
+      "        /     \\",
+      "     [EndB] [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=4, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_30"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start] == [ z=7  ] == [ z-=9 ] == [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If z=10, what is final z?",
+        "answer": "-2"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_31"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      " N [Start] N",
+      "      |",
+      "   < a >7?>",
+      "   N/    \\Y",
+      "[EndA]  < a >16?>",
+      "        N/    \\Y",
+      "     [EndB] [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=7, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_32"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ x =1]",
+      "   |",
+      "   v <----+",
+      "[Attempt] |",
+      "   |      |",
+      "< x <5?>-Fail",
+      "   | Success",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d2_33"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]->[Check1]->[ b*=3 ]->[Check2]->[ b-=7 ]->[End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=7, what is final b?",
+        "answer": "14"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_34"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "<cnt>9?> --No--> [EndA]",
+      "   | Yes",
+      "   v",
+      "<cnt>19?> --Yes-> [EndC]",
+      "   | No",
+      "   v",
+      " [EndB]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=12, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_35"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "          [Start]",
+      "             |",
+      "          < y >5?>",
+      "         / Yes     \\ No",
+      "        v           v",
+      "     < y >13?>      [EndA]",
+      "    / Yes     \\ No",
+      "   v           v",
+      "[EndC]       [EndB]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=16, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_36"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< b > 7 ?> --No---------------+",
+      "   | Yes                      |",
+      "   v                          v",
+      "< b >20 ?> --No-> [EndB]    [EndA]",
+      "   | Yes",
+      "   v",
+      " [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If b=3, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_37"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "            [Start]",
+      "               |",
+      "          < z > 7 ?>",
+      "   +----Yes----+----No----+",
+      "   |                      |",
+      "   v                      v",
+      "[ z*=5 ]                  [ z+=1 ]",
+      "   |                      |",
+      "   +-----------+----------+",
+      "               |",
+      "             [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If z=23, what is final z?",
+        "answer": "115"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8421163412597173198"
+    },
+    "id": "ascii_circuit_d2_38"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +-----+-----+",
+      "   |     |     |",
+      "(< 9 ?)(<16 ?)Else",
+      "   |     |     |",
+      "   v     v     v",
+      "[Case1] [Case2] [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=2, which Case?",
+        "answer": "Case1"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_39"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "  < b > 6 ?>",
+      " No /     \\ Yes",
+      "   v       v",
+      "[EndA]   < b >20 ?>",
+      "        No /     \\ Yes",
+      "          v       v",
+      "       [EndB]   [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If b=5, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_40"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      "    v",
+      " < x >12?>",
+      "Yes /     \\ No",
+      "   v       v",
+      "[ x*=2 ]   |",
+      "   |       |",
+      "   +---+---+",
+      "       |",
+      "       v",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=20, what is final x?",
+        "answer": "40"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_41"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start] -> [cnt+=8]",
+      "               |",
+      "               v",
+      "           [cnt=7 ] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=0, what is final cnt?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_42"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< a >7?> --No--> [EndA]",
+      "   | Yes",
+      "   |",
+      "   +-> < a >20?> --No--> [EndB]",
+      "          | Yes",
+      "          v",
+      "        [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=0, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_43"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--< y > 7 ?>-----+",
+      "   | No              | Yes",
+      "   v                 v",
+      "[EndA]         +--< y >19?>------+",
+      "               | No              | Yes",
+      "               v                 v",
+      "            [EndB]            [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=8, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_44"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   +--[Start]--+",
+      "   |           |",
+      "   | < y > 7 ?>|",
+      "   | No/   \\Yes|",
+      "   v       v",
+      "[EndA]  < y >12 ?>",
+      "        No/   \\Yes",
+      "        v      v",
+      "     [EndB] [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=8, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_45"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   < x >13?>",
+      "   |      |",
+      "Process1 Process2",
+      "   |      |",
+      "[ x*=2 ] [ x=7  ]",
+      "   |      |",
+      "   +--+---+",
+      "      |",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=25, what is final x?",
+        "answer": "50"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "7455428163029768859"
+    },
+    "id": "ascii_circuit_d2_46"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "|--[Start]--+",
+      "            |",
+      "            +--< y > 6 ?>--(No)--[EndA]",
+      "            |",
+      "            +--< y >19 ?>--(No)--[EndB]",
+      "            |",
+      "            +--(Yes)------------------[EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=9, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_47"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "  +--   < 7 ? --> [C1]",
+      "  |",
+      "  +--   <18 ? --> [C2]",
+      "  |",
+      "  +- Else  -----> [C3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If b=15, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_48"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [Start]",
+      "       |",
+      "    < y >13?>",
+      "   Y/     \\N",
+      "   /       \\",
+      "[ y+=3 ]   [ y+=3 ]",
+      "   \\       /",
+      "    +--+--+",
+      "       |",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=4, what is final y?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-5824938039777034212"
+    },
+    "id": "ascii_circuit_d2_49"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "<val>10 ?>-N->[EndA]",
+      "  |Y",
+      "  v",
+      "<val>16 ?>-N->[EndB]",
+      "  |Y",
+      "  v",
+      "[EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=20, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_50"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [S]",
+      "    |",
+      "< x > 9 ?>",
+      "  N/  \\Y",
+      "[EA] < x >12 ?>",
+      "      N/ \\Y",
+      "    [EB] [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If x=0, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_51"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[S]->< y > 6 ?>-N->[EA]",
+      "        |Y",
+      "        v",
+      "     < y >16 ?>-N->[EB]",
+      "        |Y",
+      "        v",
+      "      [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=20, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_52"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "##################",
+      "#    [Start]     #",
+      "#       |        #",
+      "#   < x >10 ?>   #",
+      "#   Y/     \\N    #",
+      "#[ x+=1 ][ x*=7 ]#",
+      "#    \\     /     #",
+      "#     [End]      #",
+      "##################"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=8, what is final x?",
+        "answer": "56"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-8237647585057041134"
+    },
+    "id": "ascii_circuit_d2_53"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "     < x >16 ?>",
+      "    / Yes   \\ No",
+      "[ x*=2 ]     \\",
+      "   |          |",
+      "   +----------+",
+      "        |",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=20, what is final x?",
+        "answer": "40"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_54"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "  +-- <cnt>10?> --No--> [EndA]",
+      "  |",
+      "  +-- <cnt>16?> --No--> [EndB]",
+      "  |",
+      "  +-- Yes --> [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=24, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_55"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [Start]",
+      "       |",
+      "    < y >9?>",
+      "   /       \\",
+      "[EndA]    < y >17?>",
+      "          /       \\",
+      "       [EndB]    [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=4, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_56"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      " [Start]",
+      "   |",
+      "   v",
+      "[ a*=5 ]",
+      "   |",
+      "   v",
+      "[ a+=3 ]",
+      "   |",
+      "   v",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=2, what is final a?",
+        "answer": "13"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_57"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [S]",
+      "    |",
+      "  < z ?>",
+      " <1 <2 El",
+      " v  v  v",
+      "[A][B][C]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If z=20, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_58"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   +=======+",
+      "   |[Start]|",
+      "   +===+===+",
+      "       |",
+      "   < a >15 ?>",
+      "   Y/     \\N",
+      "   v       v",
+      "[ a=8  ] [ a+=5 ]",
+      "    \\     /",
+      "     \\   /",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=4, what is final a?",
+        "answer": "9"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8553418789617346867"
+    },
+    "id": "ascii_circuit_d2_59"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "In: [Start]",
+      "      |",
+      "    < y >12 ?> -1-> [ y=2  ]",
+      "      |0               |",
+      "      +----------------+",
+      "      |",
+      "Out:[End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=6, what is final y?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_60"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      " |",
+      " +-> <cnt>10 ?> -N-> [EndA]",
+      "       | Y",
+      "       +-> <cnt>13 ?> -N-> [EndB]",
+      "             | Y",
+      "             +-> [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=7, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_61"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[cnt=8 ]",
+      "   |",
+      "   |",
+      "[cnt+=9]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=8, what is final cnt?",
+        "answer": "17"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_62"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [S]",
+      "     |",
+      "  < y >10?>",
+      "  N/   \\Y",
+      "[EA]  < y >13?>",
+      "      N/   \\Y",
+      "    [EB]  [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=2, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_63"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--< b > 7 ?>----+",
+      "   |                |",
+      "   v                v",
+      "[ b*=8 ]         [ b=6  ]",
+      "   |                |",
+      "   +----------------+",
+      "           |",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=20, what is final b?",
+        "answer": "160"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "7278945141155087339"
+    },
+    "id": "ascii_circuit_d2_64"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "@@@ [Start] @@@",
+      "      |",
+      "   <val>5?>",
+      "   /     \\",
+      "[EndA]  <val>19?>",
+      "        /     \\",
+      "     [EndB] [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=9, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_65"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start] == [ y+=9 ] == [ y-=4 ] == [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=9, what is final y?",
+        "answer": "14"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_66"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      " N [Start] N",
+      "      |",
+      "   <val>10?>",
+      "   N/    \\Y",
+      "[EndA]  <val>14?>",
+      "        N/    \\Y",
+      "     [EndB] [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If val=7, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_67"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ x =3]",
+      "   |",
+      "   v <----+",
+      "[Attempt] |",
+      "   |      |",
+      "< x <6?>-Fail",
+      "   | Success",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d2_68"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]->[Check1]->[ b+=8 ]->[Check2]->[ b-=5 ]->[End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If b=3, what is final b?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_69"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< y >7?> --No--> [EndA]",
+      "   | Yes",
+      "   v",
+      "< y >16?> --Yes-> [EndC]",
+      "   | No",
+      "   v",
+      " [EndB]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=2, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_70"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "          [Start]",
+      "             |",
+      "          < x >7?>",
+      "         / Yes     \\ No",
+      "        v           v",
+      "     < x >16?>      [EndA]",
+      "    / Yes     \\ No",
+      "   v           v",
+      "[EndC]       [EndB]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If x=10, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_71"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< y > 8 ?> --No---------------+",
+      "   | Yes                      |",
+      "   v                          v",
+      "< y >16 ?> --No-> [EndB]    [EndA]",
+      "   | Yes",
+      "   v",
+      " [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=12, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_72"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "            [Start]",
+      "               |",
+      "          <res> 9 ?>",
+      "   +----Yes----+----No----+",
+      "   |                      |",
+      "   v                      v",
+      "[res*=4]                  [res-=5]",
+      "   |                      |",
+      "   +-----------+----------+",
+      "               |",
+      "             [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If res=3, what is final res?",
+        "answer": "-2"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8421163412597173198"
+    },
+    "id": "ascii_circuit_d2_73"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +-----+-----+",
+      "   |     |     |",
+      "(< 9 ?)(<20 ?)Else",
+      "   |     |     |",
+      "   v     v     v",
+      "[Case1] [Case2] [Case3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=23, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_74"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "  < b > 7 ?>",
+      " No /     \\ Yes",
+      "   v       v",
+      "[EndA]   < b >19 ?>",
+      "        No /     \\ Yes",
+      "          v       v",
+      "       [EndB]   [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If b=20, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_75"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      "    v",
+      " < y >19?>",
+      "Yes /     \\ No",
+      "   v       v",
+      "[ y-=4 ]   |",
+      "   |       |",
+      "   +---+---+",
+      "       |",
+      "       v",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=19, what is final y?",
+        "answer": "19"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_76"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start] -> [ x-=1 ]",
+      "               |",
+      "               v",
+      "           [ x+=6 ] -> [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=8, what is final x?",
+        "answer": "13"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_77"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "< z >8?> --No--> [EndA]",
+      "   | Yes",
+      "   |",
+      "   +-> < z >11?> --No--> [EndB]",
+      "          | Yes",
+      "          v",
+      "        [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If z=9, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_78"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--< a > 6 ?>-----+",
+      "   | No              | Yes",
+      "   v                 v",
+      "[EndA]         +--< a >15?>------+",
+      "               | No              | Yes",
+      "               v                 v",
+      "            [EndB]            [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=3, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_79"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   +--[Start]--+",
+      "   |           |",
+      "   | < z >10 ?>|",
+      "   | No/   \\Yes|",
+      "   v       v",
+      "[EndA]  < z >15 ?>",
+      "        No/   \\Yes",
+      "        v      v",
+      "     [EndB] [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If z=11, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_80"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [Start]",
+      "      |",
+      "   <val>9?>",
+      "   |      |",
+      "Process1 Process2",
+      "   |      |",
+      "[val-=5] [val+=5]",
+      "   |      |",
+      "   +--+---+",
+      "      |",
+      "    [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If val=22, what is final val?",
+        "answer": "17"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "7455428163029768859"
+    },
+    "id": "ascii_circuit_d2_81"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "|--[Start]--+",
+      "            |",
+      "            +--< z > 8 ?>--(No)--[EndA]",
+      "            |",
+      "            +--< z >20 ?>--(No)--[EndB]",
+      "            |",
+      "            +--(Yes)------------------[EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If z=19, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_82"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "  +--   <10 ? --> [C1]",
+      "  |",
+      "  +--   <15 ? --> [C2]",
+      "  |",
+      "  +- Else  -----> [C3]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If res=28, which Case?",
+        "answer": "Case3"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_83"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [Start]",
+      "       |",
+      "    < a >20?>",
+      "   Y/     \\N",
+      "   /       \\",
+      "[ a+=7 ]   [ a-=7 ]",
+      "   \\       /",
+      "    +--+--+",
+      "       |",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=14, what is final a?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-5824938039777034212"
+    },
+    "id": "ascii_circuit_d2_84"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "<cnt> 5 ?>-N->[EndA]",
+      "  |Y",
+      "  v",
+      "<cnt>15 ?>-N->[EndB]",
+      "  |Y",
+      "  v",
+      "[EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=17, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_85"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [S]",
+      "    |",
+      "< z > 7 ?>",
+      "  N/  \\Y",
+      "[EA] < z >15 ?>",
+      "      N/ \\Y",
+      "    [EB] [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If z=23, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_86"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[S]->< a > 8 ?>-N->[EA]",
+      "        |Y",
+      "        v",
+      "     < a >18 ?>-N->[EB]",
+      "        |Y",
+      "        v",
+      "      [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If a=2, which End?",
+        "answer": "EndA"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_87"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "##################",
+      "#    [Start]     #",
+      "#       |        #",
+      "#   < y >16 ?>   #",
+      "#   Y/     \\N    #",
+      "#[ y+=4 ][ y+=9 ]#",
+      "#    \\     /     #",
+      "#     [End]      #",
+      "##################"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If y=7, what is final y?",
+        "answer": "16"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "-8237647585057041134"
+    },
+    "id": "ascii_circuit_d2_88"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "     < a > 9 ?>",
+      "    / Yes   \\ No",
+      "[ a*=4 ]     \\",
+      "   |          |",
+      "   +----------+",
+      "        |",
+      "      [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=16, what is final a?",
+        "answer": "64"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_89"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "  |",
+      "  +-- <cnt>6?> --No--> [EndA]",
+      "  |",
+      "  +-- <cnt>16?> --No--> [EndB]",
+      "  |",
+      "  +-- Yes --> [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If cnt=11, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_90"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [Start]",
+      "       |",
+      "    < y >6?>",
+      "   /       \\",
+      "[EndA]    < y >12?>",
+      "          /       \\",
+      "       [EndB]    [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If y=13, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_91"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      " [Start]",
+      "   |",
+      "   v",
+      "[ x*=6 ]",
+      "   |",
+      "   v",
+      "[ x*=8 ]",
+      "   |",
+      "   v",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=0, what is final x?",
+        "answer": "0"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_92"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   [S]",
+      "    |",
+      "  < b ?>",
+      " <1 <2 El",
+      " v  v  v",
+      "[A][B][C]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If b=12, which Case?",
+        "answer": "Case2"
+      }
+    ],
+    "meta": {
+      "type": "switch"
+    },
+    "id": "ascii_circuit_d2_93"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "   +=======+",
+      "   |[Start]|",
+      "   +===+===+",
+      "       |",
+      "   < a >14 ?>",
+      "   Y/     \\N",
+      "   v       v",
+      "[ a+=4 ] [ a+=3 ]",
+      "    \\     /",
+      "     \\   /",
+      "     [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=22, what is final a?",
+        "answer": "26"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "8553418789617346867"
+    },
+    "id": "ascii_circuit_d2_94"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "In: [Start]",
+      "      |",
+      "    < a >12 ?> -1-> [ a*=3 ]",
+      "      |0               |",
+      "      +----------------+",
+      "      |",
+      "Out:[End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If a=0, what is final a?",
+        "answer": "0"
+      }
+    ],
+    "meta": {
+      "type": "bypass"
+    },
+    "id": "ascii_circuit_d2_95"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[cnt*=7]",
+      "   |",
+      "   |",
+      "[cnt-=6]",
+      "   |",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If cnt=1, what is final cnt?",
+        "answer": "1"
+      }
+    ],
+    "meta": {
+      "type": "cascade"
+    },
+    "id": "ascii_circuit_d2_96"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "    [S]",
+      "     |",
+      "  <res>9?>",
+      "  N/   \\Y",
+      "[EA]  <res>14?>",
+      "      N/   \\Y",
+      "    [EB]  [EC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If res=20, which End?",
+        "answer": "EndC"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_97"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "      [Start]",
+      "         |",
+      "   +--< x >16 ?>----+",
+      "   |                |",
+      "   v                v",
+      "[ x+=7 ]         [ x=6  ]",
+      "   |                |",
+      "   +----------------+",
+      "           |",
+      "         [End]"
+    ],
+    "questions": [
+      {
+        "type": "eval",
+        "question": "If x=18, what is final x?",
+        "answer": "25"
+      }
+    ],
+    "meta": {
+      "type": "diamond",
+      "template_id": "7278945141155087339"
+    },
+    "id": "ascii_circuit_d2_98"
+  },
+  {
+    "difficulty": 2,
+    "flowchart": [
+      "@@@ [Start] @@@",
+      "      |",
+      "   < x >10?>",
+      "   /     \\",
+      "[EndA]  < x >19?>",
+      "        /     \\",
+      "     [EndB] [EndC]"
+    ],
+    "questions": [
+      {
+        "type": "path",
+        "question": "If x=19, which End?",
+        "answer": "EndB"
+      }
+    ],
+    "meta": {
+      "type": "double_decision"
+    },
+    "id": "ascii_circuit_d2_99"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ i =0]",
+      "   |",
+      "   ↓",
+      "< i < 5 ?>------No------> [End]",
+      "   | Yes",
+      "   ↓",
+      " [ i +=1]",
+      "   |",
+      "   +----------←----------+"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of i?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "loop_while"
+    },
+    "id": "ascii_circuit_d3_0"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ x =3]",
+      "   |",
+      "   ↓ ←------------+",
+      " [ x +=1]         |",
+      "   |              |",
+      "< x <7?> --Yes----+",
+      "   | No",
+      "   ↓",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "7"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d3_1"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[cnt=4]",
+      "   |",
+      "   v",
+      "<cnt>0?> --No--> [End]",
+      "   | Yes          |",
+      "   v              |",
+      "[cnt-=1]          |",
+      "   |              |",
+      "   +--------------+"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "How many times does the loop run?",
+        "answer": "4"
+      }
+    ],
+    "meta": {
+      "type": "loop_count"
+    },
+    "id": "ascii_circuit_d3_2"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start] --> [ i =0]",
+      "                |",
+      "        +-------+",
+      "        |",
+      "        v",
+      "     < i <2?> --No--> [End]",
+      "        | Yes           ^",
+      "        v               |",
+      "     [ i +=1]           |",
+      "        |               |",
+      "        +---------------+"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of i?",
+        "answer": "2"
+      }
+    ],
+    "meta": {
+      "type": "loop_while"
+    },
+    "id": "ascii_circuit_d3_3"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ x =1]",
+      "   |",
+      "   v",
+      "   | <-------+",
+      "   v         |",
+      "[ x +=1]     |",
+      "   |         |",
+      "< x <4?> -Yes+",
+      "   | No",
+      "   v",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "4"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d3_4"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ z =0]",
+      "     |",
+      "     v <--------+",
+      "  < z <14 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ z +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_5"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start] -> [cnt=5]",
+      "               |",
+      "       +-------+",
+      "       |",
+      "       v",
+      "    <cnt>0?> --No--> [End]",
+      "       | Yes           |",
+      "       v               |",
+      "    [cnt-=1]           |",
+      "       |               |",
+      "       +---------------+"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "How many times does the loop run?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "loop_count"
+    },
+    "id": "ascii_circuit_d3_6"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ a =0]",
+      "   |",
+      "   +----> < a < 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [ a +=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_7"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [S]",
+      "  |",
+      "[ x =2]",
+      "  |",
+      "  v<-------+",
+      "[ x +=1]   |",
+      "  |        |",
+      "< x <6?>-Y-+",
+      "  |N",
+      " [E]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d3_8"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [ x =14 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "| x >0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [ x -=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_9"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [val=0]",
+      "     |",
+      "     v",
+      "+<val< 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [val+=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_10"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ x =1]",
+      "   |",
+      "   v <------------------+",
+      "   |                    |",
+      " [ x +=1]               |",
+      "   |                    |",
+      "   v                    |",
+      "< x <3?> ---Yes---------+",
+      "   |",
+      "   v",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "3"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d3_11"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ x =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < x < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ x +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_12"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[cnt=6]",
+      "   |",
+      "+->+--+",
+      "|     |",
+      "|  <cnt>0? --No-> [End]",
+      "|     | Yes",
+      "|     v",
+      "|  [cnt-=1]",
+      "|     |",
+      "+-----+"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "How many times does the loop run?",
+        "answer": "6"
+      }
+    ],
+    "meta": {
+      "type": "loop_count"
+    },
+    "id": "ascii_circuit_d3_13"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ i =0]-----> < i < 5?>-N->[ i +=1 ]",
+      "            ^         Y            |",
+      "            |         |            |",
+      "            +---------+          [End]"
+    ],
+    "questions": [
+      {
+        "type": "termination",
+        "question": "Does this program terminate?",
+        "answer": "No"
+      },
+      {
+        "type": "eval",
+        "question": "Final value of i?",
+        "answer": "Infinity"
+      }
+    ],
+    "meta": {
+      "type": "always_while"
+    },
+    "id": "ascii_circuit_d3_14"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+--[Start]--+",
+      "|           |",
+      "| [ i = 1]  |",
+      "+---->|     |",
+      "|     v     |",
+      "|  [ i +=1] |",
+      "|     |     |",
+      "| < i > 0?> |",
+      "|   /   \\   |",
+      "+--Yes   No-+",
+      "         |",
+      "       [End]"
+    ],
+    "questions": [
+      {
+        "type": "termination",
+        "question": "Does this program terminate?",
+        "answer": "No"
+      },
+      {
+        "type": "eval",
+        "question": "Final value of i?",
+        "answer": "Infinity"
+      }
+    ],
+    "meta": {
+      "type": "always_while"
+    },
+    "id": "ascii_circuit_d3_15"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ x =1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | < x >0? -N-> [E]",
+      "     |  |Y |",
+      "     +-  x -=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_16"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "     [Start]",
+      "        |",
+      "      [ i =0]",
+      "        |",
+      "        v",
+      "     < i <3?>",
+      "     /     \\",
+      "   Yes     No",
+      "   /         \\",
+      "[ i +=1]     [End]",
+      "   |",
+      "   ^",
+      "   |",
+      "   +"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of i?",
+        "answer": "3"
+      }
+    ],
+    "meta": {
+      "type": "loop_while"
+    },
+    "id": "ascii_circuit_d3_17"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [ y =0 ]",
+      "    |",
+      "+---v",
+      "^ y < 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[ y +=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_18"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+----------------+",
+      "| [Start]        |",
+      "|  |             |",
+      "| [ i =0]        |",
+      "|  v             |",
+      "+->< i <4?>      |",
+      "|  |Y      |N    |",
+      "| [ i +=1] +->[E]|",
+      "|  |             |",
+      "|  |             |",
+      "+--+-------------+"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of i?",
+        "answer": "4"
+      }
+    ],
+    "meta": {
+      "type": "loop_while"
+    },
+    "id": "ascii_circuit_d3_19"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[cnt=3]",
+      "   |",
+      "+->v--+",
+      "| <cnt>0? -N-> [End]",
+      "|  |Y ",
+      "| [cnt-=1]",
+      "+--+"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "How many times does the loop run?",
+        "answer": "3"
+      }
+    ],
+    "meta": {
+      "type": "loop_count"
+    },
+    "id": "ascii_circuit_d3_20"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ x =3]",
+      "   |",
+      "   ↓ ←------------+",
+      " [ x +=1]         |",
+      "   |              |",
+      "< x <5?> --Yes----+",
+      "   | No",
+      "   ↓",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d3_21"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      "[ x =2]",
+      "   |",
+      "   v",
+      "   | <-------+",
+      "   v         |",
+      "[ x +=1]     |",
+      "   |         |",
+      "< x <4?> -Yes+",
+      "   | No",
+      "   v",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "4"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d3_22"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ y =0]",
+      "     |",
+      "     v <--------+",
+      "  < y <11 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ y +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_23"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ z =0]",
+      "   |",
+      "   +----> < z < 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [ z +=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_24"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [ x = 9 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "| x >0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [ x -=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_25"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [val=0]",
+      "     |",
+      "     v",
+      "+<val< 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [val+=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_26"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ x =2]",
+      "   |",
+      "   v <------------------+",
+      "   |                    |",
+      " [ x +=1]               |",
+      "   |                    |",
+      "   v                    |",
+      "< x <5?> ---Yes---------+",
+      "   |",
+      "   v",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "loop",
+        "question": "Final value of x?",
+        "answer": "5"
+      }
+    ],
+    "meta": {
+      "type": "loop_dowhile"
+    },
+    "id": "ascii_circuit_d3_27"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ y =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < y < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ y +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_28"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ i =0]-----> < i < 5?>-N->[ i +=1 ]",
+      "            ^         Y            |",
+      "            |         |            |",
+      "            +---------+          [End]"
+    ],
+    "questions": [
+      {
+        "type": "termination",
+        "question": "Does this program terminate?",
+        "answer": "No"
+      },
+      {
+        "type": "eval",
+        "question": "Final value of i?",
+        "answer": "Infinity"
+      }
+    ],
+    "meta": {
+      "type": "always_while"
+    },
+    "id": "ascii_circuit_d3_29"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ y =1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | < y >0? -N-> [E]",
+      "     |  |Y |",
+      "     +-  y -=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_30"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [ b =0 ]",
+      "    |",
+      "+---v",
+      "^ b < 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[ b +=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_31"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ x =0]",
+      "     |",
+      "     v <--------+",
+      "  < x <17 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ x +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_32"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ z =0]",
+      "   |",
+      "   +----> < z < 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [ z +=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_33"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [val=10 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "|val>0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [val-=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_34"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [res=0]",
+      "     |",
+      "     v",
+      "+<res< 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [res+=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_35"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ z =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < z < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ z +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_36"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+--[Start]--+",
+      "|           |",
+      "| [ i = 1]  |",
+      "+---->|     |",
+      "|     v     |",
+      "|  [ i +=1] |",
+      "|     |     |",
+      "| < i > 0?> |",
+      "|   /   \\   |",
+      "+--Yes   No-+",
+      "         |",
+      "       [End]"
+    ],
+    "questions": [
+      {
+        "type": "termination",
+        "question": "Does this program terminate?",
+        "answer": "No"
+      },
+      {
+        "type": "eval",
+        "question": "Final value of i?",
+        "answer": "Infinity"
+      }
+    ],
+    "meta": {
+      "type": "always_while"
+    },
+    "id": "ascii_circuit_d3_37"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[cnt=1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | <cnt>0? -N-> [E]",
+      "     |  |Y |",
+      "     +- cnt-=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_38"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [ a =0 ]",
+      "    |",
+      "+---v",
+      "^ a < 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[ a +=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_39"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ b =0]",
+      "     |",
+      "     v <--------+",
+      "  < b < 6 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ b +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_40"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ y =0]",
+      "   |",
+      "   +----> < y < 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [ y +=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_41"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [ x = 6 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "| x >0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [ x -=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_42"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ b =0]",
+      "     |",
+      "     v",
+      "+< b < 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [ b +=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_43"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ a =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < a < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ a +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_44"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ b =1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | < b >0? -N-> [E]",
+      "     |  |Y |",
+      "     +-  b -=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_45"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [res=0 ]",
+      "    |",
+      "+---v",
+      "^res< 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[res+=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_46"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [res=0]",
+      "     |",
+      "     v <--------+",
+      "  <res< 6 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[res+=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_47"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ z =0]",
+      "   |",
+      "   +----> < z < 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [ z +=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_48"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [ y =12 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "| y >0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [ y -=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_49"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [res=0]",
+      "     |",
+      "     v",
+      "+<res< 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [res+=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_50"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [val=0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| <val< 10?>",
+      "|  | Y",
+      "|  v",
+      "| [val+=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_51"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ i =0]-----> < i < 5?>-N->[ i +=1 ]",
+      "            ^         Y            |",
+      "            |         |            |",
+      "            +---------+          [End]"
+    ],
+    "questions": [
+      {
+        "type": "termination",
+        "question": "Does this program terminate?",
+        "answer": "No"
+      },
+      {
+        "type": "eval",
+        "question": "Final value of i?",
+        "answer": "Infinity"
+      }
+    ],
+    "meta": {
+      "type": "always_while"
+    },
+    "id": "ascii_circuit_d3_52"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[val=1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | <val>0? -N-> [E]",
+      "     |  |Y |",
+      "     +- val-=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_53"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [ x =0 ]",
+      "    |",
+      "+---v",
+      "^ x < 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[ x +=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_54"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ x =0]",
+      "     |",
+      "     v <--------+",
+      "  < x <12 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ x +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_55"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ b =0]",
+      "   |",
+      "   +----> < b < 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [ b +=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_56"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [ z =14 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "| z >0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [ z -=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_57"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ x =0]",
+      "     |",
+      "     v",
+      "+< x < 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [ x +=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_58"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ z =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < z < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ z +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_59"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ y =1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | < y >0? -N-> [E]",
+      "     |  |Y |",
+      "     +-  y -=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_60"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [val=0 ]",
+      "    |",
+      "+---v",
+      "^val< 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[val+=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_61"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ y =0]",
+      "     |",
+      "     v <--------+",
+      "  < y <17 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ y +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_62"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [val=0]",
+      "   |",
+      "   +----> <val< 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [val+=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_63"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [res=10 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "|res>0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [res-=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_64"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [val=0]",
+      "     |",
+      "     v",
+      "+<val< 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [val+=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_65"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ a =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < a < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ a +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_66"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ z =1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | < z >0? -N-> [E]",
+      "     |  |Y |",
+      "     +-  z -=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_67"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [val=0 ]",
+      "    |",
+      "+---v",
+      "^val< 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[val+=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_68"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ a =0]",
+      "     |",
+      "     v <--------+",
+      "  < a <16 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ a +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_69"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ z =0]",
+      "   |",
+      "   +----> < z < 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [ z +=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_70"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [cnt=10 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "|cnt>0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [cnt-=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_71"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ z =0]",
+      "     |",
+      "     v",
+      "+< z < 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [ z +=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_72"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ y =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < y < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ y +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_73"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ a =1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | < a >0? -N-> [E]",
+      "     |  |Y |",
+      "     +-  a -=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_74"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [ a =0 ]",
+      "    |",
+      "+---v",
+      "^ a < 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[ a +=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_75"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ a =0]",
+      "     |",
+      "     v <--------+",
+      "  < a <16 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ a +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_76"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ b =0]",
+      "   |",
+      "   +----> < b < 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [ b +=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_77"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [ y =10 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "| y >0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [ y -=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_78"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ b =0]",
+      "     |",
+      "     v",
+      "+< b < 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [ b +=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_79"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ b =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < b < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ b +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_80"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[res=1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | <res>0? -N-> [E]",
+      "     |  |Y |",
+      "     +- res-=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_81"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [ y =0 ]",
+      "    |",
+      "+---v",
+      "^ y < 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[ y +=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_82"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ x =0]",
+      "     |",
+      "     v <--------+",
+      "  < x < 8 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ x +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_83"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [cnt=0]",
+      "   |",
+      "   +----> <cnt< 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [cnt+=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_84"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [res=15 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "|res>0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [res-=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_85"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ a =0]",
+      "     |",
+      "     v",
+      "+< a < 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [ a +=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_86"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [ z =0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| < z < 10?>",
+      "|  | Y",
+      "|  v",
+      "| [ z +=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_87"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ x =1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | < x >0? -N-> [E]",
+      "     |  |Y |",
+      "     +-  x -=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_88"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [res=0 ]",
+      "    |",
+      "+---v",
+      "^res< 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[res+=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_89"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [ y =0]",
+      "     |",
+      "     v <--------+",
+      "  < y <17 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[ y +=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_90"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [val=0]",
+      "   |",
+      "   +----> <val< 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [val+=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_91"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [res=12 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "|res>0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [res-=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_92"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [val=0]",
+      "     |",
+      "     v",
+      "+<val< 0 ?> + --N-> [End]",
+      "|    | Y    |",
+      "|    v      |",
+      "| [val+=1]  |",
+      "|    |      |",
+      "^----+------^"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_93"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [res=0]",
+      "   |",
+      "   v",
+      "+--+",
+      "| <res< 10?>",
+      "|  | Y",
+      "|  v",
+      "| [res+=1]",
+      "|  |",
+      "+--^",
+      "   | No",
+      " [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_94"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[S]->[ x =1]",
+      "        |",
+      "        v",
+      "     +->+<-+",
+      "     |  |  |",
+      "     | < x >0? -N-> [E]",
+      "     |  |Y |",
+      "     +-  x -=1"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_95"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "+---------+",
+      "| [Start] |",
+      "+---+-----+",
+      "    |",
+      "  [ y =0 ]",
+      "    |",
+      "+---v",
+      "^ y < 5?+--N-> [End]",
+      "|   Y   v",
+      "|   v   |",
+      "[ y +=1]|",
+      "+---+---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_96"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "  [Start]",
+      "     |",
+      "   [cnt=0]",
+      "     |",
+      "     v <--------+",
+      "  <cnt<14 ?> ---+",
+      "     | Yes      | No",
+      "     v          |",
+      "[cnt+=1]        |",
+      "     |          |",
+      "     +----------+",
+      "                |",
+      "                v",
+      "              [End]"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_97"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      "[Start]",
+      "   |",
+      " [val=0]",
+      "   |",
+      "   +----> <val< 0  ?> ----No------> [End]",
+      "              | Yes         |",
+      "              v             |",
+      "            [val+=1]        |",
+      "              |             V",
+      "              +-------------+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_98"
+  },
+  {
+    "difficulty": 3,
+    "flowchart": [
+      " [Start]",
+      "    |",
+      " [ x =15 ]",
+      "    |",
+      "    v",
+      " /-----\\",
+      "| x >0?| --No-> [End]",
+      " \\--|--/",
+      "    | Yes",
+      " [ x -=1]",
+      "    |",
+      "    ↑",
+      "    |",
+      " ---+"
+    ],
+    "questions": [
+      {
+        "type": "validity",
+        "question": "Is this flowchart valid?",
+        "answer": "No"
+      },
+      {
+        "type": "validity",
+        "question": "Why is this flowchart invalid?",
+        "answer": "Structural Error"
+      }
+    ],
+    "meta": {
+      "type": "error",
+      "reason": "Structural Error"
+    },
+    "id": "ascii_circuit_d3_99"
+  }
+]

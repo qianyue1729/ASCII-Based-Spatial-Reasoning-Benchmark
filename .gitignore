@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data (optional - uncomment if you don't want to commit generated data)
+# data/
+# data-enhanced/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Font files (users should add their own)
+fonts/*.ttf
+fonts/*.otf
+!fonts/.gitkeep
+
+# Results and outputs
+results/
+output/

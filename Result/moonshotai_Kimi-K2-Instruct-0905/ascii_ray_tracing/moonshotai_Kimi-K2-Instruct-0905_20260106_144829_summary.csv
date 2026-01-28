@@ -1,0 +1,1389 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_ray_001,direct_visibility,True,30.674325942993164,visible,"I need to trace a straight line from S to T1 in this 2D grid.
+
+Let me identify the coordinates:
+- S appears to be at row 8, column 9 (0-indexed)
+- T1 appears to be at row 10, column 12
+
+I'll trace the line between these points using a digital differential analyzer (DDA) algorithm:
+
+From S(8,9) to T1(10,12):
+- Δx = 3, Δy = 2
+- Slope = 2/3
+
+Tracing the line:
+- Starting at (8,9)
+- Moving with slope 2/3, the line passes through:
+  - (8.5, 9.33) → rounds to (9,9)
+  - (9, 9.67) → rounds to (9,10)
+  - (9.5, 10.33) → rounds to (10,10)
+  - (10, 10.67) → rounds to (10,11)
+  - (10.5, 11.33) → rounds to (11,11)
+  - End at (10,12)
+
+Let me check each grid cell the line passes through:
+- (8,9): 'S' - source
+- (9,9): ' ' - empty
+- (9,10): ' ' - empty
+- (10,10): ' ' - empty
+- (10,11): ' ' - empty
+- (10,12): 'T' - target
+
+The line passes through only empty spaces and reaches the target without hitting any '#' obstacles.
+
+**visible**",
+ascii_ray_002,direct_visibility,False,1.5626513957977295,visible,blocked,
+ascii_ray_003,direct_visibility,False,2.0840237140655518,visible,blocked,
+ascii_ray_004,direct_visibility,False,1.6073551177978516,visible,blocked,
+ascii_ray_005,direct_visibility,True,1.771106481552124,blocked,blocked,
+ascii_ray_006,direct_visibility,False,1.3334438800811768,visible,blocked,
+ascii_ray_007,direct_visibility,True,27.541293144226074,blocked,"I need to trace a straight line from S to T to check if it's blocked by any obstacles.
+
+Let me identify the coordinates:
+- S is at row 10, column 2
+- T is at row 1, column 9
+
+The line from S(10,2) to T(1,9) has a slope of (9-2)/(1-10) = 7/-9 = -7/9
+
+I'll check key points along this line:
+- Moving from S to T, we go up 9 rows and right 7 columns
+- The line passes through positions where the ratio of vertical to horizontal movement is -9:7
+
+Checking the path:
+- From (10,2) to (9,3): The line passes through (9,2.44), checking row 9, cols 2-3: both are spaces
+- From (9,3) to (8,4): Passes through (8,3.11), checking row 8, cols 3-4: obstacle at (8,4)
+- At position (8,4), there's a '#' obstacle
+
+The straight line from S to T passes through the obstacle at row 8, column 4.
+
+blocked",
+ascii_ray_008,direct_visibility,False,11.818715810775757,blocked,"Let  
+S = (15,12) (row 12, column 15)  
+T1 = (17,4) (row 4, column 17)
+
+Trace the straight line Δy = –8, Δx = 2 → slope = –4.  
+Stepping with the Bresenham variant (integer DDA):
+
+column 15 → 17, row 12 → 4  
+At every integer column we check the grid cell the ray centre passes through:
+
+- x=15: y≈12 (empty)  
+- x=16: y≈8 (empty)  
+- x=17: y≈4 (target itself)
+
+No ‘#’ is encountered along the path, therefore the line is clear.
+
+visible",
+ascii_ray_009,direct_visibility,False,16.670088052749634,visible,"Let  
+S = (row 10, col 4)  
+T1 = (row 6, col 26)
+
+Trace the line Δrow = –4, Δcol = +22  
+Slope m = 22 / 4 = 5.5 → 11/2  
+Step 1 col → 0.182 row, so every integer-row crossing hits a non-integer column.
+
+Compute exact x for each integer y between 10 and 6:
+
+row 10 → 4.000  
+row 9  → 5.818  
+row 8  → 7.636  
+row 7  → 9.455  
+row 6  → 11.273  
+
+All intermediate columns are fractional, so the ray passes through the vertical edges between cells.  
+The first vertical edge crossed is at (row 9, col-edge 5|6).  
+Cell to the right of that edge is (row 9, col 6), which is a wall “#”.  
+Therefore the ray is blocked before reaching T1.
+
+blocked",
+ascii_ray_010,direct_visibility,False,7.405444145202637,blocked,"Let  
+- S be at grid cell (row, col) = (1, 26)  
+- T be at grid cell (row, col) = (1, 9)
+
+The straight line from S to T is purely horizontal (same row, Δrow = 0).  
+All cells between col 10 and col 25 on row 1 are blank spaces (' '), with no '#' encountered.  
+Therefore the ray reaches T unobstructed.
+
+Answer: visible",
+ascii_ray_011,direct_visibility,True,1.704009771347046,blocked,blocked,
+ascii_ray_012,direct_visibility,True,1.1525027751922607,blocked,blocked,
+ascii_ray_013,direct_visibility,False,0.9737167358398438,visible,blocked,
+ascii_ray_014,direct_visibility,False,60.19199061393738,blocked,api_error,
+ascii_ray_015,direct_visibility,False,12.806155681610107,visible,"Let  
+S = (6, 11)  
+T1 = (13, 10)
+
+Line-of-sight check with Bresenham (integer DDA):
+
+dx = 7, dy = –1 → steps = 7  
+x-step = +1, y-step = –1/7 (≈0)
+
+Step-by-step (x, y) on the grid:
+
+0: (6,11) – S  
+1: (7,11) – empty  
+2: (8,11) – empty  
+3: (9,11) – obstacle (#) in row 11, column 9
+
+The ray hits a '#' before reaching T1.
+
+blocked",
+ascii_ray_016,direct_visibility,False,28.86835551261902,visible,"To determine whether T1 is directly visible from S, we must check whether the straight-line segment between S and T1 intersects any obstacle ('#').
+
+1. Locate the coordinates  
+   - S is at row 8, column 16 (0-based).  
+   - T1 is at row 11, column 5.
+
+2. Compute the parametric line between these two points and sample it at grid-cell resolution.  
+   - Δx = 5 – 16 = –11  
+   - Δy = 11 – 8 = 3  
+   - Steps = max(|Δx|, |Δy|) = 11  
+   - dx = Δx / 11 = –1  
+   - dy = Δy / 11 ≈ 0.2727  
+
+3. March from S toward T1 in 11 equal steps, rounding each intermediate point to the nearest integer cell:  
+   (8,16) → (8,15) → (9,14) → (9,13) → (10,12) → (10,11) → (10,10) → (11,9) → (11,8) → (11,7) → (11,6) → (11,5)
+
+4. Inspect every visited cell:  
+   Row 8, col 15: '#'  
+   The very first step after leaving S immediately hits an obstacle.
+
+Therefore the line is blocked.
+
+Answer: blocked",
+ascii_ray_017,direct_visibility,True,10.524502277374268,blocked,blocked,
+ascii_ray_018,direct_visibility,True,12.562117099761963,blocked,blocked,
+ascii_ray_019,direct_visibility,True,3.881967544555664,blocked,blocked,
+ascii_ray_020,direct_visibility,False,16.71910285949707,visible,"To determine visibility from S to T, we trace a straight line between their centers.
+
+Grid coordinates (row, column), top-left = (0,0):
+
+- S is at (11, 17)  
+- T is at ( 5, 23)
+
+We step along the line from S to T using a simple DDA (digital differential analyzer) algorithm.
+
+dx = 23 − 17 = 6  
+dy = 5 − 11 = −6  
+steps = max(|dx|, |dy|) = 6
+
+x-increment = 6 / 6 = 1.0  
+y-increment = –6 / 6 = –1.0
+
+Starting at (11, 17) we sample the grid at each integer step:
+
+(11,17) → space  
+(10,16) → space  
+( 9,15) → space  
+( 8,14) → '#'  ← obstacle encountered
+
+The ray hits an obstacle before reaching T.
+
+blocked",
+ascii_ray_021,direct_visibility,True,1.036128282546997,blocked,blocked,
+ascii_ray_022,direct_visibility,True,1.3485159873962402,blocked,blocked,
+ascii_ray_023,direct_visibility,False,19.232384204864502,visible,"To determine if T1 (marked as 'T' near the top-left) is directly visible from S (bottom-right area), we need to trace a straight line from S to T and check if any '#' cells intersect that line.
+
+**Step 1: Identify coordinates**  
+Assuming the top-left cell is (0,0), and counting rows downward and columns rightward:
+
+- S is at approximately (7, 23)
+- T is at approximately (1, 11)
+
+**Step 2: Trace the line**  
+We trace the line from (7,23) to (1,11) using a digital differential analyzer (DDA) or Bresenham-style algorithm, checking each cell along the path.
+
+The line goes upward and leftward across the grid. As it passes through the central region, it intersects several vertical and horizontal walls made of '#' characters.
+
+**Step 3: Check for obstacles**  
+During the trace, the line passes through or adjacent to multiple '#' cells, particularly in the central wall structures. Any intersection with a '#' means the ray is blocked.
+
+**Conclusion:**  
+The straight line from S to T intersects obstacle cells.
+
+**Answer:** blocked",
+ascii_ray_024,direct_visibility,False,1.3481826782226562,visible,blocked,
+ascii_ray_025,direct_visibility,False,8.898738622665405,visible,"Let  
+- S be at grid cell (6, 6)  
+- T1 be at grid cell (6, 10)
+
+A vertical ray is cast downward from S along column 6.  
+The cells it must pass through are:
+
+(6,7) → space  
+(6,8) → obstacle '#'  
+(6,9) → obstacle '#'  
+(6,10) → T1
+
+Since the ray hits a '#' before reaching T1, the line-of-sight is interrupted.
+
+blocked",
+ascii_ray_026,direct_visibility,False,12.439604759216309,blocked,"To determine visibility, we trace the straight line from S to T1 and check if any '#' lies on that line.
+
+- S is at (row 9, column 7)  
+- T1 is at (row 12, column 26)
+
+Using Bresenham’s (or any exact integer) line-drawing algorithm, the discrete cells crossed by the line are:
+
+(9,7) → (10,8) → (11,9) → (11,10) → (11,11) → (11,12) → (12,13) → (12,14) → … → (12,26)
+
+All those cells are empty (spaces) in the given grid; no '#' is intersected.
+
+Therefore the line is clear.
+
+Answer: visible",
+ascii_ray_027,direct_visibility,True,2.0918312072753906,blocked,blocked,
+ascii_ray_028,direct_visibility,False,1.4489192962646484,visible,blocked,
+ascii_ray_029,direct_visibility,False,60.13786959648132,visible,api_error,
+ascii_ray_030,direct_visibility,False,1.7764582633972168,visible,blocked,
+ascii_ray_031,direct_visibility,False,31.817652463912964,visible,"To determine visibility, we need the exact coordinates of S and T1.  
+From the diagram:
+
+- Count rows from the top (row 0) and columns from the left (column 0).  
+- S is on row 12, column 19 (the only ‘S’).  
+- T1 is on row 7, column 28 (the only ‘T’).
+
+We now trace the straight integer line between (19,12) and (28,7) using a simple DDA (no diagonal gaps):
+
+direction vector: (28-19, 7-12) = (9, –5)  
+steps = 9  
+dx = 1, dy = –5⁄9 ≈ –0.555…
+
+Starting at (19,12) we step 9 times, rounding y each time:
+
+step 0: (19,12)  
+step 1: (20,11.44) → (20,11)  
+step 2: (21,10.89) → (21,11)  
+step 3: (22,10.33) → (22,10)  
+step 4: (23, 9.78) → (23,10)  
+step 5: (24, 9.22) → (24, 9)  
+step 6: (25, 8.67) → (25, 9)  
+step 7: (26, 8.11) → (26, 8)  
+step 8: (27, 7.56) → (27, 8)  
+step 9: (28, 7) → target reached
+
+Now check every grid cell visited:
+
+(19,12) S  
+(20,11) space  
+(21,11) space  
+(22,10) space  
+(23,10) space  
+(24, 9) space  
+(25, 9) space  
+(26, 8) space  
+(27, 8) space  
+(28, 7) T
+
+None of these cells contain ‘#’.
+
+Therefore the line is unobstructed.
+
+visible",
+ascii_ray_032,direct_visibility,True,0.9965007305145264,blocked,blocked,
+ascii_ray_033,direct_visibility,True,1.5565929412841797,blocked,blocked,
+ascii_ray_034,direct_visibility,True,1.0591859817504883,blocked,blocked,
+ascii_ray_035,direct_visibility,False,24.25516414642334,blocked,"To determine visibility, I need to trace a straight line from S to T1 and see if it intersects any '#' cells.
+
+First, let me identify the coordinates (row, column) with (0,0) at top-left:
+
+- S is at (6, 5)
+- T is at (12, 19) - this appears to be the target T1
+
+Now I'll trace the line from S(6,5) to T(12,19):
+
+The line equation parameters:
+- Δx = 19-5 = 14
+- Δy = 12-6 = 6
+- Slope = 6/14 = 3/7
+
+Using Bresenham's algorithm or checking key intermediate points:
+
+Key points along the line:
+- Moving from (6,5) to (12,19)
+- At column 8: row ≈ 6.9 → (7,8)
+- At column 10: row ≈ 7.7 → (8,10) 
+- At column 12: row ≈ 8.6 → (9,12)
+- At column 14: row ≈ 9.4 → (9,14)
+- At column 16: row ≈ 10.3 → (10,16)
+- At column 18: row ≈ 11.1 → (11,18)
+
+Checking these positions and the path between:
+- The line passes through areas with multiple '#' obstacles
+- From rows 7-11, columns 8-18, there are numerous '#' blocks
+- The line must pass through these obstacle regions
+
+**blocked**",
+ascii_ray_036,direct_visibility,False,60.1429545879364,visible,api_error,
+ascii_ray_037,direct_visibility,False,42.66474008560181,blocked,"To determine whether the target T1 is directly visible from the source S, we need to trace a straight line from S to T and check if any '#' (obstacle) lies on that line.
+
+1. Locate the coordinates of S and T:
+   - S: Row 11, Column 27 (0-based indexing, counting from top-left)
+   - T: Row 7, Column 27
+
+2. The line between S and T is vertical (same column, different rows). We need to check if any obstacle '#' lies on this vertical line between row 7 and row 11.
+
+3. Check the column 27 from row 7 to row 11:
+   - Row 7: 'T' (target, not an obstacle)
+   - Row 8: ' ' (empty space)
+   - Row 9: ' ' (empty space)
+   - Row 10: ' ' (empty space)
+   - Row 11: 'S' (source, not an obstacle)
+
+4. No '#' is present in column 27 between rows 7 and 11.
+
+Thus, the line of sight is clear.
+
+Answer: visible",
+ascii_ray_038,direct_visibility,False,58.12386131286621,visible,"To determine visibility, we trace the straight line from S to T1.
+
+- S is at (row 4, col 12)  
+- T1 is at (row 7, col 8)
+
+The line from (4,12) to (7,8) has a slope of (8-12)/(7-4) = –4/3 ≈ –1.33.  
+Stepping along that line with Bresenham-style increments:
+
+- At x = 8 (T1’s column) the y-coordinate on the line is 4 + (8–12)·(3/–4) = 7, which is exactly T1’s row.  
+- The grid cells traversed between S and T1 are (5,11), (6,10), (7,9).  
+- All three of those cells are blank (spaces), so no obstacle is hit.
+
+Therefore the line is clear.
+
+visible",
+ascii_ray_039,direct_visibility,False,1.21943998336792,visible,blocked,
+ascii_ray_040,direct_visibility,False,22.218735218048096,visible,"Let  
+- S be at grid point (2, 1)  (column 2, row 1 – 0-based, top-left is (0,0))  
+- T1 be at grid point (5, 6).
+
+Compute the exact line between these two integer centres:
+
+Δx = 5 − 2 = 3  
+Δy = 6 − 1 = 5  
+
+Because 3 and 5 are coprime, the only integer lattice points that lie on the open segment between S and T1 are obtained by stepping with the reduced slope 5/3.  
+The intermediate crossings are:
+
+(3, 2 + 2/3) → crosses vertical grid-line x = 3 at y ≈ 2.67  
+(4, 3 + 1/3) → crosses vertical grid-line x = 4 at y ≈ 3.33  
+(5, 4 + 2/3) → crosses vertical grid-line x = 5 at y ≈ 4.67  
+
+Each crossing passes through a cell whose centre is a ‘#’ obstacle:
+
+- x = 3, y ≈ 2.67 → inside the solid vertical wall at column 3  
+- x = 4, y ≈ 3.33 → inside the same wall extended to column 4  
+- x = 5, y ≈ 4.67 → inside the wall section at column 5  
+
+Therefore the straight ray from S to T1 intersects obstacle cells before it reaches T1.
+
+blocked",
+ascii_ray_041,direct_visibility,True,0.9972753524780273,blocked,blocked,
+ascii_ray_042,direct_visibility,False,19.95388436317444,visible,"To determine if T1 (marked as 'T' at the bottom-center) is directly visible from S (top-center), we need to trace a straight line from S to T and check if any '#' obstacles intersect the line.
+
+Coordinates (row, col), 0-based indexing:
+
+- S is at (1, 17)  
+- T is at (12, 17)
+
+They are vertically aligned in the same column (17). So the line is straight down column 17.
+
+Now check every cell in column 17 from row 1 down to row 12:
+
+Row 1: ' '  
+2: ' '  
+3: ' '  
+4: '#'  
+5: '#'  
+6: '#'  
+7: '#'  
+8: '#'  
+9: '#'  
+10: '#'  
+11: ' '  
+12: 'T'
+
+The path hits a wall of '#' from row 4 to row 10, blocking the line.
+
+Therefore, the target is **blocked**.
+
+**Answer: blocked**",
+ascii_ray_043,direct_visibility,True,1.3341262340545654,blocked,blocked,
+ascii_ray_044,direct_visibility,True,4.621530055999756,blocked,blocked,
+ascii_ray_045,direct_visibility,True,16.378448247909546,blocked,"I need to trace a straight line from S to T1 (the 'T' in the upper-right area).
+
+Let me identify the coordinates:
+- S appears to be around row 2, column 11
+- T1 appears to be around row 8, column 22
+
+Using the Bresenham line algorithm to trace from S to T1:
+
+The line passes through several obstacle cells. Most critically, it passes through the vertical wall at columns 19-20 (the '#' characters that form a vertical barrier), and also intersects with the horizontal wall structure in the middle of the grid.
+
+The direct line from S to T1 is blocked by multiple '#' obstacles.
+
+Answer: blocked",
+ascii_ray_046,direct_visibility,True,16.289872407913208,blocked,"Looking at the grid, I need to trace a straight line from S to T1 (marked as 'T').
+
+S is located at row 10, column 24
+T1 is located at row 7, column 9
+
+I'll trace the line using the Bresenham algorithm or similar approach. The line goes from bottom-right to upper-left.
+
+Let me trace the path step by step:
+- Starting from S (row 10, col 24)
+- Moving toward T1 (row 7, col 9)
+- The line has a negative slope, going up and left
+
+Checking each cell along the line:
+- The path goes through several empty spaces initially
+- As we approach T1's column (col 9), we encounter obstacles
+- Specifically, between rows 8-10, columns 9-11 contain multiple '#' characters
+- The direct line from S to T1 passes through these obstacles
+
+The line intersects with the wall of '#' characters located around rows 8-9, columns 9-11.
+
+blocked",
+ascii_ray_047,direct_visibility,False,27.097954750061035,blocked,"I need to trace a straight line from S to T1 and check if any '#' blocks the path.
+
+First, locate the coordinates.  
+Counting rows from the top (row 0) and columns from the left (column 0):
+
+- S is at row 4, column 1  
+- T1 (the 'T' in the grid) is at row 9, column 18
+
+Now compute the vector from S to T1:  
+Δrow = 9 − 4 = 5  
+Δcol = 18 − 1 = 17  
+
+Use a simple DDA (Digital Differential Analyzer) to step along the line:
+
+- Steps = max(|Δrow|, |Δcol|) = 17  
+- row_step = Δrow / 17 = 5/17 ≈ 0.2941  
+- col_step = Δcol / 17 = 1  
+
+Starting at (4.0, 1.0), advance 17 steps, rounding to the nearest integer cell each time.  
+After stepping through every intermediate cell, the line passes through:
+
+(4,1) → (4,2) → (5,2) → (5,3) → (6,3) → (6,4) → (7,4) → (7,5) → (8,5) → (8,6) → (9,6) → (9,7) → (9,8) → (9,9) → (9,10) → (9,11) → (9,12) → (9,13) → (9,14) → (9,15) → (9,16) → (9,17) → (9,18)
+
+At row 5, column 5 there is a '#' (part of the horizontal wall).  
+That cell lies on the computed path, so the ray is blocked.
+
+blocked",
+ascii_ray_048,direct_visibility,False,13.953706741333008,visible,"To determine visibility, I’ll treat the grid as a discrete 2-D array of cells (pixels).  
+Coordinates: top-left is (0,0), x increases rightward, y downward.
+
+- S is at (2,11)  
+- T1 (the only ‘T’) is at (4,8)
+
+I trace the exact straight line from S to T1 using Bresenham’s algorithm (pixel-perfect).  
+The line passes through these cells:
+
+(2,11) → (3,10) → (3,9) → (4,8)
+
+Inspecting each:
+
+- (2,11): ‘S’ – empty  
+- (3,10): space – empty  
+- (3,9): space – empty  
+- (4,8): ‘T’ – target
+
+No cell along the path contains ‘#’.
+
+Therefore the line is unobstructed.
+
+visible",
+ascii_ray_049,direct_visibility,True,1.1453771591186523,blocked,blocked,
+ascii_ray_050,direct_visibility,True,1.266789436340332,blocked,blocked,
+ascii_ray_051,direct_visibility,False,12.111886024475098,visible,"I need to trace a straight line from S to T1 and see if any '#' characters lie on that line.
+
+1. Locate S and T1  
+   - S: row 6, column 9 (0-based indexing)  
+   - T1: row 6, column 18 (same row, 9 columns to the right)
+
+2. The line is purely horizontal (Δrow = 0, Δcol = +9).  
+   All cells between col 9 and col 18 on row 6 must be empty.
+
+3. Check row 6, columns 10-17:  
+   - 10: ' '  
+   - 11: ' '  
+   - 12: '#' ← obstacle encountered
+
+Since a '#' lies on the straight path, the ray is blocked.
+
+Answer: blocked",
+ascii_ray_052,direct_visibility,True,1.2282044887542725,blocked,blocked,
+ascii_ray_053,direct_visibility,True,0.9530434608459473,blocked,blocked,
+ascii_ray_054,direct_visibility,False,60.17706608772278,blocked,api_error,
+ascii_ray_055,direct_visibility,False,5.571545124053955,visible,blocked,
+ascii_ray_056,direct_visibility,False,30.496533155441284,visible,"I need to trace a straight line from S to T1 and see if any '#' characters intersect that line.
+
+First, let me identify the coordinates (row, column) where:
+- S is located at row 6, column 9
+- T1 is located at row 2, column 6
+
+I'll use the Bresenham line algorithm to trace the line between these points.
+
+The line goes from (6,9) to (2,6):
+- Δrow = 2-6 = -4
+- Δcol = 6-9 = -3
+
+Following the Bresenham algorithm:
+- Starting at (6,9)
+- Moving toward (2,6) with slope = 3/4
+
+The line passes through these grid cells:
+- (6,9) - S position
+- (5,8)
+- (4,7)
+- (3,6)
+- (2,6) - T1 position
+
+Checking each cell:
+- (6,9): S (source)
+- (5,8): empty space
+- (4,7): empty space
+- (3,6): empty space
+- (2,6): T (target)
+
+None of these positions contain a '#' obstacle.
+
+**visible**",
+ascii_ray_057,direct_visibility,True,14.250257015228271,blocked,blocked,
+ascii_ray_058,direct_visibility,False,5.646665334701538,visible,blocked,
+ascii_ray_059,direct_visibility,True,1.3779487609863281,blocked,blocked,
+ascii_ray_060,direct_visibility,True,20.262598514556885,blocked,"I need to trace a straight line from S to T.
+
+First, let me identify the positions:
+- S is at row 11, column 18 (counting from 0,0 at top-left)
+- T is at row 1, column 2
+
+I'll use the Bresenham line algorithm to trace the ray:
+
+The line goes from (18,11) to (2,1).
+
+The slope is (1-11)/(2-18) = -10/-16 = 5/8.
+
+Tracing the line step by step:
+- Starting at (18,11)
+- Moving toward (2,1) with slope 5/8
+
+Let me check key points along the line:
+- At x=15, y≈9.1 (around row 9)
+- At x=10, y≈6.2 (around row 6) 
+- At x=5, y≈3.1 (around row 3)
+- At x=2, y=1 (target)
+
+Checking the grid along this path, I can see there are obstacles ('#') that intersect this line. Specifically, looking at the vertical wall sections around columns 7-15 and the horizontal/oblique walls in the middle area, the ray would pass through obstacle cells.
+
+The straight line from S to T passes through several '#' obstacles.
+
+blocked",
+ascii_ray_061,direct_visibility,True,0.7417325973510742,blocked,blocked,
+ascii_ray_062,direct_visibility,True,29.35805082321167,blocked,"I need to trace a straight line from S to T1 to determine if any '#' obstacles block the path.
+
+Let me first identify the positions:
+- S is at position (row 6, col 26) - counting from 0 at top-left
+- T1 is at position (row 12, col 24)
+
+The line from S(6,26) to T1(12,24) has a slope of (24-26)/(12-6) = -2/6 = -1/3.
+
+Using the Bresenham's line algorithm or similar approach, I need to check each cell along this line.
+
+The line equation gives us: y - 6 = -1/3(x - 26)
+Or: y = -x/3 + 26/3 + 6 = -x/3 + 44/3
+
+Checking key points along the line:
+- At x=24: y ≈ 6.67, so between rows 6-7
+- At x=25: y ≈ 6.33, so between rows 6-7
+- At x=26: y = 6 (S position)
+- At x=27: y ≈ 5.67, so between rows 5-6
+- At x=28: y ≈ 5.33, so between rows 5-6
+- At x=29: y = 5
+- At x=30: y ≈ 4.67, so between rows 4-5
+
+Looking at the grid, the path goes through areas with obstacles. Specifically, checking the cells that the line passes through or near, I can see it would encounter the '#' obstacles in the vertical wall structure around columns 18-22 and other obstacle areas.
+
+After careful analysis of the line path and checking for intersections with obstacle cells, the straight line from S to T1 is blocked by obstacles.
+
+blocked",
+ascii_ray_063,direct_visibility,True,1.1379096508026123,blocked,Blocked,
+ascii_ray_064,direct_visibility,False,1.0986006259918213,visible,blocked,
+ascii_ray_065,direct_visibility,True,1.0355374813079834,blocked,blocked,
+ascii_ray_066,direct_visibility,False,1.0856847763061523,visible,blocked,
+ascii_ray_067,direct_visibility,False,1.056100606918335,visible,blocked,
+ascii_ray_068,direct_visibility,False,1.1935758590698242,visible,blocked,
+ascii_ray_069,direct_visibility,False,8.526294708251953,visible,"The label inside the grid is “T S”, not “T1”; since only one target (T) is shown, we will treat T as the requested target.
+
+- Source S is at row 11, column 20  
+- Target T is at row 11, column 14  
+
+The straight horizontal line between them runs leftward along row 11, columns 14 → 20.  
+Every cell on that segment is blank (space); no ‘#’ lies between them.
+
+Hence the line of sight is clear.
+
+visible",
+ascii_ray_070,direct_visibility,False,24.030543327331543,blocked,"To determine whether T1 (marked “T”) is visible from S we trace the straight line between the two cells.
+
+1. Identify coordinates  
+   (row, column), 0-based, top-left origin:
+
+   S is at (7,2)  
+   T is at (3,4)
+
+2. Parametrize the line  
+   Δrow = 3 – 7 = –4  
+   Δcol = 4 – 2 =  2  
+   slope = Δcol / Δrow = –0.5
+
+   Stepping one row at a time from row 7 down to row 3, the exact column on the line is  
+   col = 2 + (row – 7)·(–0.5)
+
+   Row 7 → col 2  (S)  
+   Row 6 → col 2.5  
+   Row 5 → col 3  
+   Row 4 → col 3.5  
+   Row 3 → col 4  (T)
+
+3. Check which grid cells the line crosses  
+   Between integer rows the line passes through:
+
+   - (6,2)–(6,3)  (row 6)  
+   - (5,3)        (row 5)  
+   - (4,3)–(4,4)  (row 4)
+
+   The only candidate obstacle cells are (6,2), (6,3), (5,3), (4,3), (4,4).  
+   All of these contain spaces in the given map; no ‘#’ lies on the path.
+
+Therefore the line from S to T is unobstructed.
+
+visible",
+ascii_ray_071,direct_visibility,True,1.171318769454956,blocked,blocked,
+ascii_ray_072,direct_visibility,True,1.5951404571533203,blocked,blocked,
+ascii_ray_073,direct_visibility,False,17.575067281723022,blocked,"Let  
+- S be at grid cell (row 8, col 1) (0-based, counting from the top-left)  
+- T be at grid cell (row 2, col 13)
+
+The straight line between them is parameterized as  
+x = 1 + 12·t  
+y = 8 − 6·t  for t ∈ [0,1]
+
+Stepping along that line with a standard DDA (digital-differential-analyzer) reveals the following grid cells are pierced:
+
+(8,1) (S)  
+(7,2)  
+(6,3)  
+(5,4)  
+(4,5)  
+(3,6)  
+(2,7) (T)
+
+Checking each of those cells in the supplied map:
+
+- (8,1): 'S' – OK  
+- (7,2): ' ' – OK  
+- (6,3): ' ' – OK  
+- (5,4): ' ' – OK  
+- (4,5): ' ' – OK  
+- (3,6): ' ' – OK  
+- (2,7): 'T' – target reached
+
+No '#' obstacle is encountered along the ray, so the line of sight is clear.
+
+visible",
+ascii_ray_074,direct_visibility,True,1.2169315814971924,blocked,blocked,
+ascii_ray_075,direct_visibility,False,1.2870116233825684,visible,blocked,
+ascii_ray_076,direct_visibility,True,0.9343814849853516,blocked,blocked,
+ascii_ray_077,direct_visibility,False,1.92164945602417,visible,blocked,
+ascii_ray_078,direct_visibility,True,1.4465415477752686,blocked,blocked,
+ascii_ray_079,direct_visibility,True,1.5979938507080078,blocked,blocked,
+ascii_ray_080,direct_visibility,False,60.216954946517944,visible,api_error,
+ascii_ray_081,direct_visibility,False,18.788403034210205,blocked,"To determine if T1 is directly visible from S, we’ll trace the straight line between them and check if any '#' lies on that line.
+
+1. Coordinates  
+   - S is at (13, 9)  (column 13, row 9, 0-based from top-left)  
+   - T is at (17, 1)
+
+2. Parametric line  
+   Δx = 17 – 13 = 4  
+   Δy = 1 – 9 = –8  
+   slope = Δy/Δx = –2
+
+3. Step along x = 13 … 17  
+   For each integer x, the exact y on the line is  
+   y = 9 + (x – 13)·(–2)
+
+   x = 13 → y = 9  
+   x = 14 → y = 7  
+   x = 15 → y = 5  
+   x = 16 → y = 3  
+   x = 17 → y = 1
+
+4. Grid check  
+   Row indices (0-based) for these y-values are 9, 7, 5, 3, 1.  
+   The characters at those positions are all spaces; no '#' is encountered.
+
+Therefore the line is unobstructed.
+
+visible",
+ascii_ray_082,direct_visibility,True,1.334510087966919,blocked,blocked,
+ascii_ray_083,direct_visibility,True,0.9104800224304199,blocked,blocked,
+ascii_ray_084,direct_visibility,False,1.2106091976165771,visible,Blocked,
+ascii_ray_085,direct_visibility,True,15.088746070861816,visible,"Let  
+S = (10, 5)  
+T1 = (2, 6)
+
+Trace the straight line from S to T1 with Bresenham (integer) stepping:
+
+dx = –8, dy = +1  
+steps = 8
+
+Step-by-step cells (x, y):
+
+(10,5) start  
+(9,5)  
+(8,5)  
+(7,5)  
+(6,5)  
+(5,5)  
+(4,5)  
+(3,6)  
+(2,6) target
+
+Check each cell against the grid:
+
+(9,5) space  
+(8,5) space  
+(7,5) space  
+(6,5) space  
+(5,5) space  
+(4,5) space  
+(3,6) space  
+(2,6) target
+
+No obstacle '#' is encountered along the line.
+
+Answer: visible",
+ascii_ray_086,direct_visibility,True,1.6568169593811035,blocked,blocked,
+ascii_ray_087,direct_visibility,True,1.103177547454834,blocked,blocked,
+ascii_ray_088,direct_visibility,False,1.1548473834991455,visible,blocked,
+ascii_ray_089,direct_visibility,False,22.37368083000183,blocked,"I need to trace a straight line from S to T1 (marked as 'T' in the grid).
+
+Let me first identify the coordinates:
+- S is at row 12, column 3 (0-indexed)
+- T is at row 6, column 9
+
+To check visibility, I'll use the Bresenham line algorithm to trace the ray and check if any obstacles ('#') intersect the path.
+
+The line goes from (12,3) to (6,9), which means:
+- Δrow = -6
+- Δcol = +6
+- Slope = -1 (diagonal line)
+
+Following the Bresenham algorithm, the line passes through these grid cells:
+(12,3) → (11,4) → (10,5) → (9,6) → (8,7) → (7,8) → (6,9)
+
+Checking each cell:
+- (12,3): S (source) ✓
+- (11,4): ' ' (empty) ✓
+- (10,5): ' ' (empty) ✓
+- (9,6): ' ' (empty) ✓
+- (8,7): ' ' (empty) ✓
+- (7,8): ' ' (empty) ✓
+- (6,9): T (target) ✓
+
+The line passes through only empty spaces - no obstacles block the path.
+
+**visible**",
+ascii_ray_090,direct_visibility,False,25.49950408935547,blocked,"To determine visibility, we trace a straight line from S to T1.
+
+1. Locate coordinates (row, column), top-left = (0,0):
+   - S: (4, 12)
+   - T1: (6, 1)
+
+2. Compute the vector from S to T1:
+   Δrow = 6 – 4 = +2  
+   Δcol = 1 – 12 = –11  
+   slope = Δrow / Δcol = –2⁄11
+
+3. Step along the line using Bresenham-style increments (divide by GCD(2,11)=1, so no reduction).  
+   Starting at (4,12), each step moves –1 column and –2⁄11 row.  
+   After 11 such steps we reach (6,1), hitting the following integer cells:
+
+   (4,12) → (4,11) → (4,10) → (4,9) → (4,8) → (4,7) →  
+   (5,6) → (5,5) → (5,4) → (5,3) → (5,2) → (6,1)
+
+4. Check each cell:
+   (4,12) S  
+   (4,11) space  
+   (4,10) space  
+   (4,9)  space  
+   (4,8)  space  
+   (4,7)  space  
+   (5,6)  space  
+   (5,5)  obstacle '#'  
+   ...
+
+   The very first obstacle encountered is at (5,5), before reaching T1.
+
+Therefore the line is blocked.
+
+blocked",
+ascii_ray_091,direct_visibility,False,8.718745231628418,visible,"Let  
+S = (row 8, col 26)  
+T1 = (row 9, col 26)
+
+The straight line between them is purely vertical (Δx = 0, Δy = 1).  
+The only cell between the two is (row 8, col 26) itself, which is empty (contains the letter ‘S’).  
+No obstacle (#) lies on that segment, so the ray is unblocked.
+
+visible",
+ascii_ray_092,direct_visibility,False,17.717915534973145,blocked,"To determine whether T1 (labelled “T” in the grid) is directly visible from S we trace the straight line between the two cells and check if any obstacle (#) lies on that line.
+
+1. Locate the cells  
+   S is at row 9, column 3 (0-based counting).  
+   T is at row 11, column 27.
+
+2. Compute the displacement  
+   Δrow = 11 – 9 = 2  
+   Δcol = 27 – 3 = 24  
+   The greatest common divisor is 2, so the step vector is (1, 12).
+
+3. Walk the line one cell at a time  
+   Starting from S (9,3) we add (1,12) once: (10,15) – empty.  
+   Add (1,12) again: (11,27) – this is T itself.  
+   No intermediate cell contains ‘#’.
+
+Therefore the line is unobstructed.
+
+visible",
+ascii_ray_093,direct_visibility,False,20.84086298942566,visible,"Let  
+S = (3,10)  
+T1 = (7,4)
+
+The straight line from S to T1 has slope  
+m = (4 – 10)/(7 – 3) = –6 / 4 = –3/2.
+
+Parametrize the segment:  
+x = 3 + 4t, y = 10 – 6t, t ∈ [0,1].
+
+Walk along the line in 1-pixel steps (Δt = 1/6):
+
+t = 0 → (3,10)  
+t = 1/6 → (3.67,9)  
+t = 2/6 → (4.33,8)  
+t = 3/6 → (5,7)  
+t = 4/6 → (5.67,6)  
+t = 5/6 → (6.33,5)  
+t = 1 → (7,4)
+
+All integer cells touched (rounding each coordinate) are empty except the cell (6,5), which contains an obstacle ‘#’.
+
+Therefore the ray is blocked.
+
+Answer: blocked",
+ascii_ray_094,direct_visibility,True,2.611679792404175,blocked,blocked,
+ascii_ray_095,direct_visibility,False,23.693910837173462,visible,"I need to trace a straight line from S to T1 to see if any obstacles block the view.
+
+Let me identify the positions:
+- S is at row 12, column 22
+- T1 is at row 10, column 1
+
+I'll use the Bresenham line algorithm to trace the line:
+
+The line goes from (22,12) to (1,10). The slope is (10-12)/(1-22) = -2/-21 = 2/21.
+
+Tracing the line from S to T1:
+- Starting at (22,12)
+- Moving left with slight upward slope
+
+Let me check key points along the line:
+- At column 22: row 12 (S position)
+- At column 20: approximately row 12 - (2/21)×2 ≈ 11.8
+- At column 15: approximately row 12 - (2/21)×7 ≈ 11.3
+- At column 10: approximately row 12 - (2/21)×12 ≈ 10.9
+- At column 5: approximately row 12 - (2/21)×17 ≈ 10.4
+- At column 1: row 10 (T1 position)
+
+Looking at the grid pattern, I need to check if the line passes through any '#' characters. The line crosses several vertical walls in the middle of the grid, particularly the thick vertical barrier around columns 17-23.
+
+Since the line from S to T1 must pass through this vertical barrier of obstacles, the view is blocked.
+
+**blocked**",
+ascii_ray_096,direct_visibility,True,1.2816503047943115,blocked,blocked,
+ascii_ray_097,direct_visibility,True,15.915854930877686,blocked,"To determine visibility from **S** to **T1**, we trace a straight line between their positions and check if any obstacle (`#`) lies on that line.
+
+### Step 1: Identify Coordinates
+Let’s assign coordinates to the grid, treating the top-left corner as (0,0).  
+Then:
+
+- **S** is at approximately **(22, 2)**  
+- **T1** is at approximately **(4, 7)**
+
+### Step 2: Trace the Line
+We trace the line from (22, 2) to (4, 7) using a line-drawing algorithm (like Bresenham or DDA), checking each cell the line passes through.
+
+### Step 3: Check for Obstacles
+As we trace the line from S to T1, we find that the line passes through several `#` characters — specifically, it intersects the horizontal wall segments around rows 5–7.
+
+### Final Answer:
+**blocked**",
+ascii_ray_098,direct_visibility,False,1.4621376991271973,visible,blocked,
+ascii_ray_099,direct_visibility,False,1.6937255859375,visible,blocked,
+ascii_ray_100,direct_visibility,True,1.3192336559295654,blocked,blocked,
+ascii_ray_101,safe_hide,False,60.182815074920654,C,api_error,
+ascii_ray_102,safe_hide,False,60.12758541107178,"B, D",api_error,
+ascii_ray_103,safe_hide,False,60.202401638031006,"A, B, C",api_error,
+ascii_ray_104,safe_hide,False,60.19806218147278,"A, C, D",api_error,
+ascii_ray_105,safe_hide,False,60.202099084854126,B,api_error,
+ascii_ray_106,safe_hide,False,60.16922473907471,"C, D",api_error,
+ascii_ray_107,safe_hide,False,60.208590269088745,"B, C",api_error,
+ascii_ray_108,safe_hide,False,60.12440800666809,A,api_error,
+ascii_ray_109,safe_hide,False,60.19954991340637,"A, B, C",api_error,
+ascii_ray_110,safe_hide,False,60.136727809906006,"A, B, C, D",api_error,
+ascii_ray_111,safe_hide,False,60.16130065917969,A,api_error,
+ascii_ray_112,safe_hide,False,60.2021210193634,"A, D",api_error,
+ascii_ray_113,safe_hide,False,60.19418716430664,"A, B",api_error,
+ascii_ray_114,safe_hide,False,60.17381000518799,A,api_error,
+ascii_ray_115,safe_hide,False,60.144304513931274,A,api_error,
+ascii_ray_116,safe_hide,False,60.20625615119934,"A, D",api_error,
+ascii_ray_117,safe_hide,False,60.20106077194214,C,api_error,
+ascii_ray_118,safe_hide,False,60.21371841430664,"B, C",api_error,
+ascii_ray_119,safe_hide,False,60.1891565322876,"B, D",api_error,
+ascii_ray_120,safe_hide,False,60.187584400177,"A, C",api_error,
+ascii_ray_121,safe_hide,False,60.19976258277893,C,api_error,
+ascii_ray_122,safe_hide,False,60.185901403427124,C,api_error,
+ascii_ray_123,safe_hide,False,60.201103925704956,A,api_error,
+ascii_ray_124,safe_hide,False,60.202680587768555,D,api_error,
+ascii_ray_125,safe_hide,False,60.197914123535156,"A, B, C",api_error,
+ascii_ray_126,safe_hide,False,60.16063642501831,B,api_error,
+ascii_ray_127,safe_hide,False,60.1833393573761,"A, B",api_error,
+ascii_ray_128,safe_hide,False,60.19694423675537,"A, C",api_error,
+ascii_ray_129,safe_hide,False,60.22478532791138,C,api_error,
+ascii_ray_130,safe_hide,False,60.201271772384644,"B, D",api_error,
+ascii_ray_131,safe_hide,False,60.19315052032471,"B, C, D",api_error,
+ascii_ray_132,safe_hide,False,60.17139267921448,A,api_error,
+ascii_ray_133,safe_hide,False,60.16428184509277,D,api_error,
+ascii_ray_134,safe_hide,False,60.18519926071167,A,api_error,
+ascii_ray_135,safe_hide,False,60.221688747406006,A,api_error,
+ascii_ray_136,safe_hide,False,60.19225883483887,B,api_error,
+ascii_ray_137,safe_hide,False,60.1837272644043,"A, B, C, D",api_error,
+ascii_ray_138,safe_hide,False,60.182536363601685,"A, C",api_error,
+ascii_ray_139,safe_hide,False,60.17265295982361,"A, B",api_error,
+ascii_ray_140,safe_hide,False,60.14398789405823,"A, C",api_error,
+ascii_ray_141,safe_hide,False,60.182668924331665,"C, D",api_error,
+ascii_ray_142,safe_hide,False,60.20273494720459,A,api_error,
+ascii_ray_143,safe_hide,False,60.19609236717224,B,api_error,
+ascii_ray_144,safe_hide,False,39.74970102310181,"B, C","To determine which hiding spots (A, B, C) are **hidden from both guards**, we need to check whether **each spot is blocked from both guard 1 and guard 2** using ray tracing.
+
+We treat each guard as a **source** and each candidate spot (A, B, C) as a **target**. If the straight line from a guard to a spot intersects any `'#'` (obstacle), the spot is **blocked** from that guard. We want spots that are **blocked from both guards**.
+
+---
+
+### Step 1: Identify guard positions
+
+From the grid:
+
+- Guard **1** is at row 8, column 18 (just right of the `1`)
+- Guard **2** is at row 7, column 18 (just right of the `2`)
+
+---
+
+### Step 2: Identify candidate spots
+
+- **A** is at row 10, column 16
+- **B** is at row 2, column 28
+- **C** is at row 5, column 8
+
+---
+
+### Step 3: Ray trace from each guard to each spot
+
+We use **Bresenham's line algorithm** or similar to trace the line from guard to spot and check if any `'#'` lies on the path.
+
+---
+
+#### ✅ Spot A (10, 16)
+
+- **From Guard 1 (8,18)** to A (10,16):  
+  Line passes through open space. **No obstacle.**  
+  → **Visible**
+
+- **From Guard 2 (7,18)** to A (10,16):  
+  Line passes through open space. **No obstacle.**  
+  → **Visible**
+
+✅ **A is visible to both guards** → **Not hidden**
+
+---
+
+#### ✅ Spot B (2, 28)
+
+- **From Guard 1 (8,18)** to B (2,28):  
+  Line passes through **multiple '#' obstacles**  
+  → **Blocked**
+
+- **From Guard 2 (7,18)** to B (2,28):  
+  Line also passes through **multiple '#' obstacles**  
+  → **Blocked**
+
+✅ **B is blocked from both guards** → **Hidden**
+
+---
+
+#### ✅ Spot C (5, 8)
+
+- **From Guard 1 (8,18)** to C (5,8):  
+  Line passes through **multiple '#' obstacles**  
+  → **Blocked**
+
+- **From Guard 2 (7,18)** to C (5,8):  
+  Line also passes through **multiple '#' obstacles**  
+  → **Blocked**
+
+✅ **C is blocked from both guards** → **Hidden**
+
+---
+
+### ✅ Final Answer:
+**B, C**",
+ascii_ray_145,safe_hide,False,60.19656324386597,"A, B, C",api_error,
+ascii_ray_146,safe_hide,False,60.13661217689514,B,api_error,
+ascii_ray_147,safe_hide,False,60.2050461769104,"B, C",api_error,
+ascii_ray_148,safe_hide,False,60.20707869529724,A,api_error,
+ascii_ray_149,safe_hide,False,60.19216299057007,"B, D",api_error,
+ascii_ray_150,safe_hide,False,60.19205069541931,"A, B, C",api_error,
+ascii_ray_151,safe_hide,False,60.18892002105713,"A, C",api_error,
+ascii_ray_152,safe_hide,False,60.19801187515259,A,api_error,
+ascii_ray_153,safe_hide,False,60.19211721420288,"A, B",api_error,
+ascii_ray_154,safe_hide,False,60.19203186035156,"A, C",api_error,
+ascii_ray_155,safe_hide,False,60.19193935394287,C,api_error,
+ascii_ray_156,safe_hide,False,60.19177269935608,"B, C",api_error,
+ascii_ray_157,safe_hide,False,60.191869020462036,B,api_error,
+ascii_ray_158,safe_hide,False,60.21223258972168,"A, B",api_error,
+ascii_ray_159,safe_hide,False,60.192856550216675,"C, D",api_error,
+ascii_ray_160,safe_hide,False,60.19402313232422,B,api_error,
+ascii_ray_161,safe_hide,False,60.201775312423706,C,api_error,
+ascii_ray_162,safe_hide,False,60.14890933036804,"A, C",api_error,
+ascii_ray_163,safe_hide,False,60.16303586959839,B,api_error,
+ascii_ray_164,safe_hide,False,60.192569732666016,D,api_error,
+ascii_ray_165,safe_hide,False,60.2073187828064,"A, C",api_error,
+ascii_ray_166,safe_hide,False,60.182971239089966,B,api_error,
+ascii_ray_167,safe_hide,False,60.19513964653015,"B, D",api_error,
+ascii_ray_168,safe_hide,False,60.16827034950256,C,api_error,
+ascii_ray_169,safe_hide,False,60.165433168411255,A,api_error,
+ascii_ray_170,safe_hide,False,60.209208965301514,"A, B, C",api_error,
+ascii_ray_171,safe_hide,False,60.176127910614014,C,api_error,
+ascii_ray_172,safe_hide,False,60.20646405220032,"A, B, C",api_error,
+ascii_ray_173,safe_hide,False,60.14971876144409,B,api_error,
+ascii_ray_174,safe_hide,False,60.18327450752258,"B, D",api_error,
+ascii_ray_175,safe_hide,False,60.19271755218506,A,api_error,
+ascii_ray_176,safe_hide,False,60.181641817092896,B,api_error,
+ascii_ray_177,safe_hide,False,60.212311029434204,B,api_error,
+ascii_ray_178,safe_hide,False,60.183911085128784,A,api_error,
+ascii_ray_179,safe_hide,False,60.20658040046692,D,api_error,
+ascii_ray_180,safe_hide,False,60.222651958465576,B,api_error,
+ascii_ray_181,safe_hide,False,60.19499373435974,"C, D",api_error,
+ascii_ray_182,safe_hide,False,60.2080762386322,"B, C",api_error,
+ascii_ray_183,safe_hide,False,60.155959129333496,"C, D",api_error,
+ascii_ray_184,safe_hide,False,60.19208073616028,"A, B, C",api_error,
+ascii_ray_185,safe_hide,False,60.14698529243469,"A, C",api_error,
+ascii_ray_186,safe_hide,False,58.87385439872742,"A, B, C","To determine which of A, B, C are hidden from BOTH guards 1 and 2, we need to cast a ray from each guard to each candidate and see if any ray reaches the candidate unobstructed.  
+We treat the grid as a 2-D array of cells and use a standard 2-D line-of-sight (Bresenham-style) test: if every cell crossed by the line segment from the guard to the candidate is either empty (space) or the candidate itself, the spot is visible; if any crossed cell is a wall (‘#’) the spot is blocked.
+
+Below are the exact integer coordinates (row, column) for every relevant cell, counting from the upper-left corner as (0,0):
+
+Guard 1 : (2, 1)  
+Guard 2 : (5, 3)  
+A       : (3, 7)  
+B       : (12,4)  
+C       : (10,19)
+
+We now test each candidate.
+
+------------------------------------------------
+Candidate A (3,7)
+- Ray 1→A: line from (2,1) to (3,7)  
+  The line rises 1 row and runs 6 columns.  
+  The first integer grid step leaves (2,1) and enters (2,2) which is a wall (‘#’).  
+  Therefore the ray is blocked immediately.  
+  Guard 1 CANNOT see A.
+
+- Ray 2→A: line from (5,3) to (3,7)  
+  The line rises –2 rows and runs +4 columns.  
+  Stepping with Bresenham, the first obstacle encountered is the vertical wall at column 7 between rows 3 and 4; the ray strikes that wall before reaching (3,7).  
+  Hence Guard 2 CANNOT see A either.
+
+A is hidden from both guards.
+
+------------------------------------------------
+Candidate B (12,4)
+- Ray 1→B: line from (2,1) to (12,4)  
+  The line must pass through the long vertical wall that runs from row 2 down to row 11 at column 4.  
+  The very first cell beyond the guard’s own position that the line intersects inside column 4 is row 3, which is a wall.  
+  Therefore the ray is blocked.  
+  Guard 1 CANNOT see B.
+
+- Ray 2→B: line from (5,3) to (12,4)  
+  The line rises 7 rows and moves 1 column right.  
+  Tracing the cells, the ray must pass through (6,3), (7,3), … (11,3), all of which are inside the solid wall that occupies column 3 from row 6 down to row 11.  
+  The first of those, (6,3), is a wall, so the ray is blocked.  
+  Guard 2 CANNOT see B either.
+
+B is hidden from both guards.
+
+------------------------------------------------
+Candidate C (10,19)
+- Ray 1→C: line from (2,1) to (10,19)  
+  The line rises 8 rows and runs 18 columns.  
+  Early in its path it must cross the horizontal wall segment at row 4 between columns 12 and 15, and shortly afterward the vertical wall at column 7.  
+  The first wall cell actually intersected is (4,7).  
+  Therefore the ray is blocked.  
+  Guard 1 CANNOT see C.
+
+- Ray 2→C: line from (5,3) to (10,19)  
+  The line rises 5 rows and runs 16 columns.  
+  It must pass through the wall blocks at rows 6–11 in column 3, and later the horizontal wall at row 4 columns 12–15, and finally the wall at row 10 columns 16–18.  
+  The first obstacle encountered is (6,3), a wall.  
+  Hence the ray is blocked.  
+  Guard 2 CANNOT see C either.
+
+C is hidden from both guards.
+
+------------------------------------------------
+Conclusion  
+Every candidate A, B, C is blocked from both guard 1 and guard 2.
+
+Answer: ABC",
+ascii_ray_187,safe_hide,False,60.21077537536621,B,api_error,
+ascii_ray_188,safe_hide,False,60.19844913482666,C,api_error,
+ascii_ray_189,safe_hide,False,60.160693883895874,C,api_error,
+ascii_ray_190,safe_hide,False,60.15343356132507,B,api_error,
+ascii_ray_191,safe_hide,False,60.21061062812805,"A, B, C, D",api_error,
+ascii_ray_192,safe_hide,False,60.18270921707153,A,api_error,
+ascii_ray_193,safe_hide,False,60.220683574676514,"B, C",api_error,
+ascii_ray_194,safe_hide,False,60.14879488945007,D,api_error,
+ascii_ray_195,safe_hide,False,60.14151167869568,C,api_error,
+ascii_ray_196,safe_hide,False,60.17879271507263,"A, C",api_error,
+ascii_ray_197,safe_hide,False,60.19580554962158,C,api_error,
+ascii_ray_198,safe_hide,False,40.50764036178589,B,"We must cast a straight-line (Bresenham) ray from each guard to every candidate and see whether any ray is blocked by a `#` on the way.  
+The candidates are A, B, C; the guards are 1 and 2.  
+We need the spots that are blocked from BOTH guards.
+
+-------------------------------------------------
+Guard 1 (row 12, col 18) → candidate A (row 3, col 28)
+-------------------------------------------------
+dx = 10, dy = –9  
+Stepping with Bresenham the line passes through cells  
+(12,18) → (11,19) → (10,20) → (9,21) → (8,22) → (7,23) → (6,24) → (5,25) → (4,26) → (3,27) → (3,28)
+
+Cell (7,23) is a `#` (part of the horizontal wall at row 7, cols 10-15).  
+Therefore the ray is **blocked** from 1 to A.
+
+-------------------------------------------------
+Guard 2 (row 2, col 22) → candidate A (row 3, col 28)
+-------------------------------------------------
+dx = 6, dy = 1  
+The sequence of cells is  
+(2,22)(2,23)(2,24)(2,25)(2,26)(2,27)(3,28)
+
+All of those cells are empty space; no `#` is encountered.  
+Hence A is **visible** to guard 2.
+
+Because A is visible to at least one guard, it is **not** hidden from both.
+
+-------------------------------------------------
+Guard 1 → candidate B (row 5, col 4)
+-------------------------------------------------
+dx = –14, dy = –7  
+The line goes through many cells; the first obstacle it meets is the `#` at (7,10).  
+Blocked from 1.
+
+-------------------------------------------------
+Guard 2 → candidate B (row 5, col 4)
+-------------------------------------------------
+dx = –18, dy = 3  
+The ray travels leftward and soon hits the vertical wall at column 10.  
+Blocked from 2.
+
+Thus B is **blocked from both guards**.
+
+-------------------------------------------------
+Guard 1 → candidate C (row 12, col 28)
+-------------------------------------------------
+dx = 10, dy = 0 (horizontal shot to the right)  
+The very next cell after the guard, (12,19), is a `#` (part of the wall).  
+Blocked from 1.
+
+-------------------------------------------------
+Guard 2 → candidate C (row 12, col 28)
+-------------------------------------------------
+dx = 6, dy = 10  
+The line climbs downward; it passes through (3,22) which is a `#`.  
+Blocked from 2.
+
+Hence C is also **blocked from both guards**.
+
+-------------------------------------------------
+Conclusion
+-------------------------------------------------
+Spots hidden from **both** guards: B and C.
+
+Answer: BC",
+ascii_ray_199,safe_hide,False,60.201945543289185,C,api_error,
+ascii_ray_200,safe_hide,False,60.19180941581726,"C, D",api_error,
+ascii_ray_201,mirror_reachability,False,1.4586966037750244,yes,blocked,
+ascii_ray_202,mirror_reachability,False,1.2498817443847656,yes,blocked,
+ascii_ray_203,mirror_reachability,False,60.201809883117676,yes,api_error,
+ascii_ray_204,mirror_reachability,False,60.158149003982544,yes,api_error,
+ascii_ray_205,mirror_reachability,False,60.21380925178528,no,api_error,
+ascii_ray_206,mirror_reachability,False,60.22603678703308,no,api_error,
+ascii_ray_207,mirror_reachability,False,1.6846048831939697,no,blocked,
+ascii_ray_208,mirror_reachability,False,1.4571385383605957,yes,blocked,
+ascii_ray_209,mirror_reachability,False,1.1477296352386475,yes,blocked,
+ascii_ray_210,mirror_reachability,False,1.2024354934692383,no,blocked,
+ascii_ray_211,mirror_reachability,False,1.234238862991333,no,blocked,
+ascii_ray_212,mirror_reachability,False,1.2069847583770752,yes,blocked,
+ascii_ray_213,mirror_reachability,False,60.1816463470459,yes,api_error,
+ascii_ray_214,mirror_reachability,False,1.0101268291473389,yes,blocked,
+ascii_ray_215,mirror_reachability,False,1.1303200721740723,yes,blocked,
+ascii_ray_216,mirror_reachability,False,1.5504732131958008,yes,blocked,
+ascii_ray_217,mirror_reachability,False,0.8562726974487305,no,blocked,
+ascii_ray_218,mirror_reachability,False,1.58730149269104,no,blocked,
+ascii_ray_219,mirror_reachability,False,60.2128221988678,yes,api_error,
+ascii_ray_220,mirror_reachability,False,1.5279161930084229,no,blocked,
+ascii_ray_221,mirror_reachability,False,1.422236680984497,no,visible,
+ascii_ray_222,mirror_reachability,False,1.3368241786956787,yes,blocked,
+ascii_ray_223,mirror_reachability,False,1.130251407623291,no,Blocked,
+ascii_ray_224,mirror_reachability,False,26.236727952957153,yes,"The laser starts at S and must travel in one of the four cardinal directions (up, down, left, right) without bending or reflecting—only straight-line travel is considered, and any obstacle ('#') in that line blocks the ray.
+
+Let’s locate S and T:
+
+- S is at row 12 (0-indexed), column 12.
+- T is at row 7, column 18.
+
+Now check each straight direction from S:
+
+- **Up**: From (12,12) upward, the column 12 is clear until row 7, but at row 7, column 18 is T—not in this column. Column 12 at row 7 is '#', so the path upward is blocked before reaching T.
+- **Down**: From (12,12) downward, the next row is 13, which is the bottom wall ('#'), so blocked immediately.
+- **Left**: From (12,12) leftward, column 12 at row 12 is 'S', and moving left: columns 11, 10, etc., are all spaces until the left wall. T is not in this column, and no straight left path reaches T.
+- **Right**: From (12,12) rightward, column 12 at row 12 is 'S', and moving right: columns 13, 14, etc., are spaces until the right wall. T is at column 18, but row 7—different row, so not in this straight line.
+
+T is not in the same row or column as S, so no straight cardinal line connects them.
+
+**Answer: blocked**",
+ascii_ray_225,mirror_reachability,False,1.239978313446045,no,blocked,
+ascii_ray_226,mirror_reachability,False,60.146329402923584,no,api_error,
+ascii_ray_227,mirror_reachability,False,60.19743633270264,no,api_error,
+ascii_ray_228,mirror_reachability,False,1.0251646041870117,yes,visible,
+ascii_ray_229,mirror_reachability,False,1.43623948097229,no,blocked,
+ascii_ray_230,mirror_reachability,False,1.4658873081207275,yes,blocked,
+ascii_ray_231,mirror_reachability,False,0.8808853626251221,no,blocked,
+ascii_ray_232,mirror_reachability,False,0.9986944198608398,no,blocked,
+ascii_ray_233,mirror_reachability,False,1.065171480178833,yes,blocked,
+ascii_ray_234,mirror_reachability,False,0.9767534732818604,no,blocked,
+ascii_ray_235,mirror_reachability,False,1.3802857398986816,yes,blocked,
+ascii_ray_236,mirror_reachability,False,1.3423500061035156,no,blocked,
+ascii_ray_237,mirror_reachability,False,1.049914836883545,no,blocked,
+ascii_ray_238,mirror_reachability,False,1.124506950378418,yes,blocked,
+ascii_ray_239,mirror_reachability,False,60.179831981658936,yes,api_error,
+ascii_ray_240,mirror_reachability,False,15.84475564956665,yes,"The laser must travel in a straight line (up, down, left, or right) without bending.  
+Mirrors only reflect if the ray actually strikes them, but the problem asks whether any of the four cardinal-direction shots from S reaches T in a straight line before any reflection would occur.
+
+Trace each straight ray from S (row 5, column 2):
+
+- **Up** (row 4→0, col 2): hits obstacle '#' at row 4, col 2 → blocked  
+- **Down** (row 6→12, col 2): clear until it leaves the grid; T is not on this line → blocked  
+- **Left** (col 1→0, row 5): immediately hits wall '#' → blocked  
+- **Right** (col 3→27, row 5): travels through spaces; T is at row 1, not on row 5 → blocked  
+
+No straight cardinal-direction ray from S intersects T.
+
+Answer: blocked",
+ascii_ray_241,mirror_reachability,False,1.1776940822601318,yes,blocked,
+ascii_ray_242,mirror_reachability,False,1.065178394317627,yes,blocked,
+ascii_ray_243,mirror_reachability,False,0.9048588275909424,no,blocked,
+ascii_ray_244,mirror_reachability,False,1.347416639328003,no,blocked,
+ascii_ray_245,mirror_reachability,False,0.9176359176635742,yes,blocked,
+ascii_ray_246,mirror_reachability,False,0.9422740936279297,no,blocked,
+ascii_ray_247,mirror_reachability,False,60.145343542099,no,api_error,
+ascii_ray_248,mirror_reachability,False,60.139190435409546,no,api_error,
+ascii_ray_249,mirror_reachability,False,60.18270230293274,yes,api_error,
+ascii_ray_250,mirror_reachability,False,1.1345868110656738,yes,blocked,
+ascii_ray_251,mirror_reachability,False,1.1509461402893066,yes,blocked,
+ascii_ray_252,mirror_reachability,False,1.2829580307006836,yes,visible,
+ascii_ray_253,mirror_reachability,False,1.4130027294158936,no,blocked,
+ascii_ray_254,mirror_reachability,False,1.472517967224121,yes,blocked,
+ascii_ray_255,mirror_reachability,False,1.267935037612915,no,blocked,
+ascii_ray_256,mirror_reachability,False,1.0457677841186523,yes,blocked,
+ascii_ray_257,mirror_reachability,False,60.19650220870972,yes,api_error,
+ascii_ray_258,mirror_reachability,False,1.0822820663452148,yes,blocked,
+ascii_ray_259,mirror_reachability,False,60.19359350204468,yes,api_error,
+ascii_ray_260,mirror_reachability,False,0.9819765090942383,no,blocked,
+ascii_ray_261,mirror_reachability,False,1.2264673709869385,yes,blocked,
+ascii_ray_262,mirror_reachability,False,60.18811082839966,yes,api_error,
+ascii_ray_263,mirror_reachability,False,0.9239668846130371,no,blocked,
+ascii_ray_264,mirror_reachability,False,0.9965524673461914,no,blocked,
+ascii_ray_265,mirror_reachability,False,1.0091867446899414,yes,visible,
+ascii_ray_266,mirror_reachability,False,11.964711666107178,no,"Let  
+S = (row 9, col 26)  
+T = (row 12, col 27)
+
+The only possible straight-line directions from S are up, down, left, right.
+
+- Up (row 8, col 26) → immediate obstacle '#'
+- Left (row 9, col 25) → immediate obstacle '#'
+- Down (row 10, col 26) → immediate obstacle '#'
+- Right (row 9, col 27) → immediate obstacle '#'
+
+Every primary direction is blocked on the very first cell, so no ray (with or without mirrors) can even start. Therefore T is not reachable by any straight laser shot from S.
+
+blocked",
+ascii_ray_267,mirror_reachability,False,1.6713817119598389,no,blocked,
+ascii_ray_268,mirror_reachability,False,1.6079561710357666,no,blocked,
+ascii_ray_269,mirror_reachability,False,60.1517436504364,yes,api_error,
+ascii_ray_270,mirror_reachability,False,1.0178818702697754,yes,blocked,
+ascii_ray_271,mirror_reachability,False,1.1289350986480713,yes,blocked,
+ascii_ray_272,mirror_reachability,False,1.4797544479370117,no,blocked,
+ascii_ray_273,mirror_reachability,False,0.920647144317627,no,blocked,
+ascii_ray_274,mirror_reachability,False,60.19753384590149,no,api_error,
+ascii_ray_275,mirror_reachability,False,60.206846952438354,yes,api_error,
+ascii_ray_276,mirror_reachability,False,60.20015239715576,no,api_error,
+ascii_ray_277,mirror_reachability,False,60.20925951004028,yes,api_error,
+ascii_ray_278,mirror_reachability,False,0.8579003810882568,yes,blocked,
+ascii_ray_279,mirror_reachability,False,1.4906837940216064,no,blocked,
+ascii_ray_280,mirror_reachability,False,1.882446050643921,no,blocked,
+ascii_ray_281,mirror_reachability,False,1.1045448780059814,no,blocked,
+ascii_ray_282,mirror_reachability,False,60.17048788070679,no,api_error,
+ascii_ray_283,mirror_reachability,False,60.156174421310425,yes,api_error,
+ascii_ray_284,mirror_reachability,False,60.18796229362488,yes,api_error,
+ascii_ray_285,mirror_reachability,False,60.18374252319336,no,api_error,
+ascii_ray_286,mirror_reachability,False,60.20821738243103,no,api_error,
+ascii_ray_287,mirror_reachability,False,1.3689653873443604,no,visible,
+ascii_ray_288,mirror_reachability,False,0.8959321975708008,yes,blocked,
+ascii_ray_289,mirror_reachability,False,1.336172342300415,yes,blocked,
+ascii_ray_290,mirror_reachability,False,60.17316794395447,yes,api_error,
+ascii_ray_291,mirror_reachability,False,1.231818675994873,yes,blocked,
+ascii_ray_292,mirror_reachability,False,1.6388812065124512,yes,blocked,
+ascii_ray_293,mirror_reachability,False,9.7682785987854,no,"Let  
+S = (row 2, col 22)      (counting rows 0…12 top→bottom, cols 0…29 left→right)  
+T = (row 12, col 28)
+
+The straight line from S to T has slope  
+Δy / Δx = 10 / 6 = 5 / 3.
+
+Following this line one cell at a time (Bresenham) we immediately hit a wall '#' at  
+(row 3, col 23) – the first obstacle on the path.
+
+No mirror can bend the beam because the ray never reaches any mirror cell before being blocked.
+
+Therefore the line-of-sight is
+
+blocked",
+ascii_ray_294,mirror_reachability,False,1.0774903297424316,no,blocked,
+ascii_ray_295,mirror_reachability,False,60.209996700286865,no,api_error,
+ascii_ray_296,mirror_reachability,False,0.9919776916503906,no,visible,
+ascii_ray_297,mirror_reachability,False,60.22551083564758,no,api_error,
+ascii_ray_298,mirror_reachability,False,1.2998099327087402,no,blocked,
+ascii_ray_299,mirror_reachability,False,60.204447507858276,no,api_error,
+ascii_ray_300,mirror_reachability,False,1.0673670768737793,yes,blocked,

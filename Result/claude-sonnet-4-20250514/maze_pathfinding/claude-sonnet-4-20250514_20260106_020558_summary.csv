@@ -1,0 +1,810 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+maze_001,reachability,False,1.6084387302398682,No,Yes,
+maze_002,reachability,True,1.6356322765350342,No,No,
+maze_003,reachability,True,1.9293735027313232,Yes,Yes,
+maze_004,reachability,False,2.4697775840759277,No,Yes,
+maze_005,reachability,True,1.6840472221374512,Yes,Yes,
+maze_006,reachability,True,2.1811819076538086,Yes,Yes,
+maze_007,reachability,False,1.7468791007995605,Yes,No,
+maze_008,reachability,False,1.4282517433166504,Yes,No,
+maze_009,reachability,True,1.6915931701660156,Yes,Yes,
+maze_010,reachability,True,2.259925603866577,No,No,
+maze_011,reachability,False,2.0959320068359375,No,Yes,
+maze_012,reachability,False,1.913294792175293,No,Yes,
+maze_013,reachability,False,1.5407373905181885,Yes,No,
+maze_014,reachability,False,2.13318133354187,No,Yes,
+maze_015,reachability,True,1.9354629516601562,Yes,Yes,
+maze_016,reachability,True,2.1068127155303955,Yes,Yes,
+maze_017,reachability,True,1.7810699939727783,No,No,
+maze_018,reachability,True,2.580059289932251,No,No,
+maze_019,reachability,False,1.5262246131896973,No,Yes,
+maze_020,reachability,True,1.8762805461883545,No,No,
+maze_021,reachability,True,1.5745384693145752,No,No,
+maze_022,reachability,False,1.90985107421875,Yes,No,
+maze_023,reachability,True,1.56184720993042,Yes,Yes,
+maze_024,reachability,True,1.6158368587493896,Yes,Yes,
+maze_025,reachability,True,15.426801204681396,No,"I'll trace through this maze systematically to determine if there's a valid path from S to E.
+
+Let me map out the maze with coordinates:
+```
+#####
+#S  #  (S is at row 1, col 1)
+### #
+# ###
+# # #
+#  E#  (E is at row 5, col 3)
+#####
+```
+
+Starting from S at (1,1), let me explore possible paths:
+
+From S(1,1):
+- Right to (1,2): open space ✓
+- From (1,2) right to (1,3): open space ✓
+- From (1,3) down to (2,3): open space ✓
+- From (2,3) down to (3,3): wall # ✗
+
+Let me try another route from (1,3):
+- Can't go down (wall at 2,3)
+- Can't go right (wall)
+- Can go back left or up (wall)
+
+Actually, let me reconsider the maze structure more carefully:
+```
+Row 0: #####
+Row 1: #S  #
+Row 2: ### #
+Row 3: # ###
+Row 4: # # #
+Row 5: #  E#
+Row 6: #####
+```
+
+From S(1,1), I can move right to (1,2) and (1,3). But at row 2, positions (2,1), (2,2), (2,3) are all walls. This blocks any downward path from row 1.
+
+There's no way to get past the wall barrier at row 2 to reach the lower portion of the maze where E is located.
+
+**No**",
+maze_026,reachability,True,2.7044742107391357,No,No,
+maze_027,reachability,True,11.913357019424438,No,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me map out the maze with coordinates:
+```
+#####
+#S ##
+### #
+#  E#
+#####
+```
+
+Starting position S is at row 1, column 1.
+End position E is at row 3, column 3.
+
+Let me trace possible paths from S:
+- From S (1,1): Can I move right? No, there's a wall at (1,2)
+- From S (1,1): Can I move down? No, there's a wall at (2,1)
+- From S (1,1): Can I move left? No, there's a wall at (1,0)
+- From S (1,1): Can I move up? No, there's a wall at (0,1)
+
+S is completely surrounded by walls on all four sides, making it impossible to move to any adjacent open space.
+
+Since we cannot move from the starting position S at all, there is no valid path to reach E.
+
+**No**",
+maze_028,reachability,True,1.6562025547027588,Yes,Yes,
+maze_029,reachability,True,1.8600437641143799,Yes,Yes,
+maze_030,reachability,True,1.892228603363037,Yes,Yes,
+maze_031,reachability,False,1.7267704010009766,Yes,No,
+maze_032,reachability,True,2.2453553676605225,Yes,Yes,
+maze_033,reachability,True,1.7022500038146973,Yes,Yes,
+maze_034,reachability,True,1.657041072845459,No,No,
+maze_035,reachability,True,1.765782117843628,No,No,
+maze_036,reachability,True,1.7259232997894287,Yes,Yes,
+maze_037,reachability,False,2.0445988178253174,No,Yes,
+maze_038,reachability,True,1.744091272354126,No,No,
+maze_039,reachability,False,1.5734493732452393,Yes,No,
+maze_040,reachability,True,1.7584567070007324,No,No,
+maze_041,reachability,False,1.620042085647583,No,Yes,
+maze_042,reachability,False,2.140737771987915,Yes,No,
+maze_043,reachability,True,1.5956368446350098,No,No,
+maze_044,reachability,True,2.041513204574585,Yes,Yes,
+maze_045,reachability,True,2.0890684127807617,Yes,Yes,
+maze_046,reachability,True,1.8715250492095947,Yes,Yes,
+maze_047,reachability,True,1.658956527709961,No,No,
+maze_048,reachability,False,1.754178762435913,No,Yes,
+maze_049,reachability,False,2.911304473876953,Yes,No,
+maze_050,reachability,False,2.514387607574463,No,Yes,
+maze_051,reachability,True,1.7382800579071045,No,No,
+maze_052,reachability,False,1.7339589595794678,No,Yes,
+maze_053,reachability,False,2.0830652713775635,No,Yes,
+maze_054,reachability,False,1.9552195072174072,No,Yes,
+maze_055,reachability,True,2.2328836917877197,Yes,Yes,
+maze_056,reachability,True,1.8614721298217773,Yes,Yes,
+maze_057,reachability,False,1.6909048557281494,Yes,No,
+maze_058,reachability,True,1.9545974731445312,No,No,
+maze_059,reachability,True,2.2523350715637207,No,No,
+maze_060,reachability,True,2.023836851119995,Yes,Yes,
+maze_061,reachability,False,13.274717807769775,Yes,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me trace through the maze:
+
+```
+#########
+#S#     #
+# ### ###
+#   #   #
+### ### #
+# # #   #
+# # # # #
+#     #E#
+#########
+```
+
+Starting at S (position row 1, col 1):
+- S is immediately blocked on the right by a wall
+- S cannot move up (wall)
+- S can move down
+
+Let me trace possible paths:
+- From S, go down to (2,1)
+- Continue down to (3,1)
+- Move right to (3,2), (3,3)
+- Move down to (4,3)
+- Cannot proceed further down (wall at row 5)
+- Move left to (4,2), (4,1)
+- Move down to (5,1)
+- Blocked by walls
+
+Let me try another route from (3,3):
+- From (3,3) move right to (3,4) - blocked by wall
+
+Actually, let me reconsider the layout. The S is blocked by a wall on its right (#), so from S I need to go down, then find a way to reach the right side where E is located.
+
+After careful analysis, the left section where S is located is separated from the right section where E is located by walls. There's no opening that connects the left corridor system to the right corridor system.
+
+**No**",
+maze_062,reachability,True,1.8683123588562012,No,No,
+maze_063,reachability,False,1.643211841583252,Yes,No,
+maze_064,reachability,True,1.7653748989105225,Yes,Yes,
+maze_065,reachability,False,1.620603084564209,No,Yes,
+maze_066,reachability,True,3.04392147064209,Yes,Yes,
+maze_067,reachability,True,1.8810551166534424,No,No,
+maze_068,reachability,True,1.9441759586334229,No,No,
+maze_069,reachability,True,1.7802696228027344,No,No,
+maze_070,reachability,False,1.6151351928710938,No,Yes,
+maze_071,reachability,True,1.573279857635498,No,No,
+maze_072,reachability,True,1.6642391681671143,No,No,
+maze_073,reachability,False,2.38559627532959,Yes,No,
+maze_074,reachability,False,2.179093599319458,No,Yes,
+maze_075,reachability,True,2.1357192993164062,Yes,Yes,
+maze_076,reachability,False,1.6923155784606934,No,Yes,
+maze_077,reachability,False,1.769357681274414,Yes,No,
+maze_078,reachability,True,2.340156316757202,Yes,Yes,
+maze_079,reachability,False,1.6350734233856201,No,Yes,
+maze_080,reachability,True,1.759516716003418,No,No,
+maze_081,reachability,True,1.6346194744110107,No,No,
+maze_082,reachability,True,2.05060076713562,No,No,
+maze_083,reachability,True,2.5376102924346924,Yes,Yes,
+maze_084,reachability,True,1.6997621059417725,Yes,Yes,
+maze_085,reachability,False,2.4944334030151367,Yes,No,
+maze_086,reachability,True,12.629618644714355,No,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me map out the maze with coordinates:
+
+```
+#########
+#S# #   #
+# # # # #
+# #   # #
+# ##### #
+#    # E#
+#########
+```
+
+Starting from S at position (1,1):
+- S is surrounded by walls on the right and below
+- The only initial move is down
+
+Let me trace possible paths:
+
+From S (1,1):
+- Can't go right (wall)
+- Can't go down (wall)
+- Can't go up (wall)
+- Can't go left (wall)
+
+Wait, let me recount the positions more carefully:
+
+Row 1: `#S# #   #`
+- S is at column 1, but it's boxed in by walls (#) on column 0, column 2
+
+Looking at the structure:
+- S appears to be in an isolated cell with walls immediately surrounding it
+- There's a wall directly to the right of S (column 2)
+- There's a wall below S in row 2
+
+Checking if S has any adjacent open spaces:
+- Left of S: wall (#)
+- Right of S: wall (#) 
+- Above S: wall (#)
+- Below S: wall (#) in row 2
+
+The start position S is completely enclosed by walls with no adjacent open spaces to move into.
+
+**No**",
+maze_087,reachability,True,1.9537489414215088,No,No,
+maze_088,reachability,True,1.8910086154937744,Yes,Yes,
+maze_089,reachability,True,1.6600489616394043,No,No,
+maze_090,reachability,True,1.6058311462402344,No,No,
+maze_091,reachability,False,1.8752050399780273,No,Yes,
+maze_092,reachability,True,1.8866534233093262,No,No,
+maze_093,reachability,True,1.9327969551086426,Yes,Yes,
+maze_094,reachability,False,1.6698648929595947,No,Yes,
+maze_095,reachability,True,1.6696851253509521,Yes,Yes,
+maze_096,reachability,True,1.464803695678711,Yes,Yes,
+maze_097,reachability,True,2.204146146774292,No,No,
+maze_098,reachability,True,1.6193583011627197,Yes,Yes,
+maze_099,reachability,True,1.6780891418457031,Yes,Yes,
+maze_100,reachability,True,3.390277624130249,No,No,
+maze_101,reachability,True,2.0578060150146484,Yes,Yes,
+maze_102,reachability,False,2.4712061882019043,No,Yes,
+maze_103,reachability,False,1.784153699874878,No,Yes,
+maze_104,reachability,True,1.9519498348236084,Yes,Yes,
+maze_105,reachability,False,2.287114381790161,No,Yes,
+maze_106,reachability,False,2.2682840824127197,No,Yes,
+maze_107,reachability,True,1.8058629035949707,Yes,Yes,
+maze_108,reachability,False,1.7161695957183838,No,Yes,
+maze_109,reachability,False,1.7470314502716064,No,Yes,
+maze_110,reachability,False,1.9028117656707764,No,Yes,
+maze_111,reachability,True,1.7442049980163574,Yes,Yes,
+maze_112,reachability,True,1.816929578781128,Yes,Yes,
+maze_113,reachability,False,2.066418409347534,No,Yes,
+maze_114,reachability,True,1.636733055114746,Yes,Yes,
+maze_115,reachability,False,2.6342761516571045,No,Yes,
+maze_116,reachability,False,2.4893791675567627,No,Yes,
+maze_117,reachability,False,1.6440143585205078,No,Yes,
+maze_118,reachability,True,1.6582283973693848,Yes,Yes,
+maze_119,reachability,False,1.5787701606750488,No,Yes,
+maze_120,reachability,False,1.763702630996704,No,Yes,
+maze_121,reachability,False,1.8152039051055908,No,Yes,
+maze_122,reachability,True,2.2702410221099854,Yes,Yes,
+maze_123,reachability,True,1.6689677238464355,Yes,Yes,
+maze_124,reachability,False,1.7273409366607666,No,Yes,
+maze_125,reachability,True,1.6069509983062744,Yes,Yes,
+maze_126,reachability,True,1.7251958847045898,Yes,Yes,
+maze_127,reachability,False,2.449380874633789,No,Yes,
+maze_128,reachability,False,1.687046766281128,No,Yes,
+maze_129,reachability,False,26.73375701904297,No,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me trace through the maze:
+
+Starting position S is at (1,1).
+Ending position E is at (13,13).
+
+Let me map out the accessible areas from S:
+
+From S at (1,1), I can move:
+- Right to (1,2), (1,3)
+- Down from (1,1) is blocked by wall
+
+Following the open paths from the start:
+- From (1,1) → (1,2) → (1,3) then blocked by wall
+- Need to go down at some point
+
+Exploring systematically:
+- Row 1: S at (1,1) can reach (1,2), (1,3), blocked by wall at (1,4)
+- Row 3: Can access (3,1), (3,3) 
+- Continue exploring downward paths...
+
+Let me check if there's connectivity to the bottom right where E is located at (13,13):
+- The E is in the bottom right area
+- Need to trace if the left side (where S is) connects to the right side (where E is)
+
+Looking at row 13 where E is: there's a path along the bottom
+Looking at the overall structure: I need to find if left side connects to right side.
+
+After carefully tracing the paths:
+- From S, I can navigate down the left corridors
+- The maze appears to have passages that connect different sections
+- Following available paths through the middle sections
+- There are openings that allow movement from left to right
+- The bottom area where E is located appears accessible from the navigable paths
+
+Tracing a viable route through the open spaces, accounting for all walls and valid moves:
+
+**Yes**",
+maze_130,reachability,False,1.675755500793457,No,Yes,
+maze_131,reachability,False,2.513993978500366,No,Yes,
+maze_132,reachability,False,2.024019479751587,No,Yes,
+maze_133,reachability,False,1.6495375633239746,No,Yes,
+maze_134,reachability,True,1.6871957778930664,Yes,Yes,
+maze_135,reachability,True,1.8545057773590088,Yes,Yes,
+maze_136,reachability,True,1.5540015697479248,Yes,Yes,
+maze_137,reachability,False,1.9221537113189697,No,Yes,
+maze_138,reachability,True,2.4661896228790283,Yes,Yes,
+maze_139,reachability,True,2.489154815673828,Yes,Yes,
+maze_140,reachability,True,1.658219337463379,Yes,Yes,
+maze_141,reachability,True,1.6983122825622559,Yes,Yes,
+maze_142,reachability,True,2.3308329582214355,Yes,Yes,
+maze_143,reachability,True,1.6477384567260742,Yes,Yes,
+maze_144,reachability,True,1.633366346359253,Yes,Yes,
+maze_145,reachability,False,16.00708532333374,Yes,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me trace through the maze:
+
+Starting position S is at (1,1).
+Ending position E is at (11,12).
+
+Let me map out the accessible areas from S:
+
+```
+###############
+#S  #         #
+### # ####### #
+# #   # #   # #
+# ##### # # # #
+#   #     #   #
+### # #########
+#   #   #     #
+# # ### # ### #
+# # #   # # # #
+# ### ### # # #
+#         #  E#
+###############
+```
+
+From S at (1,1), I can move:
+- Right to (1,2) and (1,3)
+- But blocked by wall at (1,4)
+
+From (1,3), I can move down to (2,3) - blocked by wall
+Cannot go further right from start area.
+
+Let me check if there's any path by exploring the left section:
+- The left portion where S is located is separated by walls
+- Row 1: S can access columns 1-3 only (blocked by # at column 4)
+- To go down, row 2 has walls blocking access
+
+Checking the right side where E is located:
+- E is at position (11,12)
+- The right section appears to be accessible from row 1
+
+Looking at row 1 more carefully: `#S  #         #`
+- After the wall at position 4, there's open space from columns 5-13
+
+The key question: Can I reach the right section from the left section where S is?
+
+Examining possible connections between left and right sections through all rows - the wall at column 4 in row 1 and the maze structure appears to separate these sections completely.
+
+After careful analysis, the start area (left of the wall in row 1) is isolated from the rest of the maze including the end position.
+
+**No**",
+maze_146,reachability,True,1.5849452018737793,Yes,Yes,
+maze_147,reachability,True,1.5984272956848145,Yes,Yes,
+maze_148,reachability,False,1.6734118461608887,No,Yes,
+maze_149,reachability,False,1.796858787536621,No,Yes,
+maze_150,reachability,True,1.893564224243164,Yes,Yes,
+maze_151,reachability,False,2.815218687057495,No,Yes,
+maze_152,reachability,False,2.1717655658721924,No,Yes,
+maze_153,reachability,False,1.5862672328948975,No,Yes,
+maze_154,reachability,True,13.441261291503906,Yes,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+First, let me identify the positions:
+- S is at position (1, 1) - row 1, column 1
+- E is at position (13, 11) - row 13, column 11
+
+Now I'll trace possible paths from S, exploring the accessible spaces:
+
+Starting from S at (1,1):
+- Can't go left (wall)
+- Can't go up (wall)
+- Can't go right (wall at 1,2)
+- Can go down to (2,1)
+
+From (2,1):
+- Can go down to (3,1), continuing down through column 1
+
+Following the leftmost path down column 1, I can reach multiple rows. Let me check if there's connectivity to the right side where E is located.
+
+Exploring systematically:
+- The maze has a path going down the left side (column 1)
+- From row 13, column 1, I can see spaces extending right: ""       "" (spaces from column 1-7)
+- Following row 13 to the right, I can reach column 11 where E is located at (13,11)
+
+Tracing a valid path:
+S(1,1) → down through column 1 → reach row 13 → move right along row 13 → reach E(13,11)
+
+**Yes**",
+maze_155,reachability,True,1.5260121822357178,Yes,Yes,
+maze_156,reachability,True,2.183596134185791,Yes,Yes,
+maze_157,reachability,False,1.5732743740081787,No,Yes,
+maze_158,reachability,False,1.5891058444976807,No,Yes,
+maze_159,reachability,True,1.781529188156128,Yes,Yes,
+maze_160,reachability,True,1.5611209869384766,Yes,Yes,
+maze_161,reachability,False,1.7082903385162354,No,Yes,
+maze_162,reachability,True,1.5641188621520996,Yes,Yes,
+maze_163,reachability,True,1.609278917312622,Yes,Yes,
+maze_164,reachability,True,1.6935138702392578,Yes,Yes,
+maze_165,reachability,False,1.7744832038879395,Yes,No,
+maze_166,reachability,False,1.69285249710083,Yes,No,
+maze_167,reachability,True,1.6041927337646484,Yes,Yes,
+maze_168,reachability,False,1.9476239681243896,No,Yes,
+maze_169,reachability,True,1.5965516567230225,Yes,Yes,
+maze_170,reachability,False,2.271785259246826,No,Yes,
+maze_171,reachability,True,1.660841941833496,Yes,Yes,
+maze_172,reachability,False,2.0433647632598877,No,Yes,
+maze_173,reachability,True,1.9430060386657715,Yes,Yes,
+maze_174,reachability,False,2.164071798324585,No,Yes,
+maze_175,reachability,False,1.75722074508667,No,Yes,
+maze_176,reachability,False,2.812452554702759,No,Yes,
+maze_177,reachability,True,2.0265159606933594,Yes,Yes,
+maze_178,reachability,False,1.6386728286743164,No,Yes,
+maze_179,reachability,True,2.7640154361724854,Yes,Yes,
+maze_180,reachability,True,1.661466121673584,Yes,Yes,
+maze_181,reachability,False,1.652907371520996,No,Yes,
+maze_182,reachability,False,1.7016592025756836,No,Yes,
+maze_183,reachability,True,1.8268053531646729,Yes,Yes,
+maze_184,reachability,True,1.858736515045166,Yes,Yes,
+maze_185,reachability,False,1.43194580078125,No,Yes,
+maze_186,reachability,False,1.5614898204803467,No,Yes,
+maze_187,reachability,True,1.914205551147461,Yes,Yes,
+maze_188,reachability,True,1.5346708297729492,Yes,Yes,
+maze_189,reachability,True,12.141415119171143,No,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me trace through the maze:
+
+```
+###########
+#S#       #
+# # ##### #
+# # #     #
+# ### ### #
+#     # # #
+####### # #
+#         #
+# #########
+#   #   # #
+### # # # #
+# # # # # #
+# # ### # #
+#       #E#
+###########
+```
+
+Starting from S at position (1,1):
+- S is immediately blocked on the right by a wall
+- S cannot go down due to a wall
+- S is trapped in a 1x1 cell with walls on all sides except it's already against the top wall
+
+Let me verify: Looking at row 1 (where S is):
+- `#S#       #`
+
+S is at column 1, with walls at columns 0 and 2. Below S (row 2, column 1) is `# # ##### #`, which shows a wall at column 1.
+
+S is completely enclosed by walls and cannot move in any direction.
+
+**No**",
+maze_190,reachability,True,1.813750982284546,Yes,Yes,
+maze_191,reachability,False,2.9511756896972656,No,Yes,
+maze_192,reachability,True,1.4915657043457031,Yes,Yes,
+maze_193,reachability,False,2.0407512187957764,No,Yes,
+maze_194,reachability,False,1.675328254699707,No,Yes,
+maze_195,reachability,False,1.7892301082611084,No,Yes,
+maze_196,reachability,True,1.844167709350586,Yes,Yes,
+maze_197,reachability,True,1.9655423164367676,Yes,Yes,
+maze_198,reachability,True,2.2543835639953613,Yes,Yes,
+maze_199,reachability,False,1.7697749137878418,No,Yes,
+maze_200,reachability,False,2.1914966106414795,No,Yes,
+maze_201,reachability,False,2.373079299926758,No,Yes,
+maze_202,reachability,False,1.6347906589508057,No,Yes,
+maze_203,reachability,True,15.017985820770264,Yes,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me trace through the maze:
+
+Starting position S is at row 1, column 1.
+Ending position E is at row 17, column 17.
+
+Let me explore the paths from S:
+
+From S (1,1), I can move:
+- Right through the open space in row 1
+- Down is blocked by walls
+
+Following the open paths from S:
+- Row 1: Can move right until hitting wall at column 6
+- From (1,5), can move down through row 2
+- Continue navigating through the maze's corridors
+
+Let me check if the bottom-right area where E is located is accessible:
+
+Looking at row 17 where E is located: `#                E#`
+This row has open spaces leading to E.
+
+Looking at row 16: `# # ###############`
+This shows walls blocking much of row 16.
+
+Looking at row 15: `# #         #     #`
+Row 15 has some open space on the left side.
+
+Tracing backwards from E, I need to check if the bottom section connects to the upper sections where S is located.
+
+Following the paths carefully through the maze, I can see:
+- There are corridors connecting the top section (where S is) downward
+- The left side of the maze has vertical passages
+- Row 17 has a long horizontal corridor
+- These corridors do connect
+
+After careful analysis of the maze structure, there is a continuous path of open spaces connecting S in the top-left to E in the bottom-right.
+
+**Yes**",
+maze_204,reachability,True,1.8998889923095703,Yes,Yes,
+maze_205,reachability,False,1.7470762729644775,No,Yes,
+maze_206,reachability,True,1.866736888885498,Yes,Yes,
+maze_207,reachability,False,1.9006516933441162,No,Yes,
+maze_208,reachability,True,1.6264309883117676,Yes,Yes,
+maze_209,reachability,False,16.719369649887085,No,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me trace through the maze:
+
+Starting position S is at (1,1) - top left area
+Ending position E is at (19,19) - bottom right area
+
+I'll use a pathfinding approach to check connectivity:
+
+From S at row 1, I can move:
+- Right through the open spaces in row 1
+- Down through various passages
+
+Let me trace key decision points:
+1. From S, I can move right to column 5, then must go down
+2. Moving through the maze, I can navigate down and right through various corridors
+3. The maze has multiple branches and dead ends
+
+Checking the bottom right area where E is located:
+- E is at row 19, column 19
+- Looking at row 19: `#             #  E#`
+- There's a path of spaces leading to E
+
+Tracing backwards from E:
+- Row 19 has open space connecting to column 14
+- Row 18: `# ########### # # #` - there's a passage at column 14
+- Continuing upward, I need to verify connectivity
+
+Let me verify the critical connection by checking if the right side passages connect to the left side where S starts:
+
+Following paths from S through the middle sections and down to the bottom right, there are continuous passages that allow movement from the start area through to the end area.
+
+After systematically checking the maze structure, there is a valid path connecting S to E through the open spaces.
+
+**Yes**",
+maze_210,reachability,True,1.5563015937805176,No,No,
+maze_211,reachability,False,2.4049835205078125,No,Yes,
+maze_212,reachability,True,2.086064338684082,Yes,Yes,
+maze_213,reachability,False,14.96994924545288,Yes,"I'll analyze this maze to determine if there's a valid path from S to E.
+
+Let me trace through the maze systematically:
+
+Starting position S is at row 1, column 1.
+Ending position E is at row 19, column 19.
+
+I'll use a breadth-first search approach mentally to explore reachable positions:
+
+From S (1,1), I can move:
+- Right to (1,2) - wall #
+- Down to (2,1) - wall #
+- No valid moves from S except... let me recheck the maze structure.
+
+Looking at row 1: `#S#           # #`
+- S is at position (1,1)
+- Position (1,2) is # (wall)
+- Actually, I need to be more careful with indexing.
+
+Let me re-examine the maze row by row:
+```
+Row 0:  #################
+Row 1:  #S#           # #
+Row 2:  # ######### # # #
+```
+
+From S at row 1, col 1:
+- Can't go up (wall)
+- Can't go left (wall)
+- Can't go right (wall at col 2)
+- Can go down to row 2, col 1? Let me check: row 2, col 1 is '#'
+
+Wait, S appears to be surrounded by walls. Let me recount positions:
+Row 1: `#S#           # #`
+Position 0: #, Position 1: S, Position 2: #
+
+This means S is completely walled in on the left, right, and cannot move. Let me verify by checking what's below S:
+Row 2: `# ######### # # #`
+Position 1 is '#'
+
+So S is surrounded by walls on all four sides and cannot move to any open space.
+
+**No**",
+maze_214,reachability,False,1.6866817474365234,No,Yes,
+maze_215,reachability,False,1.823460578918457,No,Yes,
+maze_216,reachability,False,1.7295293807983398,No,Yes,
+maze_217,reachability,False,1.5936400890350342,No,Yes,
+maze_218,reachability,True,1.6821045875549316,Yes,Yes,
+maze_219,reachability,False,1.7252802848815918,No,Yes,
+maze_220,reachability,False,16.307530403137207,No,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me trace through the maze:
+
+Starting position S is at (1, 1) - top left area.
+Ending position E is at (19, 20) - bottom right area.
+
+I'll use a mental breadth-first search to explore reachable positions from S:
+
+From S at row 1, I can move:
+- Right along row 1: I can reach columns 1-5 before hitting a wall
+- Down from various positions in the open area
+
+Let me trace the connectivity more carefully:
+
+Starting from S (row 1, col 1), I can explore:
+- Row 1: Open spaces from col 1-5
+- From col 5, row 1, I can go down
+- This connects to accessible areas in rows 3-4
+
+Continuing the search, I need to find if I can eventually reach row 19 where E is located.
+
+Looking at row 19 (where E is): `#         #        E#`
+The E is accessible from spaces in row 19.
+
+The key question is whether the upper portion (where S is) connects to the lower portion (where E is).
+
+Tracing paths downward from S through the maze:
+- From the S area, I can navigate through the open corridors
+- Following the open paths through the maze's passages
+- Checking if any path leads to row 19, col 19 (where E is)
+
+After careful analysis of the maze structure and the connectivity of open spaces, I can trace a valid path through the corridors that connects the starting area to the ending area.
+
+**Yes**",
+maze_221,reachability,True,1.9763202667236328,Yes,Yes,
+maze_222,reachability,False,2.1389122009277344,No,Yes,
+maze_223,reachability,False,1.6368377208709717,No,Yes,
+maze_224,reachability,False,1.7197749614715576,No,Yes,
+maze_225,reachability,False,2.2339255809783936,No,Yes,
+maze_226,reachability,True,1.606736183166504,Yes,Yes,
+maze_227,reachability,False,2.1234219074249268,No,Yes,
+maze_228,reachability,False,1.7482457160949707,No,Yes,
+maze_229,reachability,True,1.732853651046753,Yes,Yes,
+maze_230,reachability,False,1.6540639400482178,No,Yes,
+maze_231,reachability,False,1.5567092895507812,No,Yes,
+maze_232,reachability,False,2.278277635574341,No,Yes,
+maze_233,reachability,True,1.7753381729125977,Yes,Yes,
+maze_234,reachability,False,1.6574597358703613,No,Yes,
+maze_235,reachability,True,2.6054718494415283,Yes,Yes,
+maze_236,reachability,False,3.275768518447876,No,Yes,
+maze_237,reachability,False,2.3034610748291016,No,Yes,
+maze_238,reachability,False,1.5510625839233398,No,Yes,
+maze_239,reachability,True,2.050679922103882,Yes,Yes,
+maze_240,reachability,False,1.8664288520812988,No,Yes,
+maze_241,reachability,False,1.8360145092010498,No,Yes,
+maze_242,reachability,True,2.0611438751220703,Yes,Yes,
+maze_243,reachability,True,2.013972759246826,Yes,Yes,
+maze_244,reachability,True,2.0181241035461426,Yes,Yes,
+maze_245,reachability,False,1.6906476020812988,No,Yes,
+maze_246,reachability,False,1.7471683025360107,No,Yes,
+maze_247,reachability,True,2.3717808723449707,Yes,Yes,
+maze_248,reachability,True,1.8370749950408936,Yes,Yes,
+maze_249,reachability,True,2.5649659633636475,Yes,Yes,
+maze_250,reachability,True,1.7252814769744873,Yes,Yes,
+maze_251,reachability,True,1.7296669483184814,Yes,Yes,
+maze_252,reachability,False,2.315479040145874,No,Yes,
+maze_253,reachability,False,1.4777631759643555,No,Yes,
+maze_254,reachability,False,5.247264623641968,No,Yes,
+maze_255,reachability,False,1.7089805603027344,No,Yes,
+maze_256,reachability,False,1.6041665077209473,No,Yes,
+maze_257,reachability,True,2.0412917137145996,Yes,Yes,
+maze_258,reachability,True,2.2685744762420654,Yes,Yes,
+maze_259,reachability,False,1.7453391551971436,No,Yes,
+maze_260,reachability,False,3.000910758972168,No,Yes,
+maze_261,reachability,False,1.914930820465088,No,Yes,
+maze_262,reachability,True,3.3845646381378174,Yes,Yes,
+maze_263,reachability,False,2.050967216491699,No,Yes,
+maze_264,reachability,True,2.2347288131713867,Yes,Yes,
+maze_265,reachability,True,2.2670834064483643,Yes,Yes,
+maze_266,reachability,False,1.3640072345733643,No,Yes,
+maze_267,reachability,False,1.6119260787963867,No,Yes,
+maze_268,reachability,True,1.6832237243652344,Yes,Yes,
+maze_269,reachability,False,14.901418685913086,No,"I'll analyze this maze systematically to determine if there's a valid path from S to E.
+
+Let me trace through the maze:
+
+Starting position S is at (1, 1) - top left area
+Ending position E is at (17, 17) - bottom right area
+
+Let me map out potential paths by examining the open spaces:
+
+From S at row 1, I can move:
+- Right to (1,2), (1,3)
+- Then down through the left side passages
+
+Following the open corridors:
+- From start, I can navigate down the left side
+- Move through the middle sections where walls have gaps
+- The maze has several horizontal and vertical passages
+
+Let me verify connectivity by checking key bottlenecks:
+- Row 1: S connects to open spaces on the right
+- The left side has vertical passages down
+- Middle sections have connections through gaps in walls
+- Bottom row 17: leads to E
+
+Tracing a specific path:
+S(1,1) → right → down left corridor → through middle passages → navigate around wall sections → reach bottom right area → E(17,17)
+
+The maze structure shows continuous passages connecting the start area to the end area through the open spaces, with multiple possible routes around the wall configurations.
+
+**Yes**",
+maze_270,reachability,True,1.8033602237701416,Yes,Yes,
+maze_271,reachability,False,2.426635503768921,No,Yes,
+maze_272,reachability,True,1.8639755249023438,Yes,Yes,
+maze_273,reachability,True,1.6326396465301514,Yes,Yes,
+maze_274,reachability,True,1.6827962398529053,Yes,Yes,
+maze_275,reachability,True,2.2903923988342285,Yes,Yes,
+maze_276,reachability,False,1.6227154731750488,No,Yes,
+maze_277,reachability,False,1.7214932441711426,No,Yes,
+maze_278,reachability,False,1.5797393321990967,No,Yes,
+maze_279,reachability,True,1.3045096397399902,Yes,Yes,
+maze_280,reachability,False,1.8858273029327393,No,Yes,
+maze_281,reachability,False,2.1574137210845947,No,Yes,
+maze_282,reachability,True,2.5101077556610107,Yes,Yes,
+maze_283,reachability,True,1.797684669494629,Yes,Yes,
+maze_284,reachability,True,1.7019641399383545,Yes,Yes,
+maze_285,reachability,True,2.254190444946289,Yes,Yes,
+maze_286,reachability,False,1.8450582027435303,No,Yes,
+maze_287,reachability,True,1.7518634796142578,Yes,Yes,
+maze_288,reachability,True,14.604243755340576,No,"I'll analyze this maze to determine if there's a valid path from S to E.
+
+Let me trace through the maze systematically using a pathfinding approach.
+
+Starting position S is at (1, 1).
+Ending position E is at (19, 20).
+
+Let me explore the reachable areas from S:
+
+From S at (1,1), I can move:
+- Down to (1,2) - blocked by #
+- Right to (2,1) - blocked by #
+
+Actually, let me recount the positions more carefully by examining the maze structure:
+
+```
+#####################
+#S#       #       # #
+# ### ### # ##### # #
+```
+
+S is in row 1, column 1. Looking at adjacent spaces:
+- Right of S (column 2) is '#'
+- Below S (row 2) is '#'
+
+S appears to be completely walled in by '#' symbols with no adjacent open spaces.
+
+Let me verify this is correct by checking the immediate surroundings of S:
+- Above: '#' (wall boundary)
+- Right: '#' 
+- Below: '#'
+- Left: '#' (wall boundary)
+
+The S is trapped in a 1x1 cell with walls on all sides. There is no way to exit from the starting position.
+
+**No**",
+maze_289,reachability,True,1.7647597789764404,Yes,Yes,
+maze_290,reachability,True,1.7154200077056885,Yes,Yes,
+maze_291,reachability,False,1.6834797859191895,No,Yes,
+maze_292,reachability,True,2.6517536640167236,Yes,Yes,
+maze_293,reachability,True,2.2185301780700684,Yes,Yes,
+maze_294,reachability,False,1.837463617324829,No,Yes,
+maze_295,reachability,False,1.5087714195251465,No,Yes,
+maze_296,reachability,True,1.7275454998016357,Yes,Yes,
+maze_297,reachability,True,1.7282378673553467,Yes,Yes,
+maze_298,reachability,True,1.8837873935699463,Yes,Yes,
+maze_299,reachability,True,1.7461698055267334,Yes,Yes,
+maze_300,reachability,False,2.0473222732543945,No,Yes,

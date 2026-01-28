@@ -1,0 +1,427 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_ray_001,direct_visibility,True,1.6078968048095703,visible,visible,
+ascii_ray_002,direct_visibility,True,1.3953468799591064,visible,visible,
+ascii_ray_003,direct_visibility,False,1.522322416305542,visible,blocked,
+ascii_ray_004,direct_visibility,False,2.3756091594696045,visible,blocked,
+ascii_ray_005,direct_visibility,True,1.4845352172851562,blocked,blocked,
+ascii_ray_006,direct_visibility,False,1.6760118007659912,visible,blocked,
+ascii_ray_007,direct_visibility,True,1.5467159748077393,blocked,blocked,
+ascii_ray_008,direct_visibility,True,1.486736536026001,blocked,blocked,
+ascii_ray_009,direct_visibility,False,1.677217960357666,visible,blocked,
+ascii_ray_010,direct_visibility,True,1.5513873100280762,blocked,blocked,
+ascii_ray_011,direct_visibility,True,1.6629822254180908,blocked,blocked,
+ascii_ray_012,direct_visibility,True,1.2050690650939941,blocked,blocked,
+ascii_ray_013,direct_visibility,False,1.5395543575286865,visible,blocked,
+ascii_ray_014,direct_visibility,True,1.5654323101043701,blocked,blocked,
+ascii_ray_015,direct_visibility,True,2.69014310836792,visible,visible,
+ascii_ray_016,direct_visibility,False,1.5003681182861328,visible,blocked,
+ascii_ray_017,direct_visibility,True,1.5216317176818848,blocked,blocked,
+ascii_ray_018,direct_visibility,True,1.9958412647247314,blocked,blocked,
+ascii_ray_019,direct_visibility,True,3.7641420364379883,blocked,blocked,
+ascii_ray_020,direct_visibility,False,1.9950599670410156,visible,blocked,
+ascii_ray_021,direct_visibility,False,1.5542380809783936,blocked,visible,
+ascii_ray_022,direct_visibility,False,2.403935194015503,blocked,visible,
+ascii_ray_023,direct_visibility,False,2.34047794342041,visible,blocked,
+ascii_ray_024,direct_visibility,False,1.7013349533081055,visible,blocked,
+ascii_ray_025,direct_visibility,False,1.950873613357544,visible,blocked,
+ascii_ray_026,direct_visibility,False,1.878260612487793,blocked,visible,
+ascii_ray_027,direct_visibility,False,1.4696521759033203,blocked,visible,
+ascii_ray_028,direct_visibility,False,1.8258476257324219,visible,blocked,
+ascii_ray_029,direct_visibility,False,1.5190486907958984,visible,blocked,
+ascii_ray_030,direct_visibility,True,1.6680984497070312,visible,visible,
+ascii_ray_031,direct_visibility,False,2.268404483795166,visible,blocked,
+ascii_ray_032,direct_visibility,True,1.4847297668457031,blocked,blocked,
+ascii_ray_033,direct_visibility,True,1.808434247970581,blocked,blocked,
+ascii_ray_034,direct_visibility,False,2.8284575939178467,blocked,visible,
+ascii_ray_035,direct_visibility,True,1.4346270561218262,blocked,blocked,
+ascii_ray_036,direct_visibility,True,1.7109403610229492,visible,visible,
+ascii_ray_037,direct_visibility,True,2.6603355407714844,blocked,blocked,
+ascii_ray_038,direct_visibility,True,1.615100383758545,visible,visible,
+ascii_ray_039,direct_visibility,True,1.4942307472229004,visible,visible,
+ascii_ray_040,direct_visibility,False,1.6693880558013916,visible,blocked,
+ascii_ray_041,direct_visibility,True,1.4712812900543213,blocked,blocked,
+ascii_ray_042,direct_visibility,True,1.523097038269043,visible,visible,
+ascii_ray_043,direct_visibility,True,1.3500807285308838,blocked,blocked,
+ascii_ray_044,direct_visibility,True,1.6530742645263672,blocked,blocked,
+ascii_ray_045,direct_visibility,True,1.2892978191375732,blocked,blocked,
+ascii_ray_046,direct_visibility,True,1.7861104011535645,blocked,blocked,
+ascii_ray_047,direct_visibility,True,1.6842985153198242,blocked,blocked,
+ascii_ray_048,direct_visibility,True,1.5703024864196777,visible,visible,
+ascii_ray_049,direct_visibility,False,1.8028631210327148,blocked,visible,
+ascii_ray_050,direct_visibility,True,2.2017433643341064,blocked,blocked,
+ascii_ray_051,direct_visibility,True,1.6101634502410889,visible,visible,
+ascii_ray_052,direct_visibility,True,1.7243373394012451,blocked,blocked,
+ascii_ray_053,direct_visibility,True,1.4413306713104248,blocked,blocked,
+ascii_ray_054,direct_visibility,True,2.0169358253479004,blocked,blocked,
+ascii_ray_055,direct_visibility,False,2.0616607666015625,visible,blocked,
+ascii_ray_056,direct_visibility,False,1.3109877109527588,visible,blocked,
+ascii_ray_057,direct_visibility,False,1.5189645290374756,blocked,visible,
+ascii_ray_058,direct_visibility,False,1.354682445526123,visible,blocked,
+ascii_ray_059,direct_visibility,True,1.551889419555664,blocked,blocked,
+ascii_ray_060,direct_visibility,True,1.9066076278686523,blocked,blocked,
+ascii_ray_061,direct_visibility,True,2.147810220718384,blocked,blocked,
+ascii_ray_062,direct_visibility,True,1.7549128532409668,blocked,blocked,
+ascii_ray_063,direct_visibility,True,1.4452099800109863,blocked,blocked,
+ascii_ray_064,direct_visibility,False,1.7285387516021729,visible,blocked,
+ascii_ray_065,direct_visibility,True,1.568476915359497,blocked,blocked,
+ascii_ray_066,direct_visibility,False,1.5297067165374756,visible,blocked,
+ascii_ray_067,direct_visibility,True,1.4871203899383545,visible,visible,
+ascii_ray_068,direct_visibility,False,1.3342368602752686,visible,blocked,
+ascii_ray_069,direct_visibility,True,1.5932872295379639,visible,visible,
+ascii_ray_070,direct_visibility,True,1.4388389587402344,blocked,blocked,
+ascii_ray_071,direct_visibility,True,1.7334201335906982,blocked,blocked,
+ascii_ray_072,direct_visibility,True,1.7755258083343506,blocked,blocked,
+ascii_ray_073,direct_visibility,True,1.6875245571136475,blocked,blocked,
+ascii_ray_074,direct_visibility,True,1.5569677352905273,blocked,blocked,
+ascii_ray_075,direct_visibility,False,1.228461742401123,visible,blocked,
+ascii_ray_076,direct_visibility,False,1.6351699829101562,blocked,visible,
+ascii_ray_077,direct_visibility,True,2.3330202102661133,visible,visible,
+ascii_ray_078,direct_visibility,False,1.5660667419433594,blocked,visible,
+ascii_ray_079,direct_visibility,True,1.9784691333770752,blocked,blocked,
+ascii_ray_080,direct_visibility,False,1.8378448486328125,visible,blocked,
+ascii_ray_081,direct_visibility,False,1.5368940830230713,blocked,visible,
+ascii_ray_082,direct_visibility,True,1.4340488910675049,blocked,blocked,
+ascii_ray_083,direct_visibility,True,1.451465129852295,blocked,blocked,
+ascii_ray_084,direct_visibility,False,1.5613622665405273,visible,blocked,
+ascii_ray_085,direct_visibility,False,1.7524442672729492,visible,blocked,
+ascii_ray_086,direct_visibility,True,1.449272871017456,blocked,blocked,
+ascii_ray_087,direct_visibility,False,1.646392583847046,blocked,visible,
+ascii_ray_088,direct_visibility,True,2.4272713661193848,visible,visible,
+ascii_ray_089,direct_visibility,True,4.349432945251465,blocked,blocked,
+ascii_ray_090,direct_visibility,True,1.6995723247528076,blocked,blocked,
+ascii_ray_091,direct_visibility,False,1.7742102146148682,visible,blocked,
+ascii_ray_092,direct_visibility,True,1.2292966842651367,blocked,blocked,
+ascii_ray_093,direct_visibility,True,1.5970008373260498,visible,visible,
+ascii_ray_094,direct_visibility,True,1.4600329399108887,blocked,blocked,
+ascii_ray_095,direct_visibility,True,1.556335687637329,visible,visible,
+ascii_ray_096,direct_visibility,True,1.782928228378296,blocked,blocked,
+ascii_ray_097,direct_visibility,True,1.439664363861084,blocked,blocked,
+ascii_ray_098,direct_visibility,True,1.2550499439239502,visible,visible,
+ascii_ray_099,direct_visibility,False,1.682291030883789,visible,blocked,
+ascii_ray_100,direct_visibility,True,1.5294475555419922,blocked,blocked,
+ascii_ray_101,safe_hide,False,1.873295783996582,C,"A: blocked  
+B: visible  
+C: visible",
+ascii_ray_102,safe_hide,False,2.3946774005889893,"B, D","A: blocked
+B: blocked
+C: visible
+D: blocked",
+ascii_ray_103,safe_hide,False,1.7474617958068848,"A, B, C","A: blocked  
+B: blocked  
+C: visible",
+ascii_ray_104,safe_hide,False,1.6234912872314453,"A, C, D",A and D,
+ascii_ray_105,safe_hide,False,1.7748351097106934,B,"A: blocked  
+B: blocked  
+C: visible",
+ascii_ray_106,safe_hide,False,1.6529896259307861,"C, D","A, C, and D",
+ascii_ray_107,safe_hide,False,2.856029748916626,"B, C",AC,
+ascii_ray_108,safe_hide,True,1.573258638381958,A,A,
+ascii_ray_109,safe_hide,False,1.7265758514404297,"A, B, C","A, C",
+ascii_ray_110,safe_hide,False,1.6761665344238281,"A, B, C, D","A: blocked  
+B: blocked  
+C: blocked  
+D: blocked",
+ascii_ray_111,safe_hide,False,2.2937088012695312,A,"A
+
+Explanation:  
+- Spot A is blocked from Guard 1 by the horizontal wall near Guard 1.  
+- Spot A is blocked from Guard 2 by the central vertical wall between them.  
+
+Spots B and C each have a clear straight-line path to at least one guard.",
+ascii_ray_112,safe_hide,False,1.51170015335083,"A, D",A,
+ascii_ray_113,safe_hide,False,1.6548678874969482,"A, B","A
+
+Explanation: A is blocked from both guards. B is visible to guard 1, and C is visible to guard 2.",
+ascii_ray_114,safe_hide,True,1.771791696548462,A,A,
+ascii_ray_115,safe_hide,False,1.894895076751709,A,"A: blocked  
+B: blocked  
+C: visible",
+ascii_ray_116,safe_hide,False,1.7614140510559082,"A, D",A and D,
+ascii_ray_117,safe_hide,False,1.9425230026245117,C,"A, B, C, and D are **all hidden from both guards**.",
+ascii_ray_118,safe_hide,False,1.7853047847747803,"B, C","A: blocked  
+B: blocked  
+C: blocked",
+ascii_ray_119,safe_hide,False,1.545989990234375,"B, D",A,
+ascii_ray_120,safe_hide,False,5.659614086151123,"A, C","A is **blocked** from both guards.  
+B is **blocked** from both guards.  
+C is **visible** to at least one guard.",
+ascii_ray_121,safe_hide,False,1.9473073482513428,C,"A is **blocked**  
+B is **blocked**  
+C is **blocked**  
+D is **visible**",
+ascii_ray_122,safe_hide,False,1.5613653659820557,C,A,
+ascii_ray_123,safe_hide,False,1.6556131839752197,A,"A is **blocked**  
+B is **blocked**  
+C is **visible**",
+ascii_ray_124,safe_hide,False,3.467893600463867,D,"A
+
+Explanation of visibility:
+
+- From Guard 1:
+  - C is visible (no wall directly between).
+  - D is visible (line passes through the gap above the horizontal wall).
+  - B is visible (clear vertical line down).
+  - A is blocked (the vertical wall segment just above A lies on the line from 1 to A).
+
+- From Guard 2:
+  - C is visible (same row, no obstacle in between).
+  - D is visible (diagonal line reaches the opening and down to D without hitting '#').
+  - B is visible (down-left diagonal is clear).
+  - A is blocked (the vertical wall right above A lies on the line from 2 to A).
+
+So only A is hidden from both guards.",
+ascii_ray_125,safe_hide,False,2.137239933013916,"A, B, C",ABCD,
+ascii_ray_126,safe_hide,False,2.6755454540252686,B,"A, C",
+ascii_ray_127,safe_hide,False,1.7671122550964355,"A, B","A: blocked  
+B: blocked  
+C: visible  
+D: visible",
+ascii_ray_128,safe_hide,False,2.7042641639709473,"A, C","A: visible  
+B: blocked  
+C: visible",
+ascii_ray_129,safe_hide,False,1.7022151947021484,C,A,
+ascii_ray_130,safe_hide,False,2.721620798110962,"B, D","A, B, and C",
+ascii_ray_131,safe_hide,False,1.6365177631378174,"B, C, D","B, C, and D",
+ascii_ray_132,safe_hide,False,1.4417877197265625,A,C,
+ascii_ray_133,safe_hide,False,1.6139426231384277,D,B,
+ascii_ray_134,safe_hide,False,1.4203732013702393,A,B,
+ascii_ray_135,safe_hide,False,1.7047812938690186,A,"A: blocked  
+B: blocked  
+C: visible  
+D: visible",
+ascii_ray_136,safe_hide,False,1.9232597351074219,B,"A, B, C, and D are all hidden from both guards.",
+ascii_ray_137,safe_hide,False,1.479902982711792,"A, B, C, D",C,
+ascii_ray_138,safe_hide,False,1.8493118286132812,"A, C",A,
+ascii_ray_139,safe_hide,True,1.4579863548278809,"A, B","A, B",
+ascii_ray_140,safe_hide,True,1.6975343227386475,"A, C","A, C",
+ascii_ray_141,safe_hide,False,1.4835906028747559,"C, D","B, C",
+ascii_ray_142,safe_hide,False,2.6220028400421143,A,"A: blocked  
+B: blocked  
+C: visible",
+ascii_ray_143,safe_hide,True,1.606095314025879,B,B,
+ascii_ray_144,safe_hide,False,1.5208890438079834,"B, C",blocked,
+ascii_ray_145,safe_hide,False,1.9634828567504883,"A, B, C",A,
+ascii_ray_146,safe_hide,False,1.4772727489471436,B,C,
+ascii_ray_147,safe_hide,False,1.5219407081604004,"B, C",A,
+ascii_ray_148,safe_hide,False,1.882634162902832,A,"A, B, and C",
+ascii_ray_149,safe_hide,False,2.011261224746704,"B, D","B, C",
+ascii_ray_150,safe_hide,False,1.7031784057617188,"A, B, C",A and B,
+ascii_ray_151,safe_hide,False,1.5724635124206543,"A, C","A, B, and C",
+ascii_ray_152,safe_hide,True,1.3175647258758545,A,A,
+ascii_ray_153,safe_hide,False,1.637533187866211,"A, B","A: blocked  
+B: blocked  
+C: blocked  
+D: visible",
+ascii_ray_154,safe_hide,False,1.803354024887085,"A, C",C,
+ascii_ray_155,safe_hide,False,1.8097498416900635,C,"A  
+B  
+C  
+D",
+ascii_ray_156,safe_hide,False,1.5905377864837646,"B, C",A,
+ascii_ray_157,safe_hide,True,1.555553913116455,B,B,
+ascii_ray_158,safe_hide,False,1.52707839012146,"A, B",A,
+ascii_ray_159,safe_hide,False,1.8839221000671387,"C, D","A, B, C, and D",
+ascii_ray_160,safe_hide,False,1.5680925846099854,B,"A, B, and C",
+ascii_ray_161,safe_hide,False,2.1055424213409424,C,"A
+
+visible",
+ascii_ray_162,safe_hide,False,1.6969716548919678,"A, C","A: blocked  
+B: visible  
+C: visible  
+D: visible",
+ascii_ray_163,safe_hide,False,1.5139930248260498,B,A,
+ascii_ray_164,safe_hide,False,1.7246921062469482,D,A,
+ascii_ray_165,safe_hide,False,2.3933839797973633,"A, C",A,
+ascii_ray_166,safe_hide,False,1.463883876800537,B,A,
+ascii_ray_167,safe_hide,False,1.683332920074463,"B, D","A is **blocked**  
+B is **visible**  
+C is **blocked**  
+D is **visible**",
+ascii_ray_168,safe_hide,False,1.5252323150634766,C,B,
+ascii_ray_169,safe_hide,False,1.5134198665618896,A,A and B,
+ascii_ray_170,safe_hide,False,1.3324573040008545,"A, B, C",C,
+ascii_ray_171,safe_hide,False,1.6416871547698975,C,AC,
+ascii_ray_172,safe_hide,False,1.4548771381378174,"A, B, C",A,
+ascii_ray_173,safe_hide,False,1.5689210891723633,B,C,
+ascii_ray_174,safe_hide,False,1.697054386138916,"B, D","A, C",
+ascii_ray_175,safe_hide,False,1.822526454925537,A,AB,
+ascii_ray_176,safe_hide,False,1.8682920932769775,B,"A
+
+Explanation: Only spot A is blocked from a straight line of sight from both Guard 1 and Guard 2.",
+ascii_ray_177,safe_hide,True,3.6277904510498047,B,B,
+ascii_ray_178,safe_hide,False,1.5464375019073486,A,blocked,
+ascii_ray_179,safe_hide,False,1.9584369659423828,D,"A is **blocked**
+
+B is **visible**
+
+C is **blocked**
+
+D is **blocked**",
+ascii_ray_180,safe_hide,False,1.7022583484649658,B,C,
+ascii_ray_181,safe_hide,False,1.6409192085266113,"C, D","A: blocked  
+B: blocked  
+C: blocked  
+D: blocked",
+ascii_ray_182,safe_hide,False,1.5936155319213867,"B, C",C,
+ascii_ray_183,safe_hide,False,1.6985976696014404,"C, D","A, B",
+ascii_ray_184,safe_hide,False,1.403188943862915,"A, B, C",blocked,
+ascii_ray_185,safe_hide,False,1.6225571632385254,"A, C","A is **blocked**.  
+B is **blocked**.  
+C is **blocked**.",
+ascii_ray_186,safe_hide,False,2.3739941120147705,"A, B, C","A is **visible** from guard 1: visible  
+A is **blocked** from guard 2: blocked  
+
+B is **blocked** from guard 1: blocked  
+B is **visible** from guard 2: visible  
+
+C is **visible** from guard 1: visible  
+C is **visible** from guard 2: visible  
+
+No candidate (A, B, or C) is hidden from both guards.",
+ascii_ray_187,safe_hide,False,2.505214214324951,B,"A is **visible** from guard 2 (clear horizontal line; all cells between are empty).
+
+B is **visible** from guard 2 (straight line; intermediate cells are empty).
+
+C is **blocked** from guard 1 and guard 2 (wall column between).
+
+D is **visible** from guard 1 (clear vertical line; same column, intervening spaces empty).
+
+So the spot hidden from BOTH guards is:
+
+C",
+ascii_ray_188,safe_hide,True,1.7253143787384033,C,C,
+ascii_ray_189,safe_hide,False,1.6040496826171875,C,C and D,
+ascii_ray_190,safe_hide,False,2.418694257736206,B,blocked,
+ascii_ray_191,safe_hide,False,2.0098934173583984,"A, B, C, D","A, B, and C",
+ascii_ray_192,safe_hide,False,1.8852980136871338,A,"A is **blocked** from guard 1 and **blocked** from guard 2 → hidden.
+
+B is **visible** from guard 2 (clear line of sight) → not hidden.
+
+C is **visible** from guard 1 (clear line of sight) → not hidden.
+
+D is **blocked** from guard 1 and **blocked** from guard 2 → hidden.
+
+Answer: **AD**",
+ascii_ray_193,safe_hide,False,2.3835835456848145,"B, C",blocked,
+ascii_ray_194,safe_hide,False,1.7289292812347412,D,"A: blocked  
+B: blocked  
+C: blocked  
+D: blocked",
+ascii_ray_195,safe_hide,False,1.4593513011932373,C,B,
+ascii_ray_196,safe_hide,False,1.580195665359497,"A, C","A: blocked  
+B: blocked  
+C: blocked  
+D: blocked",
+ascii_ray_197,safe_hide,False,2.15787410736084,C,"A is **blocked** from both guards.  
+B is **visible** to guard 1.  
+C is **visible** to guard 2.
+
+So the spot hidden from BOTH guards is:
+
+**A**",
+ascii_ray_198,safe_hide,False,1.4613606929779053,B,blocked,
+ascii_ray_199,safe_hide,False,1.490906000137329,C,blocked,
+ascii_ray_200,safe_hide,False,1.7474584579467773,"C, D","A: blocked  
+B: visible  
+C: blocked  
+D: visible",
+ascii_ray_201,mirror_reachability,False,1.6079332828521729,yes,blocked,
+ascii_ray_202,mirror_reachability,False,1.4910500049591064,yes,blocked,
+ascii_ray_203,mirror_reachability,False,1.8122072219848633,yes,blocked,
+ascii_ray_204,mirror_reachability,False,1.5012791156768799,yes,blocked,
+ascii_ray_205,mirror_reachability,False,2.633699893951416,no,blocked,
+ascii_ray_206,mirror_reachability,False,1.5245773792266846,no,blocked,
+ascii_ray_207,mirror_reachability,False,1.4306342601776123,no,blocked,
+ascii_ray_208,mirror_reachability,False,1.6868131160736084,yes,blocked,
+ascii_ray_209,mirror_reachability,False,1.3311669826507568,yes,blocked,
+ascii_ray_210,mirror_reachability,False,1.2279713153839111,no,visible,
+ascii_ray_211,mirror_reachability,False,1.6449697017669678,no,blocked,
+ascii_ray_212,mirror_reachability,False,1.567336082458496,yes,blocked,
+ascii_ray_213,mirror_reachability,False,3.128791570663452,yes,blocked,
+ascii_ray_214,mirror_reachability,False,1.8157546520233154,yes,blocked,
+ascii_ray_215,mirror_reachability,False,1.278404951095581,yes,blocked,
+ascii_ray_216,mirror_reachability,False,1.4620521068572998,yes,blocked,
+ascii_ray_217,mirror_reachability,False,1.5816941261291504,no,blocked,
+ascii_ray_218,mirror_reachability,False,2.3208885192871094,no,blocked,
+ascii_ray_219,mirror_reachability,False,2.048790454864502,yes,blocked,
+ascii_ray_220,mirror_reachability,False,1.434812068939209,no,blocked,
+ascii_ray_221,mirror_reachability,False,1.7633168697357178,no,blocked,
+ascii_ray_222,mirror_reachability,False,2.352433919906616,yes,blocked,
+ascii_ray_223,mirror_reachability,False,1.6824417114257812,no,blocked,
+ascii_ray_224,mirror_reachability,False,2.771167039871216,yes,blocked,
+ascii_ray_225,mirror_reachability,False,1.5780894756317139,no,blocked,
+ascii_ray_226,mirror_reachability,False,1.5973763465881348,no,blocked,
+ascii_ray_227,mirror_reachability,False,1.6321728229522705,no,blocked,
+ascii_ray_228,mirror_reachability,False,1.455498218536377,yes,blocked,
+ascii_ray_229,mirror_reachability,False,1.4552080631256104,no,blocked,
+ascii_ray_230,mirror_reachability,False,1.4582221508026123,yes,visible,
+ascii_ray_231,mirror_reachability,False,1.4776363372802734,no,blocked,
+ascii_ray_232,mirror_reachability,False,1.4700796604156494,no,blocked,
+ascii_ray_233,mirror_reachability,False,1.6946792602539062,yes,blocked,
+ascii_ray_234,mirror_reachability,False,1.2795605659484863,no,blocked,
+ascii_ray_235,mirror_reachability,False,1.400871992111206,yes,blocked,
+ascii_ray_236,mirror_reachability,False,1.5159320831298828,no,blocked,
+ascii_ray_237,mirror_reachability,False,1.4099173545837402,no,blocked,
+ascii_ray_238,mirror_reachability,False,1.4697344303131104,yes,blocked,
+ascii_ray_239,mirror_reachability,False,1.6336462497711182,yes,blocked,
+ascii_ray_240,mirror_reachability,False,1.5336880683898926,yes,blocked,
+ascii_ray_241,mirror_reachability,False,1.3299956321716309,yes,blocked,
+ascii_ray_242,mirror_reachability,False,1.4889957904815674,yes,blocked,
+ascii_ray_243,mirror_reachability,False,1.6205415725708008,no,blocked,
+ascii_ray_244,mirror_reachability,False,1.4031128883361816,no,blocked,
+ascii_ray_245,mirror_reachability,False,1.2920644283294678,yes,blocked,
+ascii_ray_246,mirror_reachability,False,1.7351112365722656,no,blocked,
+ascii_ray_247,mirror_reachability,False,1.5334200859069824,no,blocked,
+ascii_ray_248,mirror_reachability,False,1.2962183952331543,no,blocked,
+ascii_ray_249,mirror_reachability,False,1.4875977039337158,yes,blocked,
+ascii_ray_250,mirror_reachability,False,1.465059518814087,yes,blocked,
+ascii_ray_251,mirror_reachability,False,1.6557025909423828,yes,visible,
+ascii_ray_252,mirror_reachability,False,1.7687058448791504,yes,blocked,
+ascii_ray_253,mirror_reachability,False,1.250925064086914,no,blocked,
+ascii_ray_254,mirror_reachability,False,1.505760908126831,yes,blocked,
+ascii_ray_255,mirror_reachability,False,1.7646591663360596,no,blocked,
+ascii_ray_256,mirror_reachability,False,1.4511494636535645,yes,blocked,
+ascii_ray_257,mirror_reachability,False,1.7381858825683594,yes,blocked,
+ascii_ray_258,mirror_reachability,False,1.6901545524597168,yes,blocked,
+ascii_ray_259,mirror_reachability,False,2.254697561264038,yes,blocked,
+ascii_ray_260,mirror_reachability,False,1.479048252105713,no,blocked,
+ascii_ray_261,mirror_reachability,False,1.587475061416626,yes,blocked,
+ascii_ray_262,mirror_reachability,False,1.5729150772094727,yes,blocked,
+ascii_ray_263,mirror_reachability,False,2.0610852241516113,no,blocked,
+ascii_ray_264,mirror_reachability,False,1.2450644969940186,no,blocked,
+ascii_ray_265,mirror_reachability,False,1.5247218608856201,yes,blocked,
+ascii_ray_266,mirror_reachability,False,2.750014543533325,no,blocked,
+ascii_ray_267,mirror_reachability,False,1.4535362720489502,no,blocked,
+ascii_ray_268,mirror_reachability,False,1.7129161357879639,no,blocked,
+ascii_ray_269,mirror_reachability,False,1.6751861572265625,yes,blocked,
+ascii_ray_270,mirror_reachability,False,1.4205491542816162,yes,blocked,
+ascii_ray_271,mirror_reachability,False,1.8924829959869385,yes,visible,
+ascii_ray_272,mirror_reachability,False,2.3864989280700684,no,blocked,
+ascii_ray_273,mirror_reachability,False,1.2198801040649414,no,blocked,
+ascii_ray_274,mirror_reachability,False,1.5545902252197266,no,blocked,
+ascii_ray_275,mirror_reachability,False,1.8828918933868408,yes,blocked,
+ascii_ray_276,mirror_reachability,False,1.3030259609222412,no,blocked,
+ascii_ray_277,mirror_reachability,False,1.4895625114440918,yes,blocked,
+ascii_ray_278,mirror_reachability,False,1.2601909637451172,yes,blocked,
+ascii_ray_279,mirror_reachability,False,1.527134895324707,no,blocked,
+ascii_ray_280,mirror_reachability,False,2.296729803085327,no,blocked,
+ascii_ray_281,mirror_reachability,False,2.1156253814697266,no,blocked,
+ascii_ray_282,mirror_reachability,False,1.4900791645050049,no,blocked,
+ascii_ray_283,mirror_reachability,False,1.598677396774292,yes,blocked,
+ascii_ray_284,mirror_reachability,False,1.4859883785247803,yes,blocked,
+ascii_ray_285,mirror_reachability,False,1.5291187763214111,no,blocked,
+ascii_ray_286,mirror_reachability,False,1.267209768295288,no,blocked,
+ascii_ray_287,mirror_reachability,False,1.4707694053649902,no,blocked,
+ascii_ray_288,mirror_reachability,False,1.5453600883483887,yes,blocked,
+ascii_ray_289,mirror_reachability,False,1.9244434833526611,yes,blocked,
+ascii_ray_290,mirror_reachability,False,1.5458259582519531,yes,blocked,
+ascii_ray_291,mirror_reachability,False,1.477783203125,yes,blocked,
+ascii_ray_292,mirror_reachability,False,2.91616153717041,yes,blocked,
+ascii_ray_293,mirror_reachability,False,1.8525211811065674,no,blocked,
+ascii_ray_294,mirror_reachability,False,1.6840109825134277,no,blocked,
+ascii_ray_295,mirror_reachability,False,1.5061872005462646,no,blocked,
+ascii_ray_296,mirror_reachability,False,1.5580744743347168,no,blocked,
+ascii_ray_297,mirror_reachability,False,2.0211243629455566,no,blocked,
+ascii_ray_298,mirror_reachability,False,2.0315330028533936,no,blocked,
+ascii_ray_299,mirror_reachability,False,1.4913442134857178,no,blocked,
+ascii_ray_300,mirror_reachability,False,1.7106273174285889,yes,blocked,

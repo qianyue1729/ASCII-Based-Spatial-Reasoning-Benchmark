@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "yunwu",
+    "model": "gemini-2.0-flash",
+    "timestamp": "20260105_223451",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "ascii_data_d1_0",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4, W6''",
+      "model_answer": "W4, W4'",
+      "is_correct": true,
+      "response_time": 1.5429182052612305,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_1",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3'",
+      "model_answer": "W2', W3'",
+      "is_correct": false,
+      "response_time": 1.5626003742218018,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_2",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Dec",
+      "model_answer": "Oct, Nov",
+      "is_correct": false,
+      "response_time": 1.7298164367675781,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_3",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2020', 2021'",
+      "model_answer": "2024', 2018', 2020', 2021'",
+      "is_correct": false,
+      "response_time": 1.515131950378418,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_4",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024'",
+      "model_answer": "2024'",
+      "is_correct": true,
+      "response_time": 1.555558204650879,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_5",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024, 2020'",
+      "model_answer": "2024, 2025",
+      "is_correct": true,
+      "response_time": 1.6112098693847656,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_6",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2022', 2023'",
+      "model_answer": "2022'",
+      "is_correct": true,
+      "response_time": 1.5390033721923828,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_7",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2020'",
+      "model_answer": "2018', 2019', 2020'",
+      "is_correct": false,
+      "response_time": 1.4229741096496582,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_8",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1'', W2''",
+      "model_answer": "W1', W5'",
+      "is_correct": true,
+      "response_time": 1.4208650588989258,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_9",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3''",
+      "model_answer": "Q1'', Q2'', Q3''",
+      "is_correct": false,
+      "response_time": 1.7475485801696777,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_10",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3",
+      "model_answer": "W1', W5'",
+      "is_correct": false,
+      "response_time": 1.5882384777069092,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_11",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3",
+      "model_answer": "Q3",
+      "is_correct": true,
+      "response_time": 1.6391725540161133,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_12",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jan, Feb, Mar, Sep, Oct",
+      "model_answer": "Dec, Oct",
+      "is_correct": false,
+      "response_time": 1.5165297985076904,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_13",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mar",
+      "model_answer": "Feb, Jul, Aug",
+      "is_correct": false,
+      "response_time": 2.248929738998413,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_14",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024'",
+      "model_answer": "2018', 2023'",
+      "is_correct": false,
+      "response_time": 1.6340315341949463,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_15",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6'', W1''",
+      "model_answer": "W5, W6",
+      "is_correct": false,
+      "response_time": 1.452033281326294,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_16",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2025",
+      "model_answer": "2025, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025', 2018', 2019', 2020', 2021', 2022'",
+      "is_correct": true,
+      "response_time": 1.8118155002593994,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_17",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4, Q4'''",
+      "model_answer": "Q4, Q4'",
+      "is_correct": true,
+      "response_time": 1.5278379917144775,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_18",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024'",
+      "model_answer": "2022', 2023', 2024'",
+      "is_correct": false,
+      "response_time": 1.543797492980957,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_19",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3",
+      "model_answer": "Q3, Q4, Q1, Q2, Q3', Q4', Q1', Q2', Q3'', Q4''",
+      "is_correct": true,
+      "response_time": 2.0810647010803223,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_20",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3'''",
+      "model_answer": "Q2, Q3, Q4, Q1, Q2', Q3', Q4', Q1', Q2'', Q3'', Q4'', Q1'', Q2''', Q3'''",
+      "is_correct": false,
+      "response_time": 1.6219968795776367,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_21",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3",
+      "model_answer": "Q4",
+      "is_correct": false,
+      "response_time": 2.138916015625,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_22",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue, Wed', Thu'",
+      "model_answer": "Wed, Thu",
+      "is_correct": false,
+      "response_time": 1.4051594734191895,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_23",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Apr, Nov, Dec",
+      "model_answer": "Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec",
+      "is_correct": false,
+      "response_time": 1.6817550659179688,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_24",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3, Q3''",
+      "model_answer": "Q1, Q1'",
+      "is_correct": false,
+      "response_time": 1.6054022312164307,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_25",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1, Q4'', Q1''",
+      "model_answer": "Q3, Q4, Q1, Q2, Q3', Q4', Q1', Q2', Q3'', Q4'', Q1'', Q2''",
+      "is_correct": false,
+      "response_time": 1.6719939708709717,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_26",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021, 2022, 2023, 2021'",
+      "model_answer": "2020, 2025",
+      "is_correct": false,
+      "response_time": 1.5262823104858398,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_27",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3'",
+      "model_answer": "W3', W5'",
+      "is_correct": true,
+      "response_time": 1.6945483684539795,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_28",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jan, Feb",
+      "model_answer": "Jan, Feb",
+      "is_correct": true,
+      "response_time": 1.509411334991455,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_29",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Feb",
+      "model_answer": "Jul, Dec",
+      "is_correct": false,
+      "response_time": 2.2546637058258057,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_30",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jun",
+      "model_answer": "Apr, May, Jun",
+      "is_correct": false,
+      "response_time": 1.5739881992340088,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_31",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2019', 2020', 2021', 2022'",
+      "model_answer": "2023', 2024', 2025', 2018'",
+      "is_correct": false,
+      "response_time": 1.5100829601287842,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_32",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Feb",
+      "model_answer": "Feb, Apr, Oct",
+      "is_correct": false,
+      "response_time": 1.241098165512085,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_33",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3', W4'",
+      "model_answer": "W1, W2",
+      "is_correct": false,
+      "response_time": 1.3258399963378906,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_34",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Feb, Mar, Apr",
+      "model_answer": "Jul, Aug, Sep",
+      "is_correct": false,
+      "response_time": 1.614238977432251,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_35",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed'",
+      "model_answer": "Sun",
+      "is_correct": false,
+      "response_time": 1.468113660812378,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_36",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue, Tue'",
+      "model_answer": "Sun, Sun'",
+      "is_correct": false,
+      "response_time": 1.4523320198059082,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_37",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sun'",
+      "model_answer": "Fri, Sat, Sun, Mon, Tue, Wed, Thu, Fri', Sat', Sun'",
+      "is_correct": false,
+      "response_time": 1.5487492084503174,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_38",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3, Q3''",
+      "model_answer": "Q1, Q1''",
+      "is_correct": false,
+      "response_time": 2.3087196350097656,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_39",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue'",
+      "model_answer": "Wed', Thu'",
+      "is_correct": false,
+      "response_time": 1.6002297401428223,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_40",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mon, Sun'",
+      "model_answer": "Wed'",
+      "is_correct": false,
+      "response_time": 1.4635391235351562,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_41",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2020, 2020'",
+      "model_answer": "2018, 2025",
+      "is_correct": false,
+      "response_time": 1.8205938339233398,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_42",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jun",
+      "model_answer": "Jun, Jul, Dec, Jan",
+      "is_correct": false,
+      "response_time": 1.7125792503356934,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_43",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2020', 2021'",
+      "model_answer": "2020, 2021",
+      "is_correct": true,
+      "response_time": 1.549199104309082,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_44",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3'",
+      "model_answer": "W4'",
+      "is_correct": false,
+      "response_time": 1.52862548828125,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_45",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3",
+      "model_answer": "W1, W2, W3', W4', W5', W6'",
+      "is_correct": false,
+      "response_time": 1.5018138885498047,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_46",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jan",
+      "model_answer": "Jun",
+      "is_correct": false,
+      "response_time": 1.4694805145263672,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_47",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6, W1",
+      "model_answer": "W5, W6",
+      "is_correct": false,
+      "response_time": 1.2933094501495361,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_48",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed, Thu'",
+      "model_answer": "Mon, Tue'",
+      "is_correct": false,
+      "response_time": 1.445688247680664,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_49",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023, 2024",
+      "model_answer": "2022, 2023",
+      "is_correct": false,
+      "response_time": 1.6390118598937988,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_50",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3",
+      "model_answer": "W3, W1'",
+      "is_correct": true,
+      "response_time": 1.7201969623565674,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_51",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sep, Oct",
+      "model_answer": "Mar, Apr, May, Jun, Jul, Aug, Sep, Oct",
+      "is_correct": false,
+      "response_time": 1.5376193523406982,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_52",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'', Q1'', Q2''",
+      "model_answer": "Q3, Q4, Q1, Q2, Q3', Q4', Q1', Q2', Q3'', Q4'', Q1'', Q2''",
+      "is_correct": false,
+      "response_time": 1.5241432189941406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_53",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue, Wed', Thu'",
+      "model_answer": "Wed, Thu, Fri",
+      "is_correct": false,
+      "response_time": 1.6023752689361572,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_54",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sun",
+      "model_answer": "Sun, Mon'",
+      "is_correct": false,
+      "response_time": 1.4463255405426025,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_55",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed', Thu', Fri'",
+      "model_answer": "Tue, Sun, Fri'",
+      "is_correct": false,
+      "response_time": 1.6943247318267822,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_56",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat'",
+      "model_answer": "Tue'",
+      "is_correct": false,
+      "response_time": 1.365447998046875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_57",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu', Fri'",
+      "model_answer": "Wed', Thu'",
+      "is_correct": false,
+      "response_time": 1.501725435256958,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_58",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W5'",
+      "model_answer": "W4, W4'",
+      "is_correct": false,
+      "response_time": 1.4461610317230225,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_59",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2018, 2019'",
+      "model_answer": "2022, 2023', 2019'",
+      "is_correct": false,
+      "response_time": 2.0627634525299072,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_60",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed, Thu, Wed''",
+      "model_answer": "Wed, Tue'",
+      "is_correct": false,
+      "response_time": 1.579512357711792,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_61",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4",
+      "model_answer": "W2, W1",
+      "is_correct": false,
+      "response_time": 1.4569272994995117,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_62",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4''', Q1'''",
+      "model_answer": "Q3', Q4'",
+      "is_correct": false,
+      "response_time": 1.5113723278045654,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_63",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1'', Q2'', Q3'''",
+      "model_answer": "Q3''', Q3'', Q4'', Q1'', Q2'', Q3', Q4', Q1', Q2', Q3, Q4, Q1, Q2",
+      "is_correct": false,
+      "response_time": 2.086702823638916,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_64",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Aug",
+      "model_answer": "Aug, Mar",
+      "is_correct": false,
+      "response_time": 2.5512337684631348,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_65",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024",
+      "model_answer": "2024, 2025",
+      "is_correct": true,
+      "response_time": 1.4340503215789795,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_66",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sep",
+      "model_answer": "Dec, Feb, Mar",
+      "is_correct": false,
+      "response_time": 1.5212452411651611,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_67",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3'', W5''",
+      "model_answer": "W3, W4, W5, W6, W1, W2, W3', W4', W5', W6', W1', W2', W3'', W4'', W5''",
+      "is_correct": true,
+      "response_time": 1.8026652336120605,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_68",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023'",
+      "model_answer": "2022, 2022'",
+      "is_correct": false,
+      "response_time": 1.3991029262542725,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_69",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2025",
+      "model_answer": "2025, 2025'",
+      "is_correct": true,
+      "response_time": 1.45550537109375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_70",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu, Sun'",
+      "model_answer": "Thu, Fri, Sat, Sun, Mon, Tue, Wed, Thu', Fri', Sat', Sun'",
+      "is_correct": false,
+      "response_time": 1.4957973957061768,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_71",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sep, Oct",
+      "model_answer": "Jun, Jul",
+      "is_correct": false,
+      "response_time": 1.6351053714752197,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_72",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4''",
+      "model_answer": "Q1''",
+      "is_correct": false,
+      "response_time": 1.5767438411712646,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_73",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3''",
+      "model_answer": "Q3', Q3''",
+      "is_correct": true,
+      "response_time": 1.4050357341766357,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_74",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mon",
+      "model_answer": "Thu",
+      "is_correct": false,
+      "response_time": 1.3056690692901611,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_75",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu', Fri'",
+      "model_answer": "Thu, Fri, Sat, Sun, Mon, Tue, Wed, Thu'",
+      "is_correct": false,
+      "response_time": 1.4080440998077393,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_76",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Apr, May",
+      "model_answer": "Nov, Dec, Jan, Feb, Mar, Apr, May, Jun, Jul, Aug",
+      "is_correct": false,
+      "response_time": 1.9676499366760254,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_77",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3''",
+      "model_answer": "Q2''",
+      "is_correct": false,
+      "response_time": 1.7398219108581543,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_78",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4''",
+      "model_answer": "Q3'''",
+      "is_correct": false,
+      "response_time": 1.4540777206420898,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_79",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1'''",
+      "model_answer": "Q2''', Q3''', Q4'''",
+      "is_correct": false,
+      "response_time": 1.5531086921691895,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_80",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1''",
+      "model_answer": "W1, W2, W3, W4, W5, W6, W1', W2', W3', W4', W5', W6', W1''",
+      "is_correct": true,
+      "response_time": 2.057162284851074,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_81",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sun, Tue, Wed",
+      "model_answer": "Thu, Fri, Sat",
+      "is_correct": false,
+      "response_time": 1.4820082187652588,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_82",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1', W2', W3'",
+      "model_answer": "W1, W2, W3, W4, W5, W6",
+      "is_correct": true,
+      "response_time": 1.4300856590270996,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_83",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1'",
+      "model_answer": "W3', W4', W5', W6', W1', W2', W3''",
+      "is_correct": false,
+      "response_time": 1.7926967144012451,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_84",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023'",
+      "model_answer": "2024', 2025', 2018', 2019', 2020', 2021', 2022', 2023'",
+      "is_correct": false,
+      "response_time": 2.176185131072998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_85",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jul",
+      "model_answer": "Apr, May, Jun",
+      "is_correct": false,
+      "response_time": 1.397453784942627,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_86",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W2, W3''",
+      "model_answer": "W4, W5, W6, W2', W3', W4', W5', W6', W1', W2'', W3''",
+      "is_correct": false,
+      "response_time": 1.6622228622436523,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_87",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2020",
+      "model_answer": "2025",
+      "is_correct": false,
+      "response_time": 1.4903297424316406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_88",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1''",
+      "model_answer": "Q1''",
+      "is_correct": true,
+      "response_time": 1.6730976104736328,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_89",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sep",
+      "model_answer": "Dec, Oct",
+      "is_correct": false,
+      "response_time": 1.6444051265716553,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_90",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W5', W3''",
+      "model_answer": "W3', W4'",
+      "is_correct": false,
+      "response_time": 1.5553054809570312,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_91",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu'",
+      "model_answer": "Wed, Thu'",
+      "is_correct": false,
+      "response_time": 1.4004814624786377,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_92",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mon', Tue'",
+      "model_answer": "Sun, Mon, Tue, Wed, Thu, Fri, Sat, Sun', Mon', Tue', Wed'",
+      "is_correct": false,
+      "response_time": 1.6546363830566406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_93",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed', Thu', Fri'",
+      "model_answer": "Tue, Wed, Thu, Fri, Sat, Sun, Mon, Tue', Wed', Thu', Fri'",
+      "is_correct": false,
+      "response_time": 1.686002492904663,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_94",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sun'', Mon''",
+      "model_answer": "Sun, Mon, Tue, Wed, Thu, Fri, Sat, Sun', Mon', Tue', Wed', Thu', Fri', Sat', Sun'', Mon''",
+      "is_correct": false,
+      "response_time": 1.5673561096191406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_95",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue'",
+      "model_answer": "Sat, Sun, Mon",
+      "is_correct": false,
+      "response_time": 1.5891380310058594,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_96",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mon', Tue''",
+      "model_answer": "Tue'', Mon', Sun', Sat', Fri', Thu', Wed', Tue'",
+      "is_correct": false,
+      "response_time": 1.6529088020324707,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_97",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu, Fri",
+      "model_answer": "Wed'', Tue', Mon', Sun', Sat', Fri', Thu', Wed, Tue, Mon, Sun, Sat, Fri, Thu, Wed'",
+      "is_correct": false,
+      "response_time": 1.8862757682800293,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_98",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3''",
+      "model_answer": "W2'",
+      "is_correct": false,
+      "response_time": 2.05317759513855,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d1_99",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6, W1, W2, W2', W3', W4'",
+      "model_answer": "W5, W5', W5''",
+      "is_correct": false,
+      "response_time": 1.4878513813018799,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_0",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jul",
+      "model_answer": "Nov, May",
+      "is_correct": false,
+      "response_time": 1.7637300491333008,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_1",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Fri', Mon'",
+      "model_answer": "Sat, Tue'",
+      "is_correct": false,
+      "response_time": 2.032076835632324,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_2",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Aug'",
+      "model_answer": "Jun, Oct",
+      "is_correct": false,
+      "response_time": 1.382779836654663,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_3",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jul",
+      "model_answer": "Jul",
+      "is_correct": true,
+      "response_time": 2.3278629779815674,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_4",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2'",
+      "model_answer": "Q3'', Q3, Q3'",
+      "is_correct": false,
+      "response_time": 1.9971544742584229,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_5",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2022'",
+      "model_answer": "2018', 2019'",
+      "is_correct": false,
+      "response_time": 1.4132370948791504,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_6",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2025",
+      "model_answer": "2025, 2025'",
+      "is_correct": true,
+      "response_time": 1.4011385440826416,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_7",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1''",
+      "model_answer": "W1'', W2''",
+      "is_correct": true,
+      "response_time": 1.4523394107818604,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_8",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W5'', W6''",
+      "model_answer": "W5, W5', W5''",
+      "is_correct": true,
+      "response_time": 1.6318824291229248,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_9",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Fri",
+      "model_answer": "Fri, Fri'",
+      "is_correct": false,
+      "response_time": 1.3300223350524902,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_10",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2'",
+      "model_answer": "Q3",
+      "is_correct": false,
+      "response_time": 1.471116304397583,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_11",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat",
+      "model_answer": "Sat, Sun'",
+      "is_correct": false,
+      "response_time": 1.6130003929138184,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_12",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1''",
+      "model_answer": "Q3'''",
+      "is_correct": false,
+      "response_time": 1.8300127983093262,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_13",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6', W1'",
+      "model_answer": "W6', W1'",
+      "is_correct": true,
+      "response_time": 1.6395325660705566,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_14",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2025",
+      "model_answer": "2025",
+      "is_correct": true,
+      "response_time": 1.3731281757354736,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_15",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2",
+      "model_answer": "Q3, Q4, Q1, Q2, Q3', Q4', Q3'', Q4''",
+      "is_correct": false,
+      "response_time": 1.4267206192016602,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_16",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mon",
+      "model_answer": "Mon, Sat",
+      "is_correct": false,
+      "response_time": 1.3472204208374023,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_17",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sun'",
+      "model_answer": "Tue', Sat'",
+      "is_correct": false,
+      "response_time": 1.383033275604248,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_18",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4'",
+      "model_answer": "W1'",
+      "is_correct": false,
+      "response_time": 1.4813950061798096,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_19",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2019",
+      "model_answer": "2024, 2025",
+      "is_correct": false,
+      "response_time": 1.624058723449707,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_20",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue'",
+      "model_answer": "Tue'",
+      "is_correct": true,
+      "response_time": 1.370957612991333,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_21",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat, Sat'",
+      "model_answer": "Tue, Wed, Fri', Tue'",
+      "is_correct": false,
+      "response_time": 2.3073818683624268,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_22",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3', W4', W1''",
+      "model_answer": "W1', W2', W3', W4', W5', W6'",
+      "is_correct": false,
+      "response_time": 1.696946144104004,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_23",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue'",
+      "model_answer": "Thu",
+      "is_correct": false,
+      "response_time": 1.5295929908752441,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_24",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6",
+      "model_answer": "W5'",
+      "is_correct": false,
+      "response_time": 1.63008713722229,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_25",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jun",
+      "model_answer": "Sep",
+      "is_correct": false,
+      "response_time": 1.3871517181396484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_26",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Apr, May",
+      "model_answer": "Oct, Mar",
+      "is_correct": false,
+      "response_time": 1.5752315521240234,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_27",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3, W5'",
+      "model_answer": "W1'', W2''",
+      "is_correct": false,
+      "response_time": 1.4504444599151611,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_28",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021, 2022, 2023",
+      "model_answer": "2021, 2022, 2023",
+      "is_correct": true,
+      "response_time": 1.620223045349121,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_29",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2018, 2019', 2021', 2022'",
+      "model_answer": "2022, 2024, 2020', 2021'",
+      "is_correct": false,
+      "response_time": 1.5013909339904785,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_30",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3",
+      "model_answer": "Q1', Q2'",
+      "is_correct": false,
+      "response_time": 1.561854362487793,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_31",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3', W4'",
+      "model_answer": "W6, W1'",
+      "is_correct": false,
+      "response_time": 1.6220054626464844,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_32",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024, 2025, 2018, 2024'",
+      "model_answer": "2023, 2023'",
+      "is_correct": false,
+      "response_time": 1.274524450302124,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_33",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2",
+      "model_answer": "Q4, Q1', Q2'",
+      "is_correct": false,
+      "response_time": 1.5541117191314697,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_34",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W2'",
+      "model_answer": "W6', W2'",
+      "is_correct": false,
+      "response_time": 1.773576259613037,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_35",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021",
+      "model_answer": "2019, 2018",
+      "is_correct": false,
+      "response_time": 1.413346290588379,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_36",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu'",
+      "model_answer": "Thu",
+      "is_correct": false,
+      "response_time": 1.5095336437225342,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_37",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W5, W1''",
+      "model_answer": "W5, W5', W5''",
+      "is_correct": true,
+      "response_time": 1.557844877243042,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_38",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2019",
+      "model_answer": "2019, 2018",
+      "is_correct": true,
+      "response_time": 1.4171392917633057,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_39",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'",
+      "model_answer": "Q2, Q4, Q1, Q2'",
+      "is_correct": false,
+      "response_time": 1.3526790142059326,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_40",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1, Q1', Q1'''",
+      "model_answer": "Q1''', Q1, Q1'",
+      "is_correct": true,
+      "response_time": 1.4389076232910156,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_41",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed",
+      "model_answer": "Mon, Thu, Sun, Mon'",
+      "is_correct": false,
+      "response_time": 1.4506011009216309,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_42",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2''', Q3''', Q4'''",
+      "model_answer": "Q2''', Q3''', Q4'''",
+      "is_correct": true,
+      "response_time": 1.5114526748657227,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_43",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat, Sun', Mon', Tue', Wed'",
+      "model_answer": "Sun, Mon'",
+      "is_correct": false,
+      "response_time": 1.6749098300933838,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_44",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed'",
+      "model_answer": "Sun, Sat",
+      "is_correct": false,
+      "response_time": 1.6199629306793213,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_45",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mar, Nov",
+      "model_answer": "Jan, Nov",
+      "is_correct": false,
+      "response_time": 1.4862329959869385,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_46",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2'''",
+      "model_answer": "Q4'''",
+      "is_correct": false,
+      "response_time": 1.3564674854278564,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_47",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024'",
+      "model_answer": "2020'",
+      "is_correct": false,
+      "response_time": 1.5935652256011963,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_48",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Aug, Apr'",
+      "model_answer": "Feb, Nov",
+      "is_correct": false,
+      "response_time": 1.9293527603149414,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_49",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sep",
+      "model_answer": "Feb, Jul",
+      "is_correct": false,
+      "response_time": 1.6784660816192627,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_50",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021'",
+      "model_answer": "2020', 2021'",
+      "is_correct": false,
+      "response_time": 1.4693152904510498,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_51",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Dec', Jan', Feb'",
+      "model_answer": "Dec, Oct, Dec'",
+      "is_correct": false,
+      "response_time": 1.8012733459472656,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_52",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023",
+      "model_answer": "2023, 2023'",
+      "is_correct": true,
+      "response_time": 1.7700316905975342,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_53",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2022, 2022'",
+      "model_answer": "2020, 2021, 2022",
+      "is_correct": false,
+      "response_time": 1.6641921997070312,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_54",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Fri'",
+      "model_answer": "Sun'",
+      "is_correct": false,
+      "response_time": 1.422271490097046,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_55",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3''",
+      "model_answer": "Q4'''",
+      "is_correct": false,
+      "response_time": 1.555344581604004,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_56",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "May, Dec, Jan",
+      "model_answer": "Mar, Apr",
+      "is_correct": false,
+      "response_time": 1.435502052307129,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_57",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023', 2024', 2025'",
+      "model_answer": "2023, 2024, 2025",
+      "is_correct": true,
+      "response_time": 2.2933173179626465,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_58",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu, Sat'",
+      "model_answer": "Fri', Sat'",
+      "is_correct": false,
+      "response_time": 1.639359712600708,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_59",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jun",
+      "model_answer": "Sep",
+      "is_correct": false,
+      "response_time": 1.4066963195800781,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_60",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3'''",
+      "model_answer": "Q1'''",
+      "is_correct": false,
+      "response_time": 1.6312952041625977,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_61",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4''",
+      "model_answer": "W5', W6', W1'",
+      "is_correct": false,
+      "response_time": 1.3456299304962158,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_62",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W2",
+      "model_answer": "W5, W5'",
+      "is_correct": false,
+      "response_time": 1.4802579879760742,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_63",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue",
+      "model_answer": "Mon, Tue",
+      "is_correct": false,
+      "response_time": 1.4258959293365479,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_64",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2019",
+      "model_answer": "2022, 2022'",
+      "is_correct": false,
+      "response_time": 1.6764411926269531,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_65",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'",
+      "model_answer": "Q3', Q4'",
+      "is_correct": false,
+      "response_time": 1.3741989135742188,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_66",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "May",
+      "model_answer": "Jul",
+      "is_correct": false,
+      "response_time": 1.4749934673309326,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_67",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021'",
+      "model_answer": "2020', 2021'",
+      "is_correct": false,
+      "response_time": 1.5217173099517822,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_68",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sun'",
+      "model_answer": "Fri, Sat'",
+      "is_correct": false,
+      "response_time": 1.9636039733886719,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_69",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "May'",
+      "model_answer": "Apr, May",
+      "is_correct": false,
+      "response_time": 1.7582781314849854,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_70",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'",
+      "model_answer": "Q1', Q2'",
+      "is_correct": false,
+      "response_time": 1.4980201721191406,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_71",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1'''",
+      "model_answer": "Q3'",
+      "is_correct": false,
+      "response_time": 1.7580766677856445,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_72",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "May",
+      "model_answer": "Nov, May",
+      "is_correct": false,
+      "response_time": 1.541804552078247,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_73",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023', 2024', 2025'",
+      "model_answer": "2022', 2024'",
+      "is_correct": false,
+      "response_time": 1.5637214183807373,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_74",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mar",
+      "model_answer": "May, Oct",
+      "is_correct": false,
+      "response_time": 1.592587947845459,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_75",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W2",
+      "model_answer": "W2, W3', W4'",
+      "is_correct": true,
+      "response_time": 1.5544366836547852,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_76",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mar, Apr, May",
+      "model_answer": "Aug, Dec",
+      "is_correct": false,
+      "response_time": 1.7789394855499268,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_77",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3'",
+      "model_answer": "Q3, Q3'",
+      "is_correct": true,
+      "response_time": 1.6804494857788086,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_78",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4''",
+      "model_answer": "W4''",
+      "is_correct": true,
+      "response_time": 1.2976717948913574,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_79",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4', Q1', Q4'', Q1''",
+      "model_answer": "Q3''', Q4'''",
+      "is_correct": false,
+      "response_time": 1.3795640468597412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_80",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed'",
+      "model_answer": "Wed",
+      "is_correct": false,
+      "response_time": 1.4757835865020752,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_81",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Dec",
+      "model_answer": "Oct, Dec",
+      "is_correct": false,
+      "response_time": 1.540010690689087,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_82",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jul",
+      "model_answer": "Mar",
+      "is_correct": false,
+      "response_time": 1.5294137001037598,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_83",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'', Q1'', Q2''",
+      "model_answer": "Q3, Q3', Q3''",
+      "is_correct": false,
+      "response_time": 1.3842980861663818,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_84",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4', W5'",
+      "model_answer": "W3, W4",
+      "is_correct": false,
+      "response_time": 1.3737075328826904,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_85",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1'",
+      "model_answer": "Q1', Q2'",
+      "is_correct": true,
+      "response_time": 1.5635097026824951,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_86",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W2'",
+      "model_answer": "W2', W3'",
+      "is_correct": true,
+      "response_time": 1.487654685974121,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_87",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3",
+      "model_answer": "Q3, Q4",
+      "is_correct": true,
+      "response_time": 1.3804519176483154,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_88",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Fri, Sat'",
+      "model_answer": "Wed, Sun'",
+      "is_correct": false,
+      "response_time": 1.5231285095214844,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_89",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Nov",
+      "model_answer": "May, Dec",
+      "is_correct": false,
+      "response_time": 1.7469453811645508,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_90",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu', Fri'",
+      "model_answer": "Wed, Thu",
+      "is_correct": false,
+      "response_time": 1.706871747970581,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_91",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023, 2023'",
+      "model_answer": "2023, 2023'",
+      "is_correct": true,
+      "response_time": 1.514538049697876,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_92",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1, W3''",
+      "model_answer": "W1, W1''",
+      "is_correct": true,
+      "response_time": 1.4678051471710205,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_93",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed'",
+      "model_answer": "Sat'', Fri', Sat'",
+      "is_correct": false,
+      "response_time": 2.0521678924560547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_94",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024",
+      "model_answer": "2021, 2018'",
+      "is_correct": false,
+      "response_time": 1.8634836673736572,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_95",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat",
+      "model_answer": "Fri",
+      "is_correct": false,
+      "response_time": 1.355309009552002,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_96",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed, Thu, Tue', Wed''",
+      "model_answer": "Wed, Wed''",
+      "is_correct": false,
+      "response_time": 1.6059062480926514,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_97",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Aug, Sep",
+      "model_answer": "Dec, Jun",
+      "is_correct": false,
+      "response_time": 1.3430023193359375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_98",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2",
+      "model_answer": "Q2'''",
+      "is_correct": true,
+      "response_time": 1.3894269466400146,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d2_99",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W2'",
+      "model_answer": "W4, W5",
+      "is_correct": false,
+      "response_time": 1.4676496982574463,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_0",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Thu'",
+      "model_answer": "Mon, Wed",
+      "is_correct": false,
+      "response_time": 1.584226369857788,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_1",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4",
+      "model_answer": "W5'",
+      "is_correct": false,
+      "response_time": 1.3323345184326172,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_2",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3''",
+      "model_answer": "W6''",
+      "is_correct": false,
+      "response_time": 1.3803963661193848,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_3",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2020, 2024, 2019, 2021, 2025, 2022, 2025', 2018, 2023",
+      "model_answer": "2020, 2019, 2021, 2025",
+      "is_correct": true,
+      "response_time": 1.4755301475524902,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_4",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W3",
+      "model_answer": "W5, W1'",
+      "is_correct": false,
+      "response_time": 1.787959098815918,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_5",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021, 2022, 2023, 2024, 2025, 2018, 2019, 2020, 2022', 2023', 2024'",
+      "model_answer": "2021, 2018, 2025",
+      "is_correct": true,
+      "response_time": 1.4359042644500732,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_6",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat",
+      "model_answer": "Mon'",
+      "is_correct": false,
+      "response_time": 1.4034802913665771,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_7",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W2', W5",
+      "model_answer": "W2, W1'",
+      "is_correct": true,
+      "response_time": 2.1161582469940186,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_8",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue'",
+      "model_answer": "Sat, Sun",
+      "is_correct": false,
+      "response_time": 1.6922452449798584,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_9",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q1''",
+      "model_answer": "Q4'",
+      "is_correct": false,
+      "response_time": 1.4798574447631836,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_10",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2019, 2020', 2022', 2021', 2019', 2023, 2018",
+      "model_answer": "2024, 2025",
+      "is_correct": false,
+      "response_time": 1.3991341590881348,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_11",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jan, Feb, Mar, Apr, Jul, May, Jun, Dec",
+      "model_answer": "Jan, Feb, Oct, Mar, Apr, Jul, May, Nov, Jun, Dec",
+      "is_correct": false,
+      "response_time": 1.4077785015106201,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_12",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4, Q3'', Q1', Q1'', Q4''', Q4', Q1, Q3''', Q4'', Q3, Q3', Q2, Q2', Q1''', Q2'', Q2'''",
+      "model_answer": "Q4, Q3'', Q1', Q1'', Q4''', Q4', Q1, Q3''', Q4'', Q3, Q3', Q2, Q2', Q1''', Q2'', Q2'''",
+      "is_correct": true,
+      "response_time": 1.8471882343292236,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_13",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2019, 2021, 2020",
+      "model_answer": "2018, 2022",
+      "is_correct": false,
+      "response_time": 1.830214023590088,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_14",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W2",
+      "model_answer": "W4'",
+      "is_correct": false,
+      "response_time": 1.547196388244629,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_15",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat'",
+      "model_answer": "Sat', Sat",
+      "is_correct": false,
+      "response_time": 1.4109585285186768,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_16",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6, W1, W2, W3, W4, W5, W6', W1', W2', W4'",
+      "model_answer": "W6, W1', W2'",
+      "is_correct": true,
+      "response_time": 1.5607409477233887,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_17",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3, Q2'', Q3''",
+      "model_answer": "Q1''', Q3'''",
+      "is_correct": false,
+      "response_time": 1.4727163314819336,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_18",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Wed, Mon, Sat'",
+      "model_answer": "Thu, Wed, Fri, Sun",
+      "is_correct": false,
+      "response_time": 1.4698395729064941,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_19",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Oct",
+      "model_answer": "Jul, Dec', Mar",
+      "is_correct": false,
+      "response_time": 1.3948094844818115,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_20",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021",
+      "model_answer": "2020",
+      "is_correct": false,
+      "response_time": 1.3855268955230713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_21",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sep",
+      "model_answer": "Apr, Nov",
+      "is_correct": false,
+      "response_time": 1.444131851196289,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_22",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Nov', Dec', Jan'",
+      "model_answer": "Nov, Dec",
+      "is_correct": false,
+      "response_time": 1.445021152496338,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_23",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2020, 2021, 2022, 2023, 2024, 2025, 2018, 2019, 2020', 2021'",
+      "model_answer": "2018, 2019, 2020', 2021'",
+      "is_correct": false,
+      "response_time": 1.709749698638916,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_24",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Oct', Sep'",
+      "model_answer": "Nov, Apr",
+      "is_correct": false,
+      "response_time": 1.4808781147003174,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_25",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1''",
+      "model_answer": "W5'",
+      "is_correct": false,
+      "response_time": 1.5396544933319092,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_26",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mar",
+      "model_answer": "May, Nov",
+      "is_correct": false,
+      "response_time": 2.4248435497283936,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_27",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Oct",
+      "model_answer": "Mar, Aug",
+      "is_correct": false,
+      "response_time": 1.4425742626190186,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_28",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3, Q1, Q2, Q4', Q2', Q3'''",
+      "model_answer": "Q3, Q3', Q3''",
+      "is_correct": true,
+      "response_time": 1.513129472732544,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_29",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2, Q3, Q4, Q1, Q2', Q3', Q4', Q1', Q2'', Q3'', Q4'', Q1'', Q2'''",
+      "model_answer": "Q2, Q2', Q2''",
+      "is_correct": true,
+      "response_time": 1.5280401706695557,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_30",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat'",
+      "model_answer": "Wed'",
+      "is_correct": false,
+      "response_time": 1.7910406589508057,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_31",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sun, Tue'",
+      "model_answer": "Mon",
+      "is_correct": false,
+      "response_time": 1.4290754795074463,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_32",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6",
+      "model_answer": "W4, W5, W6, W4', W5', W6'",
+      "is_correct": false,
+      "response_time": 1.791670799255371,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_33",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W5, W6, W1, W2, W3, W4, W5', W6', W1', W2', W3', W4', W5'', W6''",
+      "model_answer": "W5'', W6''",
+      "is_correct": true,
+      "response_time": 1.44539213180542,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_34",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021",
+      "model_answer": "2025",
+      "is_correct": false,
+      "response_time": 1.4342889785766602,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_35",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mar",
+      "model_answer": "Mar, Dec",
+      "is_correct": false,
+      "response_time": 1.66335129737854,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_36",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2020",
+      "model_answer": "2024, 2024'",
+      "is_correct": false,
+      "response_time": 1.6202192306518555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_37",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2'', Q3''",
+      "model_answer": "Q1''', Q2''",
+      "is_correct": false,
+      "response_time": 1.7210400104522705,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_38",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Feb",
+      "model_answer": "Nov, Dec",
+      "is_correct": false,
+      "response_time": 1.4408411979675293,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_39",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Nov",
+      "model_answer": "Nov, Dec",
+      "is_correct": false,
+      "response_time": 1.3842120170593262,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_40",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3, Q4, Q2'",
+      "model_answer": "Q3, Q3'",
+      "is_correct": true,
+      "response_time": 1.4874193668365479,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_41",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Oct, Nov, Dec, Jan",
+      "model_answer": "Sep, Oct",
+      "is_correct": false,
+      "response_time": 1.5308067798614502,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_42",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024",
+      "model_answer": "2024, 2024'",
+      "is_correct": true,
+      "response_time": 1.4271326065063477,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_43",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4",
+      "model_answer": "Q3",
+      "is_correct": false,
+      "response_time": 1.4510953426361084,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_44",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sep, Oct, Nov, Dec, Feb, Apr",
+      "model_answer": "Nov, Mar, Apr",
+      "is_correct": false,
+      "response_time": 1.5759637355804443,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_45",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3''",
+      "model_answer": "Q4",
+      "is_correct": false,
+      "response_time": 1.4199104309082031,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_46",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'', Q3, Q3'', Q2''",
+      "model_answer": "Q4'",
+      "is_correct": true,
+      "response_time": 1.6153652667999268,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_47",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2018', 2019'",
+      "model_answer": "2025, 2018",
+      "is_correct": false,
+      "response_time": 1.3576579093933105,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_48",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'",
+      "model_answer": "Q1'', Q1'",
+      "is_correct": false,
+      "response_time": 1.8399572372436523,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_49",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W5",
+      "model_answer": "W6, W3, W5",
+      "is_correct": false,
+      "response_time": 1.9620754718780518,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_50",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue",
+      "model_answer": "Sat, Sun'",
+      "is_correct": false,
+      "response_time": 1.3312926292419434,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_51",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Feb', Jul",
+      "model_answer": "Nov, Jul",
+      "is_correct": false,
+      "response_time": 1.3051252365112305,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_52",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'', Q1, Q1', Q2', Q3, Q2, Q4', Q3', Q4",
+      "model_answer": "Q1'', Q3'', Q2'', Q4''', Q4'', Q1, Q1', Q2', Q3, Q2, Q4', Q3', Q1''', Q4",
+      "is_correct": false,
+      "response_time": 1.6553995609283447,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_53",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "May, Jun, Jul, Nov, Dec, Jan",
+      "model_answer": "May, Dec",
+      "is_correct": false,
+      "response_time": 1.4996395111083984,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_54",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sat, Sun'",
+      "model_answer": "Sat', Sun', Tue'",
+      "is_correct": false,
+      "response_time": 1.5023353099822998,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_55",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3'', Q4''', Q1'', Q2''",
+      "model_answer": "Q3, Q4'''",
+      "is_correct": true,
+      "response_time": 1.5157420635223389,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_56",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021, 2022, 2023, 2024",
+      "model_answer": "2020, 2021, 2022, 2023",
+      "is_correct": false,
+      "response_time": 1.676684856414795,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_57",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Aug",
+      "model_answer": "Jul', Aug'",
+      "is_correct": false,
+      "response_time": 1.4831242561340332,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_58",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1', W4, W6', W5', W2, W3, W5",
+      "model_answer": "W1', W4, W4', W6', W5', W2, W3, W5",
+      "is_correct": true,
+      "response_time": 1.7156000137329102,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_59",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6'",
+      "model_answer": "W5, W6'",
+      "is_correct": false,
+      "response_time": 1.573990821838379,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_60",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4, Q1, Q2",
+      "model_answer": "Q4, Q1', Q1'', Q3''",
+      "is_correct": true,
+      "response_time": 1.6429345607757568,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_61",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mon', Tue'",
+      "model_answer": "Sat', Tue'",
+      "is_correct": false,
+      "response_time": 1.4881298542022705,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_62",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023, 2019, 2020, 2022, 2018', 2018, 2024, 2025'",
+      "model_answer": "2025",
+      "is_correct": false,
+      "response_time": 1.453681230545044,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_63",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2024', 2025', 2018'",
+      "model_answer": "2023, 2025, 2023', 2025'",
+      "is_correct": false,
+      "response_time": 1.4957239627838135,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_64",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mon, Tue, Wed, Thu, Wed', Thu', Fri'",
+      "model_answer": "Mon, Fri'",
+      "is_correct": false,
+      "response_time": 1.3940014839172363,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_65",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2018', 2025'",
+      "model_answer": "2021, 2018'",
+      "is_correct": false,
+      "response_time": 1.4301176071166992,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_66",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6', W1', W3'",
+      "model_answer": "W4, W5, W6",
+      "is_correct": false,
+      "response_time": 1.682542324066162,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_67",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2'",
+      "model_answer": "Q3''",
+      "is_correct": false,
+      "response_time": 1.5817680358886719,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_68",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jun, Aug, Sep, Oct, Nov",
+      "model_answer": "Feb, Aug, Oct",
+      "is_correct": false,
+      "response_time": 1.4536824226379395,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_69",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2018, 2020, 2021, 2019', 2020', 2021'",
+      "model_answer": "2018, 2019, 2020",
+      "is_correct": true,
+      "response_time": 1.5545084476470947,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_70",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021, 2025'",
+      "model_answer": "2024, 2024'",
+      "is_correct": false,
+      "response_time": 1.4147899150848389,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_71",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4''",
+      "model_answer": "W2''",
+      "is_correct": false,
+      "response_time": 1.292565107345581,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_72",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W6, W5', W6', W4', W4, W2''",
+      "model_answer": "W6, W3'', W5, W2'', W3",
+      "is_correct": true,
+      "response_time": 1.9166338443756104,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_73",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mon",
+      "model_answer": "Mon",
+      "is_correct": true,
+      "response_time": 1.6192121505737305,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_74",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2, Q3, Q1, Q2', Q3', Q4', Q2'', Q3'', Q4'', Q1'', Q2''', Q3''', Q4'''",
+      "model_answer": "Q2''', Q3''', Q4'''",
+      "is_correct": true,
+      "response_time": 1.9631731510162354,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_75",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3''",
+      "model_answer": "Q4, Q4''",
+      "is_correct": false,
+      "response_time": 1.5920305252075195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_76",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2023, 2024",
+      "model_answer": "2019, 2022",
+      "is_correct": false,
+      "response_time": 1.6171271800994873,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_77",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jul, Jan, Sep, Jun, Aug, Nov, Dec, Dec', May, Feb, Oct, Apr, Mar",
+      "model_answer": "Jul, Jan, Sep, Jun, Aug, Nov, Dec, Dec', May, Feb, Oct, Apr, Mar",
+      "is_correct": true,
+      "response_time": 1.6305077075958252,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_78",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021",
+      "model_answer": "2022",
+      "is_correct": false,
+      "response_time": 1.5617945194244385,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_79",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1",
+      "model_answer": "W4, W5",
+      "is_correct": false,
+      "response_time": 1.4836757183074951,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_80",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4",
+      "model_answer": "Q2''', Q4'",
+      "is_correct": false,
+      "response_time": 1.4659206867218018,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_81",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q3'",
+      "model_answer": "Q2, Q3, Q2'', Q3''",
+      "is_correct": false,
+      "response_time": 1.8975310325622559,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_82",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1', W2', W6, W3', W4, W5, W2, W1, W3",
+      "model_answer": "W1', W2', W6, W3', W4, W5, W2, W1, W3",
+      "is_correct": true,
+      "response_time": 1.5388648509979248,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_83",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sep'",
+      "model_answer": "Dec', Oct'",
+      "is_correct": false,
+      "response_time": 1.4357056617736816,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_84",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W4, W4''",
+      "model_answer": "W4''",
+      "is_correct": true,
+      "response_time": 1.5565276145935059,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_85",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q4'', Q1'', Q1, Q4, Q2",
+      "model_answer": "Q4'', Q4",
+      "is_correct": true,
+      "response_time": 1.5690739154815674,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_86",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Sun', Thu', Wed', Fri', Mon', Tue'",
+      "model_answer": "Sun', Tue, Fri",
+      "is_correct": false,
+      "response_time": 1.498478889465332,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_87",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Jan",
+      "model_answer": "Dec, Nov, Jul",
+      "is_correct": false,
+      "response_time": 1.414247989654541,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_88",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1''",
+      "model_answer": "W4'', W1",
+      "is_correct": false,
+      "response_time": 1.640554428100586,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_89",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2022",
+      "model_answer": "2021'",
+      "is_correct": false,
+      "response_time": 1.450843095779419,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_90",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "May",
+      "model_answer": "Nov, Mar",
+      "is_correct": false,
+      "response_time": 1.472102403640747,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_91",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Q2''', Q3'''",
+      "model_answer": "Q2''', Q3'''",
+      "is_correct": true,
+      "response_time": 1.6552233695983887,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_92",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Tue'",
+      "model_answer": "Tue",
+      "is_correct": false,
+      "response_time": 1.8749842643737793,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_93",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2022",
+      "model_answer": "2020",
+      "is_correct": false,
+      "response_time": 1.848886489868164,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_94",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021, 2019, 2025, 2023, 2018, 2024",
+      "model_answer": "2022, 2021, 2019, 2025",
+      "is_correct": false,
+      "response_time": 1.4112834930419922,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_95",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2022, 2023, 2024, 2025, 2018, 2019, 2020, 2021'",
+      "model_answer": "2021, 2018, 2019, 2020",
+      "is_correct": false,
+      "response_time": 1.534801721572876,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_96",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "W1, W2'",
+      "model_answer": "W1, W2'', W3''",
+      "is_correct": true,
+      "response_time": 1.5949761867523193,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_97",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Aug, Sep, Oct, Nov, Dec, Jan",
+      "model_answer": "Jun, Oct",
+      "is_correct": false,
+      "response_time": 1.560340404510498,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_98",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "Mar",
+      "model_answer": "Dec'",
+      "is_correct": false,
+      "response_time": 1.3947455883026123,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_data_d3_99",
+      "question_type": "peak_label",
+      "question": null,
+      "expected_answer": "2021, 2024'",
+      "model_answer": "2023', 2021'",
+      "is_correct": false,
+      "response_time": 2.29363751411438,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "yunwu",
+    "model": "gemini-2.5-flash",
+    "timestamp": "20260106_021850",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "ascii_ray_001",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.7209882736206055,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_002",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.302312135696411,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_003",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.885752201080322,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_004",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.555006265640259,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_005",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.666184663772583,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_006",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.490201234817505,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_007",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.287465810775757,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_008",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.457548379898071,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_009",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.444481372833252,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_010",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.623632431030273,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_011",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.418507814407349,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_012",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.87497353553772,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_013",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.554419755935669,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_014",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.123284816741943,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_015",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.477497100830078,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_016",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.511838674545288,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_017",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.322198152542114,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_018",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.528228521347046,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_019",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 6.082662343978882,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_020",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.6100969314575195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_021",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.370721101760864,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_022",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.5522849559783936,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_023",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.93581748008728,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_024",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.115082263946533,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_025",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 3.2898402214050293,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_026",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.505595922470093,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_027",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.6853554248809814,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_028",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.790943384170532,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_029",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.328558683395386,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_030",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.428567409515381,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_031",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.355102300643921,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_032",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 6.632246971130371,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_033",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.723976373672485,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_034",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.987517595291138,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_035",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.074331760406494,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_036",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.000896215438843,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_037",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.883832931518555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_038",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.65409779548645,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_039",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.4737396240234375,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_040",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.532698392868042,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_041",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 6.010968446731567,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_042",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.496312856674194,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_043",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.433549165725708,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_044",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.811032295227051,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_045",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 3.6090433597564697,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_046",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.509856462478638,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_047",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.616042852401733,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_048",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 2.988316774368286,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_049",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.740204572677612,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_050",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.4472572803497314,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_051",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 6.17769193649292,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_052",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.0952534675598145,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_053",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.898761987686157,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_054",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.673869609832764,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_055",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.363619089126587,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_056",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.547128915786743,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_057",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.519184350967407,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_058",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 2.8445920944213867,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_059",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.494478702545166,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_060",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.754225730895996,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_061",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.576305866241455,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_062",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.586800575256348,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_063",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.778875350952148,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_064",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.943262100219727,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_065",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.294986724853516,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_066",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 2.2209622859954834,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_067",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.874695062637329,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_068",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 4.395222187042236,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_069",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 2.9145946502685547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_070",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.582188844680786,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_071",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.766726732254028,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_072",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.422489881515503,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_073",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.4865734577178955,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_074",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.597625017166138,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_075",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.188927888870239,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_076",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.979874849319458,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_077",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.708845138549805,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_078",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.298506736755371,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_079",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.992416620254517,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_080",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.653228044509888,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_081",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.804857492446899,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_082",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 6.247472047805786,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_083",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.813739776611328,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_084",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 2.5312793254852295,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_085",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 4.952995777130127,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_086",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 6.995628833770752,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_087",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.324329853057861,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_088",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.891401767730713,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_089",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 6.106646776199341,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_090",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.6871702671051025,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_091",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.96374773979187,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_092",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.488709449768066,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_093",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.667126655578613,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_094",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.600929260253906,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_095",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.433721542358398,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_096",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.691450119018555,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_097",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.321822881698608,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_098",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "visible",
+      "is_correct": true,
+      "response_time": 5.486774444580078,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_099",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "visible",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.782001972198486,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_100",
+      "question_type": "direct_visibility",
+      "question": null,
+      "expected_answer": "blocked",
+      "model_answer": "blocked",
+      "is_correct": true,
+      "response_time": 5.691151857376099,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_101",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (G1) at (28, 0):**\n\n*   **Spot A (2",
+      "is_correct": false,
+      "response_time": 6.132069826126099,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_102",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, D",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard Positions:**\n*   Guard 1 (G1): (7, 6)\n*   Guard 2",
+      "is_correct": false,
+      "response_time": 5.822736501693726,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_103",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Spot A (5, 11)**\n\n1.  **From Guard 1 (22",
+      "is_correct": false,
+      "response_time": 5.408163785934448,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_104",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C, D",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Grid Coordinates:**\nWe'll use (column, row) coordinates, starting from (0,0) at the top",
+      "is_correct": false,
+      "response_time": 5.637365341186523,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_105",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard Positions:**\n*   Guard 1 (G1): (25, 9)\n*   Guard",
+      "is_correct": false,
+      "response_time": 5.505930185317993,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_106",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C, D",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Spot A (2, 25)**\n*   **Guard 1 (4, 13",
+      "is_correct": false,
+      "response_time": 5.483341455459595,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_107",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (G1): (11, 10)**\n**Guard 2 (G2): (",
+      "is_correct": false,
+      "response_time": 5.871760368347168,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_108",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Coordinate System:** (column, row) starting from (0,0) at the top-left corner.\n\n*",
+      "is_correct": false,
+      "response_time": 5.419530153274536,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_109",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot (A, B, C, D) from each guard (1 and 2).\n\n**Guard 1 (G1) position:**",
+      "is_correct": false,
+      "response_time": 6.171806573867798,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_110",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C, D",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards. We'll denote Guard 1 as G1 and Guard 2 as G2.\n\n**Guard 1 (G1",
+      "is_correct": false,
+      "response_time": 5.897813558578491,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_111",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each spot (A, B, C) from each guard (1, 2). A spot is \"hidden\" from a guard if there's an",
+      "is_correct": false,
+      "response_time": 6.282593250274658,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_112",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, D",
+      "model_answer": "Let's analyze the visibility for each spot from both guards:\n\n**Visibility from Guard 1:**\n\n*   **1 to A:** The path from 1 to A is blocked by",
+      "is_correct": false,
+      "response_time": 5.766775369644165,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_113",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (bottom right)**\n\n*   **Spot A:** Guard 1 is at the bottom right (`#1",
+      "is_correct": false,
+      "response_time": 5.796493768692017,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_114",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the line of sight for each guard to each potential hiding spot. A spot is hidden from a guard if the straight line path from the guard to the spot is blocked by an",
+      "is_correct": false,
+      "response_time": 6.3977885246276855,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_115",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the line of sight from each guard to each candidate hiding spot.\n\n**Guard 1 (Top-middle-left) to Hiding Spots:**\n\n*",
+      "is_correct": false,
+      "response_time": 5.869797706604004,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_116",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, D",
+      "model_answer": "Let's analyze the line of sight from each guard to each candidate hiding spot. A spot is hidden from a guard if there is an obstacle blocking the direct line of sight. We are looking",
+      "is_correct": false,
+      "response_time": 5.935631275177002,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_117",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards. A spot is hidden from a guard if the straight line-of-sight is blocked by an obstacle ('#'). We",
+      "is_correct": false,
+      "response_time": 5.220547437667847,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_118",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (G1) at (9, 13)**\n**Guard 2 (G",
+      "is_correct": false,
+      "response_time": 5.845417499542236,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_119",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, D",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard Positions:**\n*   Guard 1 (G1): (1, 27)\n*",
+      "is_correct": false,
+      "response_time": 5.504721641540527,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_120",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden from a guard if the straight line of sight is blocked by an obstacle ('#'). A spot is hidden from BOTH",
+      "is_correct": false,
+      "response_time": 6.023613929748535,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_121",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden if its line of sight to a guard is blocked by an obstacle ('#').\n\n**Guard",
+      "is_correct": false,
+      "response_time": 5.739759922027588,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_122",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard 1 (G1) position:** (20, 8)\n**Guard 2 (",
+      "is_correct": false,
+      "response_time": 5.502790927886963,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_123",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the line of sight for each guard to each candidate spot. A spot is hidden from a guard if there's an obstacle blocking the direct line between them. We are looking",
+      "is_correct": false,
+      "response_time": 5.903505325317383,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_124",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards.\n\n**Guard 1 (G1)** and **Guard 2 (G2)**\n**Candidate Hiding Spots",
+      "is_correct": false,
+      "response_time": 5.332153081893921,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_125",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards. A spot is hidden if it's blocked from Guard 1 AND blocked from Guard 2.\n\n**Guard 1",
+      "is_correct": false,
+      "response_time": 5.307796478271484,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_126",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each spot from each guard.\n\n**Guard 1 (G1) at (8, 6)**\n**Guard 2 (G2)",
+      "is_correct": false,
+      "response_time": 5.847243070602417,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_127",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards.\n\n**Guard 1 (G1): (1, 4)**\n**Guard 2 (G2",
+      "is_correct": false,
+      "response_time": 6.41546106338501,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_128",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the line-of-sight for each guard and each candidate hiding spot.\nThe grid coordinates are (row, column).\n\n**Guard Positions:**\n*",
+      "is_correct": false,
+      "response_time": 6.022674083709717,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_129",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard 1 (G1):** Located at approximately (6, 9)\n**Guard 2 (G",
+      "is_correct": false,
+      "response_time": 5.940586805343628,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_130",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, D",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards.\n\n**Guard 1 (G1):**\n*   **G1 to A:** visible (clear",
+      "is_correct": false,
+      "response_time": 5.720437049865723,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_131",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, C, D",
+      "model_answer": "Let's analyze the visibility of each candidate spot from both guards. A spot is hidden from a guard if there's an obstacle blocking the direct line of sight.\n\n**Guard 1",
+      "is_correct": false,
+      "response_time": 5.862332582473755,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_132",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 Position:** (col 21, row 12)\n**Guard 2 Position:** (col",
+      "is_correct": false,
+      "response_time": 5.581047296524048,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_133",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "Guard 1 (G1) position:** (27, 2)\n**Guard 2 (G2) position:** (1, 4)\n\n**Obstacles (represented",
+      "is_correct": false,
+      "response_time": 6.000841379165649,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_134",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each guard and each spot. We'll use a coordinate system where the top-left corner is (0,0), with columns as x and",
+      "is_correct": false,
+      "response_time": 5.835813760757446,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_135",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden if its line of sight to a guard is blocked by an obstacle ('#').\n\n**Guard",
+      "is_correct": false,
+      "response_time": 5.459326267242432,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_136",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each candidate spot (A, B, C, D) from both Guard 1 and Guard 2. We'll use (row, column",
+      "is_correct": false,
+      "response_time": 5.217574119567871,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_137",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C, D",
+      "model_answer": "Let's analyze the visibility of each spot from both guards.\n\n**Guard Positions:**\n*   Guard 1: (3, 9)\n*   Guard 2: (",
+      "is_correct": false,
+      "response_time": 6.5710365772247314,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_138",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards.\n\n**Guard 1 (G1):** Position (3,3)\n**Guard 2 (G",
+      "is_correct": false,
+      "response_time": 6.5009846687316895,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_139",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden from BOTH guards if it is blocked from Guard 1 AND blocked from Guard 2.\n\n**Guard 1",
+      "is_correct": false,
+      "response_time": 5.871551036834717,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_140",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the line of sight for each guard to each potential hiding spot. A spot is considered hidden if it's blocked from *both* guards.\n\n**1. Guard 1",
+      "is_correct": false,
+      "response_time": 6.276167154312134,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_141",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C, D",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (G1) at (3, 7)**\n**Guard 2 (G2)",
+      "is_correct": false,
+      "response_time": 6.089056730270386,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_142",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard 1 (G1) position: (17, 4)** (column, row)\n**",
+      "is_correct": false,
+      "response_time": 5.870423078536987,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_143",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. We'll use a coordinate system where (0,0) is the top-left corner.\n\n**Guard Positions:**\n*",
+      "is_correct": false,
+      "response_time": 6.355306386947632,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_144",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard 1 (G1) is at position (approx. 23, 8).**",
+      "is_correct": false,
+      "response_time": 5.649945974349976,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_145",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards. We'll use a coordinate system where (row, column) starts from (0,0) at the top",
+      "is_correct": false,
+      "response_time": 5.985040187835693,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_146",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 Position:** (Row 12, Column 6)\n**Guard 2 Position:** (Row",
+      "is_correct": false,
+      "response_time": 5.914555788040161,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_147",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, C",
+      "model_answer": "Let's analyze the visibility for each guard and then determine which spots are hidden from both.\n\n**Grid Setup and Coordinates:**\nLet's use (column, row) coordinates, with",
+      "is_correct": false,
+      "response_time": 5.986007928848267,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_148",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden if it's blocked from *both* guards.\n\n**Guard 1 Position:** (6, 6",
+      "is_correct": false,
+      "response_time": 6.279835224151611,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_149",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, D",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (G1) at (26, 8)**\n**Guard 2 (G2",
+      "is_correct": false,
+      "response_time": 7.156696319580078,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_150",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze the line of sight for each spot (A, B, C, D) from each guard (1 and 2).\n\n**Guard Positions:**\nGuard 1",
+      "is_correct": false,
+      "response_time": 6.006726980209351,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_151",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards. A spot is hidden if it's blocked from *both* Guard 1 and Guard 2.\n\n**Guard 1",
+      "is_correct": false,
+      "response_time": 6.118487358093262,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_152",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden from a guard if there's an obstacle blocking the direct line of sight.\n\n**1. Analyze Spot",
+      "is_correct": false,
+      "response_time": 5.959700107574463,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_153",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B",
+      "model_answer": "Let's analyze each hiding spot for visibility from Guard 1 and Guard 2. A spot is hidden if it's blocked from both guards.\n\n**Guard 1 Position:** (",
+      "is_correct": false,
+      "response_time": 5.740129470825195,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_154",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards.\n\n**Guard 1 (G1): (28, 2)**\n**Guard 2 (G2",
+      "is_correct": false,
+      "response_time": 5.8075172901153564,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_155",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard Positions:**\n*   Guard 1: (10, 4)\n*   Guard 2",
+      "is_correct": false,
+      "response_time": 6.216802597045898,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_156",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 Position:** (1,1)\n**Guard 2 Position:** (21,11",
+      "is_correct": false,
+      "response_time": 5.548609256744385,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_157",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (G1): (1, 5)**\n**Guard 2 (G2):",
+      "is_correct": false,
+      "response_time": 6.029127836227417,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_158",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B",
+      "model_answer": "Let's analyze the visibility for each spot from each guard. A spot is hidden from a guard if the direct line of sight is blocked by an obstacle ('#'). A spot is",
+      "is_correct": false,
+      "response_time": 6.44138765335083,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_159",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C, D",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards.\n\n**Grid Setup:**\n- Obstacles: '#'\n- Empty space: ' '\n- Guards: 1 (",
+      "is_correct": false,
+      "response_time": 5.625410795211792,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_160",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility of each spot from both guards. A spot is hidden from both if it's blocked from Guard 1 AND blocked from Guard 2.\n\n**Guard",
+      "is_correct": false,
+      "response_time": 6.599257946014404,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_161",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each hiding spot from both guards.\n\n**Guard 1 (G1) is at (26, 5)**\n**Guard 2 (",
+      "is_correct": false,
+      "response_time": 5.717897653579712,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_162",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (G1): (11, 19)**\n**Guard 2 (G2",
+      "is_correct": false,
+      "response_time": 5.719371557235718,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_163",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Spot A (27, 7)**\n\n*   **From Guard 1 (22, 1",
+      "is_correct": false,
+      "response_time": 5.955214023590088,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_164",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard 1 (G1) position:** Row 5, Col 16\n**Guard",
+      "is_correct": false,
+      "response_time": 5.402623414993286,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_165",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard 1 (right side, at (13,29))**\n\n1.  **Guard 1",
+      "is_correct": false,
+      "response_time": 5.740572452545166,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_166",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards. A spot is hidden if the line of sight from a guard to the spot is blocked by an obstacle ('#'). We are",
+      "is_correct": false,
+      "response_time": 6.623546123504639,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_167",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, D",
+      "model_answer": "Let's analyze each spot:\n\n**Guard 1 position:** (approx. 6, 18)\n**Guard 2 position:** (approx. 8, 9",
+      "is_correct": false,
+      "response_time": 6.498428106307983,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_168",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards.\n\n**Guard 1 (top-left) to Hiding Spots:**\n\n*   **1 to A",
+      "is_correct": false,
+      "response_time": 5.450109958648682,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_169",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze each candidate spot (A, B, C, D) for visibility from Guard 1 and Guard 2.**\n\n**1. Spot A (located at approximately x",
+      "is_correct": false,
+      "response_time": 5.757339000701904,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_170",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze each spot for visibility from Guard 1 and Guard 2.\n\n**Guard 1 position:** (approx. Row 9, Col 27)\n**Guard",
+      "is_correct": false,
+      "response_time": 5.928661346435547,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_171",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards:\n\n**Spot A:**\n*   **From Guard 1 to A:** The path appears clear. There are no",
+      "is_correct": false,
+      "response_time": 5.826939821243286,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_172",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze the line-of-sight for each candidate hiding spot (A, B, C, D) from both guards (1 and 2). A spot is hidden if it is",
+      "is_correct": false,
+      "response_time": 6.176862001419067,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_173",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the line of sight for each guard to each potential hiding spot.\n\n**Guard 1 (G1) at (11, 21)**\n*   **",
+      "is_correct": false,
+      "response_time": 5.859529972076416,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_174",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, D",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden if it's blocked from *both* Guard 1 and Guard 2.\n\n**Guard 1",
+      "is_correct": false,
+      "response_time": 6.445836544036865,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_175",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Grid Coordinates:**\n- Guard 1 (G1): (1,1)\n- Guard 2",
+      "is_correct": false,
+      "response_time": 5.313155174255371,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_176",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "The analysis for each candidate spot:\n\n**Spot A:**\n*   From Guard 1: **blocked** (due to the '#####' wall)\n*   From Guard 2: **blocked** (due to the '#' and '#####' walls)\n*   Conclusion: **Hidden from BOTH.**\n\n**Spot B:**\n*   From Guard 1: **blocked** (due to the '####' and '#' walls)\n*   From Guard 2: **visible**\n*   Conclusion: Not hidden from both.\n\n**Spot C:**\n*   From Guard 1: **visible**\n*   From Guard 2: **blocked** (due to the '#' walls)\n*   Conclusion: Not hidden from both.\n\n**Spot D:**\n*   From Guard 1: **visible**\n*   From Guard 2: **blocked** (due to the '#' walls)\n*   Conclusion: Not hidden from both.\n\nTherefore, the only spot hidden from BOTH guards is A.",
+      "is_correct": false,
+      "response_time": 5.557023525238037,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_177",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards. A spot is hidden from a guard if there is an obstacle ('#') blocking the direct line of sight. A spot is",
+      "is_correct": false,
+      "response_time": 5.6488237380981445,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_178",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards.\n\n**Guard 1 (G1) at (23, 4)**\n**Guard 2 (G2",
+      "is_correct": false,
+      "response_time": 6.373289346694946,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_179",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards. A spot is considered hidden if it's blocked from *both* guards.\n\n**Guard 1 (S1)",
+      "is_correct": false,
+      "response_time": 5.745733976364136,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_180",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. I will use a coordinate system where (row, column) starts from (0,0) at the top-left.**",
+      "is_correct": false,
+      "response_time": 5.687572479248047,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_181",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C, D",
+      "model_answer": "Let's analyze the visibility of each spot from both guards.\n\n**Guard 1 (G1) at (11, 2)**\n**Guard 2 (G2) at",
+      "is_correct": false,
+      "response_time": 5.547547101974487,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_182",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, C",
+      "model_answer": "Here's a detailed analysis of the visibility for each guard and target:\n\n**Guard 1 (G1) at (5,9)**\n\n1.  **G1 to A (",
+      "is_correct": false,
+      "response_time": 5.545884609222412,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_183",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C, D",
+      "model_answer": "Let's analyze the line of sight for each guard to each candidate hiding spot. A spot is considered hidden if there is an obstacle blocking the direct line of sight from the guard to",
+      "is_correct": false,
+      "response_time": 6.4505369663238525,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_184",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 Position:** (11, 9)\n**Guard 2 Position:** (6, 14",
+      "is_correct": false,
+      "response_time": 6.2709057331085205,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_185",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. Coordinates are 0-indexed (column, row).\n\n**Guard Positions:**\n*   Guard 1 (G",
+      "is_correct": false,
+      "response_time": 6.47727632522583,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_186",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C",
+      "model_answer": "Let's analyze the visibility for each guard and each candidate spot. We'll use ray tracing to determine if a direct line of sight exists, checking for any obstacles in the path",
+      "is_correct": false,
+      "response_time": 5.670103311538696,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_187",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze each candidate hiding spot (A, B, C, D) for visibility from Guard 1 and Guard 2. A spot is considered \"hidden\" if it is blocked from",
+      "is_correct": false,
+      "response_time": 5.961856842041016,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_188",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden from BOTH guards if it is blocked from Guard 1 *AND* blocked from Guard 2.\n\n**",
+      "is_correct": false,
+      "response_time": 5.847076177597046,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_189",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards:\n\n**Spot A:**\n*   **From Guard 1 to A:** The line of sight from 1 to A",
+      "is_correct": false,
+      "response_time": 6.1004297733306885,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_190",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's determine the visibility for each spot from both guards.\n\n**1. Spot A (6, 9):**\n   *   **From Guard 1 (28,",
+      "is_correct": false,
+      "response_time": 6.354811668395996,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_191",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, B, C, D",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden from BOTH guards if it is blocked from Guard 1 AND blocked from Guard 2.\n\n**Guard",
+      "is_correct": false,
+      "response_time": 5.961584568023682,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_192",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "Let's analyze the visibility for each spot from both guards.\n\n**Guard 1 (G1) position:** (7, 20)\n**Guard 2 (G2)",
+      "is_correct": false,
+      "response_time": 6.205685377120972,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_193",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B, C",
+      "model_answer": "Let's analyze the line of sight for each guard to each candidate spot.\n\n**Guard 1 (G1) is at (10, 27).**\n**Guard",
+      "is_correct": false,
+      "response_time": 5.819438934326172,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_194",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "Let's analyze the visibility for each candidate hiding spot from both guards.\n\n**Guard 1 (G1) position:** (4, 6)\n**Guard 2 (",
+      "is_correct": false,
+      "response_time": 6.474046468734741,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_195",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the line of sight for each candidate spot from each guard.\n\n**Guard 1 (G1) at (3, 11)**\n\n1.  **G1",
+      "is_correct": false,
+      "response_time": 5.7638068199157715,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_196",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "A, C",
+      "model_answer": "Let's analyze the line of sight for each hiding spot (A, B, C, D) to both guards (1 and 2). A spot is hidden if the line",
+      "is_correct": false,
+      "response_time": 6.183879375457764,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_197",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze the visibility for each spot from both guards. A spot is hidden from both guards if it's blocked from Guard 1 AND blocked from Guard 2.",
+      "is_correct": false,
+      "response_time": 5.7315449714660645,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_198",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's analyze the visibility for each guard and each spot:\n\n**Guard 1 (approx. x=18, y=14)**\n\n*   **1 to A (approx",
+      "is_correct": false,
+      "response_time": 5.934815168380737,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_199",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "Let's analyze each candidate spot for visibility from Guard 1 and Guard 2. A spot is \"hidden from BOTH guards\" if it is blocked from Guard 1 AND blocked from",
+      "is_correct": false,
+      "response_time": 5.956311464309692,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_200",
+      "question_type": "safe_hide",
+      "question": null,
+      "expected_answer": "C, D",
+      "model_answer": "Let's analyze the visibility for each candidate spot from both guards. Coordinates are (column, row).\n\n**Guard Positions:**\n*   Guard 1 (G1): (1",
+      "is_correct": false,
+      "response_time": 5.848863840103149,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_201",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.300219535827637,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_202",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.370185136795044,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_203",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.388892889022827,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_204",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "To determine if the laser from S can hit T, we will trace rays from S in all four cardinal directions (up, down, left, right), accounting for reflections off mirrors ('/' and '\\",
+      "is_correct": false,
+      "response_time": 5.801777601242065,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_205",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.6605002880096436,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_206",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.453698635101318,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_207",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.880476951599121,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_208",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's analyze the possible laser paths from S (row 5, col 17) to T (row 11, col 22), considering the obstacles '#' and mirrors",
+      "is_correct": false,
+      "response_time": 5.605516195297241,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_209",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.506361246109009,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_210",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.266629934310913,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_211",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.2651824951171875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_212",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.286075115203857,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_213",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.66250467300415,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_214",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.411857843399048,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_215",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.920866012573242,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_216",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.566781759262085,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_217",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.723844289779663,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_218",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.4171528816223145,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_219",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "To determine if a laser shot from S can hit T, we need to trace rays from S in the four cardinal directions (up, down, left, right), considering reflections from mirrors",
+      "is_correct": false,
+      "response_time": 6.746220350265503,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_220",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.78003454208374,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_221",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.930502891540527,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_222",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 6.226215600967407,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_223",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.812685966491699,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_224",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's analyze the path from S to T considering reflections from mirrors.\n\nThe source S is at (12, 13).\nThe target T is at (7",
+      "is_correct": false,
+      "response_time": 6.2011802196502686,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_225",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.056134462356567,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_226",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 5.839010953903198,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_227",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.72741961479187,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_228",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.275129079818726,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_229",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "Let's analyze the grid considering the explicit instruction: \"Determine if there's a clear straight line from source to target\". This means we are looking for a direct, unobstructed path without reflections",
+      "is_correct": false,
+      "response_time": 6.578261375427246,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_230",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.639206886291504,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_231",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.811767101287842,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_232",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "Let's trace the possible laser paths from S (row 3, col 9) to T (row 13, col 28).\n\n**Grid Map (coordinates: row",
+      "is_correct": false,
+      "response_time": 5.945016384124756,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_233",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.584870100021362,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_234",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "no",
+      "is_correct": true,
+      "response_time": 5.7798216342926025,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_235",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.929121017456055,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_236",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.9569618701934814,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_237",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.5010552406311035,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_238",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.20044732093811,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_239",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.396693706512451,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_240",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.613113164901733,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_241",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's analyze the path from S to T considering reflections.\n\nSource S is at (row 6, col 13).\nTarget T is at (row 1",
+      "is_correct": false,
+      "response_time": 5.778921604156494,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_242",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.249742269515991,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_243",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.6750428676605225,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_244",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "Let's analyze the possible laser paths from S (11, 25) to T (13, 28).\n\n**Initial Directions from S:**\n\n1.",
+      "is_correct": false,
+      "response_time": 5.957008123397827,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_245",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "The scenario involves ray tracing with diagonal mirrors placed in corners. Let's analyze the path of a laser shot from S (9, 7) to T (6, 2",
+      "is_correct": false,
+      "response_time": 5.895263671875,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_246",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.908247709274292,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_247",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.879693984985352,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_248",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.052193880081177,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_249",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.04167628288269,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_250",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.741669654846191,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_251",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.855259895324707,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_252",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.058593988418579,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_253",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.373312711715698,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_254",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.4053449630737305,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_255",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.030716896057129,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_256",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.550440073013306,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_257",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.452179431915283,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_258",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's trace the possible paths for a laser shot from S(9, 12) to T(12, 21). The grid is:\n\n```\n##############################",
+      "is_correct": false,
+      "response_time": 6.202425241470337,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_259",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.536578416824341,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_260",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "Let's trace the possible laser paths from S, considering reflections from the mirrors '/' and '\\'.\n\nS is at (0, 10). T is at (29,",
+      "is_correct": false,
+      "response_time": 5.340629816055298,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_261",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's analyze the path of the laser from S (17, 7) to T (20, 10) for each initial direction, considering reflections from mirrors",
+      "is_correct": false,
+      "response_time": 6.240905284881592,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_262",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.678063154220581,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_263",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.577197313308716,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_264",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "Let's analyze the possible paths for a laser shot from S. The laser can initially be shot up, down, left, or right. Obstacles '#' block the ray. Mirrors '/' and '\\",
+      "is_correct": false,
+      "response_time": 5.42954158782959,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_265",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.5211732387542725,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_266",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.502830266952515,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_267",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.527997970581055,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_268",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "Let's analyze the path of the laser from S (13, 5) to T (28, 13). The laser can be shot in four initial directions: up,",
+      "is_correct": false,
+      "response_time": 5.68818473815918,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_269",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's analyze the path of the laser from S, considering reflections off the mirrors '/' and '\\' and blockages by '#'.\n\nS is at (14, 1",
+      "is_correct": false,
+      "response_time": 5.810276508331299,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_270",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.668590307235718,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_271",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's trace the laser paths from S (11,13) in all four cardinal directions. The target T is at (13,9).\n\n**1. Ray from S",
+      "is_correct": false,
+      "response_time": 5.365225076675415,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_272",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.416030168533325,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_273",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "The answer is **visible**.",
+      "is_correct": false,
+      "response_time": 6.227996110916138,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_274",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.565841436386108,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_275",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.288796424865723,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_276",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.694902181625366,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_277",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.927972078323364,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_278",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 6.79646110534668,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_279",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.961326360702515,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_280",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.793430328369141,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_281",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.695834159851074,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_282",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 4.976365327835083,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_283",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's analyze the path of the laser from S. S is at (2, 15). T is at (1, 23).\n\n1.  **Ray from",
+      "is_correct": false,
+      "response_time": 5.52020001411438,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_284",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 5.371934413909912,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_285",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.768227577209473,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_286",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "The laser cannot hit the target T from S.\n\nHere's the analysis:\n\nS is at (3, 5).\nT is at (13, 28).",
+      "is_correct": false,
+      "response_time": 5.569546461105347,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_287",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "Let's analyze the grid and trace the laser path from S (27, 4) to T (29, 13).\n\n**Grid Elements:**\n*   `",
+      "is_correct": false,
+      "response_time": 5.941590785980225,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_288",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.643270969390869,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_289",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.686418771743774,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_290",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 6.0365729331970215,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_291",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "Let's simulate the laser path from S for each of the four initial directions (up, down, left, right), considering reflections from mirrors '/' and '\\' and blockages by '#",
+      "is_correct": false,
+      "response_time": 5.482121229171753,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_292",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "The instructions state: \"Determine if there's a clear straight line from source to target. Answer with exactly \"visible\" or \"blocked\"\". This means we only consider direct line-of-sight",
+      "is_correct": false,
+      "response_time": 6.689946174621582,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_293",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.508618116378784,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_294",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.338892698287964,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_295",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.42519736289978,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_296",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "visible",
+      "is_correct": false,
+      "response_time": 6.3667378425598145,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_297",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "To determine if the laser shot from S can hit T, we need to trace the path of the laser considering initial directions (up, down, left, right), obstacles ('#'), and mirrors ('",
+      "is_correct": false,
+      "response_time": 6.154112100601196,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_298",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 5.724866628646851,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_299",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "no",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.012787818908691,
+      "error": null
+    },
+    {
+      "sample_id": "ascii_ray_300",
+      "question_type": "mirror_reachability",
+      "question": null,
+      "expected_answer": "yes",
+      "model_answer": "blocked",
+      "is_correct": false,
+      "response_time": 6.075647354125977,
+      "error": null
+    }
+  ]
+}

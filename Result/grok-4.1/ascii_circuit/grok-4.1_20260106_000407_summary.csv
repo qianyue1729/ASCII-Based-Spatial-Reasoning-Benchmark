@@ -1,0 +1,1281 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_circuit_d1_0,eval,True,16.080954790115356,19,19,
+ascii_circuit_d1_1,eval,False,17.583173751831055,15,"Initial y = 20
+
+Enter the decision diamond: check if y > 20  
+20 > 20 is false → take the No branch
+
+Execute the right box: y -= 5  
+y = 20 - 5 = 15
+
+Both branches merge and proceed to End.
+
+Final y = 15",
+ascii_circuit_d1_2,eval,False,60.4985466003418,20,api_error,
+ascii_circuit_d1_3,eval,True,53.42919731140137,5,5,
+ascii_circuit_d1_4,eval,True,52.55227017402649,3,"3
+
+**Step-by-step trace:**
+
+- Start with x = 8.
+- Enter decision: 8 > 6? → Yes.
+- Execute x -= 5 → x = 3.
+- Loop back to decision: 3 > 6? → No.
+- Take No branch to [End].
+
+Final value of x is 3.",
+ascii_circuit_d1_5,eval,True,33.83337140083313,24,24,
+ascii_circuit_d1_6,eval,True,15.10059118270874,1,1,
+ascii_circuit_d1_7,eval,True,22.860886335372925,5,5,
+ascii_circuit_d1_8,eval,False,60.530869007110596,9,api_error,
+ascii_circuit_d1_9,path,True,20.249144315719604,Case3,"Case3
+
+**Step-by-step trace for res = 25:**
+
+1. Start at [Start].
+2. Enter first decision diamond: res < 5?  
+   25 < 5 → False → take No branch.
+3. Proceed to second decision diamond: res < 17?  
+   25 < 17 → False → take No branch.
+4. Flow reaches [Case3].
+
+The execution path terminates at Case3.",
+ascii_circuit_d1_10,path,True,40.30451965332031,Case2,Case2,
+ascii_circuit_d1_11,eval,True,44.32003998756409,38,"38
+
+**Step-by-step trace:**
+
+- Start ([S]): res = 19
+- Decision (<res > 13 ?>): Is res > 13? → 19 > 13 is true → take Yes (Y) branch (left)
+- Execute [res *= 2]: res = 19 × 2 = 38
+- Path converges to [End]
+
+Final value of res: **38**",
+ascii_circuit_d1_12,eval,False,60.53247332572937,23,api_error,
+ascii_circuit_d1_13,eval,True,19.594319820404053,7,7,
+ascii_circuit_d1_14,eval,True,17.55925703048706,8,8,
+ascii_circuit_d1_15,eval,True,59.74085354804993,18,18,
+ascii_circuit_d1_16,path,True,13.211700439453125,Case1,"1
+
+**Explanation of tracing:**
+
+- Start at [Start]
+- Evaluate first condition: res < 6? → 1 < 6 is true → follow Yes branch
+- Reach [Case1]
+
+Therefore, the flowchart executes Case1 when res=1. The numerical answer is 1.",
+ascii_circuit_d1_17,path,True,19.941956520080566,Case3,"Case3
+
+**Step-by-step trace for a = 30:**
+
+1. Begin at [Start].  
+2. Flow reaches the multi-branch decision.  
+3. First condition checked: a < 7? → 30 < 7 is false → do not take [Case1] branch.  
+4. Next condition checked: a < 19? → 30 < 19 is false → do not take [Case2] branch.  
+5. No prior condition was true → take the Else branch.  
+6. Else branch leads to [Case3].  
+
+Therefore, the flowchart executes Case3.",
+ascii_circuit_d1_18,eval,True,13.545557737350464,-1,"-1
+
+**Step-by-step tracing:**
+
+1. Start with y = 5.
+2. Reach decision diamond: check if y > 12.
+3. 5 > 12 is false → take the ""No"" branch.
+4. Execute the right rectangular box: y -= 6 → y = 5 - 6 = -1.
+5. Both branches converge and proceed to [End].
+
+Final value of y is -1.",
+ascii_circuit_d1_19,eval,True,29.19507598876953,11,11,
+ascii_circuit_d1_20,eval,True,18.09657645225525,6,6,
+ascii_circuit_d1_21,eval,False,60.53233456611633,9,api_error,
+ascii_circuit_d1_22,path,True,34.44540572166443,Case2,2,
+ascii_circuit_d1_23,eval,True,16.988008737564087,9,"9
+
+**Step-by-step tracing:**
+
+1. Start with x = 12.
+2. Reach the decision diamond: ""x > 9?""
+3. Evaluate: 12 > 9 is true.
+4. Take the left (yes) branch to the box [x=9].
+5. Execute assignment: x becomes 9.
+6. Proceed to [End].
+
+Final value of x is 9.",
+ascii_circuit_d1_24,eval,False,60.53330850601196,189,api_error,
+ascii_circuit_d1_25,eval,True,10.721787691116333,12,"12
+
+**Step-by-step trace:**
+
+- Start with res = 7
+- Execute [res *= 3] → res = 7 × 3 = 21
+- Execute [res -= 9] → res = 21 − 9 = 12
+- Reach [End]
+
+Final res = 12",
+ascii_circuit_d1_26,eval,True,17.60505700111389,4,4,
+ascii_circuit_d1_27,validity,False,49.69109272956848,No,"No.
+
+The flowchart is invalid because it reaches the decision diamond asking ""x > 16?"" immediately after [Start], with no prior input, initialization, or assignment for the variable x. Using an uninitialized variable in a condition leads to undefined behavior, making the flowchart logically incorrect regardless of how the branches are interpreted.
+
+Tracing the control flow (assuming we could somehow proceed):
+- From [Start], flow goes directly to the decision.
+- The decision cannot be reliably evaluated (x is undefined).
+- Both the Yes branch (down) and No branch (side arrow merging in) lead to the assignment [x = 1].
+- After assignment, flow merges and proceeds to [End].
+
+The condition is redundant (x is always set to 1 if execution reaches the assignment), but the core defect is the uninitialized variable reference at the decision point.",
+ascii_circuit_d1_28,eval,True,48.546875,21,21,
+ascii_circuit_d1_29,eval,True,46.623279094696045,27,27,
+ascii_circuit_d1_30,eval,True,56.8237247467041,5,5,
+ascii_circuit_d1_31,eval,True,56.07260704040527,4,"4
+
+**Step-by-step tracing:**
+
+- Start with a = 22.
+- Reach decision diamond: ""a > 18?""
+- 22 > 18 is true.
+- True branch (left): execute a = 4.
+- Proceed to [End].
+
+Final value of a is 4.",
+ascii_circuit_d1_32,eval,True,56.83966636657715,16,16,
+ascii_circuit_d1_33,eval,True,14.734925270080566,9,9,
+ascii_circuit_d1_34,eval,True,36.233232259750366,288,288,
+ascii_circuit_d1_35,eval,False,60.53449034690857,14,api_error,
+ascii_circuit_d1_36,eval,False,16.762906312942505,6,"Tracing the flowchart with initial y = 2:
+
+- Start at [Start].
+- Reach decision diamond: y > 7?
+- 2 > 7 is false → take the No branch.
+- Execute [y *= 3] → y = 2 × 3 = 6.
+- Proceed to [End].
+
+Final value of y: 6",
+ascii_circuit_d1_37,eval,False,60.42117142677307,54,api_error,
+ascii_circuit_d1_38,eval,True,59.018638372421265,2,2,
+ascii_circuit_d1_39,eval,True,59.85054588317871,17,17,
+ascii_circuit_d1_40,eval,True,60.13141322135925,18,18,
+ascii_circuit_d1_41,eval,True,13.740192174911499,0,0,
+ascii_circuit_d1_42,eval,True,25.360692024230957,7,"7
+
+Step-by-step trace:
+
+- Start with res = 7 (given in the question).
+- Execute first box [res+=8] → res = 7 + 8 = 15.
+- Execute second box [res=7 ] → res = 7 (assignment overwrites previous value).
+- Reach [End].
+
+Final value of res is 7.",
+ascii_circuit_d1_43,eval,False,60.78226399421692,19,api_error,
+ascii_circuit_d1_44,path,True,25.501620531082153,Case1,"Case1
+
+**Trace with val = 3:**
+
+- Start
+- First decision: val < 10? → 3 < 10 is true → Yes branch → [Case1]
+
+Execution reaches Case1.  
+Final answer: **Case1** (corresponds to case number 1)",
+ascii_circuit_d1_45,path,True,39.19389462471008,Case3,"Case3
+
+**Tracing the flowchart logic:**
+
+- Execution begins at [Start].
+- Flow proceeds to the decision diamond (labeled with the condition on `a`).
+- Branches are evaluated sequentially:
+  1. Check left branch condition `<5`: Is 17 < 5? **No**.
+  2. Check middle branch condition `<15`: Is 17 < 15? **No**.
+  3. All prior conditions false → take the right ""Else"" branch.
+- Flow reaches [Case3].
+
+The executed case for a=17 is therefore Case3.",
+ascii_circuit_d1_46,eval,True,9.425902843475342,42,42,
+ascii_circuit_d1_47,eval,False,60.480767250061035,3,api_error,
+ascii_circuit_d1_48,eval,True,19.179548740386963,5,5,
+ascii_circuit_d1_49,eval,True,12.047653198242188,48,48,
+ascii_circuit_d1_50,eval,True,29.103859186172485,12,12,
+ascii_circuit_d1_51,path,True,19.45202946662903,Case2,Case2,
+ascii_circuit_d1_52,path,True,37.152780532836914,Case3,Case3,
+ascii_circuit_d1_53,eval,True,11.606127738952637,10,10,
+ascii_circuit_d1_54,eval,True,37.48156452178955,7,"7
+
+**Step-by-step trace:**
+
+- Start at [S] with initial val = 3.
+- Proceed to decision diamond: <val>20?> (interpreted as ""val > 20?"").
+- Evaluate: 3 > 20? → No.
+- Follow No branch to rectangular box [val += 4].
+- Execute: val = 3 + 4 = 7.
+- Proceed to [E].
+
+Final value of val is 7.",
+ascii_circuit_d1_55,eval,True,14.353478908538818,16,16,
+ascii_circuit_d1_56,eval,False,60.53272747993469,2,api_error,
+ascii_circuit_d1_57,path,True,49.396209478378296,Case2,2,
+ascii_circuit_d1_58,eval,False,60.533247232437134,5,api_error,
+ascii_circuit_d1_59,eval,False,60.621965169906616,138,api_error,
+ascii_circuit_d1_60,eval,True,11.40586256980896,3,"3
+
+**Step-by-step trace:**
+
+- Initial value: b = 0
+- First operation [b *= 3]: b = 0 × 3 = 0
+- Second operation [b += 3]: b = 0 + 3 = 3
+- Reach [End]
+
+Final value of b is 3.",
+ascii_circuit_d1_61,eval,True,10.876715898513794,2,2,
+ascii_circuit_d1_62,validity,False,60.48703622817993,No,api_error,
+ascii_circuit_d1_63,eval,True,21.493451833724976,6,6,
+ascii_circuit_d1_64,eval,False,60.479854583740234,5,api_error,
+ascii_circuit_d1_65,eval,False,60.53217148780823,7,api_error,
+ascii_circuit_d1_66,eval,False,60.39321327209473,9,api_error,
+ascii_circuit_d1_67,eval,True,44.69461369514465,13,13,
+ascii_circuit_d1_68,eval,True,15.316668272018433,4,4,
+ascii_circuit_d1_69,eval,True,48.433663845062256,16,16,
+ascii_circuit_d1_70,eval,False,13.173324823379517,-1,"**Step-by-step trace:**
+
+1. Start with a = 7.
+
+2. Enter decision diamond: check if a > 8?
+   - 7 > 8? → False (No branch).
+
+3. Take No branch: execute a -= 8
+   - a = 7 - 8 = -1.
+
+4. Both branches converge.
+
+5. Reach [End].
+
+**Final value of a: -1**",
+ascii_circuit_d1_71,eval,False,60.5306670665741,12,api_error,
+ascii_circuit_d1_72,eval,True,40.30467367172241,9,9,
+ascii_circuit_d1_73,eval,True,45.83984661102295,6,6,
+ascii_circuit_d1_74,eval,False,60.53213119506836,9,api_error,
+ascii_circuit_d1_75,eval,True,40.686835527420044,6,6,
+ascii_circuit_d1_76,eval,True,11.508939504623413,-3,"-3
+
+**Step-by-step trace:**
+
+- Initial value: z = 2
+- Execute [z -= 3] → z = z - 3 → z = 2 - 3 = -1
+- Execute [z *= 3] → z = z * 3 → z = -1 * 3 = -3
+- Reach [End]
+
+Final value of z is -3.",
+ascii_circuit_d1_77,eval,True,12.290994882583618,48,48,
+ascii_circuit_d1_78,eval,False,60.53232145309448,13,api_error,
+ascii_circuit_d1_79,path,True,20.679373502731323,Case1,"Case1
+
+Tracing the flowchart for x = 4:
+
+- Execution begins at [Start].
+- Flow reaches the first decision diamond: x < 7?
+- 4 < 7 is true, so follow the Yes branch directly to [Case1].
+- The path ends at [Case1].
+
+No further decisions are evaluated. The flowchart reaches Case1.",
+ascii_circuit_d1_80,path,True,41.18846869468689,Case3,Case3,
+ascii_circuit_d1_81,eval,True,60.2011513710022,5,5,
+ascii_circuit_d1_82,eval,True,52.398760080337524,23,23,
+ascii_circuit_d1_83,eval,True,24.160287618637085,20,"20
+
+**Tracing the flowchart step by step:**
+
+- Start with b = 10.
+- Enter the decision diamond: Is b > 12?  
+  10 > 12 → False (No branch).
+- Take the No branch → execute b *= 2.  
+  b = 10 × 2 = 20.
+- Proceed to (End).
+
+No loop is present in the flowchart (both branches converge directly to End with no arrow back to the decision).  
+Therefore, the final value of b is 20.",
+ascii_circuit_d1_84,eval,True,10.13458251953125,-4,"-4
+
+**Trace:**
+- Initial val = 5
+- Execute val -= 2 → val = 5 - 2 = 3
+- Execute val -= 7 → val = 3 - 7 = -4
+- Reach [End]
+
+Final val = -4",
+ascii_circuit_d1_85,eval,True,30.83707022666931,4,"**Step-by-step trace:**
+
+- Start with z = 4
+- Enter decision diamond: is z > 12?
+- 4 > 12? → No
+- Take the ""No"" branch, which bypasses the [z += 8] box entirely
+- Proceed directly to the merge point
+- From merge point, go to [End]
+
+No assignment or modification occurs along the executed path.
+
+**Final z: 4**",
+ascii_circuit_d1_86,path,True,14.215810298919678,Case2,Case2,
+ascii_circuit_d1_87,path,True,36.22426104545593,Case1,1,
+ascii_circuit_d1_88,eval,False,60.53406500816345,2,api_error,
+ascii_circuit_d1_89,eval,True,52.66895318031311,18,18,
+ascii_circuit_d1_90,eval,True,8.970962762832642,-2,"-2
+
+**Step-by-step trace:**
+
+- Start with a = 0
+- Execute [a += 6] → a = 0 + 6 = 6
+- Execute [a -= 8] → a = 6 - 8 = -2
+- Reach [End]
+
+Final value of a is -2.",
+ascii_circuit_d1_91,eval,True,44.04594850540161,5,5,
+ascii_circuit_d1_92,path,True,33.323078632354736,Case3,"C3
+
+**Tracing step by step:**
+
+1. Start at [Start].  
+2. Flow reaches the decision point on variable b.  
+3. The flowchart has three branches:  
+   - Left branch: condition b < 6  
+   - Middle branch: condition b < 19  
+   - Right branch: Else  
+   This structure is equivalent to nested decisions (if / elif / else).  
+4. Given b = 22:  
+   - Check b < 6 → 22 < 6 is false → do not take left branch (C1).  
+   - Proceed to next condition: b < 19 → 22 < 19 is false → do not take middle branch (C2).  
+   - Take the Else branch → [C3].  
+
+Therefore, the flowchart reaches Case C3.",
+ascii_circuit_d1_93,eval,False,42.02996897697449,7,11,
+ascii_circuit_d1_94,eval,True,39.123836517333984,63,63,
+ascii_circuit_d1_95,eval,True,18.304070472717285,2,2,
+ascii_circuit_d1_96,eval,True,15.59129524230957,16,16,
+ascii_circuit_d1_97,validity,False,60.53394603729248,No,api_error,
+ascii_circuit_d1_98,eval,True,11.195009708404541,22,22,
+ascii_circuit_d1_99,eval,False,34.13939833641052,7,"-1
+
+Start with y = 3.
+
+Enter the decision diamond: is y > 5?
+
+3 > 5 is false.
+
+Take the left (""No"") branch: execute y -= 4.
+
+3 - 4 = -1.
+
+Proceed to [End].
+
+Final value of y is -1.",
+ascii_circuit_d2_0,path,True,35.379395723342896,EndA,EndA,
+ascii_circuit_d2_1,path,True,15.887988567352295,EndC,EndC,
+ascii_circuit_d2_2,path,True,30.512860536575317,EndC,EndC,
+ascii_circuit_d2_3,eval,True,51.96547794342041,8,8,
+ascii_circuit_d2_4,path,True,31.319692134857178,Case2,"Case2
+
+**Step-by-step tracing:**
+
+1. Execution begins at [Start] with val = 13.
+2. Flow reaches the decision point with three branches labeled (<10 ?), (<20 ?), and Else.
+3. The conditions are evaluated sequentially (standard flowchart interpretation for overlapping ranges):
+   - First branch: val < 10? → 13 < 10 is false → do not take left branch to Case1.
+   - Second branch: val < 20? → 13 < 20 is true → take middle branch to Case2.
+4. Flow reaches [Case2].
+
+Therefore, for val=13, the flowchart executes Case2.",
+ascii_circuit_d2_5,path,True,24.49549126625061,EndB,EndB,
+ascii_circuit_d2_6,eval,True,38.175676584243774,5,5,
+ascii_circuit_d2_7,eval,True,23.07693600654602,7,7,
+ascii_circuit_d2_8,path,False,29.087336540222168,EndC,"EndC
+
+**Tracing step by step:**
+
+- Begin at [Start].
+- First decision: val > 6?  
+  val = 25 → 25 > 6 is true → take the Yes branch.
+- Yes branch leads to second decision: val > 12?  
+  25 > 12 is true → take the Yes branch.
+- Yes branch from second decision leads directly to [EndC].
+
+The flowchart terminates at EndC.",
+ascii_circuit_d2_9,path,True,15.079045534133911,EndB,EndB,
+ascii_circuit_d2_10,path,True,19.666544675827026,EndC,EndC,
+ascii_circuit_d2_11,eval,False,60.53373718261719,20,api_error,
+ascii_circuit_d2_12,path,True,31.65540385246277,EndA,EndA,
+ascii_circuit_d2_13,path,True,34.84798192977905,Case2,2,
+ascii_circuit_d2_14,eval,True,17.75409436225891,5,5,
+ascii_circuit_d2_15,path,False,17.381620168685913,EndC,"EndC
+
+**Trace:**
+
+- Start at [Start]  
+- First decision: x > 5? → 20 > 5 is true → take Yes (Y) branch downward  
+- Second decision: x > 19? → 20 > 19 is true → take Yes (Y) branch downward  
+- Reach [EndC]
+
+The flowchart terminates at EndC.",
+ascii_circuit_d2_16,path,False,35.20962381362915,EndA,"EA
+
+**Step-by-step trace:**
+
+1. Begin at [S] (Start).  
+2. Proceed to first decision diamond: “a > 9 ?”  
+3. Given a = 4, 4 > 9 is false → take the No (N/) branch.  
+4. The No branch leads directly to [EA].  
+5. Execution reaches [EA].
+
+Therefore, the flowchart terminates at End A (EA).",
+ascii_circuit_d2_17,path,False,14.198103189468384,EndB,"EB
+
+Step-by-step trace for b=15:
+
+1. Start at [S].
+2. First decision: b > 9? → 15 > 9 is true → follow Yes path down.
+3. Second decision: b > 19? → 15 > 19 is false → follow No path to [EB].
+4. Reach [EB].",
+ascii_circuit_d2_18,eval,True,13.41393518447876,2,2,
+ascii_circuit_d2_19,eval,True,35.02521729469299,20,20,
+ascii_circuit_d2_20,path,False,24.94691562652588,EndB,"EndB
+
+**Trace:**
+
+- Start at [Start].
+- First decision: cnt > 6?  
+  cnt = 16 → 16 > 6 is true → take Yes path (continues downward; No would go to EndA).
+- Second decision: cnt > 18?  
+  16 > 18 is false → take No path → [EndB].
+
+Flow reaches EndB.",
+ascii_circuit_d2_21,path,True,26.556423664093018,EndC,EndC,
+ascii_circuit_d2_22,eval,True,9.534492492675781,3,3,
+ascii_circuit_d2_23,path,True,58.62514019012451,Case3,"3
+
+**Step-by-step tracing:**
+
+- Begin at [S] (Start).
+- Proceed to the decision diamond labeled ""< y ?>"".
+- The diamond has three outgoing branches labeled ""<1"", ""<2"", and ""El"" (Else), leading to [A], [B], and [C] respectively.
+- Interpret as chained conditions evaluated left-to-right:  
+  – First check equivalent to y < 1 → if true, follow left branch to [A] (Case 1).  
+  – If false, check equivalent to y < 2 → if true, follow middle branch to [B] (Case 2).  
+  – If false, follow right branch ""El"" to [C] (Case 3).
+- Given y = 30:  
+  – 30 < 1? No.  
+  – 30 < 2? No.  
+  – Therefore, take the Else branch to [C].
+- [A], [B], [C] correspond to Cases 1, 2, 3 respectively.
+- Execution reaches Case 3.",
+ascii_circuit_d2_24,eval,False,20.118250131607056,88,"**Step-by-step trace:**
+
+1. Start with y = 11.
+2. Evaluate condition: y > 6? → 11 > 6 is true → take Yes branch.
+3. Execute y *= 8 → y = 11 × 8 = 88.
+4. Reach [End].
+
+Final y: 88",
+ascii_circuit_d2_25,eval,False,31.387707233428955,1,9,
+ascii_circuit_d2_26,path,False,12.83090353012085,EndC,"EndC
+
+**Trace for val=19:**
+
+- Start  
+- First decision: val > 7? → 19 > 7 is true → take Yes branch  
+- Second decision: val > 14? → 19 > 14 is true → take Yes branch  
+- Reach [EndC]",
+ascii_circuit_d2_27,eval,True,10.082204818725586,-1,"-1
+
+The flowchart executes a linear sequence with no conditional branches:
+
+1. Start
+2. Execute `cnt = 5` (assignment overrides any prior value, so initial cnt=4 is irrelevant)
+3. Execute `cnt -= 6` → cnt = 5 - 6 = -1
+4. End
+
+Final value of cnt is -1.",
+ascii_circuit_d2_28,path,False,31.619733572006226,EndA,EA,
+ascii_circuit_d2_29,eval,True,36.07521986961365,9,"9
+
+**Step-by-step trace:**
+
+- Start with res = 13.
+- Reach decision diamond: res > 17 ?
+- 13 > 17 is false.
+- Take right branch (no): execute res = 9.
+- Proceed to [End].
+
+Final value of res is 9.",
+ascii_circuit_d2_30,path,True,30.151591062545776,EndA,EndA,
+ascii_circuit_d2_31,eval,True,15.700333833694458,-2,"-2
+
+**Trace:**
+
+- Enter at [Start] with initial z = 10.
+- Next box: z = 7 → z becomes 7 (assignment overwrites initial value).
+- Next box: z -= 9 → z = 7 - 9 = -2.
+- Reach [End].
+
+Final value of z is -2.",
+ascii_circuit_d2_32,path,True,21.8817138671875,EndA,EndA,
+ascii_circuit_d2_33,loop,False,60.53230547904968,5,api_error,
+ascii_circuit_d2_34,eval,True,20.731905460357666,14,14,
+ascii_circuit_d2_35,path,False,31.738330364227295,EndB,"EndB
+
+Step-by-step trace with cnt = 12:
+
+1. Start at [Start].
+2. Reach first decision diamond: <cnt>9?> (interpreted as ""cnt > 9?"").
+   - 12 > 9 is true → follow Yes branch downward.
+3. Reach second decision diamond: <cnt>19?> (interpreted as ""cnt > 19?"").
+   - 12 > 19 is false → follow No branch downward.
+4. Arrive at [EndB].
+
+The flowchart terminates at EndB.",
+ascii_circuit_d2_36,path,False,31.87740731239319,EndC,"EndC
+
+**Step-by-step trace for y = 16:**
+
+1. Start at [Start].
+2. Reach first decision: y > 5?  
+   16 > 5 → Yes branch.
+3. Proceed to second decision: y > 13?  
+   16 > 13 → Yes branch.
+4. Reach [EndC].",
+ascii_circuit_d2_37,path,False,60.531320571899414,EndA,api_error,
+ascii_circuit_d2_38,eval,True,18.236764192581177,115,115,
+ascii_circuit_d2_39,path,True,36.28499937057495,Case1,1,
+ascii_circuit_d2_40,path,False,16.412861347198486,EndA,"EndA
+
+**Step-by-step trace for b = 5:**
+
+1. Start at [Start].  
+2. Evaluate first decision: b > 6? → 5 > 6 is false → take the No branch.  
+3. No branch leads directly to [EndA].  
+4. Execution terminates at EndA.",
+ascii_circuit_d2_41,eval,True,47.688360929489136,40,40,
+ascii_circuit_d2_42,eval,True,24.33609628677368,7,7,
+ascii_circuit_d2_43,path,False,19.4586820602417,EndA,"EndA
+
+**Trace for a = 0:**
+
+1. Begin at [Start].  
+2. Reach first decision: a > 7? → 0 > 7 is false → take No branch.  
+3. No branch leads directly to [EndA].  
+
+Execution terminates at EndA.",
+ascii_circuit_d2_44,path,True,9.451734066009521,EndB,EndB,
+ascii_circuit_d2_45,path,False,17.14328622817993,EndB,"EndB
+
+**Step-by-step trace for y=8:**
+
+1. Begin at [Start].
+2. First decision diamond: Is y > 7?  
+   8 > 7 → Yes branch.
+3. Follow Yes path to second decision diamond: Is y > 12?  
+   8 > 12 → No branch.
+4. Follow No path to [EndB].
+
+The program terminates at EndB.",
+ascii_circuit_d2_46,eval,True,57.79715394973755,50,"50
+
+**Step-by-step trace:**
+
+1. Start with x = 25.
+2. Reach decision diamond: ""x > 13?""
+3. 25 > 13 is true → take the ""yes"" branch.
+4. Convention in ASCII flowcharts: left branch is ""yes""/true, right branch is ""no""/false.
+5. Left branch → Process1 → execute [x *= 2].
+6. x = 25 × 2 = 50.
+7. Flow merges and reaches [End].
+
+Final value of x is 50.",
+ascii_circuit_d2_47,path,False,27.668180227279663,EndB,"EndB
+
+Tracing the flowchart logic for y = 9:
+
+1. Begin at [Start].
+2. Flow reaches the first decision: y > 6?
+   - 9 > 6 is true, so do **not** take the (No) branch to [EndA].
+   - Follow the continuing (implicit Yes) path downward.
+3. Flow reaches the next decision: y > 19?
+   - 9 > 19 is false, so take the (No) branch to [EndB].
+   - Do not take the (Yes) branch to [EndC].
+
+The flowchart terminates at [EndB].",
+ascii_circuit_d2_48,path,True,34.014753341674805,Case2,"C2
+
+**Trace:**
+
+- Start with b = 15.
+- First decision: b < 7? → 15 < 7 is false → follow the ""no"" path (continue down).
+- Second decision: b < 18? → 15 < 18 is true → follow the ""yes"" path to [C2].
+
+Execution reaches [C2].",
+ascii_circuit_d2_49,eval,True,22.390599012374878,7,"7
+
+Tracing the flowchart with initial y = 4:
+
+- Start.
+- Decision: y > 13? → 4 > 13 is false → take No branch.
+- Execute y += 3 → y = 4 + 3 = 7.
+- Proceed to End.
+
+(Note: both branches perform the identical operation y += 3, so the condition does not change the outcome here.)",
+ascii_circuit_d2_50,path,True,18.290711164474487,EndC,EndC,
+ascii_circuit_d2_51,path,False,46.933253049850464,EndA,"EA
+
+**Trace for x=0:**
+
+1. Start at [S].
+2. Proceed to first decision: x > 9?
+   - 0 > 9 is false → take No branch.
+3. No branch directly leads to [EA].
+4. Flow reaches terminal node [EA].
+
+No further decisions or operations are executed. The flowchart terminates at EA.",
+ascii_circuit_d2_52,path,False,25.8072612285614,EndC,"EC
+
+**Step-by-step trace for y = 20:**
+
+1. Start at [S].  
+2. First decision diamond: y > 6?  
+   20 > 6 → Yes → follow the Y path down.  
+3. Second decision diamond: y > 16?  
+   20 > 16 → Yes → follow the Y path down.  
+4. Reach [EC].  
+
+The flowchart terminates at End C (EC).",
+ascii_circuit_d2_53,eval,True,19.06028175354004,56,56,
+ascii_circuit_d2_54,eval,True,32.88101601600647,40,40,
+ascii_circuit_d2_55,path,False,30.336772441864014,EndC,"EndC
+
+**Trace:**
+
+- Start at [Start].
+- First decision: cnt > 10? (24 > 10 → Yes). No path leads to EndA, so skip EndA and continue down the implied Yes path.
+- Second decision: cnt > 16? (24 > 16 → Yes). No path leads to EndB, so skip EndB and take the Yes path.
+- Yes path leads to [EndC].
+
+Flow reaches EndC.",
+ascii_circuit_d2_56,path,False,24.776650428771973,EndA,"EndA
+
+**Trace:**
+
+- Begin at [Start].
+- First decision: y > 9?
+- y = 4, so 4 > 9 is false.
+- Take the left (""No"") branch.
+- This branch leads directly to [EndA].
+
+Execution terminates at EndA.",
+ascii_circuit_d2_57,eval,True,7.463437557220459,13,"13
+
+**Step-by-step trace:**
+
+- Initial: a = 2
+- Execute a *= 5 → a = 2 × 5 = 10
+- Execute a += 3 → a = 10 + 3 = 13
+- Reach [End]
+
+Final value of a is 13.",
+ascii_circuit_d2_58,path,False,60.477572441101074,Case3,api_error,
+ascii_circuit_d2_59,eval,True,11.923535823822021,9,"9
+
+**Step-by-step trace:**
+
+- Start with a = 4.
+- Evaluate condition: a > 15? (4 > 15 is false).
+- Take the No branch: execute a += 5 → a = 4 + 5 = 9.
+- Proceed to [End].
+
+Final value of a is 9.",
+ascii_circuit_d2_60,eval,True,58.10036087036133,6,6,
+ascii_circuit_d2_61,path,False,24.23576593399048,EndA,"EndA
+
+**Trace for cnt = 7:**
+
+1. Start at [Start].
+2. Reach first decision: <cnt>10 ?> (interpreted as ""cnt > 10?"").
+3. 7 > 10 is false → take No branch → [EndA].
+
+Execution reaches EndA.",
+ascii_circuit_d2_62,eval,True,16.85730743408203,17,17,
+ascii_circuit_d2_63,path,False,27.99412703514099,EndA,"EA
+
+**Step-by-step trace for y = 2:**
+
+1. Begin at [S] (Start).  
+2. Proceed to the first decision diamond: y > 10?  
+   - 2 > 10 is false → take the No (N) branch.  
+3. The No branch leads directly to [EA].  
+4. Execution terminates at [EA].
+
+Therefore, the flowchart reaches End A ([EA]).",
+ascii_circuit_d2_64,eval,False,60.477795362472534,160,api_error,
+ascii_circuit_d2_65,path,True,32.75172829627991,EndB,EndB,
+ascii_circuit_d2_66,eval,True,8.98624873161316,14,14,
+ascii_circuit_d2_67,path,True,26.34507727622986,EndA,EndA,
+ascii_circuit_d2_68,loop,False,60.400320053100586,6,api_error,
+ascii_circuit_d2_69,eval,True,15.166731595993042,6,6,
+ascii_circuit_d2_70,path,True,18.923139333724976,EndA,EndA,
+ascii_circuit_d2_71,path,True,19.651594400405884,EndB,EndB,
+ascii_circuit_d2_72,path,False,45.73357319831848,EndB,"EndB
+
+Step-by-step trace with y = 12:
+
+- Start at [Start].
+- Flow to first decision: y > 8?  
+  12 > 8 is true → take Yes branch (down).
+- Proceed to second decision: y > 16?  
+  12 > 16 is false → take No branch.
+- No branch leads directly to [EndB].
+
+The flowchart terminates at EndB.",
+ascii_circuit_d2_73,eval,False,60.52926445007324,-2,api_error,
+ascii_circuit_d2_74,path,True,28.503082990646362,Case3,Case3,
+ascii_circuit_d2_75,path,False,14.511887073516846,EndC,"EndC
+
+**Step-by-step trace:**
+
+1. Start at [Start].  
+2. Evaluate first condition: b > 7?  
+   - b = 20 → 20 > 7 is true → take Yes branch.  
+3. Move to second condition: b > 19?  
+   - b = 20 → 20 > 19 is true → take Yes branch.  
+4. Reach [EndC].  
+
+Therefore, the flowchart terminates at EndC.",
+ascii_circuit_d2_76,eval,True,36.67223048210144,19,"19
+
+Starting with y = 19:
+
+- Enter the decision diamond: Is y > 19?  
+  19 > 19 → False → Take the ""No"" branch.
+
+- The ""No"" branch bypasses the [y -= 4] operation (no change to y).
+
+- Both branches merge and proceed to [End].
+
+Final value of y is unchanged: **19**.",
+ascii_circuit_d2_77,eval,True,13.00303030014038,13,13,
+ascii_circuit_d2_78,path,True,15.402419090270996,EndB,EndB,
+ascii_circuit_d2_79,path,False,19.925509929656982,EndA,"EndA
+
+**Trace:**
+- Start at [Start].
+- Evaluate first decision: a > 6? → 3 > 6 is false → follow No branch.
+- No branch leads directly to [EndA].
+- Flow terminates at EndA.",
+ascii_circuit_d2_80,path,False,13.03334903717041,EndB,"Start with z = 11.
+
+Enter from [Start].
+
+First decision diamond: z > 10 ?
+
+11 > 10 is true → follow the Yes branch.
+
+Enter the second decision diamond: z > 15 ?
+
+11 > 15 is false → follow the No branch.
+
+The No branch leads to [EndB].
+
+Therefore, the flowchart terminates at EndB.",
+ascii_circuit_d2_81,eval,False,60.53028178215027,17,api_error,
+ascii_circuit_d2_82,path,False,16.090954303741455,EndB,"EndB
+
+**Step-by-step trace for z = 19:**
+
+1. Begin at [Start].
+2. First decision: z > 8?  
+   19 > 8 is true → take the ""Yes"" path (continue downward, not the ""No"" to EndA).
+3. Second decision: z > 20?  
+   19 > 20 is false → take the ""No"" path to [EndB].
+
+Execution reaches [EndB].",
+ascii_circuit_d2_83,path,True,32.59429597854614,Case3,3,
+ascii_circuit_d2_84,eval,True,13.521726846694946,7,7,
+ascii_circuit_d2_85,path,False,12.796778202056885,EndC,"EndC
+
+**Trace:**
+- Start with cnt = 17.
+- First decision (cnt > 5?): 17 > 5 is true → follow Yes path down.
+- Second decision (cnt > 15?): 17 > 15 is true → follow Yes path down.
+- Reach [EndC].",
+ascii_circuit_d2_86,path,False,25.61604619026184,EndC,"EC
+
+**Trace for z = 23:**
+
+- Start at [S].
+- First decision: z > 7? → 23 > 7 is true → take Yes branch.
+- Second decision: z > 15? → 23 > 15 is true → take Yes branch.
+- Reach [EC].
+
+The flowchart ends at [EC].",
+ascii_circuit_d2_87,path,False,33.8362717628479,EndA,EA,
+ascii_circuit_d2_88,eval,True,14.876975774765015,16,16,
+ascii_circuit_d2_89,eval,True,24.318683624267578,64,"64
+
+**Tracing the execution:**
+
+- Start with a = 16
+- Reach decision diamond: a > 9?
+- 16 > 9 is true → take Yes branch
+- Execute rectangular box: a *= 4 → a = 16 × 4 = 64
+- Continue down from the box to the merge point
+- From merge, proceed to [End]
+
+The No branch skips the multiplication and merges directly, but since the condition is true, the multiplication occurs once. No loop back to the decision is present in the flowchart, so execution terminates after the single pass.
+
+Final value of a: 64",
+ascii_circuit_d2_90,path,False,36.47225546836853,EndB,"EndB
+
+**Trace:**
+
+- Start at [Start].
+- Flow reaches first decision: cnt > 6?
+  - cnt = 11 → 11 > 6 is true.
+  - ""No"" branch leads to EndA, but condition is true → follow implicit ""Yes"" (continuation downward via |).
+- Flow reaches second decision: cnt > 16?
+  - 11 > 16 is false.
+  - ""No"" branch leads to EndB → take this branch.
+- Reach [EndB].",
+ascii_circuit_d2_91,path,True,25.234249353408813,EndC,EndC,
+ascii_circuit_d2_92,eval,True,8.161715269088745,0,0,
+ascii_circuit_d2_93,path,False,60.61830186843872,Case2,api_error,
+ascii_circuit_d2_94,eval,True,15.19084644317627,26,26,
+ascii_circuit_d2_95,eval,False,60.53421211242676,0,api_error,
+ascii_circuit_d2_96,eval,True,15.316600799560547,1,"1
+
+Step-by-step trace:
+
+- Start with cnt = 1
+- Execute [cnt*=7]: cnt = 1 × 7 = 7
+- Execute [cnt-=6]: cnt = 7 - 6 = 1
+- Reach [End]
+
+Final value of cnt is 1.",
+ascii_circuit_d2_97,path,False,42.81049847602844,EndC,EC,
+ascii_circuit_d2_98,eval,False,46.73221182823181,25,6,
+ascii_circuit_d2_99,path,True,23.789849281311035,EndB,EndB,
+ascii_circuit_d3_0,loop,True,21.11620593070984,5,"5
+
+**Step-by-step trace:**
+
+- Start: i = 0
+- Check i < 5 → 0 < 5 (Yes) → i += 1 → i = 1 → loop back
+- Check i < 5 → 1 < 5 (Yes) → i += 1 → i = 2 → loop back
+- Check i < 5 → 2 < 5 (Yes) → i += 1 → i = 3 → loop back
+- Check i < 5 → 3 < 5 (Yes) → i += 1 → i = 4 → loop back
+- Check i < 5 → 4 < 5 (Yes) → i += 1 → i = 5 → loop back
+- Check i < 5 → 5 < 5 (No) → go to End
+
+The loop executes the increment 5 times. When the program reaches [End], the value of i is 5.",
+ascii_circuit_d3_1,loop,True,16.112422943115234,7,7,
+ascii_circuit_d3_2,loop,True,20.164446592330933,4,4,
+ascii_circuit_d3_3,loop,True,14.125331401824951,2,2,
+ascii_circuit_d3_4,loop,True,38.82915997505188,4,"4
+
+**Step-by-step trace:**
+
+1. Start → execute `x = 1` → x is now 1  
+2. Flow enters the loop body → execute `x += 1` → x is now 2  
+3. Decision `< x < 4 ?` → 2 < 4 is true → Yes branch → loop back  
+4. Execute `x += 1` → x is now 3  
+5. Decision → 3 < 4 is true → loop back  
+6. Execute `x += 1` → x is now 4  
+7. Decision → 4 < 4 is false → No branch → proceed to [End]  
+
+Execution reaches [End] with x = 4.",
+ascii_circuit_d3_5,validity,False,43.51777267456055,No,14,
+ascii_circuit_d3_6,loop,True,15.73876667022705,5,5,
+ascii_circuit_d3_7,validity,False,60.53624129295349,No,api_error,
+ascii_circuit_d3_8,loop,True,41.44436168670654,6,"6
+
+**Step-by-step trace:**
+
+- Start at [S].
+- Execute [x = 2] → x = 2.
+- Flow enters the loop at the join point (+) → execute [x += 1] → x = 3.
+- Reach decision < x < 6? → 3 < 6 is true (Y branch) → loop back.
+- Execute [x += 1] → x = 4.
+- 4 < 6 true → loop back.
+- Execute [x += 1] → x = 5.
+- 5 < 6 true → loop back.
+- Execute [x += 1] → x = 6.
+- 6 < 6 false (N branch) → flow to [E].
+
+Final value of x when reaching End: **6**.",
+ascii_circuit_d3_9,validity,False,60.53063941001892,No,api_error,
+ascii_circuit_d3_10,validity,False,59.37514781951904,No,0,
+ascii_circuit_d3_11,loop,True,34.37035274505615,3,3,
+ascii_circuit_d3_12,validity,False,37.929600954055786,No,"10
+
+The flowchart implements the logic `x = 0; while (x < 10) x += 1;`.
+
+Tracing execution step by step:
+
+- Start → x = 0
+- Enter condition: 0 < 10 → true → x += 1 → x = 1 → loop back
+- 1 < 10 → true → x = 2
+- 2 < 10 → true → x = 3
+- 3 < 10 → true → x = 4
+- 4 < 10 → true → x = 5
+- 5 < 10 → true → x = 6
+- 6 < 10 → true → x = 7
+- 7 < 10 → true → x = 8
+- 8 < 10 → true → x = 9
+- 9 < 10 → true → x = 10
+- 10 < 10 → false → take No branch → End
+
+At [End], the value of x is 10.
+
+The flowchart is structurally valid: it initializes x, performs a pre-test loop (condition checked before increment), increments correctly, and terminates after exactly 10 iterations. The loopback arrow correctly returns to the decision after the increment, and the No branch properly exits to End.",
+ascii_circuit_d3_13,loop,True,22.47515892982483,6,"6
+
+The flowchart initializes `cnt = 6`, then enters a while loop that checks `cnt > 0` (interpreting the diamond condition ""<cnt>0?"" as `cnt > 0` based on standard loop logic and the Yes path leading to decrement).
+
+The loop body (`cnt -= 1`) executes as long as the condition is true:
+
+- Start: cnt = 6
+- Iteration 1: 6 > 0 → true → cnt = 5
+- Iteration 2: 5 > 0 → true → cnt = 4
+- Iteration 3: 4 > 0 → true → cnt = 3
+- Iteration 4: 3 > 0 → true → cnt = 2
+- Iteration 5: 2 > 0 → true → cnt = 1
+- Iteration 6: 1 > 0 → true → cnt = 0
+- Next check: 0 > 0 → false → exit to [End]
+
+The loop body executes exactly 6 times.",
+ascii_circuit_d3_14,termination,False,60.533496141433716,No,api_error,
+ascii_circuit_d3_15,termination,False,36.364222049713135,No,"No
+
+The program does not terminate.
+
+**Step-by-step trace:**
+
+- Execution begins at Start.
+- Execute rectangular box: `i = 1` → i is now 1.
+- Proceed down to next rectangular box: `i += 1` → i becomes 2.
+- Reach decision diamond: `i > 0?` → 2 > 0 is true → take Yes branch.
+- The Yes branch loops back upward to the `i += 1` box (per the arrow structure on the left side).
+- Repeat: `i += 1` → i becomes 3 → check `i > 0?` → true → loop back.
+- This continues: i = 4, 5, 6, … indefinitely.
+- The value of i increases forever and remains positive, so the condition `i > 0?` is always true.
+- The No branch (leading to End) is never taken.
+
+Thus, the program runs in an infinite loop and never reaches [End].",
+ascii_circuit_d3_16,validity,False,60.53178524971008,No,api_error,
+ascii_circuit_d3_17,loop,True,21.578747749328613,3,3,
+ascii_circuit_d3_18,validity,False,52.86022973060608,No,5,
+ascii_circuit_d3_19,loop,True,20.719725370407104,4,"4
+
+**Step-by-step trace:**
+
+- Start → execute `i = 0` → i = 0
+- Condition `i < 4?` → 0 < 4 is true → take Yes branch
+- Execute `i += 1` → i = 1
+- Loop back → 1 < 4 true → i += 1 → i = 2
+- Loop back → 2 < 4 true → i += 1 → i = 3
+- Loop back → 3 < 4 true → i += 1 → i = 4
+- Loop back → 4 < 4 false → take No branch → End
+
+The loop executes 4 times, incrementing i from 0 to 4. Execution exits when the condition fails, with i = 4.",
+ascii_circuit_d3_20,loop,True,38.65973734855652,3,3,
+ascii_circuit_d3_21,loop,True,34.4754753112793,5,"5
+
+**Step-by-step trace:**
+
+1. Start → execute `x = 3` → x is now 3.  
+2. Flow down → execute `x += 1` → x is now 4.  
+3. Reach condition `< x < 5 ?` → 4 < 5 is true → take Yes branch → loop back.  
+4. Loop back (bypassing the initial assignment) → execute `x += 1` again → x is now 5.  
+5. Reach condition `< x < 5 ?` → 5 < 5 is false → take No branch → proceed to [End].  
+
+Execution ends with x = 5.",
+ascii_circuit_d3_22,loop,True,57.485342025756836,4,"**Final value of x: 4**
+
+**Step-by-step trace:**
+
+1. Start → execute `x = 2` → x is now 2.
+2. Flow reaches decision diamond `< x < 4 ?`.
+   - 2 < 4 is true → take Yes branch → execute `x += 1` → x is now 3.
+3. Loop back to decision diamond `< x < 4 ?`.
+   - 3 < 4 is true → take Yes branch → execute `x += 1` → x is now 4.
+4. Loop back to decision diamond `< x < 4 ?`.
+   - 4 < 4 is false → take No branch → flow to [End].
+
+The loop is a classic while-style loop: after initialization, check condition, and if true, increment x and repeat. It increments twice (from 2 → 3 → 4) before the condition fails.
+
+Final value of x is 4.",
+ascii_circuit_d3_23,validity,False,60.532379388809204,No,api_error,
+ascii_circuit_d3_24,validity,False,60.53301024436951,No,api_error,
+ascii_circuit_d3_25,validity,False,60.38349175453186,No,api_error,
+ascii_circuit_d3_26,validity,False,60.42144799232483,No,api_error,
+ascii_circuit_d3_27,loop,True,57.26768755912781,5,"5
+
+**Tracing the flowchart step by step:**
+
+1. Start  
+2. Execute `x = 2` → x = 2  
+3. Enter loop: execute `x += 1` → x = 3  
+4. Decision: x < 5? (3 < 5) → Yes → loop back  
+5. Execute `x += 1` → x = 4  
+6. Decision: x < 5? (4 < 5) → Yes → loop back  
+7. Execute `x += 1` → x = 5  
+8. Decision: x < 5? (5 < 5) → No → exit loop  
+9. Reach [End]
+
+The flowchart is a do-while style loop: initialize x=2, then repeatedly increment x and continue as long as x < 5 after the increment. The increment executes 3 times (2 → 3 → 4 → 5), and the loop exits when the condition fails.
+
+Final value of x: **5**",
+ascii_circuit_d3_28,validity,False,60.534088134765625,No,api_error,
+ascii_circuit_d3_29,termination,False,60.49511671066284,No,api_error,
+ascii_circuit_d3_30,validity,False,60.53454828262329,No,api_error,
+ascii_circuit_d3_31,validity,False,54.95159125328064,No,5,
+ascii_circuit_d3_32,validity,False,60.5342001914978,No,api_error,
+ascii_circuit_d3_33,validity,False,61.4089789390564,No,api_error,
+ascii_circuit_d3_34,validity,False,60.531777143478394,No,api_error,
+ascii_circuit_d3_35,validity,False,60.53537130355835,No,api_error,
+ascii_circuit_d3_36,validity,False,48.952938079833984,No,10,
+ascii_circuit_d3_37,termination,True,52.76474595069885,No,No,
+ascii_circuit_d3_38,validity,False,60.50581693649292,No,api_error,
+ascii_circuit_d3_39,validity,False,55.95461297035217,No,5,
+ascii_circuit_d3_40,validity,False,60.482232093811035,No,api_error,
+ascii_circuit_d3_41,validity,False,60.53272771835327,No,api_error,
+ascii_circuit_d3_42,validity,False,46.76159310340881,No,0,
+ascii_circuit_d3_43,validity,False,60.30497097969055,No,"Let's trace the flowchart execution step by step, starting with no assumed initial value for b.
+
+1. Enter at [Start].
+2. Execute the rectangular box [b = 0] → b is now 0.
+3. Move to the decision diamond labeled [b < 0 ?].
+4. Evaluate the condition: b = 0, so 0 < 0 is **false**.
+5. Take the **No** branch (labeled N), which leads directly to [End].
+
+Execution reaches [End] after setting b = 0 and immediately exiting the decision on the No path. The Yes branch (which performs b += 1 and loops back to the decision) is never taken.
+
+The flowchart is **valid**: it has a clear path from Start to End, terminates immediately for the given initialization, and even in hypothetical cases (e.g., if b were negative before the assignment), the loop would terminate because b is incremented toward 0. There is no infinite loop.
+
+The variable b reaches [End] with the value **0**.
+
+Your answer: 0",
+ascii_circuit_d3_44,validity,False,60.420204401016235,No,api_error,
+ascii_circuit_d3_45,validity,False,60.59606647491455,No,api_error,
+ascii_circuit_d3_46,validity,False,35.235299825668335,No,"The flowchart is valid and represents a standard while loop.
+
+**Step-by-step execution trace:**
+
+1. Start → execute [res=0] → res = 0
+2. Enter decision [res < 5?]
+   - 0 < 5 → Yes → execute [res+=1] → res = 1
+   - Loop back to decision
+3. 1 < 5 → Yes → res = 2 → loop back
+4. 2 < 5 → Yes → res = 3 → loop back
+5. 3 < 5 → Yes → res = 4 → loop back
+6. 4 < 5 → Yes → res = 5 → loop back
+7. 5 < 5 → No → proceed to [End]
+
+**Final value of res at [End]: 5**
+
+Your answer: 5",
+ascii_circuit_d3_47,validity,False,48.194685220718384,No,"6
+
+**Step-by-step trace:**
+
+- Start → res = 0
+- Enter condition: res < 6? → 0 < 6 is true → Yes branch
+- res += 1 → res = 1
+- Loop back → 1 < 6 true → res = 2
+- Loop back → 2 < 6 true → res = 3
+- Loop back → 3 < 6 true → res = 4
+- Loop back → 4 < 6 true → res = 5
+- Loop back → 5 < 6 true → res = 6
+- Loop back → 6 < 6 false → No branch → End
+
+**Final value of res at [End]: 6**
+
+The flowchart is valid: it initializes, loops correctly while the condition holds, terminates when the condition fails, and reaches [End] with a finite value.",
+ascii_circuit_d3_48,validity,False,60.42115020751953,No,api_error,
+ascii_circuit_d3_49,validity,False,45.56361985206604,No,"0
+
+**Explanation**:
+- Execution begins at [Start].
+- y is set to 12.
+- Enter the decision diamond: y > 0?
+  - Initially, 12 > 0 is true → take Yes branch → y -= 1 → y = 11 → loop back to decision.
+  - Repeat: 11 > 0 → y = 10; 10 > 0 → y = 9; ... ; 2 > 0 → y = 1; 1 > 0 → y = 0.
+- After y = 0, loop back to decision: 0 > 0 is false → take No branch → [End].
+- The flowchart reaches [End] with y = 0.
+- The structure forms a valid while(y > 0) { y -= 1; } loop that terminates after 12 iterations.
+
+Final value of y at [End]: 0",
+ascii_circuit_d3_50,validity,False,60.53069710731506,No,api_error,
+ascii_circuit_d3_51,validity,False,60.53279376029968,No,api_error,
+ascii_circuit_d3_52,termination,False,39.37224268913269,No,"No
+
+The flowchart initializes `i = 0`, then enters a decision diamond checking `i < 5?`.
+
+- The Yes branch loops directly back to the decision diamond with no operations in between (empty loop body, no change to `i`).
+- The No branch executes `i += 1` and proceeds to [End].
+
+Starting with `i = 0`:
+- `0 < 5` is true → take Yes → loop back → check again → `0 < 5` still true → infinite loop.
+
+The No branch (and thus `i += 1` and [End]) is never reached because `i` never changes.
+
+The program runs forever and does not terminate.",
+ascii_circuit_d3_53,validity,False,60.42184352874756,No,api_error,
+ascii_circuit_d3_54,validity,False,51.75313448905945,No,"5
+
+The flowchart implements the following logic:
+
+- Initialize `x = 0`
+- Enter loop condition: while `x < 5`
+  - If true (Y), execute `x += 1`, then return to condition
+  - If false (N), go to End
+
+Step-by-step execution:
+
+1. x = 0  
+2. 0 < 5 → true → x = 1  
+3. 1 < 5 → true → x = 2  
+4. 2 < 5 → true → x = 3  
+5. 3 < 5 → true → x = 4  
+6. 4 < 5 → true → x = 5  
+7. 5 < 5 → false → exit to End
+
+The flowchart is valid (all paths are connected, loop back arrow returns to condition, terminates properly). Final value of x at [End] is 5.",
+ascii_circuit_d3_55,validity,False,60.53442144393921,No,api_error,
+ascii_circuit_d3_56,validity,False,60.81089949607849,No,api_error,
+ascii_circuit_d3_57,validity,False,60.53288817405701,No,api_error,
+ascii_circuit_d3_58,validity,False,60.42163348197937,No,api_error,
+ascii_circuit_d3_59,validity,False,47.21083211898804,No,10,
+ascii_circuit_d3_60,validity,False,60.53245973587036,No,api_error,
+ascii_circuit_d3_61,validity,False,36.659558057785034,No,5,
+ascii_circuit_d3_62,validity,False,60.53150010108948,No,api_error,
+ascii_circuit_d3_63,validity,False,49.196335315704346,No,"**Step-by-step trace of the flowchart:**
+
+1. Begin at [Start].
+2. Execute [val=0] → val is now 0.
+3. Proceed to the decision diamond: <val < 0 ?>  
+   - Current val = 0  
+   - 0 < 0 is false → take the **No** branch.
+4. No branch leads directly to [End].
+
+The Yes branch (val += 1 and loop back to the decision) is never taken because the condition is false from the start.
+
+**Final value of val when reaching [End]: 0**
+
+The flowchart is structurally valid (all paths terminate; the loop would also terminate even if entered, as val += 1 moves toward ≥ 0), but the loop is simply not executed here.
+
+Your answer: 0",
+ascii_circuit_d3_64,validity,False,60.53519248962402,No,api_error,
+ascii_circuit_d3_65,validity,False,60.53378367424011,No,api_error,
+ascii_circuit_d3_66,validity,False,48.075804471969604,No,10,
+ascii_circuit_d3_67,validity,False,60.47275757789612,No,api_error,
+ascii_circuit_d3_68,validity,False,40.299174070358276,No,5,
+ascii_circuit_d3_69,validity,False,57.686577796936035,No,16,
+ascii_circuit_d3_70,validity,False,60.52899384498596,No,api_error,
+ascii_circuit_d3_71,validity,False,60.81375169754028,No,api_error,
+ascii_circuit_d3_72,validity,False,60.50882029533386,No,api_error,
+ascii_circuit_d3_73,validity,False,60.81658673286438,No,api_error,
+ascii_circuit_d3_74,validity,False,60.81164002418518,No,api_error,
+ascii_circuit_d3_75,validity,False,56.415159463882446,No,"The flowchart is valid and terminates.
+
+**Step-by-step execution trace:**
+
+1. Start  
+2. Execute `a = 0` → a is now 0  
+3. Decision: a < 5? (0 < 5) → Yes  
+4. Execute `a += 1` → a is now 1  
+5. Loop back to decision  
+6. Decision: a < 5? (1 < 5) → Yes  
+7. Execute `a += 1` → a is now 2  
+8. Loop back  
+9. Decision: a < 5? (2 < 5) → Yes  
+10. Execute `a += 1` → a is now 3  
+11. Loop back  
+12. Decision: a < 5? (3 < 5) → Yes  
+13. Execute `a += 1` → a is now 4  
+14. Loop back  
+15. Decision: a < 5? (4 < 5) → Yes  
+16. Execute `a += 1` → a is now 5  
+17. Loop back  
+18. Decision: a < 5? (5 < 5) → No  
+19. End  
+
+**Final value of a when the flowchart ends: 5**",
+ascii_circuit_d3_76,validity,False,60.53199481964111,No,api_error,
+ascii_circuit_d3_77,validity,False,60.50585103034973,No,api_error,
+ascii_circuit_d3_78,validity,False,61.375900745391846,No,api_error,
+ascii_circuit_d3_79,validity,False,60.532785177230835,No,api_error,
+ascii_circuit_d3_80,validity,False,56.58709979057312,No,"10
+
+**Step-by-step trace:**
+
+- Start
+- Execute b = 0 → b is now 0
+- Enter decision: is b < 10? (0 < 10) → Yes
+- Execute b += 1 → b is now 1
+- Loop back to decision: (1 < 10) → Yes → b = 2
+- Continue similarly: b = 3, 4, 5, 6, 7, 8, 9
+- After b = 9: decision (9 < 10) → Yes → b += 1 → b = 10
+- Decision: (10 < 10) → No
+- Proceed to End
+
+The flowchart is a valid while loop that executes the increment exactly 10 times. Final value of b at [End] is 10.",
+ascii_circuit_d3_81,validity,False,60.50605225563049,No,api_error,
+ascii_circuit_d3_82,validity,False,51.28465819358826,No,5,
+ascii_circuit_d3_83,validity,False,60.4204638004303,No,api_error,
+ascii_circuit_d3_84,validity,False,47.347129344940186,No,0,
+ascii_circuit_d3_85,validity,False,40.929330587387085,No,0,
+ascii_circuit_d3_86,validity,False,60.61826038360596,No,api_error,
+ascii_circuit_d3_87,validity,False,60.63766074180603,No,api_error,
+ascii_circuit_d3_88,validity,False,60.42273807525635,No,api_error,
+ascii_circuit_d3_89,validity,False,49.63271427154541,No,5,
+ascii_circuit_d3_90,validity,False,60.761181116104126,No,api_error,
+ascii_circuit_d3_91,validity,False,47.20304846763611,No,"0
+
+**Trace:**
+
+- Start
+- Execute [val=0] → val = 0
+- Enter decision <val < 0?>
+  - 0 < 0 → false
+  - Take No branch → [End]
+
+Execution reaches [End] without entering the loop.
+
+Final value of val: 0",
+ascii_circuit_d3_92,validity,False,60.60190033912659,No,api_error,
+ascii_circuit_d3_93,validity,False,51.88691854476929,No,"0
+
+**Tracing step by step:**
+
+- Execution starts at [Start].
+- Enter rectangular box [val=0] → val is assigned 0.
+- Flow proceeds to decision diamond labeled ""val < 0 ?"".
+- Evaluate condition: val = 0, so 0 < 0 is false.
+- False → take the N (No) branch → directly to [End].
+- The loop body [val+=1] is never executed.
+- Execution reaches [End] with val unchanged.
+
+Final value of val: **0**
+
+The flowchart is valid: it terminates immediately without entering an infinite loop, as the condition is false on the first check.",
+ascii_circuit_d3_94,validity,False,60.535380363464355,No,api_error,
+ascii_circuit_d3_95,validity,False,60.47674083709717,No,api_error,
+ascii_circuit_d3_96,validity,False,47.24663019180298,No,"5
+
+**Explanation**:
+- Start → y = 0
+- Check y < 5: 0 < 5 (true) → y += 1 → y = 1
+- Check y < 5: 1 < 5 (true) → y += 1 → y = 2
+- Check y < 5: 2 < 5 (true) → y += 1 → y = 3
+- Check y < 5: 3 < 5 (true) → y += 1 → y = 4
+- Check y < 5: 4 < 5 (true) → y += 1 → y = 5
+- Check y < 5: 5 < 5 (false) → End
+
+The flowchart is valid (proper initialization, pre-test loop with correct back-edge, terminates). Final value of y at [End] is 5.",
+ascii_circuit_d3_97,validity,False,60.47989821434021,No,api_error,
+ascii_circuit_d3_98,validity,False,52.95221185684204,No,0,
+ascii_circuit_d3_99,validity,False,60.39502549171448,No,api_error,

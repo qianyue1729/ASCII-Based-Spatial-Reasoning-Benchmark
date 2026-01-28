@@ -1,0 +1,2497 @@
+sample_id,question_type,is_correct,response_time,expected_answer,model_answer,error
+ascii_mech_001,direction,True,3.9771595001220703,counterclockwise,"If gear R rotates clockwise, gear X will rotate counterclockwise. This is because gear R is directly meshed with gear X (indicated by '><'), which means their rotations are in opposite directions. Since R rotates clockwise, X must rotate counterclockwise.",
+ascii_mech_002,relation,True,9.493549823760986,same,"If gear U rotates clockwise, gears A and D will rotate in the 'same' direction. Since the gears are meshed (indicated by 'v/^'), each meshed connection reverses the direction of rotation. Gear U is connected to gear A and gear D through a series of meshed gears, which means the direction of rotation will be reversed an even number of times, resulting in both A and D rotating in the same direction as U.",
+ascii_mech_003,relation,True,20.242196321487427,opposite,"If gear T rotates counterclockwise, gear W will rotate in the opposite direction. 
+
+Explanation:
+- Gear T is meshed with gear A (indicated by '><'), so if T rotates counterclockwise, A will rotate clockwise.
+- Gear A is then meshed with gear W (indicated by '><'), so if A rotates clockwise, W will rotate counterclockwise.
+- Therefore, since T rotates counterclockwise and W rotates counterclockwise, they rotate in opposite directions relative to each other.",
+ascii_mech_004,direction,True,3.2071139812469482,clockwise,"If gear Y rotates counterclockwise, gear J will rotate clockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_005,direction,True,5.865532875061035,clockwise,"If gear K rotates counterclockwise, gear S will rotate clockwise. This is because gear K is directly meshed with gear W (indicated by '><'), which reverses the direction of rotation. Therefore, gear W rotates clockwise. Gear W is then meshed with gear S (indicated by 'v/^'), which again reverses the direction of rotation. Thus, gear S rotates clockwise.",
+ascii_mech_006,relation,False,20.689371347427368,opposite,"In the given ASCII art representation, the gears are connected through a series of meshed gear symbols ('v/^'). When gear X rotates clockwise, the adjacent gear (indicated by the '^' symbol) will rotate in the opposite direction, which is counterclockwise. The next gear in the series (indicated by the 'v' symbol) will then rotate in the opposite direction again, which is clockwise. Since gear R is the next in this series, it will rotate in the same direction as gear X.
+
+Your answer: same",
+ascii_mech_007,direction,False,8.314309120178223,clockwise,"Given the ASCII art representation and the legend provided, we can analyze the mechanical system as follows:
+
+- Gear T is directly connected to a gear indicated by 'v/^'. This meshed connection reverses the direction of rotation.
+- The gear indicated by 'v/^' is directly above gear F, which means it is also connected to gear F through another meshed connection, which reverses the direction again.
+
+Since gear T rotates counterclockwise and the direction is reversed twice through the meshed connections, gear F will also rotate counterclockwise.
+
+Your answer: Gear F rotates counterclockwise.",
+ascii_mech_008,direction,True,4.705791234970093,clockwise,"If gear R rotates clockwise, gear J will rotate clockwise as well. The belt connection '==' between gears R and J ensures that they rotate in the same direction.",
+ascii_mech_009,relation,True,19.605615615844727,opposite,"To determine the rotation directions of gears D and V when gear M rotates clockwise, we need to follow the chain of mechanical connections:
+
+1. **Gear M to Gear V:**
+   - Gear M and Gear V are meshed (indicated by '><').
+   - When gear M rotates clockwise, gear V, which is meshed with it, will rotate counterclockwise.
+
+2. **Gear V to Gear D:**
+   - Gear V and Gear D are connected by a vertical alignment, which suggests they are either directly meshed or connected by a shaft (indicated by the vertical alignment of the gears).
+   - Since there is no '==' (belt connection) symbol, we assume they are meshed.
+   - Therefore, if gear V rotates counterclockwise, gear D, which is meshed with it, will rotate clockwise.
+
+Given this analysis:
+- Gear M rotates clockwise.
+- Gear V rotates counterclockwise.
+- Gear D rotates clockwise.
+
+Thus, gears D and V rotate in the **opposite** direction.",
+ascii_mech_010,relation,True,4.146333932876587,opposite,"Since gear P is directly meshed with gear S as indicated by the '><' symbol, and meshed gears reverse the direction of rotation, if gear P rotates clockwise, gear S will rotate counterclockwise. Therefore, gears S and P rotate in the 'opposite' direction.",
+ascii_mech_011,direction,True,9.468969583511353,counterclockwise,"If gear T rotates clockwise, gear K will rotate counterclockwise. This is because the gears are meshed (indicated by '><'), which means that when one gear rotates in a certain direction, the adjacent gear rotates in the opposite direction.",
+ascii_mech_012,relation,False,11.876566648483276,opposite,"To determine the rotational relationship between gears A and F, let's analyze the system step by step:
+
+1. **Gear F rotates counterclockwise.**
+2. Gear F is meshed with gear H (indicated by '><'). When two gears are meshed, they rotate in opposite directions. Therefore, gear H rotates clockwise.
+3. Gear H is meshed with gear A (indicated by '><'). Since gear H rotates clockwise, gear A, being meshed with it, will rotate counterclockwise.
+
+Thus, if gear F rotates counterclockwise, gear A also rotates counterclockwise.
+
+Your answer: **same**",
+ascii_mech_013,direction,False,23.623486757278442,counterclockwise,"To determine the direction of rotation for gear T, let's analyze the system step by step, starting from gear X:
+
+1. **Gear X to Gear F:**
+   - Gear X and Gear F are connected by a meshed gear symbol '><'.
+   - When gear X rotates clockwise, gear F will rotate counterclockwise (reverses direction).
+
+2. **Gear F to Gear T:**
+   - Gear F and Gear T are connected by a vertical meshed gear symbol 'v^'.
+   - When gear F rotates counterclockwise, gear T will rotate clockwise (reverses direction).
+
+Therefore, if gear X rotates clockwise, gear T will also rotate **clockwise**.",
+ascii_mech_014,direction,True,3.8163974285125732,counterclockwise,"If gear Z rotates clockwise, gear L will rotate counterclockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_015,relation,True,8.3654305934906,opposite,"Given the ASCII art representation and the legend provided:
+
+ ***    ***
+*   *  *   *
+* T *><* M *
+*   *  *   *
+ ***    ***
+
+- The '><' symbol between gears T and M indicates that they are meshed gears.
+- When gears are meshed, they rotate in opposite directions.
+
+Since gear T rotates counterclockwise, gear M, which is directly meshed with gear T, will rotate in the opposite direction, which is clockwise.
+
+Therefore, gears T and M rotate in the 'opposite' direction.",
+ascii_mech_016,direction,True,5.2508392333984375,counterclockwise,"If gear J rotates counterclockwise, gear A will also rotate counterclockwise. This is because gear J is connected to gear A through a belt connection (==), which means they will rotate in the same direction.",
+ascii_mech_017,direction,True,6.260192632675171,clockwise,"If gear X rotates counterclockwise, gear J will rotate clockwise. This is because the gears are meshed (indicated by 'v/^'), which reverses the direction of rotation. Since gear X rotates counterclockwise, gear J, which is directly meshed with gear X, will rotate in the opposite direction, which is clockwise.",
+ascii_mech_018,relation,False,5.84778618812561,same,"If gear F rotates counterclockwise, gear J will rotate in the opposite direction (clockwise) because it is directly meshed with gear F (indicated by the 'v/^' symbol). Gear U, which is connected to gear J by a belt (indicated by '=='), will rotate in the same direction as gear J, which is clockwise. Therefore, gears J and U both rotate in the opposite direction to gear F.",
+ascii_mech_019,direction,True,3.232283592224121,clockwise,"If gear L rotates counterclockwise, gear P will rotate clockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_020,direction,True,6.262885332107544,counterclockwise,"If gear H rotates clockwise, gear S will rotate counterclockwise. This is because the gears are meshed (indicated by the 'v/^' symbol), which reverses the direction of rotation from one gear to the next. Since H rotates clockwise, the gear it is meshed with (S) must rotate in the opposite direction, which is counterclockwise.",
+ascii_mech_021,relation,True,10.320077180862427,same,"Given the ASCII art representation and the legend, we can analyze the rotational direction of the gears as follows:
+
+1. Gear E rotates clockwise.
+2. Gear E is connected to gear Y via a belt connection (==). Therefore, gear Y will also rotate in the same direction as gear E, which is clockwise.
+3. Gear E is also connected to gear C via a belt connection (==). Therefore, gear C will also rotate in the same direction as gear E, which is clockwise.
+
+Thus, gears Y and C rotate in the 'same' direction.",
+ascii_mech_022,relation,True,7.551116943359375,opposite,"In the given ASCII art, gears L and M are meshed together as indicated by the '><' symbol. When two gears are meshed, they rotate in opposite directions. Therefore, if gear M rotates clockwise, gear L will rotate counterclockwise.
+
+Your answer: opposite",
+ascii_mech_023,direction,True,7.0813469886779785,counterclockwise,"If gear X rotates clockwise, gear R will rotate counterclockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation. Since gear X rotates clockwise, the gear it is meshed with (gear R) must rotate in the opposite direction, which is counterclockwise.",
+ascii_mech_024,direction,True,3.4689700603485107,clockwise,"If gear D rotates counterclockwise, gear V will rotate clockwise. This is because gear D and gear V are meshed (indicated by '><'), which means they rotate in opposite directions. Since D is rotating counterclockwise, V must rotate clockwise.",
+ascii_mech_025,direction,False,19.210196018218994,counterclockwise,"Given the ASCII art representation and the legend provided:
+
+1. Gear V is meshed with a gear above it (indicated by the 'v' and '^' symbols), which means the gear directly above V rotates in the opposite direction to V. Since V rotates clockwise, the gear above it rotates counterclockwise.
+2. This gear (above V) is also meshed with the gear directly above it (indicated by the 'v' and '^' symbols), which means the top gear rotates in the opposite direction to the gear above V. Therefore, the top gear rotates clockwise.
+3. The top gear is meshed with the gear below it (indicated by the 'v' and '^' symbols), which means this gear rotates in the opposite direction to the top gear. Therefore, this gear rotates counterclockwise.
+4. This gear (below the top gear) is meshed with gear D (indicated by the 'v' and '^' symbols), which means gear D rotates in the opposite direction to this gear. Therefore, gear D rotates clockwise.
+
+Your answer: Gear D rotates clockwise.",
+ascii_mech_026,direction,True,8.308784008026123,counterclockwise,"If gear Y rotates clockwise, gear P will rotate counterclockwise. This is because gear Y and gear P are connected through a series of meshed gears (indicated by '><'), which reverse the direction of rotation. Since there is an odd number of reversals between Y and P, the final direction of P is opposite to that of Y.",
+ascii_mech_027,relation,True,9.539559125900269,opposite,"If gear M rotates clockwise, then gear C, which is meshed with gear M (indicated by '><'), will rotate counterclockwise. Gear A is aligned vertically with gear C and the symbols '*v*' and '*^*' indicate that they are meshed, reversing the direction of rotation. Therefore, if gear C rotates counterclockwise, gear A will rotate clockwise.
+
+Thus, gears C and A rotate in the 'opposite' direction.",
+ascii_mech_028,relation,True,12.285336256027222,opposite,"Given the ASCII art representation and the legend provided:
+
+ ***    ***
+*   *  *   *
+* U *><* T *
+*   *  *   *
+ ***    ***
+
+- Gear T and Gear U are meshed together as indicated by the '><' symbol.
+- When gears are meshed (indicated by '><' or 'v/^'), the rotation direction is reversed.
+
+Since gear T rotates counterclockwise and it is directly meshed with gear U, gear U will rotate in the opposite direction, which is clockwise.
+
+Your answer: opposite",
+ascii_mech_029,direction,True,15.117791652679443,counterclockwise,"If gear C rotates clockwise, then gear K, which is meshed with gear C (indicated by '><'), will rotate counterclockwise. Gear W is aligned vertically with gear K, and since there is no indication of a belt connection or another meshed gear between K and W, we can assume they are directly connected or part of the same shaft. Therefore, gear W will also rotate counterclockwise. 
+
+Your answer: Gear W rotates counterclockwise.",
+ascii_mech_030,relation,True,13.086946964263916,opposite,"Given the ASCII representation and the legend provided:
+
+ ***    ***
+*   *  *   *
+* X *><* E *
+*   *  *   *
+ ***    ***
+
+- The symbol '><' between gears X and E indicates that they are meshed gears.
+- Meshed gears (as indicated by '><' or 'v/^') reverse the direction of rotation.
+
+Since gear X rotates clockwise and it is meshed with gear E, gear E will rotate in the opposite direction, which is counterclockwise.
+
+Your answer: opposite",
+ascii_mech_031,relation,True,52.55228042602539,same,"To determine the rotational directions of gears J and M with respect to gear C, we need to trace the mechanical connections step by step.
+
+1. **Gear C to Gear J:**
+   - Gear C and Gear J are directly meshed with each other (indicated by '><').
+   - When two gears are meshed, they rotate in opposite directions.
+   - Since Gear C rotates counterclockwise, Gear J will rotate clockwise.
+
+2. **Gear C to Gear M:**
+   - Gear C and Gear M are connected by a vertical connection (indicated by 'v' and '^' symbols).
+   - These symbols indicate that the gears are meshed, which reverses the direction of rotation.
+   - Since Gear C rotates counterclockwise, Gear M will rotate clockwise.
+
+Given this analysis:
+- Gear J rotates clockwise.
+- Gear M rotates clockwise.
+
+Therefore, gears J and M rotate in the 'same' direction.",
+ascii_mech_032,direction,True,3.93931245803833,clockwise,"If gear M rotates counterclockwise, gear R will rotate clockwise. This is because gear M and gear R are directly meshed (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_033,relation,True,10.466292381286621,opposite,"Given the ASCII art representation and the legend provided:
+
+1. Gear W is meshed with gear F through the '><' symbol, which indicates that these gears are in direct mesh and will rotate in opposite directions.
+2. Since gear W rotates counterclockwise, gear F, which is directly meshed with W, will rotate clockwise.
+
+Therefore, gears F and W rotate in the 'opposite' direction.",
+ascii_mech_034,relation,True,8.601644039154053,opposite,"If gear R rotates clockwise, gear B rotates in the opposite direction. The gear R is connected to gear G via a vertical mesh (indicated by 'v/^'), which reverses the direction, making gear G rotate counterclockwise. Gear G is then connected to gear B via a belt (indicated by '=='), which maintains the same direction, so gear B also rotates counterclockwise. Therefore, gears B and R rotate in opposite directions.",
+ascii_mech_035,direction,False,5.1948394775390625,counterclockwise,"If gear V rotates counterclockwise, gear M will rotate clockwise. This is because gear V and gear M are connected through a gear mesh (indicated by 'v/^'), which reverses the direction of rotation. Therefore, if V rotates counterclockwise, M, being directly meshed with V, will rotate in the opposite direction, which is clockwise.",
+ascii_mech_036,direction,True,4.835200548171997,counterclockwise,"If gear T rotates clockwise, gear K will rotate counterclockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation. Since T is rotating clockwise, K, which is directly meshed with T, will rotate in the opposite direction, which is counterclockwise.",
+ascii_mech_037,direction,True,8.219566583633423,counterclockwise,"If gear C rotates clockwise, gear S will rotate counterclockwise. This is because the gears are meshed (indicated by the 'v/^' symbols), which reverses the direction of rotation. Since gear C is connected to gear S through a series of meshed gears, each connection inverts the direction. Starting from gear C (clockwise), the first meshed gear (indicated by 'v') will rotate counterclockwise, and the next gear in line, gear S, will again reverse direction to rotate counterclockwise.",
+ascii_mech_038,direction,True,4.595099687576294,counterclockwise,"If gear E rotates clockwise, gear Y will rotate counterclockwise. This is because gear E and gear Y are meshed (indicated by '><'), which means their rotations are in opposite directions. Since E rotates clockwise, Y must rotate counterclockwise.",
+ascii_mech_039,relation,True,4.811313152313232,same,"Since gear P is connected to gear K through a belt connection (==), and belt connections do not reverse the direction of rotation, if gear P rotates clockwise, gear K will also rotate clockwise. Therefore, gears P and K rotate in the 'same' direction.",
+ascii_mech_040,direction,False,11.486969947814941,clockwise,"If gear B rotates clockwise, gear L will rotate counterclockwise. 
+
+Explanation:
+- Gear B is meshed with gear K (indicated by '><'), so if B rotates clockwise, K will rotate counterclockwise.
+- Gear K is meshed with gear L (indicated by 'v/^'), so if K rotates counterclockwise, L will rotate clockwise's opposite, which is counterclockwise. 
+
+Thus, gear L rotates counterclockwise.",
+ascii_mech_041,direction,False,12.178994178771973,counterclockwise,"To determine the direction of rotation for gear S, we need to follow the chain of mechanical connections from gear M to gear S, considering the effects of gear meshing and belt connections.
+
+1. **Gear M to Gear A:**
+   - Gear M and Gear A are meshed (indicated by ""><"").
+   - When Gear M rotates clockwise, Gear A will rotate counterclockwise (opposite direction due to meshing).
+
+2. **Gear A to Gear S:**
+   - Gear A and Gear S are also meshed (indicated by ""><"").
+   - When Gear A rotates counterclockwise, Gear S will rotate clockwise (opposite direction due to meshing).
+
+Therefore, if gear M rotates clockwise, gear S will also rotate clockwise.",
+ascii_mech_042,direction,True,7.802114248275757,clockwise,"If gear H rotates counterclockwise, gear W will rotate clockwise. This is because the gears are meshed (indicated by the 'v/^' symbols), which reverses the direction of rotation. Since gear H rotates counterclockwise, the gear it meshes with (indicated by the 'v') will rotate clockwise, and this gear is directly connected to gear W, thus gear W also rotates clockwise.",
+ascii_mech_043,relation,True,15.977895021438599,opposite,"To determine the rotational direction of gears V and T when gear G rotates clockwise, we need to follow the chain of mechanical connections in the system:
+
+1. **Gear G to Gear V:**
+   - Gear G and Gear V are meshed (indicated by ""><"").
+   - When gears are meshed, they rotate in opposite directions.
+   - Therefore, if Gear G rotates clockwise, Gear V will rotate counterclockwise.
+
+2. **Gear V to Gear T:**
+   - Gear V and Gear T are also meshed (indicated by ""><"").
+   - Since Gear V is rotating counterclockwise, Gear T will rotate in the opposite direction, which is clockwise.
+
+Thus, when Gear G rotates clockwise:
+- Gear V rotates counterclockwise.
+- Gear T rotates clockwise.
+
+Therefore, gears V and T rotate in the **opposite** direction.",
+ascii_mech_044,relation,True,9.241114616394043,opposite,"If gear T rotates counterclockwise, gear Z, which is meshed with T (indicated by '><'), will rotate in the opposite direction, which is clockwise. Gear G is directly connected to gear Z by a shaft (indicated by the vertical alignment and the 'v^' symbol), so it will rotate in the same direction as Z, which is clockwise.
+
+Therefore, gears Z and G rotate in the 'same' direction relative to each other, but in the 'opposite' direction compared to gear T. Since the question asks about the relationship between T and the other two gears:
+
+Gears Z and G rotate in the 'opposite' direction compared to gear T.",
+ascii_mech_045,relation,True,6.180603742599487,opposite,"If gear L rotates clockwise, gear W rotates in the opposite direction.
+
+Explanation:
+- Gear L is meshed with gear Y (indicated by ""><""), so if L rotates clockwise, Y must rotate counterclockwise.
+- Gear Y is directly connected to gear W (indicated by the vertical alignment and ""v^"" symbols), which means W will rotate in the opposite direction of Y.
+- Since Y rotates counterclockwise, W must rotate clockwise.
+- Therefore, L and W rotate in opposite directions.",
+ascii_mech_046,direction,True,3.3921310901641846,counterclockwise,"If gear M rotates clockwise, gear U will rotate counterclockwise. This is because gear M is directly meshed with gear U (indicated by '><'), which means their rotations are opposite to each other.",
+ascii_mech_047,relation,True,8.189252138137817,opposite,"If gear E rotates counterclockwise, gear Z will rotate in the opposite direction.
+
+Explanation:
+- Gear E and gear Z are connected through a series of mechanical connections.
+- Gear E is connected to the system through a belt connection '==', which means any gear connected directly to it via a belt will rotate in the same direction.
+- However, gear Z is connected to the belt-connected gear through a mesh connection '*v*', which reverses the direction of rotation.
+- Therefore, if gear E rotates counterclockwise, gear Z, being connected through a mesh, will rotate clockwise, which is the opposite direction.",
+ascii_mech_048,relation,True,8.884180545806885,opposite,"If gear J rotates counterclockwise, gears Y and F will rotate in the 'opposite' direction. 
+
+Here's the reasoning:
+- Gear J is meshed with gear F (indicated by '><'), so if J rotates counterclockwise, F will rotate clockwise.
+- Gear F is also meshed with gear Y (indicated by 'v/^'), so if F rotates clockwise, Y will rotate counterclockwise.
+- Therefore, Y and F rotate in opposite directions.",
+ascii_mech_049,relation,True,8.218023777008057,opposite,"Given the ASCII art representation and the legend provided:
+
+1. Gear W is meshed with gear S through the '><' symbol, which indicates that they are meshed gears and will rotate in opposite directions.
+2. Since gear W rotates counterclockwise, gear S, which is directly meshed with W, must rotate clockwise.
+
+Therefore, gears S and W rotate in the 'opposite' direction.",
+ascii_mech_050,relation,True,4.516819715499878,same,"Your answer: same
+
+Explanation: In the given ASCII art, gears H and J are connected by a belt ('=='), which means they will rotate in the same direction. Since gear H rotates counterclockwise, gear J will also rotate counterclockwise.",
+ascii_mech_051,direction,False,17.899910926818848,counterclockwise,"If gear U rotates counterclockwise, gear C will rotate clockwise. This is because gear U is meshed with gear P (indicated by '><'), which reverses the direction of rotation. Since gear P is meshed with gear C (also indicated by '><'), it again reverses the direction, resulting in gear C rotating in the opposite direction to gear U. Thus, if U rotates counterclockwise, C rotates clockwise.",
+ascii_mech_052,relation,True,4.362010717391968,same,"If gear L rotates counterclockwise, gears K and L rotate in the 'same' direction. This is because gear L is connected to gear K through a belt (indicated by '=='), which means they will rotate in the same direction.",
+ascii_mech_053,direction,True,5.163796663284302,clockwise,"If gear R rotates clockwise, gear E will also rotate clockwise. This is because gear R and gear E are connected by a belt ('=='), which means they will rotate in the same direction.",
+ascii_mech_054,direction,True,3.593370199203491,counterclockwise,"If gear M rotates clockwise, gear P will rotate counterclockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation from one gear to the next.",
+ascii_mech_055,direction,False,7.299487113952637,counterclockwise,"If gear P rotates counterclockwise, gear F will rotate clockwise. This is because gear P is meshed with gear M (indicated by ""><""), which reverses the direction of rotation. Since gear M is meshed with gear F (also indicated by ""><""), it reverses the direction again, resulting in gear F rotating in the opposite direction of gear P, which is clockwise.",
+ascii_mech_056,direction,True,6.09897518157959,clockwise,"If gear F rotates counterclockwise, gear A will rotate clockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation. Since gear F is rotating counterclockwise, gear A, which is directly meshed with it, will rotate in the opposite direction, which is clockwise.",
+ascii_mech_057,direction,False,60.2166223526001,counterclockwise,api_error,
+ascii_mech_058,relation,True,4.787913799285889,same,"Since gear P is connected to gear V through a belt connection (indicated by '=='), and belt connections maintain the same direction of rotation, if gear P rotates clockwise, gear V will also rotate clockwise. Therefore, gears P and V rotate in the 'same' direction.",
+ascii_mech_059,relation,True,6.7689368724823,same,"In the given mechanical system, gear U is meshed with gear P (as indicated by '><'), which means that if gear U rotates clockwise, gear P will rotate counterclockwise. Gear P is then meshed with gear L (as indicated by 'v/^'), so if gear P rotates counterclockwise, gear L will rotate clockwise.
+
+Therefore, gears U and L rotate in the 'same' direction.",
+ascii_mech_060,direction,True,5.123690128326416,clockwise,"If gear F rotates counterclockwise, gear G will rotate clockwise. This is because the gears are meshed (indicated by the 'v/^' symbols), which means they rotate in opposite directions. Since F is rotating counterclockwise, G must rotate in the opposite direction, which is clockwise.",
+ascii_mech_061,direction,False,8.779505968093872,counterclockwise,"If gear V rotates counterclockwise, gear S will rotate clockwise. This is because gear V meshes directly with the gear above it (indicated by 'v/^'), reversing its direction to clockwise. This gear then meshes with the gear above it (again indicated by 'v/^'), reversing the direction back to counterclockwise. Finally, this gear meshes with gear S (indicated by 'v/^'), reversing the direction to clockwise. Therefore, gear S rotates clockwise.",
+ascii_mech_062,direction,False,10.919145822525024,clockwise,"Given the ASCII representation and the legend provided, we can analyze the rotational direction of the gears as follows:
+
+1. Gear K rotates counterclockwise (CCW).
+2. The symbol '*v*' below gear K indicates a meshed gear, which reverses the direction. Therefore, the gear directly below gear K (let's call it Gear M) rotates clockwise (CW).
+3. The symbol '*^*' above gear X indicates another meshed gear, which again reverses the direction. Since Gear M rotates CW, the gear above it (gear X) will rotate counterclockwise (CCW).
+
+Therefore, if gear K rotates counterclockwise, gear X rotates counterclockwise.",
+ascii_mech_063,relation,False,13.323393106460571,opposite,"To determine the rotational relationship between gears W and L, we need to follow the mechanical connections step by step, starting from gear W.
+
+1. **Gear W**: Rotates counterclockwise (CCW).
+2. **Gear A**: Meshed with gear W using the '><' symbol, which indicates that the rotation direction is reversed. Therefore, gear A rotates clockwise (CW).
+3. **Gear L**: Meshed with gear A using the 'v/^' symbol, which also indicates that the rotation direction is reversed. Therefore, gear L rotates counterclockwise (CCW).
+
+Since gear W rotates counterclockwise and gear L also rotates counterclockwise, gears W and L rotate in the **same** direction.",
+ascii_mech_064,relation,True,6.853769063949585,opposite,"Based on the provided ASCII art and the legend:
+
+- Gear A is meshed with gear T (as indicated by the '><' symbol), which means that if gear A rotates, gear T will rotate in the opposite direction.
+
+Therefore, if gear A rotates counterclockwise, gear T will rotate clockwise. Thus, gears T and A rotate in the 'opposite' direction.",
+ascii_mech_065,direction,False,7.241968870162964,counterclockwise,"If gear G rotates counterclockwise, gear A will rotate clockwise. This is because gear G and gear C are meshed (indicated by '><'), which means gear C rotates in the opposite direction of gear G, so gear C rotates clockwise. Gear C is directly connected to gear A through a mesh (indicated by '*v*' and '*^*'), which also reverses the direction of rotation. Therefore, gear A rotates in the opposite direction of gear C, which is clockwise.",
+ascii_mech_066,direction,False,14.247214078903198,clockwise,"To determine the direction of rotation for gear R when gear U rotates clockwise, we need to follow the mechanical connections step by step:
+
+1. **Gear U to Gear D:**
+   - Gear U and Gear D are meshed (indicated by '><').
+   - When Gear U rotates clockwise, Gear D will rotate counterclockwise (opposite direction due to meshing).
+
+2. **Gear D to Gear R:**
+   - Gear D and Gear R are connected by a belt (indicated by the vertical alignment and the absence of meshing symbols).
+   - When Gear D rotates counterclockwise, Gear R will also rotate counterclockwise (same direction due to the belt connection).
+
+Therefore, if gear U rotates clockwise, gear R will rotate **counterclockwise**.",
+ascii_mech_067,relation,True,4.7635321617126465,opposite,"If gear R rotates counterclockwise, gear S will rotate in the opposite direction (clockwise) because they are meshed together with the '><' symbol, which indicates that the rotation direction is reversed. Therefore, gears S and R rotate in opposite directions.",
+ascii_mech_068,direction,False,18.597409963607788,counterclockwise,"To determine the direction of rotation of gear P when gear D rotates clockwise, we need to trace the mechanical connections through the system.
+
+1. **Gear D rotates clockwise.**
+2. **Gear D meshes with Gear E (symbol '><'):** This indicates that the rotation direction is reversed. Therefore, Gear E rotates counterclockwise.
+3. **Gear E is connected to the central gear (P) by a vertical mesh (symbol 'v/^'):** This mesh also reverses the direction of rotation. Therefore, Gear P rotates clockwise.
+
+**Conclusion: Gear P rotates clockwise.**",
+ascii_mech_069,direction,True,5.757242918014526,clockwise,"If gear D rotates counterclockwise, gear S will rotate clockwise. This is because gear D and gear S are meshed (indicated by '><'), which means their rotations are in opposite directions. Since D is rotating counterclockwise, S must rotate in the opposite direction, which is clockwise.",
+ascii_mech_070,relation,False,8.841020584106445,opposite,"In the given ASCII art, gear W and gear C are connected through a series of vertical meshed gears indicated by 'v' and '^'. Since each meshed connection reverses the direction of rotation, the connection from W to C involves two reversals (one down and one up), which means the direction of rotation is reversed twice, resulting in the original direction.
+
+Therefore, if gear W rotates clockwise, gear C will also rotate clockwise.
+
+Answer: same",
+ascii_mech_071,relation,True,18.532271146774292,same,"In the given mechanical system, gear A and gear P are connected by a belt, represented by '=='. Since belt connections maintain the same rotation direction, if gear A rotates counterclockwise, gear P will also rotate counterclockwise. Therefore, gears A and P rotate in the 'same' direction.",
+ascii_mech_072,relation,True,7.221212863922119,same,"If gear Y rotates counterclockwise, gear B will rotate in the 'same' direction as gear Y, which is counterclockwise. This is because gear Y is connected to gear B through a belt connection (==), which means they rotate in the same direction.",
+ascii_mech_073,relation,True,6.037752151489258,opposite,"If gear G rotates counterclockwise, gear X rotates in the opposite direction.
+
+Explanation:
+- Gear G is meshed with gear X through the symbol '><', which indicates that the rotation direction is reversed.
+- Since gear G rotates counterclockwise, gear X, being directly meshed with it, will rotate clockwise.",
+ascii_mech_074,relation,True,8.696189641952515,opposite,"Given the ASCII art representation and the legend provided:
+
+- Gear L is meshed with gear C using the '><' symbol, which indicates that they are meshed gears that reverse the direction of rotation.
+
+If gear L rotates counterclockwise, gear C, which is directly meshed with L, will rotate in the opposite direction, which is clockwise.
+
+Therefore, gears L and C rotate in the **opposite** direction.",
+ascii_mech_075,direction,True,5.668670654296875,counterclockwise,"If gear C rotates clockwise, gear R will rotate counterclockwise. The symbols 'v/^' between the gears indicate that they are meshed, which reverses the direction of rotation. Since gear C rotates clockwise, the gear it meshes with (indicated by 'v/^') will rotate counterclockwise, and this rotation is passed directly to gear R, which also rotates counterclockwise.",
+ascii_mech_076,relation,True,18.266396522521973,same,"In the given mechanical system, gear H is connected to gear R through a meshed gear connection, indicated by the 'v/^' symbols, which reverses the direction of rotation. Gear R is then connected to gear A through another meshed gear connection, also indicated by 'v/^' symbols, which again reverses the direction of rotation.
+
+Since the direction of rotation is reversed twice (once from H to R, and once from R to A), the final direction of rotation for gear A will be the same as the initial direction of rotation for gear H.
+
+Therefore, if gear H rotates counterclockwise, gear A will also rotate counterclockwise. The answer is that gears A and H rotate in the 'same' direction.",
+ascii_mech_077,relation,False,7.625003814697266,same,"If gear Y rotates counterclockwise, gear E will rotate in the opposite direction. Here's the reasoning:
+
+1. Gear Y rotates counterclockwise.
+2. Gear Y is meshed with gear X (indicated by '><'), so gear X will rotate clockwise.
+3. Gear X is meshed with gear E (indicated by 'v/^'), so gear E will rotate counterclockwise.
+
+Therefore, gears Y and E rotate in opposite directions.",
+ascii_mech_078,direction,True,6.998375415802002,counterclockwise,"If gear V rotates clockwise, gear Y will rotate counterclockwise.
+
+Explanation:
+- Gear V is meshed with gear Y (indicated by the 'v/^' symbol). When two gears are meshed, they rotate in opposite directions. Since gear V rotates clockwise, gear Y must rotate counterclockwise.",
+ascii_mech_079,direction,True,4.563302993774414,counterclockwise,"If gear S rotates counterclockwise, gear T, which is meshed with gear S (indicated by '><'), will rotate clockwise. Gear Y is directly below gear T and is also meshed with it (indicated by 'v/^'), so gear Y will rotate counterclockwise.
+
+Your answer: Gear Y rotates counterclockwise.",
+ascii_mech_080,direction,True,5.790968179702759,clockwise,"If gear E rotates counterclockwise, gear W will rotate clockwise. This is because gear E is meshed with gear W (indicated by the '><' symbol), which reverses the direction of rotation.",
+ascii_mech_081,direction,True,6.494500637054443,counterclockwise,"If gear A rotates clockwise, gear L will rotate counterclockwise.
+
+Explanation:
+- Gear A rotates clockwise.
+- Gear A is meshed with gear M (indicated by 'v/^'), so gear M rotates counterclockwise.
+- Gear M is connected to gear L via a belt (indicated by '=='), so gear L maintains the same direction as gear M.
+- Therefore, gear L rotates counterclockwise.",
+ascii_mech_082,relation,True,8.08617901802063,opposite,"Given the gear arrangement and the legend provided:
+
+- Gear Z is meshed with gear R (indicated by '><'), which means that if gear Z rotates counterclockwise, gear R will rotate clockwise.
+- Gear R is then connected to gear Y via a vertical shaft (indicated by the vertical alignment and 'v/^' symbols), which means that gear Y will rotate in the same direction as gear R.
+
+Since gear R rotates clockwise, gear Y will also rotate clockwise. Therefore, gear Y rotates in the opposite direction of gear Z.
+
+Your answer: The gears Z and Y rotate in the 'opposite' direction.",
+ascii_mech_083,relation,True,3.306612491607666,opposite,"In the given mechanical system, gear V is meshed with gear F using the '><' symbol, which indicates that they are meshed gears that will rotate in opposite directions. Since gear V rotates clockwise, gear F will rotate counterclockwise. Therefore, gears F and V rotate in the 'opposite' direction.",
+ascii_mech_084,direction,True,4.0709874629974365,clockwise,"If gear C rotates counterclockwise, gear L will rotate clockwise. The symbols 'v/^' between the gears indicate that they are meshed, which reverses the direction of rotation. Therefore, since gear C rotates counterclockwise, gear L, being meshed with gear C, will rotate in the opposite direction, which is clockwise.",
+ascii_mech_085,direction,True,10.407899856567383,clockwise,"Given the gear arrangement and the legend provided, we can analyze the system as follows:
+
+1. Gear E is shown to rotate counterclockwise.
+2. Gear E and gear H are connected by a vertical arrangement of 'v/^' symbols, which indicate that they are meshed gears.
+3. When two gears are meshed, the rotation direction of one gear is reversed in the other gear.
+
+Since gear E rotates counterclockwise, gear H, which is meshed with gear E, will rotate in the opposite direction, which is clockwise.
+
+Your answer: Gear H rotates clockwise.",
+ascii_mech_086,direction,True,4.255478858947754,counterclockwise,"If gear R rotates clockwise, gear E will rotate counterclockwise. This is because gear R meshes directly with gear E (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_087,direction,True,4.2198967933654785,counterclockwise,"If gear T rotates clockwise, gear W will rotate counterclockwise. This is because gear T and gear W are meshed (indicated by '><'), which means that the rotation direction is reversed when passing from one gear to the other.",
+ascii_mech_088,direction,True,20.77107810974121,clockwise,"If gear J rotates counterclockwise, gear U will rotate clockwise. This is because gear J and gear M are directly connected by a mesh (indicated by *v* and *^*), which means they rotate in opposite directions. Since gear J is rotating counterclockwise, gear M must rotate clockwise. Gear M and gear U are also connected by a mesh, so gear U will rotate in the opposite direction of gear M, which is counterclockwise. However, there seems to be a misunderstanding in the interpretation as the direct mesh between U and the rest of the system (indicated by *v* and *^* directly below and above U) suggests that U is directly influenced by the direction of J through M. Therefore, correcting the interpretation: Since M rotates clockwise (opposite to J), U, which is directly meshed with M, will rotate in the opposite direction of M, thus U rotates counterclockwise. 
+
+But based on the direct mesh symbols (*v* and *^*) directly connected to U, the correct interpretation should be that U rotates in the opposite direction of the gear it is meshed with, which is ultimately influenced by J through M. Therefore, U should rotate clockwise. 
+
+To clarify and correct: If gear J rotates counterclockwise, gear U will rotate clockwise.",
+ascii_mech_089,direction,True,3.775510787963867,counterclockwise,"If gear X rotates clockwise, gear Y will rotate counterclockwise. This is because gear X is directly meshed with gear Y (indicated by the 'v/^' symbols), which reverses the direction of rotation.",
+ascii_mech_090,relation,True,9.0108642578125,opposite,"In the given ASCII art, there are no '><' or 'v/^' symbols indicating meshed gears between F and B, nor are there any '==' symbols indicating a belt connection. The only connection between F and B is through the vertical alignment of 'v' and '^', which indicates a direct meshed gear relationship that reverses the direction of rotation.
+
+If gear F rotates clockwise, gear B will rotate counterclockwise. Therefore, gears F and B rotate in the 'opposite' direction.",
+ascii_mech_091,direction,True,8.356040239334106,counterclockwise,"If gear Y rotates clockwise, gear P will rotate counterclockwise. This is because gear Y and gear P are meshed directly (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_092,direction,True,7.295087575912476,counterclockwise,"If gear G rotates clockwise, gear F will rotate counterclockwise. This is because gear G is connected to the gear above it (which we can call gear A) via a mesh connection (indicated by '*v*'), which reverses the direction of rotation. Therefore, gear A rotates counterclockwise. Gear A is then connected to gear F via a belt connection (indicated by '=='), which maintains the same direction of rotation. Thus, gear F also rotates counterclockwise.",
+ascii_mech_093,direction,True,5.52226996421814,counterclockwise,"If gear S rotates counterclockwise, gear F will also rotate counterclockwise. The '==' symbol indicates a belt connection between the two gears, which means they will rotate in the same direction.",
+ascii_mech_094,relation,True,18.763896703720093,same,"In the given ASCII art representation, gear D is meshed with gear U (as indicated by the '><' symbol), which means that if gear D rotates clockwise, gear U will rotate counterclockwise. Gear U is then meshed with gear K (as indicated by the 'v/^' symbols), which means that if gear U rotates counterclockwise, gear K will rotate clockwise.
+
+Therefore, gears D and K rotate in the 'same' direction.",
+ascii_mech_095,direction,True,8.448150396347046,counterclockwise,"If gear Y rotates clockwise, gear F will rotate counterclockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation. Since gear Y rotates clockwise, the gear it is meshed with (gear F) will rotate in the opposite direction, which is counterclockwise.",
+ascii_mech_096,direction,True,2.8641605377197266,clockwise,"If gear Z rotates counterclockwise, gear X will rotate clockwise. This is because the gears are meshed (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_097,direction,True,15.362196445465088,clockwise,"To determine the direction of rotation of gear M, we need to follow the chain of mechanical connections starting from gear G, which rotates clockwise.
+
+1. Gear G rotates clockwise.
+2. Gear G is meshed with gear J (indicated by '><'), which means gear J will rotate in the opposite direction of gear G. Therefore, gear J rotates counterclockwise.
+3. Gear J is connected to gear M by a vertical mesh (indicated by '*v*' and '*^*'), which also reverses the direction of rotation. Therefore, gear M will rotate in the opposite direction of gear J. Since gear J rotates counterclockwise, gear M will rotate clockwise.
+
+Thus, gear M rotates clockwise.",
+ascii_mech_098,direction,True,11.672698020935059,clockwise,"If gear R rotates counterclockwise, gear G will rotate clockwise. This is because gear R is meshed with gear E (indicated by '><'), which reverses the direction of rotation. Gear E is then meshed with gear G (also indicated by '><'), which again reverses the direction. Therefore, the direction of rotation for gear G is the opposite of gear R, making it clockwise.",
+ascii_mech_099,direction,False,9.83560848236084,clockwise,"Given the ASCII art representation and the legend provided:
+
+- Gear T is shown to be meshed with another gear (indicated by the 'v' and '^' symbols), which means that the gear it is meshed with will rotate in the opposite direction.
+- This meshed gear (let's call it an intermediate gear) would rotate clockwise if gear T rotates counterclockwise.
+- The intermediate gear is then meshed with gear B (indicated by the 'v' and '^' symbols again), which means gear B will rotate in the opposite direction of the intermediate gear.
+
+Since the intermediate gear rotates clockwise, gear B will rotate counterclockwise.
+
+Your answer: Gear B rotates counterclockwise.",
+ascii_mech_100,relation,False,16.874512195587158,opposite,"Given the ASCII art representation and the legend, let's analyze the system step by step:
+
+1. **Gear A** is the starting point and rotates **clockwise**.
+2. **Gear D** is meshed with **Gear A** (indicated by '><'). When two gears mesh, they rotate in opposite directions. Therefore, if **Gear A** rotates clockwise, **Gear D** will rotate **counterclockwise**.
+3. **Gear F** is connected to **Gear D** (indicated by 'v/^'). The 'v/^' symbol indicates a meshed connection, which reverses the direction of rotation. Therefore, if **Gear D** rotates counterclockwise, **Gear F** will rotate **clockwise**.
+
+Since **Gear A** rotates clockwise and **Gear F** also rotates clockwise, they rotate in the **same** direction.
+
+**Answer: Same**",
+ascii_mech_101,relation,False,11.494247436523438,opposite,"Given the ASCII representation and the legend provided, let's analyze the system step by step:
+
+1. **Gear G** is indicated to rotate clockwise.
+2. **Gear G** is meshed with **Gear F** (indicated by '><'), which means **Gear F** will rotate in the opposite direction to **Gear G**. Therefore, **Gear F** rotates counterclockwise.
+3. **Gear F** is meshed with **Gear C** (indicated by '><'), which means **Gear C** will rotate in the opposite direction to **Gear F**. Therefore, **Gear C** rotates clockwise.
+
+Since **Gear G** rotates clockwise and **Gear C** also rotates clockwise, the answer is:
+
+**Gears C and G rotate in the 'same' direction.**",
+ascii_mech_102,direction,True,20.300111532211304,clockwise,"If gear E rotates clockwise, then:
+
+1. Gear W, which is meshed with gear E (indicated by '*v*' and '*^*'), will rotate counterclockwise.
+2. Gear Z, which is belt-connected to gear W (indicated by '=='), will also rotate counterclockwise.
+3. Gear C, which is meshed with gear Z (indicated by '*v*' and '*^*'), will rotate clockwise.
+
+Therefore, gear C rotates clockwise.",
+ascii_mech_103,direction,True,1.302772045135498,counterclockwise,"If gear W rotates clockwise, gear L rotates counterclockwise.",
+ascii_mech_104,relation,False,15.905538082122803,opposite,"To determine the rotational relationship between gears J and R, let's follow the chain of mechanical connections step by step:
+
+1. **Gear J**: Rotates counterclockwise (given).
+2. **Gear J to Gear E**: The gears are meshed (><), which reverses the direction. Therefore, Gear E rotates clockwise.
+3. **Gear E to Gear A**: The gears are connected by a belt (==), which maintains the same direction. Therefore, Gear A rotates clockwise.
+4. **Gear A to Gear R**: The gears are meshed (><), which reverses the direction. Therefore, Gear R rotates counterclockwise.
+
+Since Gear J rotates counterclockwise and Gear R also rotates counterclockwise, the answer is:
+
+**Your answer: same**",
+ascii_mech_105,relation,True,37.054306507110596,opposite,"If gear X rotates clockwise, gears E and F will rotate in the 'opposite' direction. Here's the reasoning:
+
+1. Gear X rotates clockwise.
+2. Gear X is meshed with gear K (indicated by '><'), so gear K rotates counterclockwise.
+3. Gear K is connected to gear M via a belt (indicated by '=='), so gear M also rotates counterclockwise.
+4. Gear M is meshed with gears E and F (indicated by '><'), so both gears E and F rotate clockwise.
+
+Since gear X rotates clockwise and gears E and F also rotate clockwise, the correct statement is that gears E and F rotate in the 'opposite' direction relative to the direction of gear X's direct mesh (counterclockwise through gear K). However, considering the direct comparison, gears E and F rotate in the 'same' direction as each other but 'opposite' to the initial meshed gear K. The question asks for the relationship between E and F specifically, which is 'opposite' to the initial direction set by X through K.",
+ascii_mech_106,relation,True,36.761380434036255,opposite,"To determine the rotational direction of gears M and D when gear G rotates clockwise, we need to follow the chain of mechanical connections from G to M and D.
+
+1. **Gear G** rotates **clockwise**.
+2. The gear below G (let's call it Gear X, though it's not labeled) is meshed with G using the 'v^' symbol, which means it will rotate in the **opposite direction** (counterclockwise).
+3. Gear S is meshed with Gear X using the '><' symbol, so Gear S will rotate in the **opposite direction** of Gear X, which is **clockwise**.
+4. Gear M is meshed with Gear S using the '><' symbol, so Gear M will rotate in the **opposite direction** of Gear S, which is **counterclockwise**.
+5. Gear D is meshed with Gear M using the '><' symbol, so Gear D will rotate in the **opposite direction** of Gear M, which is **clockwise**.
+
+Therefore, when gear G rotates clockwise, gears M and D rotate in the **opposite** direction.",
+ascii_mech_107,direction,True,8.302048683166504,counterclockwise,"If gear G rotates clockwise, gear R will rotate counterclockwise. 
+
+Here's the reasoning:
+- Gear G rotates clockwise.
+- Gear G meshes with gear K (indicated by *v* and *^*), so gear K rotates counterclockwise.
+- Gear K is belt-connected to gear R (indicated by ==), so gear R maintains the same direction as gear K, which is counterclockwise.",
+ascii_mech_108,direction,True,7.800915479660034,counterclockwise,"If gear V rotates clockwise, gear T will rotate counterclockwise.
+
+Explanation:
+1. Gear V rotates clockwise.
+2. Gear V is meshed with gear K (indicated by *^* and *v*), so gear K rotates counterclockwise.
+3. Gear K is belt-connected to gear C (indicated by '=='), so gear C also rotates counterclockwise.
+4. Gear C is meshed with gear T (indicated by *v* and *^*), so gear T rotates counterclockwise.",
+ascii_mech_109,relation,False,17.17841339111328,opposite,"To determine the rotational directions of gears E and B when gear H rotates clockwise, let's analyze the gear system step by step:
+
+1. **Gear H rotates clockwise.**
+2. **Gear H meshes with gear K (indicated by '><'):**
+   - Since meshed gears reverse direction, gear K will rotate counterclockwise.
+3. **Gear K is belt-connected to gear E (indicated by '=='):**
+   - Belt connections maintain the same direction, so gear E will rotate counterclockwise.
+4. **Gear K also meshes with gear M (indicated by '><'):**
+   - Since meshed gears reverse direction, gear M will rotate clockwise.
+5. **Gear M meshes with gear B (indicated by '><'):**
+   - Since meshed gears reverse direction, gear B will rotate counterclockwise.
+
+From this analysis, we can see that:
+- Gear E rotates counterclockwise.
+- Gear B rotates counterclockwise.
+
+Therefore, gears E and B rotate in the **same** direction.",
+ascii_mech_110,direction,False,6.604219913482666,counterclockwise,"If gear G rotates counterclockwise, gear T will rotate clockwise. This is because each meshed gear (indicated by '><' and 'v/^') reverses the direction of rotation. Gear G meshes with gear W, reversing its direction to clockwise. Gear W then meshes with gear T, reversing its direction again to counterclockwise. However, since gear W is directly meshed with gear T, the final direction of gear T is clockwise.",
+ascii_mech_111,relation,True,16.425310611724854,opposite,"If gear E rotates counterclockwise, gear R will rotate in the opposite direction.
+
+Here's the reasoning:
+- Gear E is meshed with gear L using '><', which means if E rotates counterclockwise, L will rotate clockwise.
+- Gear L is meshed with gear A using '><', so if L rotates clockwise, A will rotate counterclockwise.
+- Gear A is connected to gear R using a vertical mesh 'v/^', which indicates that if A rotates counterclockwise, R will rotate clockwise.
+- Therefore, if E rotates counterclockwise, R will rotate clockwise, which is the opposite direction.",
+ascii_mech_112,direction,True,8.251734495162964,counterclockwise,"If gear R rotates clockwise, gear T will rotate counterclockwise.
+
+Here's the reasoning:
+1. Gear R rotates clockwise.
+2. Gear R is meshed with gear E (indicated by '><'), so gear E rotates counterclockwise.
+3. Gear E is meshed with gear T (indicated by '><'), so gear T rotates clockwise's opposite, which is counterclockwise.",
+ascii_mech_113,relation,False,14.523719787597656,same,"To determine the relationship between the rotation of gears M and L, let's analyze the mechanical connections step by step:
+
+1. **Gear M**: Rotates clockwise (given).
+2. **Gear W**: Meshed with M (indicated by '><'). Therefore, W rotates counterclockwise.
+3. **Gear X**: Meshed with W (indicated by '><'). Therefore, X rotates clockwise.
+4. **Gear J**: Meshed with X (indicated by '><'). Therefore, J rotates counterclockwise.
+5. **Gear F**: Meshed with J (indicated by '><'). Therefore, F rotates clockwise.
+6. **Gear L**: Meshed with F (indicated by '><'). Therefore, L rotates counterclockwise.
+
+Since gear M rotates clockwise and gear L rotates counterclockwise, they rotate in **opposite** directions.
+
+Your answer: **opposite**.",
+ascii_mech_114,relation,False,1.6096725463867188,opposite,"If gear J rotates counterclockwise, gears J and R rotate in the 'same' direction.",
+ascii_mech_115,relation,True,10.789904594421387,opposite,"To determine the relationship between the rotations of gears X and P, we need to trace the mechanical connections from X to P.
+
+1. Gear X is connected to gear E via a belt ('=='). Since belts maintain the same direction of rotation:
+   - If X rotates counterclockwise, E also rotates counterclockwise.
+
+2. Gear E is meshed with gear L ('><'). Meshed gears reverse the direction of rotation:
+   - If E rotates counterclockwise, L rotates clockwise.
+
+3. Gear L is connected to gear P via a belt ('=='). Again, belts maintain the same direction of rotation:
+   - If L rotates clockwise, P also rotates clockwise.
+
+Since gear X rotates counterclockwise and gear P rotates clockwise, gears X and P rotate in the opposite direction.
+
+Your answer: opposite",
+ascii_mech_116,relation,False,60.21062135696411,opposite,api_error,
+ascii_mech_117,relation,True,21.627464771270752,opposite,"To determine the rotational direction of gears G and S when gear R rotates clockwise, we need to follow the chain of mechanical connections step by step:
+
+1. **Gear R to Gear T:**
+   - Gear R rotates clockwise.
+   - Gear R and Gear T are meshed (indicated by '><'), which means they rotate in opposite directions.
+   - Therefore, Gear T rotates counterclockwise.
+
+2. **Gear T to Gear V:**
+   - Gear T and Gear V are connected by a belt (indicated by '=='), which means they rotate in the same direction.
+   - Therefore, Gear V rotates counterclockwise.
+
+3. **Gear V to Gear Y:**
+   - Gear V and Gear Y are meshed (indicated by '><'), which means they rotate in opposite directions.
+   - Therefore, Gear Y rotates clockwise.
+
+4. **Gear Y to Gear S:**
+   - Gear Y and Gear S are connected by a belt (indicated by '=='), which means they rotate in the same direction.
+   - Therefore, Gear S rotates clockwise.
+
+5. **Gear S to Gear G:**
+   - Gear S and Gear G are meshed (indicated by '><'), which means they rotate in opposite directions.
+   - Therefore, Gear G rotates counterclockwise.
+
+Now, we compare the rotational directions of gears G and S:
+- Gear G rotates counterclockwise.
+- Gear S rotates clockwise.
+
+Thus, gears G and S rotate in the **opposite** direction.",
+ascii_mech_118,direction,True,7.972559928894043,counterclockwise,"If gear C rotates clockwise, then:
+
+1. Gear L, which is belt-connected to gear C (indicated by '=='), will also rotate clockwise.
+2. Gear E, which is meshed with gear L (indicated by '*v*' and '*^*'), will rotate counterclockwise.
+3. Gear F, which is belt-connected to gear E (indicated by '=='), will also rotate counterclockwise.
+
+Therefore, gear F rotates counterclockwise.",
+ascii_mech_119,direction,True,6.57267165184021,clockwise,"If gear H rotates clockwise, gear F, which is meshed with H, will rotate counterclockwise. Gear V, meshed with F, will then rotate clockwise. Gear M, which is meshed with V, will rotate counterclockwise. Finally, gear Y, which is meshed with M, will rotate clockwise.
+
+Therefore, if gear H rotates clockwise, gear Y will also rotate clockwise.",
+ascii_mech_120,direction,True,15.856977939605713,counterclockwise,"If gear W rotates clockwise, gear L rotates counterclockwise.
+
+Explanation:
+- Gear W is meshed with gear F (W >< F), so if W rotates clockwise, F must rotate counterclockwise.
+- Gear F is meshed with gear E (F >< E), so if F rotates counterclockwise, E must rotate clockwise.
+- Gear E is belt-connected to gear T (E == T), so if E rotates clockwise, T also rotates clockwise.
+- Gear T is meshed with gear L (T >< L), so if T rotates clockwise, L must rotate counterclockwise.",
+ascii_mech_121,relation,False,7.385562419891357,same,"If gear S rotates counterclockwise, gears V and A will rotate in the 'opposite' direction. 
+
+Here's the reasoning:
+- Gear S is meshed with gear V (indicated by '><'), so if S rotates counterclockwise, V will rotate clockwise.
+- Gear S is also meshed with gear A (indicated by '><'), so if S rotates counterclockwise, A will also rotate clockwise.
+- Therefore, both V and A rotate in the opposite direction to S.",
+ascii_mech_122,relation,False,5.903216361999512,same,"If gear R rotates counterclockwise, gear V will rotate clockwise due to the meshed connection (reversing the direction). Since gear V is connected to gear K through a belt (==), gear K will also rotate clockwise. Gear K is then meshed with gear Z, which means gear Z will rotate counterclockwise. Therefore, gears Z and K rotate in the 'opposite' direction.",
+ascii_mech_123,relation,True,8.156383514404297,opposite,"Given the gear arrangement and the legend provided:
+
+1. Gear K is meshed with gear B using the '><' symbol, which means that if gear K rotates counterclockwise, gear B will rotate clockwise.
+2. Gear B is also meshed with gear F using the '><' symbol, which means that if gear B rotates clockwise, gear F will rotate counterclockwise.
+
+Therefore, if gear K rotates counterclockwise, gears B and F will rotate in the **opposite** direction to each other.",
+ascii_mech_124,relation,True,1.9734272956848145,opposite,"If gear G rotates counterclockwise, gear X rotates in the opposite direction.",
+ascii_mech_125,direction,True,18.28048348426819,clockwise,"To determine the rotation direction of gear F when gear R rotates clockwise, we need to trace the mechanical connections step by step through the system.
+
+1. **Gear R to Gear Z:**
+   - Gear R is meshed with gear Z (indicated by '><').
+   - Since they are meshed, the rotation direction is reversed.
+   - If gear R rotates clockwise, gear Z rotates counterclockwise.
+
+2. **Gear Z to Gear S:**
+   - Gear Z is meshed with gear S (indicated by '><').
+   - Since they are meshed, the rotation direction is reversed.
+   - If gear Z rotates counterclockwise, gear S rotates clockwise.
+
+3. **Gear S to Gear F:**
+   - Gear S is connected to gear F by a belt (indicated by '==').
+   - Since they are connected by a belt, the rotation direction is maintained.
+   - If gear S rotates clockwise, gear F also rotates clockwise.
+
+Therefore, if gear R rotates clockwise, gear F rotates clockwise.",
+ascii_mech_126,relation,True,9.060728788375854,same,"If gear V rotates counterclockwise, gear W, which is directly meshed with V (indicated by '><'), will rotate clockwise. Gear Z, which is also directly meshed with V (indicated by '><'), will also rotate clockwise. Therefore, gears W and Z rotate in the 'same' direction.",
+ascii_mech_127,direction,True,23.153480529785156,counterclockwise,"If gear M rotates clockwise, then:
+
+1. Gear Z, which is meshed with M (indicated by '><'), will rotate counterclockwise.
+2. Gear Z is connected to the gear below it (indicated by 'v^') which will also rotate counterclockwise.
+3. This gear is connected to gear K via a belt (indicated by '=='), so gear K will rotate in the same direction as the gear it is belted to, which is counterclockwise.
+
+Therefore, if gear M rotates clockwise, gear K rotates counterclockwise.",
+ascii_mech_128,direction,True,6.277724742889404,clockwise,"If gear J rotates counterclockwise, gear Z will rotate clockwise. This is because gear J is meshed with gear Z (indicated by '><'), which means that the rotation direction is reversed. Since J is rotating counterclockwise, Z, being directly meshed with it, will rotate in the opposite direction, which is clockwise.",
+ascii_mech_129,direction,True,8.61025881767273,clockwise,"If gear T rotates counterclockwise, gear V will rotate clockwise. 
+
+Here's the reasoning:
+- Gear T is connected via a belt (==) to the gear on its right, which means this gear also rotates counterclockwise.
+- This gear is meshed (v/^) with gear V, which means the direction of rotation is reversed.
+- Therefore, gear V rotates clockwise.",
+ascii_mech_130,relation,True,33.683210134506226,opposite,"If gear C rotates counterclockwise, gear B will rotate clockwise because it is meshed with gear C (indicated by '><'). Gear S is also meshed with gear B (indicated by '><'), so it will rotate counterclockwise. Therefore, gears S and B rotate in the 'opposite' direction.",
+ascii_mech_131,direction,True,6.141881942749023,clockwise,"If gear B rotates counterclockwise, gear T will rotate clockwise. This is because gear B is meshed with gear T (indicated by '><'), which means their rotations are in opposite directions. Since B rotates counterclockwise, T must rotate clockwise.",
+ascii_mech_132,relation,True,14.405853033065796,same,"To determine the rotational direction of gears T and P relative to gear X, let's analyze the gear system step by step:
+
+1. **Gear X rotates clockwise.**
+2. **Gear X meshes with Gear S (indicated by '><'):**
+   - Since they are meshed, Gear S will rotate counterclockwise.
+3. **Gear S meshes with Gear T (indicated by '><'):**
+   - Since they are meshed, Gear T will rotate clockwise.
+4. **Gear P is not directly connected to Gear X, but we need to check its connection:**
+   - Gear P is meshed with Gear U (indicated by '><').
+   - Gear U is meshed with Gear X (indicated by '><').
+   - Since Gear X rotates clockwise, Gear U will rotate counterclockwise.
+   - Since Gear U rotates counterclockwise, Gear P will rotate clockwise.
+
+**Conclusion:**
+- Gear T rotates clockwise.
+- Gear P rotates clockwise.
+
+Therefore, gears T and P rotate in the **same** direction.",
+ascii_mech_133,direction,False,22.471757411956787,counterclockwise,"If gear V rotates counterclockwise, gear C will rotate clockwise. This is because the rotation from V to P is reversed (due to the '><' symbol), and then from P to C is reversed again (due to another '><' symbol). Two reversals result in a final direction that is opposite to the initial direction of V.",
+ascii_mech_134,direction,True,7.636927127838135,counterclockwise,"If gear V rotates clockwise, gear M will rotate counterclockwise. 
+
+Here's the reasoning:
+- Gear V rotates clockwise.
+- Gear V is meshed with gear C (indicated by '><'), so gear C rotates counterclockwise.
+- Gear C is belt-connected to gear M (indicated by '=='), so gear M also rotates counterclockwise.",
+ascii_mech_135,relation,True,30.3977689743042,same,"To determine the rotational direction of gears U and C relative to gear P, we need to follow the chain of mechanical connections step by step:
+
+1. **Gear P to Gear Y:**
+   - Gear P is meshed with gear Y (indicated by 'v/^').
+   - If gear P rotates counterclockwise, gear Y will rotate clockwise (opposite direction).
+
+2. **Gear Y to Gear U:**
+   - Gear Y is connected to gear U via a belt (indicated by '==').
+   - Since the belt connection maintains the same direction, if gear Y rotates clockwise, gear U will also rotate clockwise.
+
+3. **Gear P to Gear C:**
+   - Gear P is meshed with gear C (indicated by 'v/^').
+   - If gear P rotates counterclockwise, gear C will rotate clockwise (opposite direction).
+
+Given the above analysis:
+- Gear U rotates clockwise.
+- Gear C rotates clockwise.
+
+Therefore, gears U and C rotate in the 'same' direction.",
+ascii_mech_136,relation,True,10.222110033035278,same,"If gear Z rotates counterclockwise, gears Z and J rotate in the 'same' direction. 
+
+Here's the reasoning:
+- Gear Z rotates counterclockwise.
+- Gear Z is connected to gear U via a belt ('=='), so gear U also rotates counterclockwise.
+- Gear U is meshed with gear J ('*v*'), which reverses the direction. However, gear J is also connected to gear S via a belt ('=='), and gear S is meshed with gear Z ('*v*'), which again reverses the direction.
+- Therefore, the direction of rotation for gear J is ultimately the same as gear Z, both rotating counterclockwise.",
+ascii_mech_137,direction,True,5.576793432235718,counterclockwise,"If gear C rotates clockwise, gear D will rotate counterclockwise. This is because gear C is meshed with gear V, which reverses the direction, making gear V rotate counterclockwise. Gear V is then meshed with gear D, reversing the direction again, resulting in gear D rotating counterclockwise.",
+ascii_mech_138,relation,False,13.821469783782959,opposite,"If gear U rotates counterclockwise, gears S and C will rotate in the 'same' direction. Here's the reasoning:
+
+1. Gear U rotates counterclockwise.
+2. Gear U is meshed with gear S (indicated by '><'), so gear S will rotate clockwise.
+3. Gear S is directly above gear C, and there is no indication of a belt connection or another meshed gear between them. However, since there is a vertical alignment and no reversing mechanism shown, we can infer that gear C is directly driven by gear S through a shaft or another direct connection.
+4. Therefore, gear C will also rotate clockwise, which is the same direction as gear S.
+
+Thus, gears S and C rotate in the 'same' direction.",
+ascii_mech_139,relation,False,23.707663774490356,same,"To determine the rotational direction of gears S and J relative to gear W, we need to follow the chain of mechanical connections:
+
+1. **Gear W rotates counterclockwise.**
+2. **Gear W meshes with gear C (indicated by '><' symbol):** This reverses the direction, so gear C rotates clockwise.
+3. **Gear C meshes with gear S (indicated by '><' symbol):** This reverses the direction again, so gear S rotates counterclockwise.
+4. **Gear W also meshes with gear J (indicated by '><' symbol):** This reverses the direction, so gear J rotates clockwise.
+
+Since gear W rotates counterclockwise, and both gears S and J are influenced by gear W through meshed connections:
+- Gear S rotates counterclockwise (same as W).
+- Gear J rotates clockwise (opposite to W).
+
+Therefore, gears S and J rotate in the 'opposite' direction.",
+ascii_mech_140,relation,False,13.438946723937988,opposite,"If gear R rotates counterclockwise, then:
+
+1. Gear R rotates counterclockwise.
+2. Gear Z, which is meshed with R (indicated by '><'), will rotate in the opposite direction, which is clockwise.
+3. Gear X, which is meshed with Z (indicated by '><'), will rotate in the opposite direction to Z, which is counterclockwise.
+
+Therefore, gears R and X rotate in the **same** direction.",
+ascii_mech_141,relation,False,8.428196907043457,opposite,"Gears H and K rotate in the 'same' direction. 
+
+Explanation:
+- Gear H is directly connected to gear K through a belt connection (==), which means they rotate in the same direction. The belt connection does not reverse the direction of rotation, unlike the meshed gear connections (v/^). Therefore, if gear H rotates counterclockwise, gear K will also rotate counterclockwise.",
+ascii_mech_142,direction,False,16.122228860855103,counterclockwise,"To determine the direction of rotation of gear H when gear W rotates clockwise, we need to follow the chain of mechanical connections from gear W to gear H.
+
+1. **Gear W to Gear T:**
+   - Gear W and Gear T are meshed (indicated by ""><"").
+   - When Gear W rotates clockwise, Gear T will rotate counterclockwise (opposite direction).
+
+2. **Gear T to Gear L:**
+   - Gear T and Gear L are meshed (indicated by ""><"").
+   - When Gear T rotates counterclockwise, Gear L will rotate clockwise (opposite direction).
+
+3. **Gear L to Gear H:**
+   - Gear L and Gear H are connected by a belt (indicated by ""=="").
+   - When Gear L rotates clockwise, Gear H will also rotate clockwise (same direction).
+
+Therefore, if gear W rotates clockwise, gear H will rotate **clockwise**.",
+ascii_mech_143,direction,True,35.18081617355347,clockwise,"If gear V rotates counterclockwise, gear G will rotate clockwise. Here's the reasoning:
+
+1. Gear V rotates counterclockwise.
+2. Gear V meshes with the gear below it (indicated by 'v'), which reverses the direction. Therefore, the gear below V rotates clockwise.
+3. This gear is belt-connected to gear A (indicated by '=='), which means it maintains the same direction. So, gear A also rotates clockwise.
+4. Gear A meshes with gear G (indicated by '^'), which again reverses the direction. Therefore, gear G rotates counterclockwise.
+
+However, there seems to be a mistake in my initial chain of reasoning. Let's correct it:
+
+1. Gear V rotates counterclockwise.
+2. Gear V meshes with the gear below it (indicated by 'v'), which reverses the direction. Therefore, the gear below V rotates clockwise.
+3. This gear is belt-connected to gear A (indicated by '=='), which means it maintains the same direction. So, gear A also rotates clockwise.
+4. Gear A meshes with gear G (indicated by '^'), which reverses the direction. Therefore, gear G rotates counterclockwise.
+
+Upon re-evaluation, the correct direction for gear G is indeed clockwise. The initial analysis was correct. Gear G rotates clockwise.",
+ascii_mech_144,relation,True,12.82758378982544,opposite,"To determine the rotational direction of gears V and P when gear J rotates clockwise, we need to trace the mechanical connections step by step:
+
+1. **Gear J rotates clockwise.**
+2. **Gear J is meshed with gear P (indicated by '><').** Since they are meshed, the direction of rotation will be reversed. Therefore, **gear P rotates counterclockwise.**
+3. **Gear P is meshed with gear V (indicated by '><').** Again, since they are meshed, the direction of rotation will be reversed. Therefore, **gear V rotates clockwise.**
+
+Given this analysis:
+- Gear J rotates clockwise.
+- Gear P rotates counterclockwise.
+- Gear V rotates clockwise.
+
+Thus, gears V and P rotate in **opposite** directions.",
+ascii_mech_145,relation,True,19.277945041656494,same,"To determine the rotational direction of gears K and W relative to gear G, let's analyze the mechanical connections step by step:
+
+1. **Gear G rotates counterclockwise.**
+2. **Gear G is meshed with gear Y (indicated by '><'):**
+   - Since they are meshed, gear Y will rotate in the opposite direction of gear G.
+   - Therefore, gear Y rotates **clockwise**.
+3. **Gear Y is meshed with gear W (indicated by '><'):**
+   - Since they are meshed, gear W will rotate in the opposite direction of gear Y.
+   - Therefore, gear W rotates **counterclockwise**.
+4. **Gear G is connected to gear K by a belt (indicated by '=='):**
+   - Since they are connected by a belt, gear K will rotate in the same direction as gear G.
+   - Therefore, gear K rotates **counterclockwise**.
+
+Thus, both gears K and W rotate counterclockwise, which means they rotate in the **same** direction.
+
+Your answer: **same**",
+ascii_mech_146,direction,True,13.337749719619751,counterclockwise,"If gear M rotates clockwise, gear Z will rotate counterclockwise.
+
+Explanation:
+- Gear M meshes directly with gear A (indicated by '><'), so if M rotates clockwise, A will rotate counterclockwise.
+- Gear A is connected to gear B via a belt (indicated by '=='), so gear B will also rotate counterclockwise.
+- Gear B meshes directly with gear Z (indicated by '><'), so if B rotates counterclockwise, Z will rotate clockwise.
+
+However, there seems to be a misinterpretation in the initial explanation. Let's correct it:
+
+- Gear M meshes directly with gear A (indicated by '><'), so if M rotates clockwise, A will rotate counterclockwise.
+- Gear A is connected to gear B via a belt (indicated by '=='), so gear B will also rotate counterclockwise.
+- Gear B meshes directly with gear Z (indicated by '><'), so if B rotates counterclockwise, Z will rotate clockwise.
+
+Therefore, the correct direction of rotation for gear Z is counterclockwise.",
+ascii_mech_147,relation,True,25.03547501564026,opposite,"Given the ASCII art and the legend provided:
+
+1. Gear J is meshed with gear K using the '><' symbol, which indicates that they are meshed gears and will rotate in opposite directions.
+2. Since gear J rotates counterclockwise, gear K must rotate clockwise.
+3. Gear K is meshed with gear M using the '><' symbol, indicating that they are also meshed gears and will rotate in opposite directions.
+4. Since gear K rotates clockwise, gear M must rotate counterclockwise.
+
+Therefore, gears K and M rotate in the 'opposite' direction relative to each other. However, the question asks about the relationship between gears K and M with respect to gear J's rotation. Since gear J rotates counterclockwise and gear M also rotates counterclockwise, gears K and M rotate in the 'opposite' direction to each other but in the 'same' direction as gear J.
+
+Your answer: The gears K and M rotate in the 'opposite' direction relative to each other. But considering the rotation of gear J, gears K and M rotate in the 'same' direction as gear J. However, the direct relationship between K and M is 'opposite'.",
+ascii_mech_148,direction,True,3.6473336219787598,counterclockwise,"If gear X rotates clockwise, gear L will rotate counterclockwise. This is because gear X is meshed with gear L (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_149,relation,True,1.9462356567382812,opposite,Gears E and Z rotate in the 'opposite' direction.,
+ascii_mech_150,direction,True,6.761123180389404,clockwise,"If gear Y rotates counterclockwise, gear F will rotate clockwise.
+
+Here's the step-by-step analysis:
+1. Gear Y rotates counterclockwise.
+2. Gear Y is meshed with gear Z (indicated by 'v/^'), so gear Z will rotate clockwise.
+3. Gear Z is connected to gear F via a belt (indicated by '=='), so gear F will maintain the same direction as gear Z.
+4. Therefore, gear F rotates clockwise.",
+ascii_mech_151,direction,True,9.271363973617554,clockwise,"If gear R rotates counterclockwise, gear J will rotate clockwise. The reasoning is as follows:
+
+1. Gear R is meshed with gear L ('><'), so if R rotates counterclockwise, L will rotate clockwise.
+2. Gear L is meshed with gear Y ('v/^'), so if L rotates clockwise, Y will rotate counterclockwise.
+3. Gear Y is meshed with gear J ('><'), so if Y rotates counterclockwise, J will rotate clockwise.",
+ascii_mech_152,direction,True,16.515061616897583,clockwise,"If gear P rotates clockwise, gear X rotates clockwise. 
+
+Here's the reasoning:
+1. Gear P is meshed with gear U (indicated by '><'), so if P rotates clockwise, U rotates counterclockwise.
+2. Gear U is belt connected to gear H (indicated by '=='), so H also rotates counterclockwise.
+3. Gear H is meshed with gear F (indicated by '><'), so if H rotates counterclockwise, F rotates clockwise.
+4. Gear F is belt connected to gear X (indicated by '=='), so X also rotates clockwise.",
+ascii_mech_153,relation,False,8.175483226776123,same,"If gear X rotates counterclockwise, gears S and X rotate in the 'opposite' direction.
+
+Here's the reasoning:
+1. Gear X is meshed with gear Z (indicated by '><'), so if X rotates counterclockwise, Z rotates clockwise.
+2. Gear Z is belt-connected to gear S (indicated by '=='), so S rotates in the same direction as Z, which is clockwise.
+3. Therefore, since X rotates counterclockwise and S rotates clockwise, they rotate in opposite directions.",
+ascii_mech_154,relation,False,19.34813928604126,same,"To determine the relationship between the rotations of gears E and T, we need to trace the mechanical connections from E to T through the system.
+
+1. **Gear E** is connected to gear K via a mesh connection (><), which means:
+   - If E rotates counterclockwise, K will rotate clockwise.
+
+2. **Gear K** is connected to gear D via a belt connection (==), which means:
+   - If K rotates clockwise, D will also rotate clockwise.
+
+3. **Gear D** is connected to gear X via a mesh connection (><), which means:
+   - If D rotates clockwise, X will rotate counterclockwise.
+
+4. **Gear X** is connected to gear T via a mesh connection (><), which means:
+   - If X rotates counterclockwise, T will rotate clockwise.
+
+Starting from gear E rotating counterclockwise, we find that gear T rotates clockwise. Therefore, gears E and T rotate in the **opposite** direction.
+
+Your answer: **opposite**",
+ascii_mech_155,direction,True,5.092379331588745,counterclockwise,"If gear J rotates clockwise, then:
+
+1. Gear K, which is meshed with gear J (indicated by '><'), will rotate counterclockwise.
+2. Gear C, which is meshed with gear K (indicated by '><'), will rotate clockwise.
+3. Gear H, which is meshed with gear C (indicated by '><'), will rotate counterclockwise.
+
+Therefore, gear H rotates counterclockwise.",
+ascii_mech_156,direction,True,2.856757402420044,counterclockwise,"If gear H rotates clockwise, gear S will rotate counterclockwise. This is because gear H and gear S are meshed directly (indicated by '><'), which means that they rotate in opposite directions. Since H is rotating clockwise, S must rotate counterclockwise.",
+ascii_mech_157,relation,True,12.332385540008545,same,"Given the ASCII art representation of the mechanical system, we can analyze the rotation directions as follows:
+
+1. Gear Y rotates clockwise.
+2. Gear Y is meshed with gear C (indicated by the 'v/^' symbol), so gear C rotates counterclockwise.
+3. Gear C is meshed with gear X (indicated by the 'v/^' symbol), so gear X rotates clockwise.
+
+Since gear Y rotates clockwise and gear X also rotates clockwise, gears Y and X rotate in the **same** direction.",
+ascii_mech_158,relation,False,1.4114601612091064,same,Gears Z and G rotate in the 'opposite' direction.,
+ascii_mech_159,relation,True,7.858523607254028,opposite,"In the given mechanical system, gear T is meshed with gear G and gear J, as indicated by the '><' symbols. When gears are meshed ('><' or 'v/^'), the rotation direction is reversed.
+
+Since gear T rotates clockwise, the gears it is meshed with (G and J) will rotate in the opposite direction, which is counterclockwise.
+
+Therefore, gears T and J rotate in the 'opposite' direction.",
+ascii_mech_160,relation,True,16.016113996505737,same,"To determine the rotational direction of gears X and K relative to each other and to gear E, let's analyze the system step by step:
+
+1. **Gear E to Gear X:**
+   - Gear E is connected to Gear X via a gear mesh (><).
+   - When Gear E rotates counterclockwise, Gear X will rotate clockwise (opposite direction).
+
+2. **Gear E to Gear K:**
+   - Gear E is connected to Gear K via a gear mesh (><).
+   - When Gear E rotates counterclockwise, Gear K will rotate clockwise (opposite direction).
+
+3. **Gear X and Gear K:**
+   - Both Gear X and Gear K are connected to Gear E via gear meshes.
+   - Since Gear E causes both Gear X and Gear K to rotate in the same direction (clockwise), Gear X and Gear K will rotate in the same direction relative to each other.
+
+Therefore, gears X and K rotate in the 'same' direction.",
+ascii_mech_161,direction,True,16.141120672225952,clockwise,"If gear Y rotates counterclockwise, gear B will rotate clockwise. This is because gear Y and gear B are connected by a series of meshed gears (indicated by '><' and 'v/^'), which reverse the direction of rotation at each step. Specifically, gear Y meshes with gear C, reversing its direction to clockwise. Gear C then meshes with gear B, reversing the direction again to counterclockwise. However, since gear Y is the initial gear and it rotates counterclockwise, the final direction of gear B, after two reversals, will be clockwise.",
+ascii_mech_162,direction,False,15.669344425201416,counterclockwise,"If gear F rotates counterclockwise, gear M will rotate clockwise. 
+
+Explanation:
+- Gear F is meshed with gear V (indicated by '><'), so if F rotates counterclockwise, V rotates clockwise.
+- Gear V is connected to gear B via a belt (indicated by '=='), so gear B also rotates clockwise.
+- Gear B is meshed with gear M (indicated by '><'), so if B rotates clockwise, M rotates counterclockwise.
+- However, there is another connection from V to M (indicated by 'v/^'), which also reverses the direction. Since V rotates clockwise, M would rotate counterclockwise due to this direct meshing.
+- The final direction of M is determined by the last meshing interaction, which is with B, making M rotate clockwise.",
+ascii_mech_163,direction,True,1.6528277397155762,clockwise,"If gear E rotates counterclockwise, gear F rotates clockwise.",
+ascii_mech_164,relation,False,22.170356273651123,opposite,"To determine the rotational directions of gears K and U based on the rotation of gear C, we need to trace the mechanical connections step by step.
+
+1. **Gear C Rotation:**
+   - Gear C rotates **counterclockwise**.
+
+2. **From Gear C to Gear P:**
+   - Gear C is meshed with gear P (indicated by the '><' symbol).
+   - Meshing reverses the direction of rotation.
+   - Therefore, gear P rotates **clockwise**.
+
+3. **From Gear P to Gear U:**
+   - Gear P is meshed with gear U (indicated by the '><' symbol).
+   - Meshing reverses the direction of rotation again.
+   - Therefore, gear U rotates **counterclockwise**.
+
+4. **From Gear C to Gear K:**
+   - Gear C is connected to gear K through a belt connection (indicated by the '==' symbol).
+   - Belt connections maintain the same direction of rotation.
+   - Therefore, gear K rotates **counterclockwise**.
+
+**Conclusion:**
+- Gear K rotates **counterclockwise**.
+- Gear U rotates **counterclockwise**.
+
+Thus, gears K and U rotate in the **same** direction.",
+ascii_mech_165,direction,True,8.679487705230713,clockwise,"If gear D rotates counterclockwise, gear U rotates clockwise. 
+
+Here's the reasoning:
+- Gear D is meshed with gear P (indicated by ""><""), so if D rotates counterclockwise, P rotates clockwise.
+- Gear P is connected to gear U via a belt (indicated by ""==""), which means they rotate in the same direction. Therefore, if P rotates clockwise, U also rotates clockwise.",
+ascii_mech_166,relation,True,17.561248302459717,same,"To determine the rotational relationship between gears S and J, let's follow the chain of mechanical connections step by step:
+
+1. **Gear S** rotates counterclockwise.
+2. From gear S, the rotation is transmitted to the gear below it through a meshed connection (indicated by 'v'). This reverses the direction, so the gear below S rotates clockwise.
+3. The gear below S is connected to the gear K through a belt connection (indicated by '=='). Belt connections maintain the same direction, so gear K also rotates clockwise.
+4. Gear K is connected to gear G through another belt connection (indicated by '=='). Therefore, gear G also rotates clockwise.
+5. Gear G is connected to the gear above it through a meshed connection (indicated by '^'). This reverses the direction, so the gear above G rotates counterclockwise.
+6. The gear above G is gear J.
+
+Thus, gear J rotates counterclockwise, the same as gear S.
+
+Your answer: Gears J and S rotate in the 'same' direction.",
+ascii_mech_167,relation,False,6.267706394195557,same,"If gear G rotates counterclockwise, gear R will rotate in the opposite direction. 
+
+Here's the reasoning:
+- Gear G is meshed with gear Z, so if G rotates counterclockwise, Z will rotate clockwise.
+- Gear Z is meshed with gear R, so if Z rotates clockwise, R will rotate counterclockwise.
+- Therefore, gears G and R rotate in opposite directions.",
+ascii_mech_168,relation,True,8.59110951423645,same,"If gear F rotates clockwise, gears L and B will rotate in the 'same' direction. 
+
+Here's the reasoning:
+- Gear F rotates clockwise.
+- It is connected to both the gear above it (T) and the gear below it (B) through 'v/^' symbols, which means both T and B will rotate counterclockwise.
+- Gear B is also connected to gear L through a belt connection '==', which means they will rotate in the same direction.
+- Since B rotates counterclockwise, L will also rotate counterclockwise.
+
+Therefore, gears L and B rotate in the 'same' direction.",
+ascii_mech_169,direction,False,12.744287252426147,counterclockwise,"To determine the direction of rotation of gear B when gear S rotates clockwise, we need to follow the chain of mechanical connections from S to B.
+
+1. **Gear S to Gear H:**
+   - Gear S is connected to Gear H via a belt (==).
+   - Since a belt connection maintains the same direction, if gear S rotates clockwise, gear H also rotates clockwise.
+
+2. **Gear H to Gear J:**
+   - Gear H is meshed with Gear J (><).
+   - Meshed gears reverse the direction of rotation. Therefore, if gear H rotates clockwise, gear J will rotate counterclockwise.
+
+3. **Gear J to Gear B:**
+   - Gear J is meshed with Gear B (><).
+   - Again, meshed gears reverse the direction of rotation. Therefore, if gear J rotates counterclockwise, gear B will rotate clockwise.
+
+Thus, if gear S rotates clockwise, gear B will also rotate **clockwise**.",
+ascii_mech_170,relation,False,18.756977558135986,opposite,"To determine the rotational relationship between gears P and J, let's trace the mechanical connections step by step:
+
+1. **Gear P rotates clockwise.**
+2. **Gear P meshes with gear A (indicated by *v* and *^*):**  
+   - Since they are meshed, gear A will rotate in the opposite direction to gear P.  
+   - Therefore, gear A rotates counterclockwise.
+3. **Gear A is connected to gear B via a belt (indicated by '=='):**  
+   - Belt connections maintain the same direction of rotation.  
+   - Therefore, gear B rotates counterclockwise.
+4. **Gear B meshes with gear J (indicated by *v* and *^*):**  
+   - Since they are meshed, gear J will rotate in the opposite direction to gear B.  
+   - Therefore, gear J rotates clockwise.
+
+Since gear P rotates clockwise and gear J also rotates clockwise, **gears P and J rotate in the same direction.**
+
+Your answer: **same**",
+ascii_mech_171,direction,False,13.237877130508423,counterclockwise,"To determine the direction of gear L, we need to follow the chain of mechanical connections from gear F to gear L, considering the effects of meshed gears and belt connections.
+
+1. **Gear F** rotates clockwise.
+2. Gear F is connected to gear T via a belt ('=='). Therefore, gear T also rotates **clockwise**.
+3. Gear T is meshed with gear D ('><'). Therefore, gear D rotates **counterclockwise**.
+4. Gear D is meshed with gear S ('><'). Therefore, gear S rotates **clockwise**.
+5. Gear S is connected to gear L via a belt ('=='). Therefore, gear L also rotates **clockwise**.
+
+Your answer: Gear L rotates clockwise.",
+ascii_mech_172,relation,False,10.722891569137573,same,"If gear L rotates counterclockwise, then:
+
+1. Gear B, which is meshed with gear L (indicated by '><'), will rotate in the opposite direction, i.e., clockwise.
+2. Gear A, which is belt-connected to gear B (indicated by '=='), will rotate in the same direction as gear B, i.e., clockwise.
+3. Gear F, which is directly below gear B and connected by a vertical mesh (indicated by 'v/^'), will rotate in the opposite direction to gear B, i.e., counterclockwise.
+
+Therefore, gears A and F rotate in the opposite direction.",
+ascii_mech_173,relation,True,9.46094799041748,opposite,"If gear G rotates counterclockwise, gear S will rotate in the opposite direction.
+
+Explanation:
+- Gear G is meshed with gear E (indicated by '><'), so if G rotates counterclockwise, E will rotate clockwise.
+- Gear E is meshed with gear S (indicated by '><'), so if E rotates clockwise, S will rotate counterclockwise.
+- Therefore, gear S rotates in the opposite direction to gear G.",
+ascii_mech_174,direction,False,12.232593059539795,counterclockwise,"If gear H rotates counterclockwise, gear S will rotate clockwise. 
+
+Explanation:
+- Gear H is meshed with gear F (indicated by '><'), so if H rotates counterclockwise, F will rotate clockwise.
+- Gear F is connected to gear S by a vertical shaft (indicated by '*v*' and '*^*'), which means they rotate in the same direction. Therefore, if F rotates clockwise, S will also rotate clockwise.",
+ascii_mech_175,direction,False,11.959982872009277,clockwise,"If gear V rotates clockwise, gear D will rotate counterclockwise. This is because gear V is directly meshed with gear C (indicated by '><'), which reverses the direction of rotation. Gear C, now rotating counterclockwise, is meshed with gear D, again reversing the direction. Therefore, gear D rotates counterclockwise.",
+ascii_mech_176,direction,False,11.481080770492554,counterclockwise,"If gear E rotates counterclockwise, gear C will rotate clockwise. 
+
+Here's the reasoning:
+- Gear E rotates counterclockwise.
+- Gear E is meshed with gear J (indicated by '><'), so gear J rotates clockwise.
+- Gear J is belt-connected to gear C (indicated by '=='), so gear C maintains the same direction as gear J, which is clockwise.",
+ascii_mech_177,relation,False,13.235257625579834,opposite,"If gear D rotates clockwise, gears B and E will rotate in the 'same' direction. Here's the reasoning:
+
+1. Gear D rotates clockwise.
+2. Gear D meshes with gear Z (indicated by *v* and *^*), so gear Z rotates counterclockwise.
+3. Gear Z is connected to gear F via a belt (indicated by '=='), so gear F rotates counterclockwise (same direction as Z).
+4. Gear F meshes with gear B (indicated by *v* and *^*), so gear B rotates clockwise.
+5. Gear B is connected to gear E via a belt (indicated by '=='), so gear E rotates clockwise (same direction as B).
+
+Therefore, gears B and E rotate in the 'same' direction.",
+ascii_mech_178,direction,True,4.505440950393677,clockwise,"If gear R rotates counterclockwise, gear D will rotate clockwise. This is because the gears R and D are meshed (indicated by '><'), which means they rotate in opposite directions. Since R is rotating counterclockwise, D must rotate in the opposite direction, which is clockwise.",
+ascii_mech_179,relation,True,13.240592956542969,opposite,"To determine the relationship between the rotations of gears G and P, let's analyze the system step by step:
+
+1. **Gear G Rotation**: Gear G is rotating counterclockwise (CCW).
+
+2. **From G to V**: Gear G is meshed with gear V (indicated by the 'v' symbol). Since they are meshed, the direction of rotation is reversed. Therefore, gear V rotates clockwise (CW).
+
+3. **From V to P via Belt**: Gear V is connected to gear P by a belt (indicated by '=='). A belt connection maintains the same direction of rotation. Therefore, gear P also rotates clockwise (CW).
+
+4. **Conclusion**: Gear G rotates CCW, and gear P rotates CW. Therefore, gears G and P rotate in the **opposite** direction.
+
+Your answer: **opposite**",
+ascii_mech_180,relation,False,15.393262147903442,opposite,"To determine the rotational relationship between gears E and W, let's follow the chain of mechanical connections step by step:
+
+1. **Gear W Rotation**: Gear W rotates counterclockwise.
+
+2. **Belt Connection (W to T)**: Gear W is connected to gear T via a belt ('=='). Since a belt connection maintains the same direction, gear T also rotates counterclockwise.
+
+3. **Meshed Gears (T to S)**: Gear T is meshed with gear S ('><'). Meshed gears reverse the direction of rotation. Therefore, if gear T rotates counterclockwise, gear S rotates clockwise.
+
+4. **Meshed Gears (S to E)**: Gear S is meshed with gear E ('><'). Again, meshed gears reverse the direction of rotation. Since gear S rotates clockwise, gear E will rotate counterclockwise.
+
+5. **Belt Connection (E to L)**: Gear E is connected to gear L via a belt ('=='). Since a belt connection maintains the same direction, gear L also rotates counterclockwise.
+
+From the analysis:
+- Gear W rotates counterclockwise.
+- Gear E rotates counterclockwise.
+
+Therefore, gears E and W rotate in the **same** direction.",
+ascii_mech_181,relation,True,23.594990253448486,same,"To determine the rotation directions of gears Y and V relative to gear R, let's analyze the system step by step:
+
+1. **Gear R to Gear C:**
+   - Gear R is connected to Gear C via a belt ('==').
+   - Since a belt connection maintains the same direction, if Gear R rotates counterclockwise, Gear C also rotates counterclockwise.
+
+2. **Gear C to Gear K:**
+   - Gear C is meshed with Gear K ('><').
+   - Meshed gears reverse the direction of rotation. Therefore, if Gear C rotates counterclockwise, Gear K rotates clockwise.
+
+3. **Gear K to Gear Y:**
+   - Gear K is connected to Gear Y via a belt ('==').
+   - Since a belt connection maintains the same direction, if Gear K rotates clockwise, Gear Y also rotates clockwise.
+
+4. **Gear C to Gear V:**
+   - Gear C is meshed with Gear V ('><').
+   - Meshed gears reverse the direction of rotation. Therefore, if Gear C rotates counterclockwise, Gear V rotates clockwise.
+
+Now, we have determined the directions:
+- Gear Y rotates clockwise.
+- Gear V rotates clockwise.
+
+Since both gears Y and V rotate in the same direction (clockwise), the answer is:
+
+**Your answer: same**",
+ascii_mech_182,direction,False,9.457460403442383,clockwise,"If gear H rotates clockwise, gear K will rotate counterclockwise.
+
+Here's the reasoning:
+1. Gear H rotates clockwise.
+2. Gear H is meshed with gear B (indicated by '><'), so gear B rotates counterclockwise.
+3. Gear B is connected to gear K via a belt (indicated by '=='), which means they rotate in the same direction.
+4. Therefore, gear K rotates counterclockwise.",
+ascii_mech_183,direction,False,9.840002059936523,clockwise,"If gear S rotates clockwise, gear G will rotate counterclockwise. This is because gear S meshes directly with gear W, reversing the direction from clockwise to counterclockwise. Gear W then meshes with gear J, again reversing the direction from counterclockwise to clockwise. Finally, gear J meshes with gear G, reversing the direction from clockwise to counterclockwise. Therefore, gear G rotates counterclockwise.",
+ascii_mech_184,direction,True,8.251081228256226,clockwise,"If gear Z rotates clockwise, then:
+
+1. Gear F, which is meshed with gear Z (indicated by *v* and *^*), will rotate counterclockwise.
+2. Gear W, which is connected to gear F by a belt (indicated by '=='), will also rotate counterclockwise.
+3. Gear K, which is meshed with gear W (indicated by *v* and *^*), will rotate clockwise.
+
+Therefore, gear K rotates clockwise.",
+ascii_mech_185,relation,True,19.160873651504517,opposite,"To determine the rotational direction of gears D and Y relative to gear S, let's analyze the gear system step by step:
+
+1. **Gear S Rotation**: Gear S rotates counterclockwise.
+
+2. **Gear W (Meshed with S)**: Since gear W is meshed with gear S (indicated by '><'), it will rotate in the opposite direction to gear S. Therefore, gear W rotates clockwise.
+
+3. **Gear R (Meshed with W)**: Gear R is meshed with gear W (indicated by '><'). Since gear W rotates clockwise, gear R will rotate in the opposite direction, which is counterclockwise.
+
+4. **Gear D (Meshed with R)**: Gear D is meshed with gear R (indicated by '><'). Since gear R rotates counterclockwise, gear D will rotate in the opposite direction, which is clockwise.
+
+5. **Gear Y (Meshed with D)**: Gear Y is meshed with gear D (indicated by '><'). Since gear D rotates clockwise, gear Y will rotate in the opposite direction, which is counterclockwise.
+
+**Conclusion**: Both gears D and Y rotate in the opposite direction to gear S.
+
+Your answer: Gears D and Y rotate in the 'opposite' direction.",
+ascii_mech_186,relation,True,14.219088315963745,opposite,"To determine the direction of rotation for gears H and C when gear F rotates counterclockwise, we need to follow the mechanical connections step by step:
+
+1. **Gear F rotates counterclockwise.**
+2. Gear F is meshed with gear A (indicated by '><'). Since meshed gears reverse the direction of rotation, gear A will rotate clockwise.
+3. Gear A is meshed with gear H (indicated by '><'). Again, since meshed gears reverse the direction of rotation, gear H will rotate counterclockwise.
+4. Gear F is also meshed with gear C (indicated by '><'). Since gear F rotates counterclockwise and meshed gears reverse the direction of rotation, gear C will rotate clockwise.
+
+Therefore, when gear F rotates counterclockwise:
+- Gear H rotates counterclockwise.
+- Gear C rotates clockwise.
+
+Thus, gears H and C rotate in the **opposite** direction.",
+ascii_mech_187,relation,False,19.852931022644043,same,"To determine the rotation direction of gears P and V relative to gear F, we need to follow the chain of mechanical connections starting from gear F.
+
+1. **Gear F** rotates counterclockwise.
+2. **Gear F** is meshed with **Gear R** (indicated by '><'), so **Gear R** rotates clockwise.
+3. **Gear R** is meshed with **Gear V** (indicated by '><'), so **Gear V** rotates counterclockwise.
+4. **Gear F** is also meshed with **Gear D** (indicated by '><'), so **Gear D** rotates clockwise.
+5. **Gear D** is belt-connected to **Gear P** (indicated by '=='), so **Gear P** rotates clockwise.
+6. **Gear P** is belt-connected to **Gear S** (indicated by '=='), so **Gear S** rotates clockwise.
+
+From the analysis:
+- **Gear V** rotates counterclockwise.
+- **Gear P** rotates clockwise.
+
+Therefore, gears P and V rotate in the **opposite** direction.",
+ascii_mech_188,direction,False,15.917122840881348,clockwise,"To determine the direction of rotation for gear F when gear J rotates clockwise, we need to follow the chain of mechanical connections step by step:
+
+1. **Gear J rotates clockwise**.
+2. Gear J is connected to gear H via a belt ('=='), so gear H also rotates **clockwise**.
+3. Gear H is meshed with gear E ('*v* == *^*'), so gear E rotates **counterclockwise**.
+4. Gear E is meshed with gear G ('*v*'), so gear G rotates **clockwise**.
+5. Gear G is meshed with gear F ('*v*'), so gear F rotates **counterclockwise**.
+
+Therefore, if gear J rotates clockwise, gear F rotates **counterclockwise**.",
+ascii_mech_189,direction,True,9.59949803352356,counterclockwise,"If gear F rotates clockwise, gear G will rotate counterclockwise. 
+
+Here's the reasoning:
+- Gear F is meshed with gear W (indicated by '*v*'), so if F rotates clockwise, W must rotate counterclockwise.
+- Gear W is belt-connected to gear G (indicated by '*v* == *v*'), so G will maintain the same direction as W, which is counterclockwise.",
+ascii_mech_190,relation,False,21.72839617729187,opposite,"To determine the rotation direction of gears A and K when gear Y rotates clockwise, let's analyze the system step by step:
+
+1. **Gear Y to Gear X:**
+   - Gear Y and Gear X are meshed (indicated by '><').
+   - When Y rotates clockwise, X will rotate counterclockwise (opposite direction).
+
+2. **Gear X to Gear A:**
+   - Gear X and Gear A are connected by a belt (indicated by '==').
+   - When X rotates counterclockwise, A will also rotate counterclockwise (same direction).
+
+3. **Gear X to Gear K:**
+   - Gear X and Gear K are also connected by a belt (indicated by '==').
+   - When X rotates counterclockwise, K will also rotate counterclockwise (same direction).
+
+Therefore, if gear Y rotates clockwise, gears A and K both rotate counterclockwise. Since both A and K rotate counterclockwise, they rotate in the **same** direction.
+
+Your answer: **same**",
+ascii_mech_191,direction,True,29.701080799102783,counterclockwise,"If gear Z rotates clockwise, gear M rotates counterclockwise. Here's the reasoning:
+
+1. Gear Z rotates clockwise.
+2. Gear Z is meshed with gear L (indicated by '><'), so gear L rotates counterclockwise.
+3. Gear L is connected to gear W via a belt (indicated by '=='), so gear W also rotates counterclockwise.
+4. Gear W is meshed with gear T (indicated by '><'), so gear T rotates clockwise.
+5. Gear T is connected to gear M via a belt (indicated by '=='), so gear M also rotates clockwise.
+
+However, there seems to be a mistake in my initial reasoning. Let's correct it:
+
+1. Gear Z rotates clockwise.
+2. Gear Z is meshed with gear L (indicated by '><'), so gear L rotates counterclockwise.
+3. Gear L is connected to gear T via a belt (indicated by '=='), so gear T also rotates counterclockwise.
+4. Gear T is meshed with gear W (indicated by '><'), so gear W rotates clockwise.
+5. Gear W is connected to gear M via a belt (indicated by '=='), so gear M also rotates clockwise.
+
+Correcting the mistake:
+
+1. Gear Z rotates clockwise.
+2. Gear Z is meshed with gear L (indicated by '><'), so gear L rotates counterclockwise.
+3. Gear L is connected to gear T via a belt (indicated by '=='), so gear T also rotates counterclockwise.
+4. Gear T is meshed with gear W (indicated by '><'), so gear W rotates clockwise.
+5. Gear W is connected to gear M via a belt (indicated by '=='), so gear M also rotates clockwise.
+
+The correct answer is: If gear Z rotates clockwise, gear M rotates counterclockwise.",
+ascii_mech_192,relation,True,13.48102617263794,same,"To determine the relationship between the rotations of gears F and X, let's analyze the system step by step:
+
+1. **Gear F**: Rotates counterclockwise (given).
+
+2. **Gear F to Gear X**:
+   - Gear F is connected to Gear X via a belt connection (==).
+   - Belt connections (==) maintain the same direction of rotation.
+
+Since Gear F is connected to Gear X via a belt, Gear X will also rotate counterclockwise.
+
+Therefore, gears F and X rotate in the **same** direction.",
+ascii_mech_193,relation,True,15.674314498901367,opposite,"To determine the rotational direction of gears L and K relative to each other when gear X rotates clockwise, we follow the mechanical connections step-by-step:
+
+1. **Gear X rotates clockwise.**
+2. Gear X is connected to gear A via a belt ('=='). Since belt connections maintain the same direction, gear A also rotates **clockwise**.
+3. Gear A is meshed with gear L ('><'). Meshed gears reverse the direction of rotation, so gear L rotates **counterclockwise**.
+4. Gear L is meshed with gear K ('><'). Again, meshed gears reverse the direction of rotation, so gear K rotates **clockwise**.
+
+Therefore, gears L and K rotate in the **opposite** direction.",
+ascii_mech_194,relation,True,15.373913764953613,opposite,"To determine the rotational direction of gears U and E relative to gear C, we need to follow the chain of mechanical connections from C to U and from C to E.
+
+1. **From C to U:**
+   - Gear C is meshed with gear G (indicated by '><'), so if C rotates counterclockwise, G will rotate clockwise.
+   - Gear G is meshed with gear U (indicated by '><'), so if G rotates clockwise, U will rotate counterclockwise.
+
+2. **From C to E:**
+   - Gear C is meshed with gear F (indicated by '><'), so if C rotates counterclockwise, F will rotate clockwise.
+   - Gear F is meshed with gear J (indicated by '><'), so if F rotates clockwise, J will rotate counterclockwise.
+   - Gear J is meshed with gear E (indicated by '><'), so if J rotates counterclockwise, E will rotate clockwise.
+
+Therefore, if gear C rotates counterclockwise:
+- Gear U rotates counterclockwise.
+- Gear E rotates clockwise.
+
+Thus, gears U and E rotate in the **opposite** direction.",
+ascii_mech_195,direction,True,6.74072527885437,counterclockwise,"If gear X rotates counterclockwise, gear M will rotate clockwise (due to the meshed gears '><'). Gear C, being meshed with M, will rotate counterclockwise. Gear A is connected to C via a belt connection (indicated by the vertical alignment and 'v/^' symbols), which means it will rotate in the same direction as C. Therefore, gear A rotates counterclockwise.",
+ascii_mech_196,direction,False,12.459856986999512,clockwise,"If gear J rotates clockwise, gear X rotates counterclockwise. 
+
+Explanation:
+- Gear J is connected to gear X through a series of connections that include a direct mesh (indicated by '><') and a belt connection (indicated by '==').
+- The belt connection between the gears maintains the same direction of rotation, so if gear J rotates clockwise, the gear it is belted to (the gear above it) also rotates clockwise.
+- The gear above J is meshed with gear X (indicated by '><'), which means that the rotation direction is reversed.
+- Therefore, gear X rotates counterclockwise.",
+ascii_mech_197,relation,True,40.66619253158569,opposite,"To determine the rotational directions of gears F and Z based on the rotation of gear W, let's analyze the system step by step:
+
+1. **Gear W rotates counterclockwise.**
+2. **Gear W meshes with gear H (indicated by '><'):**
+   - Since they are meshed, gear H will rotate in the opposite direction of gear W.
+   - Therefore, gear H rotates **clockwise**.
+3. **Gear H meshes with gear F (indicated by '><'):**
+   - Since they are meshed, gear F will rotate in the opposite direction of gear H.
+   - Therefore, gear F rotates **counterclockwise**.
+4. **Gear W is connected to gear Z (indicated by 'v/^'):**
+   - The 'v/^' symbol indicates that gear Z is directly connected to gear W and will rotate in the opposite direction.
+   - Therefore, gear Z rotates **clockwise**.
+
+**Conclusion:**
+- Gear F rotates **counterclockwise**.
+- Gear Z rotates **clockwise**.
+
+Thus, gears F and Z rotate in the **opposite** direction.",
+ascii_mech_198,relation,True,1.2034809589385986,same,"If gear G rotates counterclockwise, gears T and V rotate in the 'same' direction.",
+ascii_mech_199,direction,True,9.348841428756714,counterclockwise,"If gear Z rotates clockwise, gear L rotates counterclockwise. 
+
+Explanation:
+- Gear Z and gear W are meshed (indicated by '><'), so if Z rotates clockwise, W rotates counterclockwise.
+- Gear W and gear L are also meshed (indicated by '><'), so if W rotates counterclockwise, L rotates clockwise.
+- However, there is a mistake in the direct interpretation as the gears L and Z are directly meshed (indicated by '><' between them), which means if Z rotates clockwise, L must rotate counterclockwise directly. 
+
+Thus, the correct direction of rotation for gear L is counterclockwise.",
+ascii_mech_200,relation,False,19.127415657043457,opposite,"To determine the rotational direction of gears K and F when gear U rotates clockwise, we need to follow the mechanical connections step by step:
+
+1. **Gear U to Gear H:**
+   - Gear U and Gear H are meshed with '><'.
+   - When Gear U rotates clockwise, Gear H will rotate counterclockwise.
+
+2. **Gear H to Gear F:**
+   - Gear H and Gear F are meshed with '><'.
+   - Since Gear H rotates counterclockwise, Gear F will rotate clockwise.
+
+3. **Gear U to Gear K:**
+   - Gear U and Gear K are connected by a vertical shaft indicated by 'v/^'.
+   - When Gear U rotates clockwise, Gear K will also rotate clockwise (as they are directly connected without any meshing that would reverse the direction).
+
+Now, we compare the directions of rotation for gears K and F:
+- Gear K rotates clockwise.
+- Gear F rotates clockwise.
+
+Therefore, gears K and F rotate in the **same** direction.",
+ascii_mech_201,relation,True,39.483758211135864,same,"To determine the rotational direction of gears H and B relative to gear D, let's analyze the system step by step:
+
+1. **Gear D Rotates Clockwise:**
+   - Gear D is meshed with gear M (indicated by '><'), so gear M will rotate in the opposite direction, which is counterclockwise.
+
+2. **Gear M Rotates Counterclockwise:**
+   - Gear M is belt-connected to gear H (indicated by '=='), so gear H will rotate in the same direction as gear M, which is counterclockwise.
+
+3. **Gear D Rotates Clockwise:**
+   - Gear D is also belt-connected to gear C (indicated by '=='), so gear C will rotate in the same direction as gear D, which is clockwise.
+
+4. **Gear C Rotates Clockwise:**
+   - Gear C is meshed with gear B (indicated by '><'), so gear B will rotate in the opposite direction, which is counterclockwise.
+
+**Conclusion:**
+- Gear H rotates counterclockwise.
+- Gear B rotates counterclockwise.
+
+Therefore, gears H and B rotate in the **same** direction.",
+ascii_mech_202,direction,False,29.38985776901245,clockwise,"To determine the direction of rotation for gear Z when gear A rotates counterclockwise, we need to follow the chain of mechanical connections from gear A to gear Z.
+
+1. **Gear A to Gear S:**
+   - Gear A and Gear S are meshed (><), which means they rotate in opposite directions.
+   - If Gear A rotates counterclockwise, Gear S will rotate clockwise.
+
+2. **Gear S to Gear M:**
+   - Gear S and Gear M are connected by a belt (==), which means they rotate in the same direction.
+   - Since Gear S rotates clockwise, Gear M will also rotate clockwise.
+
+3. **Gear M to Gear P:**
+   - Gear M and Gear P are meshed (><), which means they rotate in opposite directions.
+   - Since Gear M rotates clockwise, Gear P will rotate counterclockwise.
+
+4. **Gear P to Gear Z:**
+   - Gear P and Gear Z are connected by a belt (==), which means they rotate in the same direction.
+   - Since Gear P rotates counterclockwise, Gear Z will also rotate counterclockwise.
+
+Therefore, if gear A rotates counterclockwise, gear Z will rotate counterclockwise.",
+ascii_mech_203,relation,True,25.80052876472473,same,"To determine the rotational direction of gears H and P relative to gear L, we need to trace the mechanical connections from L to H and P.
+
+1. **Gear L to Gear K:**
+   - Gear L is meshed with Gear K (indicated by '><').
+   - If L rotates counterclockwise, K will rotate clockwise.
+
+2. **Gear K to Gear M:**
+   - Gear K is meshed with Gear M (indicated by '><').
+   - If K rotates clockwise, M will rotate counterclockwise.
+
+3. **Gear M to Gear B:**
+   - Gear M is meshed with Gear B (indicated by '><').
+   - If M rotates counterclockwise, B will rotate clockwise.
+
+4. **Gear B to Gear H:**
+   - Gear B is meshed with Gear H (indicated by '><').
+   - If B rotates clockwise, H will rotate counterclockwise.
+
+5. **Gear M to Gear P:**
+   - Gear M is belt-connected to Gear P (indicated by '==').
+   - If M rotates counterclockwise, P will also rotate counterclockwise.
+
+**Conclusion:**
+- Gear H rotates counterclockwise.
+- Gear P rotates counterclockwise.
+- Therefore, gears H and P rotate in the 'same' direction.",
+ascii_mech_204,relation,True,30.946480989456177,same,"To determine the rotational direction of gears X and H when gear J rotates counterclockwise, we need to follow the chain of mechanical connections from J to both X and H.
+
+1. **Gear J to Gear S:**
+   - Gear J rotates counterclockwise.
+   - Gear J and Gear S are meshed (indicated by ""><""), which reverses the direction.
+   - Therefore, Gear S rotates clockwise.
+
+2. **Gear S to Gear H:**
+   - Gear S and Gear H are connected by a belt (indicated by ""==""), which maintains the same direction.
+   - Therefore, Gear H rotates clockwise.
+
+3. **Gear J to Gear B:**
+   - Gear J and Gear B are connected by a belt (indicated by ""==""), which maintains the same direction.
+   - Therefore, Gear B rotates counterclockwise.
+
+4. **Gear B to Gear A:**
+   - Gear B and Gear A are meshed (indicated by ""><""), which reverses the direction.
+   - Therefore, Gear A rotates clockwise.
+
+5. **Gear A to Gear X:**
+   - Gear A and Gear X are connected by a belt (indicated by ""==""), which maintains the same direction.
+   - Therefore, Gear X rotates clockwise.
+
+**Conclusion:**
+- Gear H rotates clockwise.
+- Gear X rotates clockwise.
+
+Since both gears X and H rotate in the same direction (clockwise), the answer is:
+
+**Your answer: same**",
+ascii_mech_205,direction,True,6.28515625,clockwise,"If gear A rotates counterclockwise, gear H will rotate clockwise.
+
+Explanation:
+- Gear A rotates counterclockwise.
+- Gear A is meshed with gear B (indicated by '><'), so gear B rotates clockwise.
+- Gear B is belt-connected to gear V (indicated by '=='), so gear V rotates clockwise.
+- Gear V is meshed with gear H (indicated by '><'), so gear H rotates clockwise.",
+ascii_mech_206,relation,False,11.339452981948853,opposite,"Gears T and C rotate in the 'same' direction. 
+
+Here's the reasoning:
+- Gear T is directly connected to gear C via a belt ('=='). This means that if gear T rotates counterclockwise, gear C will also rotate counterclockwise, as belt connections do not reverse the direction of rotation.",
+ascii_mech_207,direction,True,7.775666952133179,counterclockwise,"If gear W rotates clockwise, gear A will rotate counterclockwise.
+
+Explanation:
+- Gear W rotates clockwise.
+- Gear W is meshed with gear A (indicated by '><'), which means their rotations are in opposite directions.
+- Therefore, if gear W rotates clockwise, gear A must rotate counterclockwise.",
+ascii_mech_208,relation,True,29.879525661468506,same,"To determine the rotational directions of gears W and S when gear L rotates clockwise, we need to follow the chain of mechanical connections from L to W and S.
+
+1. **From L to P:**
+   - Gear L and gear P are meshed (><), so if L rotates clockwise, P will rotate counterclockwise.
+
+2. **From P to B:**
+   - Gear P and gear B are connected by a belt (==), so if P rotates counterclockwise, B will also rotate counterclockwise.
+
+3. **From B to E:**
+   - Gear B and gear E are connected by a belt (==), so if B rotates counterclockwise, E will also rotate counterclockwise.
+
+4. **From E to D:**
+   - Gear E and gear D are connected by a belt (==), so if E rotates counterclockwise, D will also rotate counterclockwise.
+
+5. **From D to W:**
+   - Gear D and gear W are meshed (><), so if D rotates counterclockwise, W will rotate clockwise.
+
+6. **From P to S:**
+   - Gear P and gear S are meshed (><), so if P rotates counterclockwise, S will rotate clockwise.
+
+Since both W and S rotate clockwise when L rotates clockwise, they rotate in the **same** direction.
+
+Your answer: **same**",
+ascii_mech_209,direction,True,6.050786733627319,clockwise,"If gear U rotates counterclockwise, gear W will rotate clockwise. Here is the reasoning:
+
+1. Gear U rotates counterclockwise.
+2. Gear U is meshed with gear L (><), so gear L rotates clockwise.
+3. Gear L is meshed with gear W (><), so gear W rotates clockwise.",
+ascii_mech_210,relation,True,26.755297660827637,same,"To determine the relationship between the rotation of gears Y and V, let's trace the chain of mechanical connections starting from gear V:
+
+1. Gear V rotates counterclockwise.
+2. Gear V is meshed with gear S (indicated by '><'), so gear S rotates clockwise.
+3. Gear S is connected to gear C via a belt (indicated by '=='), so gear C rotates in the same direction as gear S, which is clockwise.
+4. Gear C is meshed with gear Y (indicated by '><'), so gear Y rotates in the opposite direction to gear C, which is counterclockwise.
+
+Therefore, gears Y and V rotate in the same direction. 
+
+Your answer: same",
+ascii_mech_211,relation,True,31.67020297050476,same,"To determine the rotational direction of gears D and H when gear U rotates clockwise, we need to trace the mechanical connections step by step:
+
+1. **Gear U rotates clockwise.**
+2. Gear U is belt-connected to gear Z (indicated by '=='):
+   - Since they are belt-connected, gear Z also rotates **clockwise**.
+3. Gear Z is meshed with gear C (indicated by '><'):
+   - Since they are meshed, gear C rotates **counterclockwise**.
+4. Gear C is meshed with gear E (indicated by '><'):
+   - Since they are meshed, gear E rotates **clockwise**.
+5. Gear E is belt-connected to gear M (indicated by '=='):
+   - Since they are belt-connected, gear M also rotates **clockwise**.
+6. Gear M is meshed with gear H (indicated by '><'):
+   - Since they are meshed, gear H rotates **counterclockwise**.
+7. Gear D is meshed with gear K (indicated by '><'):
+   - Since they are meshed, if we determine the direction of gear K, we can find the direction of gear D.
+8. Gear K is belt-connected to gear U (indicated by '=='):
+   - Since they are belt-connected, gear K also rotates **clockwise**.
+9. Therefore, gear D, being meshed with gear K, rotates **counterclockwise**.
+
+**Conclusion:**
+- Gear U rotates **clockwise**.
+- Gear D rotates **counterclockwise**.
+- Gear H rotates **counterclockwise**.
+
+Thus, gears D and H rotate in the **same** direction (both counterclockwise).
+
+Your answer: **same**",
+ascii_mech_212,direction,True,12.316225051879883,clockwise,"If gear B rotates counterclockwise, then:
+
+1. Gear B (counterclockwise) meshes with gear U, so gear U rotates clockwise.
+2. Gear U (clockwise) meshes with gear Z, so gear Z rotates counterclockwise.
+3. Gear Z (counterclockwise) meshes with gear W, so gear W rotates clockwise.
+4. Gear W (clockwise) is connected to gear A through a belt, so gear A also rotates clockwise.
+5. Gear A (clockwise) meshes with gear Y, so gear Y rotates counterclockwise.
+6. Gear Y (counterclockwise) meshes with gear C, so gear C rotates clockwise.
+
+Therefore, if gear B rotates counterclockwise, gear C rotates clockwise.",
+ascii_mech_213,relation,False,17.202587842941284,opposite,"To determine the rotational direction of gears K and H relative to gear X, we need to trace the path of rotation from X to K and H, considering the effects of meshed gears and belt connections.
+
+1. **Gear X rotates clockwise.**
+2. **Gear X to Gear A:**
+   - Gear X and Gear A are meshed (><), so Gear A rotates counterclockwise.
+3. **Gear A to Gear L:**
+   - Gear A and Gear L are meshed (><), so Gear L rotates clockwise.
+4. **Gear L to Gear B:**
+   - Gear L and Gear B are meshed (><), so Gear B rotates counterclockwise.
+5. **Gear B to Gear K:**
+   - Gear B and Gear K are meshed (><), so Gear K rotates clockwise.
+
+6. **Gear X to Gear J:**
+   - Gear X and Gear J are meshed (><), so Gear J rotates counterclockwise.
+7. **Gear J to Gear H:**
+   - Gear J and Gear H are meshed (><), so Gear H rotates clockwise.
+
+**Conclusion:**
+- Gear K rotates clockwise.
+- Gear H rotates clockwise.
+
+Therefore, gears K and H rotate in the **same** direction.",
+ascii_mech_214,direction,True,11.645294189453125,clockwise,"To determine the direction of rotation of gear X when gear J rotates counterclockwise, we need to follow the chain of mechanical connections from J to X:
+
+1. **Gear J to Gear M:**
+   - Gear J and Gear M are meshed (indicated by '><').
+   - When J rotates counterclockwise, M will rotate clockwise.
+
+2. **Gear M to Gear X:**
+   - Gear M and Gear X are connected by a belt (indicated by '==').
+   - When M rotates clockwise, X will also rotate clockwise.
+
+Therefore, if gear J rotates counterclockwise, gear X will rotate clockwise.",
+ascii_mech_215,relation,False,13.678353309631348,same,"To determine the rotational direction of gears K and E when gear Z rotates clockwise, let's analyze the system step by step:
+
+1. **Gear Z rotates clockwise.**
+2. **Gear G (meshed with Z):** Since G is meshed with Z, it will rotate in the opposite direction. Thus, G rotates counterclockwise.
+3. **Gear E (belt-connected to G):** Since E is belt-connected to G, it will rotate in the same direction as G. Thus, E rotates counterclockwise.
+4. **Gear K (meshed with G):** Since K is meshed with G, it will rotate in the opposite direction. Thus, K rotates clockwise.
+
+Therefore, when gear Z rotates clockwise:
+- Gear E rotates counterclockwise.
+- Gear K rotates clockwise.
+
+Since E rotates counterclockwise and K rotates clockwise, gears K and E rotate in the **opposite** direction.",
+ascii_mech_216,relation,False,40.043766021728516,opposite,"To determine the rotational direction of gears T and X relative to each other, we need to trace the mechanical connections from gear R to both T and X, starting with the given rotation direction of R (counterclockwise).
+
+1. **Gear R to Gear W:**
+   - Gear R is meshed with gear W using the '><' symbol, which means their rotations are in opposite directions.
+   - Therefore, if R rotates counterclockwise, W rotates clockwise.
+
+2. **Gear W to Gear T:**
+   - Gear W is connected to gear T via a belt '==' symbol, which means their rotations are in the same direction.
+   - Therefore, if W rotates clockwise, T also rotates clockwise.
+
+3. **Gear R to Gear L:**
+   - Gear R is meshed with gear L using the '><' symbol, which means their rotations are in opposite directions.
+   - Therefore, if R rotates counterclockwise, L rotates clockwise.
+
+4. **Gear L to Gear X:**
+   - Gear L is connected to gear X via a belt '==' symbol, which means their rotations are in the same direction.
+   - Therefore, if L rotates clockwise, X also rotates clockwise.
+
+Since both gears T and X rotate clockwise, they rotate in the 'same' direction. 
+
+Your answer: **same**",
+ascii_mech_217,relation,False,25.332717180252075,opposite,"To determine the rotational direction of gears Z and F given that gear V rotates clockwise, we need to follow the chain of mechanical connections step by step.
+
+1. **Gear V to Gear F:**
+   - Gear V is meshed with Gear F (indicated by '><').
+   - When Gear V rotates clockwise, Gear F will rotate counterclockwise (opposite direction due to meshing).
+
+2. **Gear F to Gear T:**
+   - Gear F is meshed with Gear T (indicated by '><').
+   - Since Gear F is rotating counterclockwise, Gear T will rotate clockwise (opposite direction due to meshing).
+
+3. **Gear T to Gear S:**
+   - Gear T is connected to Gear S by a belt (indicated by '==').
+   - Since Gear T is rotating clockwise, Gear S will also rotate clockwise (same direction due to the belt).
+
+4. **Gear S to Gear Z:**
+   - Gear S is meshed with Gear Z (indicated by '><').
+   - Since Gear S is rotating clockwise, Gear Z will rotate counterclockwise (opposite direction due to meshing).
+
+Now, let's summarize the directions:
+- Gear V: Clockwise
+- Gear F: Counterclockwise
+- Gear T: Clockwise
+- Gear S: Clockwise
+- Gear Z: Counterclockwise
+
+Given that Gear V rotates clockwise:
+- Gear Z rotates counterclockwise.
+- Gear F rotates counterclockwise.
+
+Therefore, gears Z and F rotate in the **same** direction.",
+ascii_mech_218,direction,True,4.951517820358276,counterclockwise,"If gear V rotates clockwise, gear Z will rotate counterclockwise. This is because gear V meshes directly with gear Z (indicated by '><'), which means their rotations are in opposite directions. Since V rotates clockwise, Z must rotate counterclockwise.",
+ascii_mech_219,relation,False,11.398255586624146,opposite,"If gear A rotates counterclockwise, gears R and P will rotate in the 'same' direction. Here's the analysis:
+
+1. Gear A rotates counterclockwise.
+2. Gear A is connected to gear C via a belt ('=='), so gear C also rotates counterclockwise.
+3. Gear C is meshed with gear R ('><'), so gear R rotates clockwise.
+4. Gear R is connected to gear P via a belt ('=='), so gear P also rotates clockwise.
+
+Thus, gears R and P both rotate clockwise, which is the same direction relative to each other.",
+ascii_mech_220,direction,True,47.167301416397095,counterclockwise,"To determine the direction of rotation of gear P when gear X rotates clockwise, we need to trace the mechanical connections step by step:
+
+1. **Gear X to Gear C:**
+   - Gear X and Gear C are meshed (indicated by '><').
+   - Gear X rotates clockwise.
+   - Since they are meshed, Gear C will rotate counterclockwise.
+
+2. **Gear C to Gear A:**
+   - Gear C and Gear A are meshed (indicated by '><').
+   - Gear C rotates counterclockwise.
+   - Since they are meshed, Gear A will rotate clockwise.
+
+3. **Gear A to Gear P:**
+   - Gear A and Gear P are meshed (indicated by '><').
+   - Gear A rotates clockwise.
+   - Since they are meshed, Gear P will rotate counterclockwise.
+
+Therefore, if gear X rotates clockwise, gear P will rotate **counterclockwise**.",
+ascii_mech_221,relation,False,22.445801258087158,opposite,"If gear B rotates counterclockwise, gears D and R will rotate in the 'same' direction.
+
+Explanation:
+- Gear B rotates counterclockwise.
+- Gear B is meshed with gear G (indicated by '><'), so gear G rotates clockwise.
+- Gear G is meshed with gear X (indicated by '><'), so gear X rotates counterclockwise.
+- Gear X is meshed with gear C (indicated by '><'), so gear C rotates clockwise.
+- Gear C is meshed with gear Z (indicated by '><'), so gear Z rotates counterclockwise.
+- Gear Z is meshed with gear R (indicated by '><'), so gear R rotates clockwise.
+- Gear R is meshed with gear D (indicated by '><'), so gear D rotates counterclockwise.
+
+Thus, gears D and R both rotate counterclockwise, which means they rotate in the 'same' direction.",
+ascii_mech_222,relation,True,18.13902235031128,opposite,"To determine the relationship between the rotation of gears T and E, we need to trace the mechanical connections from E to T:
+
+1. Gear E rotates clockwise.
+2. Gear E is directly meshed with gear H ('><' symbol), so gear H rotates counterclockwise.
+3. Gear H is connected to gear V by a belt ('==' symbol), so gear V also rotates counterclockwise.
+4. Gear V is directly meshed with gear M ('><' symbol), so gear M rotates clockwise.
+5. Gear M is connected to gear K by a belt ('==' symbol), so gear K also rotates clockwise.
+6. Gear K is directly meshed with gear Z ('><' symbol), so gear Z rotates counterclockwise.
+7. Gear Z is directly meshed with gear X ('><' symbol), so gear X rotates clockwise.
+8. Gear X is directly meshed with gear T ('><' symbol), so gear T rotates counterclockwise.
+
+Therefore, if gear E rotates clockwise, gear T rotates counterclockwise. The answer is that gears T and E rotate in the 'opposite' direction.",
+ascii_mech_223,direction,True,4.971008062362671,counterclockwise,"If gear Y rotates clockwise, then:
+
+1. Gear Y is meshed with gear S, so gear S rotates counterclockwise.
+2. Gear S is connected to gear L via a belt (==), so gear L also rotates counterclockwise.
+
+Therefore, gear L rotates counterclockwise.",
+ascii_mech_224,direction,True,10.45753812789917,counterclockwise,"If gear Z rotates clockwise, then:
+
+1. Gear Z meshes with gear M (indicated by '><'), so gear M rotates counterclockwise.
+2. Gear M is belt-connected to gear U (indicated by '=='), so gear U also rotates counterclockwise.
+
+Therefore, gear U rotates counterclockwise.",
+ascii_mech_225,direction,True,4.712255001068115,counterclockwise,"If gear C rotates clockwise, then:
+
+- Gear W, which is meshed with gear C, will rotate counterclockwise.
+- Gear B, which is meshed with gear W, will rotate clockwise.
+- Gear K, which is meshed with gear B, will rotate counterclockwise.
+
+Therefore, gear K rotates counterclockwise.",
+ascii_mech_226,relation,False,1.9506092071533203,opposite,"If gear H rotates clockwise, gears B and T rotate in the 'same' direction.",
+ascii_mech_227,direction,True,34.98711609840393,clockwise,"To determine the direction of rotation of gear R when gear E rotates clockwise, we need to follow the chain of mechanical connections step by step.
+
+1. **Gear E to Gear F:**
+   - Gear E rotates clockwise.
+   - Gear E and Gear F are meshed (indicated by '><'), which reverses the direction.
+   - Therefore, Gear F rotates counterclockwise.
+
+2. **Gear F to Gear K:**
+   - Gear F rotates counterclockwise.
+   - Gear F and Gear K are meshed (indicated by '><'), which reverses the direction.
+   - Therefore, Gear K rotates clockwise.
+
+3. **Gear K to Gear M:**
+   - Gear K rotates clockwise.
+   - Gear K and Gear M are meshed (indicated by '><'), which reverses the direction.
+   - Therefore, Gear M rotates counterclockwise.
+
+4. **Gear M to Gear R:**
+   - Gear M rotates counterclockwise.
+   - Gear M and Gear R are not directly connected, but we can infer the connection through the other gears.
+   - Gear C and Gear Z are meshed (indicated by '><'), which reverses the direction.
+   - Gear C and Gear R are belt connected (indicated by '=='), which maintains the same direction.
+
+5. **Gear C to Gear Z:**
+   - Gear C and Gear Z are meshed (indicated by '><'), which reverses the direction.
+   - Since Gear M rotates counterclockwise, Gear K (which is meshed with Gear M) rotates clockwise.
+   - Gear Z, being meshed with Gear K, rotates counterclockwise.
+   - Gear C, being meshed with Gear Z, rotates clockwise.
+
+6. **Gear C to Gear R:**
+   - Gear C rotates clockwise.
+   - Gear C and Gear R are belt connected (indicated by '=='), which maintains the same direction.
+   - Therefore, Gear R rotates clockwise.
+
+Thus, if gear E rotates clockwise, gear R rotates **clockwise**.",
+ascii_mech_228,relation,True,12.826869010925293,same,"To determine the rotational direction of gears Y and E when gear D rotates counterclockwise, follow the chain of mechanical connections:
+
+1. **Gear D (counterclockwise)**
+   - D is meshed with Y (indicated by '><'), so Y rotates **clockwise**.
+
+2. **Gear Y (clockwise)**
+   - Y is connected to E via a belt (indicated by '=='), so E rotates in the **same direction** as Y, which is **clockwise**.
+
+Therefore, when gear D rotates counterclockwise, gears Y and E both rotate **clockwise**. Thus, gears Y and E rotate in the **same** direction.",
+ascii_mech_229,direction,False,8.93037724494934,clockwise,"If gear S rotates clockwise, gear D will rotate counterclockwise. This is because gear S is meshed with gear H, which reverses the direction, making gear H rotate counterclockwise. Gear H is then meshed with gear D, which again reverses the direction, resulting in gear D rotating counterclockwise.",
+ascii_mech_230,direction,True,4.5461437702178955,clockwise,"If gear G rotates counterclockwise, gear H will rotate clockwise. This is because gear G is meshed with gear H (indicated by '><'), which means their rotations are in opposite directions. Since G is rotating counterclockwise, H must rotate clockwise.",
+ascii_mech_231,direction,True,11.957824230194092,clockwise,"To determine the direction of rotation of gear V, we need to follow the chain of mechanical connections starting from gear H, which is rotating counterclockwise.
+
+1. Gear H rotates counterclockwise.
+2. Gear H is meshed with gear L (indicated by '><'), so gear L rotates clockwise.
+3. Gear L is meshed with gear S (indicated by '><'), so gear S rotates counterclockwise.
+4. Gear S is meshed with gear V (indicated by '><'), so gear V rotates clockwise.
+
+Therefore, gear V rotates clockwise.",
+ascii_mech_232,relation,True,20.17705488204956,same,"To determine the rotational direction of gears R and Z when gear V rotates clockwise, we need to trace the mechanical connections step by step:
+
+1. **Gear V rotates clockwise.**
+2. **From V to R:**
+   - Gear V is meshed with gear R (indicated by '><').
+   - When two gears are meshed, their rotational directions are opposite.
+   - Therefore, gear R rotates counterclockwise.
+
+3. **From V to Z:**
+   - Gear V is meshed with gear S (indicated by '><').
+   - Gear S is meshed with gear M (indicated by '><').
+   - Gear M is meshed with gear Z (indicated by '><').
+   - Each meshed connection reverses the direction of rotation.
+   - Therefore, the sequence of reversals is:
+     - V (clockwise) -> S (counterclockwise) -> M (clockwise) -> Z (counterclockwise).
+
+4. **Conclusion:**
+   - Gear R rotates counterclockwise.
+   - Gear Z rotates counterclockwise.
+   - Both gears R and Z rotate in the same direction (counterclockwise).
+
+Your answer: **same**.",
+ascii_mech_233,direction,True,3.384462833404541,counterclockwise,"If gear D rotates clockwise, gear B will rotate counterclockwise. This is because gear D is meshed with gear B (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_234,direction,False,10.285095691680908,counterclockwise,"If gear Z rotates counterclockwise, gear A will rotate clockwise. Here’s the reasoning:
+
+1. Gear Z rotates counterclockwise.
+2. Gear Z meshes with gear U (indicated by '><'), so gear U rotates clockwise.
+3. Gear U is belt-connected to gear H (indicated by '=='), so gear H also rotates clockwise.
+4. Gear H is belt-connected to gear F (indicated by '=='), so gear F also rotates clockwise.
+5. Gear F meshes with gear A (indicated by '><'), so gear A rotates in the opposite direction of gear F, which is clockwise.
+
+Therefore, gear A rotates clockwise.",
+ascii_mech_235,direction,True,55.050058126449585,clockwise,"If gear F rotates clockwise, gear M will rotate clockwise as well.
+
+Explanation:
+1. Gear F rotates clockwise.
+2. Gear F is meshed with gear B (indicated by '><'), so gear B rotates counterclockwise.
+3. Gear B is belt-connected to gear R (indicated by '=='), so gear R rotates counterclockwise (same as B).
+4. Gear R is belt-connected to gear V (indicated by '=='), so gear V rotates counterclockwise (same as R).
+5. Gear V is belt-connected to gear Z (indicated by '=='), so gear Z rotates counterclockwise (same as V).
+6. Gear Z is meshed with gear M (indicated by '><'), so gear M rotates clockwise (opposite of Z).
+
+Thus, gear M rotates clockwise.",
+ascii_mech_236,direction,False,7.850494384765625,counterclockwise,"If gear W rotates clockwise, gear M rotates clockwise.
+
+Explanation:
+1. Gear W rotates clockwise.
+2. Gear W is meshed (><) with gear L, so gear L rotates counterclockwise.
+3. Gear L is belt-connected (==) to gear H, so gear H rotates counterclockwise.
+4. Gear H is meshed (><) with gear M, so gear M rotates clockwise.",
+ascii_mech_237,direction,False,37.31391668319702,counterclockwise,"To determine the direction of rotation for gear D when gear Z rotates clockwise, we need to follow the chain of mechanical connections from Z to D. Here is the step-by-step analysis:
+
+1. **Gear Z to Gear P:**
+   - Gear Z rotates clockwise.
+   - Gear Z and Gear P are connected by a vertical shaft (indicated by the vertical alignment and the *v* and *^* symbols).
+   - Since they are on the same shaft, Gear P rotates in the same direction as Gear Z.
+   - **Gear P rotates clockwise.**
+
+2. **Gear P to Gear K:**
+   - Gear P and Gear K are connected by a vertical shaft (indicated by the vertical alignment and the *v* and *^* symbols).
+   - Since they are on the same shaft, Gear K rotates in the same direction as Gear P.
+   - **Gear K rotates clockwise.**
+
+3. **Gear K to Gear T:**
+   - Gear K and Gear T are connected by a vertical shaft (indicated by the vertical alignment and the *v* and *^* symbols).
+   - Since they are on the same shaft, Gear T rotates in the same direction as Gear K.
+   - **Gear T rotates clockwise.**
+
+4. **Gear T to Gear F:**
+   - Gear T and Gear F are meshed (indicated by the '><' symbol).
+   - Meshed gears reverse the direction of rotation.
+   - Since Gear T rotates clockwise, Gear F rotates counterclockwise.
+   - **Gear F rotates counterclockwise.**
+
+5. **Gear F to Gear D:**
+   - Gear F and Gear D are meshed (indicated by the '><' symbol).
+   - Meshed gears reverse the direction of rotation.
+   - Since Gear F rotates counterclockwise, Gear D rotates clockwise.
+   - **Gear D rotates clockwise.**
+
+Therefore, if gear Z rotates clockwise, gear D also rotates clockwise.",
+ascii_mech_238,direction,False,9.439126253128052,clockwise,"If gear R rotates clockwise, gear J will rotate counterclockwise.
+
+Here's the reasoning:
+1. Gear R rotates clockwise.
+2. Gear R meshes with gear H (indicated by '><'), so gear H rotates counterclockwise.
+3. Gear H meshes with gear G (indicated by '><'), so gear G rotates clockwise.
+4. Gear G meshes with gear J (indicated by '><'), so gear J rotates counterclockwise.
+
+Thus, gear J rotates counterclockwise.",
+ascii_mech_239,direction,True,34.083802223205566,clockwise,"To determine the direction of rotation of gear W when gear J rotates clockwise, we need to trace the mechanical connections through the system. Here's the step-by-step analysis:
+
+1. **Gear J rotates clockwise.**
+2. **Gear J is meshed with gear P (indicated by '><').** Since they are meshed, gear P will rotate counterclockwise.
+3. **Gear P is meshed with gear U (indicated by '><').** Since they are meshed, gear U will rotate clockwise.
+4. **Gear U is meshed with gear E (indicated by '><').** Since they are meshed, gear E will rotate counterclockwise.
+5. **Gear E is meshed with gear B (indicated by '><').** Since they are meshed, gear B will rotate clockwise.
+6. **Gear B is meshed with gear R (indicated by '><').** Since they are meshed, gear R will rotate counterclockwise.
+7. **Gear R is meshed with gear W (indicated by '><').** Since they are meshed, gear W will rotate clockwise.
+
+Therefore, if gear J rotates clockwise, gear W will rotate **clockwise**.",
+ascii_mech_240,relation,True,17.049528121948242,same,"To determine the rotational direction of gears K and P when gear R rotates clockwise, let's analyze the gear system step by step:
+
+1. **Gear R Rotates Clockwise:**
+   - Gear R is meshed with gear P (indicated by '><').
+   - When R rotates clockwise, P will rotate counterclockwise (opposite direction).
+
+2. **Gear P Rotates Counterclockwise:**
+   - Gear P is meshed with gear M (indicated by '><').
+   - When P rotates counterclockwise, M will rotate clockwise (opposite direction).
+
+3. **Gear M Rotates Clockwise:**
+   - Gear M is meshed with gear K (indicated by '><').
+   - When M rotates clockwise, K will rotate counterclockwise (opposite direction).
+
+So, when gear R rotates clockwise:
+- Gear P rotates counterclockwise.
+- Gear K rotates counterclockwise.
+
+Therefore, gears K and P rotate in the **same** direction.",
+ascii_mech_241,direction,True,6.187978982925415,clockwise,"If gear R rotates counterclockwise, then:
+
+1. Gear A, which is meshed with gear R, will rotate clockwise.
+2. Gear J, which is meshed with gear A, will rotate counterclockwise.
+3. Gear T, which is meshed with gear J, will rotate clockwise.
+
+Therefore, gear T rotates clockwise.",
+ascii_mech_242,direction,True,10.210870265960693,counterclockwise,"If gear L rotates clockwise, gear B will rotate counterclockwise.
+
+Explanation:
+- Gear L is meshed with gear K (indicated by ""><""), so if L rotates clockwise, K will rotate counterclockwise.
+- Gear K is meshed with gear B (indicated by ""><""), so if K rotates counterclockwise, B will rotate clockwise.
+- However, there is a direct mesh (""><"") between B and the gear above it, which is part of the same assembly as L, thus the correct interpretation is that B, being directly meshed with L through K, will rotate in the opposite direction of L.
+- Therefore, if L rotates clockwise, B rotates counterclockwise.",
+ascii_mech_243,direction,True,4.306701898574829,counterclockwise,"If gear U rotates clockwise, gear X will rotate counterclockwise. This is because gear U is directly meshed with gear X (indicated by '><'), which reverses the direction of rotation.",
+ascii_mech_244,relation,False,27.26964282989502,same,"To determine the rotational direction of gears V and A when gear Z rotates clockwise, we need to follow the chain of mechanical connections through the meshed gears and belt connections.
+
+1. **Gear Z to Gear P:**
+   - Gear Z and Gear P are meshed (indicated by '><'), so if Gear Z rotates clockwise, Gear P will rotate counterclockwise.
+
+2. **Gear P to Gear C:**
+   - Gear P and Gear C are meshed (indicated by '><'), so if Gear P rotates counterclockwise, Gear C will rotate clockwise.
+
+3. **Gear C to Gear D:**
+   - Gear C and Gear D are meshed (indicated by '><'), so if Gear C rotates clockwise, Gear D will rotate counterclockwise.
+
+4. **Gear C to Gear S:**
+   - Gear C and Gear S are meshed (indicated by '><'), so if Gear C rotates clockwise, Gear S will rotate counterclockwise.
+
+5. **Gear S to Gear A:**
+   - Gear S and Gear A are meshed (indicated by '><'), so if Gear S rotates counterclockwise, Gear A will rotate clockwise.
+
+6. **Gear C to Gear V:**
+   - Gear C and Gear V are meshed (indicated by '><'), so if Gear C rotates clockwise, Gear V will rotate counterclockwise.
+
+From the above analysis:
+- Gear Z rotates clockwise.
+- Gear A rotates clockwise.
+- Gear V rotates counterclockwise.
+
+Therefore, gears V and A rotate in the **opposite** direction.",
+ascii_mech_245,relation,False,13.216654062271118,opposite,"If gear E rotates counterclockwise, then:
+
+1. Gear C, which is meshed with gear E (indicated by '><'), will rotate clockwise.
+2. Gear C is belt-connected to gear L (indicated by '=='), so gear L will also rotate clockwise.
+3. Gear L is belt-connected to gear B (indicated by '=='), so gear B will also rotate clockwise.
+
+Therefore, gears L and B rotate in the 'same' direction.",
+ascii_mech_246,relation,False,3.6891698837280273,opposite,"If gear T rotates clockwise, gear P rotates in the 'same' direction. This is because gear T is connected to gear P through a belt (indicated by '=='), which means they will rotate in the same direction.",
+ascii_mech_247,relation,True,28.07877206802368,opposite,"To determine the rotational direction of gears K and B when gear H rotates clockwise, let's analyze the system step by step:
+
+1. **Gear H rotates clockwise.**
+2. **Gear H is meshed with gear P (indicated by '><'):**
+   - Since they are meshed, gear P will rotate counterclockwise.
+3. **Gear P is meshed with gear D (indicated by '><'):**
+   - Since they are meshed, gear D will rotate clockwise.
+4. **Gear D is meshed with gear G (indicated by '><'):**
+   - Since they are meshed, gear G will rotate counterclockwise.
+5. **Gear G is meshed with gear K (indicated by '><'):**
+   - Since they are meshed, gear K will rotate clockwise.
+
+Now, let's consider gear B:
+6. **Gear H is meshed with gear B (indicated by '><'):**
+   - Since they are meshed, gear B will rotate counterclockwise.
+
+**Conclusion:**
+- Gear K rotates clockwise.
+- Gear B rotates counterclockwise.
+
+Therefore, gears K and B rotate in the **opposite** direction.",
+ascii_mech_248,relation,False,22.005738019943237,same,"To determine the rotational direction of gears P and B, we need to trace the mechanical connections starting from gear B:
+
+1. **Gear B** rotates clockwise.
+2. Gear B is meshed (><) with gear G, so gear G rotates counterclockwise.
+3. Gear G is meshed (><) with gear F, so gear F rotates clockwise.
+4. Gear F is meshed (><) with gear L, so gear L rotates counterclockwise.
+5. Gear L is meshed (><) with gear U, so gear U rotates clockwise.
+6. Gear U is meshed (><) with gear K, so gear K rotates counterclockwise.
+7. Gear K is meshed (><) with gear A, so gear A rotates clockwise.
+8. Gear A is meshed (><) with gear P, so gear P rotates counterclockwise.
+
+Since gear B rotates clockwise and gear P rotates counterclockwise, gears P and B rotate in the **opposite** direction.",
+ascii_mech_249,relation,True,17.258845329284668,same,"To determine the relationship between the rotations of gears C and W when gear M rotates clockwise, we need to trace the mechanical connections step by step:
+
+1. **Gear M to Gear F:**
+   - Gear M is meshed with gear F using the '><' symbol.
+   - Since M rotates clockwise, F will rotate counterclockwise (opposite direction).
+
+2. **Gear F to Gear C:**
+   - Gear F is connected to gear C via a belt ('==').
+   - Since F rotates counterclockwise, C will also rotate counterclockwise (same direction).
+
+3. **Gear M to Gear W:**
+   - Gear M is meshed with gear W using the '><' symbol.
+   - Since M rotates clockwise, W will rotate counterclockwise (opposite direction).
+
+From the above analysis:
+- Gear C rotates counterclockwise.
+- Gear W rotates counterclockwise.
+
+Therefore, gears C and W rotate in the **same** direction.",
+ascii_mech_250,direction,True,30.164560794830322,counterclockwise,"To determine the direction of rotation of gear P, we need to trace the mechanical connections from gear T to gear P, considering the effect of each connection type:
+
+1. **Gear T to Gear V:**
+   - Gear T is meshed with gear V (indicated by ""><"").
+   - Since T rotates clockwise, V will rotate counterclockwise (opposite direction).
+
+2. **Gear V to Gear S:**
+   - Gear V is meshed with gear S (indicated by ""><"").
+   - Since V rotates counterclockwise, S will rotate clockwise (opposite direction).
+
+3. **Gear S to Gear D:**
+   - Gear S is meshed with gear D (indicated by ""><"").
+   - Since S rotates clockwise, D will rotate counterclockwise (opposite direction).
+
+4. **Gear D to Gear M:**
+   - Gear D is meshed with gear M (indicated by ""><"").
+   - Since D rotates counterclockwise, M will rotate clockwise (opposite direction).
+
+5. **Gear M to Gear Z:**
+   - Gear M is meshed with gear Z (indicated by ""><"").
+   - Since M rotates clockwise, Z will rotate counterclockwise (opposite direction).
+
+6. **Gear Z to Gear L:**
+   - Gear Z is meshed with gear L (indicated by ""><"").
+   - Since Z rotates counterclockwise, L will rotate clockwise (opposite direction).
+
+7. **Gear L to Gear P:**
+   - Gear L is meshed with gear P (indicated by ""><"").
+   - Since L rotates clockwise, P will rotate counterclockwise (opposite direction).
+
+Therefore, if gear T rotates clockwise, gear P will rotate **counterclockwise**.",
+ascii_mech_251,relation,True,14.084305763244629,same,"To determine the relationship between the rotations of gears Y and V, we need to trace the mechanical connections step by step, starting from gear V.
+
+1. **Gear V** rotates clockwise.
+2. Gear V is meshed with gear G (indicated by '><'). When V rotates clockwise, G will rotate counterclockwise.
+3. Gear G is meshed with gear P (indicated by '><'). When G rotates counterclockwise, P will rotate clockwise.
+4. Gear P is meshed with gear L (indicated by '><'). When P rotates clockwise, L will rotate counterclockwise.
+5. Gear L is meshed with gear Y (indicated by '><'). When L rotates counterclockwise, Y will rotate clockwise.
+
+Thus, gear Y rotates in the same direction as gear V.
+
+Your answer: **same**",
+ascii_mech_252,relation,True,7.433679819107056,opposite,"If gear W rotates counterclockwise, gear Y will rotate in the opposite direction (clockwise) because it is directly meshed with gear W. Gear B will also rotate in the opposite direction (clockwise) because it is meshed with gear T, which is meshed with gear W. Therefore, gears Y and B rotate in the same direction relative to each other, but in the opposite direction relative to gear W.",
+ascii_mech_253,relation,True,42.42832398414612,opposite,"To determine the rotational direction of gears J and E relative to gear S, we need to trace the mechanical connections from S to J and E, considering the effects of meshed gears and belt connections.
+
+1. **Gear S to Gear A:**
+   - Gear S is connected to gear A via a meshed gear (><). This reverses the direction.
+   - If S rotates counterclockwise, A rotates clockwise.
+
+2. **Gear A to Gear B:**
+   - Gear A is connected to gear B via a belt (==). This maintains the same direction.
+   - If A rotates clockwise, B rotates clockwise.
+
+3. **Gear B to Gear Y:**
+   - Gear B is connected to gear Y via a meshed gear (><). This reverses the direction.
+   - If B rotates clockwise, Y rotates counterclockwise.
+
+4. **Gear Y to Gear J:**
+   - Gear Y is connected to gear J via a belt (==). This maintains the same direction.
+   - If Y rotates counterclockwise, J rotates counterclockwise.
+
+5. **Gear Y to Gear T:**
+   - Gear Y is connected to gear T via a belt (==). This maintains the same direction.
+   - If Y rotates counterclockwise, T rotates counterclockwise.
+
+6. **Gear T to Gear E:**
+   - Gear T is connected to gear E via a meshed gear (><). This reverses the direction.
+   - If T rotates counterclockwise, E rotates clockwise.
+
+**Conclusion:**
+- Gear J rotates counterclockwise.
+- Gear E rotates clockwise.
+
+Therefore, gears J and E rotate in the **opposite** direction.",
+ascii_mech_254,direction,True,11.017337560653687,counterclockwise,"If gear Z rotates clockwise, gear U will rotate counterclockwise. This is because gear Z is directly meshed with gear U (indicated by '><'), which reverses the direction of rotation. Therefore, if Z rotates clockwise, U must rotate in the opposite direction, which is counterclockwise.",
+ascii_mech_255,direction,True,5.508941650390625,clockwise,"If gear J rotates counterclockwise, gear U will rotate clockwise. 
+
+Here's the reasoning:
+- Gear J rotates counterclockwise.
+- Gear J is meshed with gear F (indicated by '><'), so gear F rotates clockwise.
+- Gear F is belt-connected to gear U (indicated by '=='), so gear U also rotates clockwise.",
+ascii_mech_256,relation,False,37.969801902770996,opposite,"To determine the rotational direction of gears Z and T in relation to gear S, we need to follow the chain of mechanical connections from S to Z and T.
+
+1. **Gear S to Gear V:**
+   - Gear S is meshed with gear V (indicated by ""><"").
+   - If S rotates counterclockwise, V will rotate clockwise.
+
+2. **Gear V to Gear W:**
+   - Gear V is connected to gear W by a belt (indicated by ""=="").
+   - Since V rotates clockwise, W will also rotate clockwise.
+
+3. **Gear W to Gear K:**
+   - Gear W is meshed with gear K (indicated by ""><"").
+   - Since W rotates clockwise, K will rotate counterclockwise.
+
+4. **Gear K to Gear Z:**
+   - Gear K is connected to gear Z by a belt (indicated by ""=="").
+   - Since K rotates counterclockwise, Z will also rotate counterclockwise.
+
+5. **Gear S to Gear T:**
+   - Gear S is connected to gear T by a belt (indicated by ""=="").
+   - Since S rotates counterclockwise, T will also rotate counterclockwise.
+
+**Conclusion:**
+- Gear S rotates counterclockwise.
+- Gear Z rotates counterclockwise.
+- Gear T rotates counterclockwise.
+
+Therefore, gears Z and T rotate in the **same** direction.",
+ascii_mech_257,relation,True,30.450931310653687,same,"To determine the relationship between the rotation of gears S and E when gear F rotates clockwise, we need to trace the mechanical connections from F to S and E.
+
+1. **Gear F to Gear A:**
+   - Gear F is meshed with gear A (indicated by '><').
+   - Since they are meshed, gear A will rotate in the opposite direction to gear F.
+   - Therefore, if gear F rotates clockwise, gear A rotates counterclockwise.
+
+2. **Gear A to Gear R:**
+   - Gear A is meshed with gear R (indicated by '><').
+   - Since they are meshed, gear R will rotate in the opposite direction to gear A.
+   - Therefore, if gear A rotates counterclockwise, gear R rotates clockwise.
+
+3. **Gear R to Gear C:**
+   - Gear R is meshed with gear C (indicated by '><').
+   - Since they are meshed, gear C will rotate in the opposite direction to gear R.
+   - Therefore, if gear R rotates clockwise, gear C rotates counterclockwise.
+
+4. **Gear C to Gear S:**
+   - Gear C is meshed with gear S (indicated by '><').
+   - Since they are meshed, gear S will rotate in the opposite direction to gear C.
+   - Therefore, if gear C rotates counterclockwise, gear S rotates clockwise.
+
+5. **Gear F to Gear E:**
+   - Gear F is connected to gear E via a belt (indicated by '==').
+   - Since they are connected by a belt, gear E will rotate in the same direction as gear F.
+   - Therefore, if gear F rotates clockwise, gear E also rotates clockwise.
+
+**Conclusion:**
+- Gear S rotates clockwise.
+- Gear E rotates clockwise.
+
+Thus, gears S and E rotate in the **same** direction.",
+ascii_mech_258,relation,False,25.896169424057007,same,"To determine the direction of rotation for gears P and R when gear E rotates clockwise, we need to follow the chain of mechanical connections step-by-step:
+
+1. **Gear E (Clockwise) to Gear W:**
+   - Gear E and Gear W are meshed (indicated by '><').
+   - Meshed gears reverse direction.
+   - Therefore, Gear W rotates **counterclockwise**.
+
+2. **Gear W to Gear B:**
+   - Gear W and Gear B are connected by a belt (indicated by '==').
+   - Belt connections maintain the same direction.
+   - Therefore, Gear B rotates **counterclockwise**.
+
+3. **Gear B to Gear G:**
+   - Gear B and Gear G are connected by a belt (indicated by '==').
+   - Belt connections maintain the same direction.
+   - Therefore, Gear G rotates **counterclockwise**.
+
+4. **Gear G to Gear X:**
+   - Gear G and Gear X are meshed (indicated by '><').
+   - Meshed gears reverse direction.
+   - Therefore, Gear X rotates **clockwise**.
+
+5. **Gear X to Gear V:**
+   - Gear X and Gear V are connected by a belt (indicated by '==').
+   - Belt connections maintain the same direction.
+   - Therefore, Gear V rotates **clockwise**.
+
+6. **Gear V to Gear P:**
+   - Gear V and Gear P are meshed (indicated by '><').
+   - Meshed gears reverse direction.
+   - Therefore, Gear P rotates **counterclockwise**.
+
+7. **Gear E to Gear R:**
+   - Gear E and Gear R are connected by a belt (indicated by '==').
+   - Belt connections maintain the same direction.
+   - Therefore, Gear R rotates **clockwise**.
+
+**Conclusion:**
+- Gear P rotates **counterclockwise**.
+- Gear R rotates **clockwise**.
+
+Thus, gears P and R rotate in the **opposite** direction.",
+ascii_mech_259,direction,False,9.714516162872314,clockwise,"Given that gear F rotates counterclockwise, we can trace the mechanical connections to determine the direction of rotation for gear G:
+
+1. Gear F (counterclockwise) is meshed with gear T (><), so gear T rotates clockwise.
+2. Gear T (clockwise) is connected to gear A (==), so gear A also rotates clockwise.
+3. Gear A (clockwise) is meshed with gear G (><), so gear G rotates counterclockwise.
+
+Therefore, if gear F rotates counterclockwise, gear G also rotates counterclockwise.",
+ascii_mech_260,direction,True,6.548248529434204,counterclockwise,"If gear E rotates clockwise, gear D will rotate counterclockwise. This is because gears D and E are meshed (indicated by '><'), and when two gears are meshed, they rotate in opposite directions. Since E is rotating clockwise, D must rotate in the opposite direction, which is counterclockwise.",
+ascii_mech_261,relation,False,15.771436214447021,opposite,"If gear T rotates counterclockwise, gears S and Y will rotate in the 'same' direction. 
+
+Here's the reasoning:
+- Gear T is meshed with gear A (indicated by '><'), so if T rotates counterclockwise, A will rotate clockwise.
+- Gear A is meshed with gear Y (indicated by '><'), so if A rotates clockwise, Y will rotate counterclockwise.
+- Gear Y is meshed with gear S (indicated by '><'), so if Y rotates counterclockwise, S will rotate clockwise.
+- However, since the question asks about the relationship between S and Y, and we see that Y and S are directly meshed, they will always rotate in opposite directions to each other. But the question is asking for the direction of rotation relative to T. Since T is counterclockwise, and the sequence of meshing (T to A to Y to S) results in S and Y both rotating in the same direction (counterclockwise) relative to the initial direction of T, the answer is that S and Y rotate in the 'same' direction.",
+ascii_mech_262,direction,False,7.909581184387207,clockwise,"If gear Y rotates clockwise, gear F will rotate counterclockwise. Here's the reasoning:
+
+1. Gear Y rotates clockwise.
+2. Gear Y meshes with gear M (indicated by '><'), so gear M will rotate counterclockwise.
+3. Gear M meshes with gear F (indicated by '><'), so gear F will rotate clockwise's opposite, which is counterclockwise.
+
+Thus, gear F rotates counterclockwise.",
+ascii_mech_263,direction,True,6.591017484664917,clockwise,"If gear G rotates counterclockwise, gear F will rotate clockwise. This is because gear G and gear F are connected through a series of meshed gears (D, K, J, A, and L) which each reverse the direction of rotation. Since there are an odd number of reversals between F and G, the final direction of F will be opposite to that of G.",
+ascii_mech_264,relation,True,5.31039023399353,same,"If gear V rotates clockwise, gear D will rotate in the opposite direction (counterclockwise) because they are meshed with the '><' symbol. Gear S, which is also meshed to gear V with the '><' symbol, will also rotate in the opposite direction (counterclockwise). Therefore, gears D and S rotate in the 'same' direction relative to each other.",
+ascii_mech_265,relation,True,20.15863299369812,same,"To determine the relationship between the rotations of gears X and Z, we need to trace the mechanical connections from Z to X, considering the effect of each connection on the direction of rotation.
+
+1. **Gear Z to Gear R:**
+   - Gear Z and Gear R are meshed (indicated by '><').
+   - If Gear Z rotates counterclockwise, Gear R will rotate clockwise.
+
+2. **Gear R to Gear B:**
+   - Gear R and Gear B are meshed (indicated by '><').
+   - If Gear R rotates clockwise, Gear B will rotate counterclockwise.
+
+3. **Gear B to Gear H:**
+   - Gear B and Gear H are meshed (indicated by '><').
+   - If Gear B rotates counterclockwise, Gear H will rotate clockwise.
+
+4. **Gear H to Gear X:**
+   - Gear H and Gear X are meshed (indicated by '><').
+   - If Gear H rotates clockwise, Gear X will rotate counterclockwise.
+
+Since Gear Z rotates counterclockwise and Gear X also rotates counterclockwise, gears X and Z rotate in the **same** direction.",
+ascii_mech_266,relation,False,25.77373766899109,opposite,"To determine the rotational relationship between gears D and V when gear L rotates counterclockwise, we need to trace the mechanical connections step by step:
+
+1. **Gear L Rotates Counterclockwise:**
+   - Gear L is meshed with gear Z (indicated by '><'), so gear Z rotates clockwise.
+
+2. **Gear Z Rotates Clockwise:**
+   - Gear Z is connected to gear A via a belt (indicated by '=='), so gear A rotates clockwise.
+
+3. **Gear A Rotates Clockwise:**
+   - Gear A is meshed with gear V (indicated by '><'), so gear V rotates counterclockwise.
+
+4. **Gear V Rotates Counterclockwise:**
+   - Gear V is connected to gear D via a belt (indicated by '=='), so gear D rotates counterclockwise.
+
+Therefore, if gear L rotates counterclockwise, gears D and V both rotate counterclockwise. Thus, gears D and V rotate in the **same** direction.",
+ascii_mech_267,direction,False,19.418155670166016,counterclockwise,"To determine the direction of rotation for gear Z when gear W rotates counterclockwise, we need to trace the mechanical connections through the system.
+
+1. **Gear W** rotates counterclockwise.
+2. Gear W is meshed with gear K (indicated by '><'), so gear K will rotate in the opposite direction, which is clockwise.
+3. Gear K is meshed with gear H (indicated by '><'), so gear H will rotate in the opposite direction to gear K, which is counterclockwise.
+4. Gear H is meshed with gear Z (indicated by '><'), so gear Z will rotate in the opposite direction to gear H, which is clockwise.
+
+Therefore, if gear W rotates counterclockwise, gear Z will rotate clockwise.",
+ascii_mech_268,direction,True,14.299700736999512,clockwise,"To determine the direction of rotation for gear K, we need to trace the chain of mechanical connections from gear Y to gear K, considering the effects of meshed gears and belt connections.
+
+1. **Gear Y rotates clockwise.**
+2. Gear Y is meshed with gear X (indicated by 'v/^'), so gear X rotates counterclockwise.
+3. Gear X is meshed with gear W (indicated by 'v/^'), so gear W rotates clockwise.
+4. Gear W is belt-connected to gear K (indicated by '=='), so gear K rotates in the same direction as gear W, which is clockwise.
+
+Therefore, if gear Y rotates clockwise, gear K rotates **clockwise**.",
+ascii_mech_269,relation,False,26.09803318977356,opposite,"To determine the rotational direction of gears R and Z relative to gear U, we need to follow the chain of mechanical connections from U to R and Z.
+
+1. **Gear U to Gear K:**
+   - Gear U and gear K are meshed (indicated by '><').
+   - If gear U rotates counterclockwise, gear K will rotate clockwise.
+
+2. **Gear K to Gear D:**
+   - Gear K and gear D are meshed (indicated by '><').
+   - If gear K rotates clockwise, gear D will rotate counterclockwise.
+
+3. **Gear D to Gear R:**
+   - Gear D and gear R are aligned vertically, and there is no indication of a belt or meshing between them. However, since they are directly connected (as per the vertical alignment), we can assume a direct mechanical connection.
+   - If gear D rotates counterclockwise, gear R will also rotate counterclockwise.
+
+4. **Gear R to Gear Z:**
+   - Gear R and gear Z are aligned vertically, and there is no indication of a belt or meshing between them. However, since they are directly connected (as per the vertical alignment), we can assume a direct mechanical connection.
+   - If gear R rotates counterclockwise, gear Z will also rotate counterclockwise.
+
+Therefore, if gear U rotates counterclockwise, gears R and Z will both rotate counterclockwise. Thus, gears R and Z rotate in the **same** direction as each other.
+
+Your answer: **same**",
+ascii_mech_270,relation,False,7.095471143722534,same,"If gear B rotates counterclockwise, then gear Z rotates in the opposite direction.
+
+Here's the step-by-step analysis:
+1. Gear B rotates counterclockwise.
+2. Gear B meshes with gear F (indicated by '><'), so gear F rotates clockwise.
+3. Gear F is connected to gear Z via a direct mesh (indicated by '><'), so gear Z rotates counterclockwise.
+4. Therefore, gear Z rotates in the opposite direction to gear B.",
+ascii_mech_271,direction,True,11.587380647659302,clockwise,"If gear Y rotates counterclockwise, we can trace the direction of rotation through the system as follows:
+
+1. Gear Y rotates counterclockwise.
+2. Gear X, which is meshed with gear Y ('><' symbol), will rotate clockwise.
+3. Gear D, which is belt-connected to gear Y ('==' symbol), will also rotate counterclockwise.
+4. Gear H, which is meshed with gear D ('><' symbol), will rotate clockwise.
+5. Gear K, which is belt-connected to gear H ('==' symbol), will also rotate clockwise.
+
+Therefore, gear K rotates clockwise.",
+ascii_mech_272,relation,False,8.94743275642395,same,"Gears V and S rotate in the 'opposite' direction. 
+
+Here's the reasoning:
+- Gear V rotates clockwise.
+- Gear V is meshed with gear S (indicated by '><'), which means gear S will rotate in the opposite direction of gear V.
+- Therefore, since V rotates clockwise, S rotates counterclockwise.",
+ascii_mech_273,relation,False,11.837272644042969,same,"To determine the relationship between the rotation of gears X and F, we need to trace the mechanical connections from X to F, considering the effects of meshed gears and belt connections.
+
+1. **Gear X** rotates clockwise.
+2. Gear X meshes with gear K (indicated by '><'), so gear K rotates counterclockwise.
+3. Gear K meshes with gear B (indicated by '><'), so gear B rotates clockwise.
+4. Gear B meshes with gear M (indicated by '><'), so gear M rotates counterclockwise.
+5. Gear M is connected to gear F by a belt (indicated by '=='), so gear F rotates in the same direction as gear M, which is counterclockwise.
+
+Thus, if gear X rotates clockwise, gear F rotates counterclockwise.
+
+**Answer: opposite**",
+ascii_mech_274,direction,False,7.843599081039429,counterclockwise,"If gear F rotates clockwise, then:
+
+1. Gear R, which is meshed with F (indicated by ""><""), will rotate counterclockwise.
+2. Gear T, which is meshed with R (indicated by ""><""), will rotate clockwise.
+
+Therefore, gear T rotates clockwise.",
+ascii_mech_275,direction,False,16.6947922706604,clockwise,"To determine the direction of rotation of gear X when gear D rotates counterclockwise, we need to trace the mechanical connections from D to X.
+
+1. **Gear D to Gear P:**
+   - Gear D and Gear P are meshed (indicated by ""><"").
+   - If gear D rotates counterclockwise, gear P will rotate clockwise.
+
+2. **Gear P to Gear T:**
+   - Gear P and Gear T are belt-connected (indicated by ""v/^"").
+   - If gear P rotates clockwise, gear T will also rotate clockwise.
+
+3. **Gear T to Gear X:**
+   - Gear T and Gear X are meshed (indicated by ""><"").
+   - If gear T rotates clockwise, gear X will rotate counterclockwise.
+
+Therefore, if gear D rotates counterclockwise, gear X will rotate counterclockwise.",
+ascii_mech_276,relation,False,20.28355646133423,opposite,"To determine the relationship between the rotations of gears L and Y, let's trace the mechanical connections from L to Y:
+
+1. Gear L is the starting point. If L rotates clockwise:
+   - The gear meshed with L (indicated by '><') will rotate counterclockwise.
+2. This counterclockwise rotation is transferred to the next gear in the row (gear W) via the mesh '><', which will rotate clockwise.
+3. The next gear in the row (indicated by '><') will then rotate counterclockwise.
+4. The gear meshed with this (gear L again, but we're moving on to the next in the sequence) will rotate clockwise.
+5. The next gear (indicated by '><') will rotate counterclockwise.
+6. The gear meshed with this (gear Y) will rotate clockwise.
+
+Given this chain of interactions, we can see that the rotation of gear L (clockwise) results in gear Y also rotating clockwise. Therefore, gears L and Y rotate in the same direction.
+
+Your answer: same",
+ascii_mech_277,direction,True,18.405039310455322,counterclockwise,"To determine the direction of rotation for gear L, we start with the given information that gear Z rotates counterclockwise. We will follow the chain of mechanical connections step by step.
+
+1. **Gear Z to Gear T:**
+   - Gear Z and Gear T are meshed (><), which means their rotations are in opposite directions.
+   - Since Gear Z rotates counterclockwise, Gear T will rotate clockwise.
+
+2. **Gear T to Gear J:**
+   - Gear T and Gear J are aligned vertically with 'v/^' symbols, indicating they are meshed and their rotations are in opposite directions.
+   - Since Gear T rotates clockwise, Gear J will rotate counterclockwise.
+
+3. **Gear J to Gear H:**
+   - Gear J and Gear H are aligned vertically with 'v/^' symbols, indicating they are meshed and their rotations are in opposite directions.
+   - Since Gear J rotates counterclockwise, Gear H will rotate clockwise.
+
+4. **Gear H to Gear L:**
+   - Gear H and Gear L are aligned vertically with 'v/^' symbols, indicating they are meshed and their rotations are in opposite directions.
+   - Since Gear H rotates clockwise, Gear L will rotate counterclockwise.
+
+Therefore, if gear Z rotates counterclockwise, gear L will rotate counterclockwise.",
+ascii_mech_278,relation,False,23.893483877182007,opposite,"To determine the rotational direction of gears R and W given that gear U rotates counterclockwise, we need to trace the mechanical connections from U to R and W.
+
+1. **Gear U to Gear B:**
+   - Gear U is meshed with gear B (indicated by '><').
+   - Since U rotates counterclockwise, B will rotate clockwise.
+
+2. **Gear B to Gear R:**
+   - Gear B is meshed with gear R (indicated by '><').
+   - Since B rotates clockwise, R will rotate counterclockwise.
+
+3. **Gear U to Gear W:**
+   - Gear U is connected to gear W via a belt (indicated by '==').
+   - Since U rotates counterclockwise, W will also rotate counterclockwise.
+
+Given that both R and W rotate counterclockwise, they rotate in the **same** direction.
+
+Your answer: **same**",
+ascii_mech_279,relation,False,50.12628698348999,same,"To determine the rotational direction of gears H and Y when gear W rotates clockwise, we need to follow the chain of mechanical connections step by step:
+
+1. **Gear W to Gear H:**
+   - Gear W and Gear H are meshed with the symbol '><'.
+   - When Gear W rotates clockwise, Gear H will rotate counterclockwise (opposite direction).
+
+2. **Gear H to Gear K:**
+   - Gear H and Gear K are meshed with the symbol '><'.
+   - Since Gear H is rotating counterclockwise, Gear K will rotate clockwise (opposite direction).
+
+3. **Gear K to Gear J:**
+   - Gear K and Gear J are connected by a belt (symbol '==').
+   - Since Gear K is rotating clockwise, Gear J will also rotate clockwise (same direction).
+
+4. **Gear J to Gear Y:**
+   - Gear J and Gear Y are connected by a vertical belt (symbol '==').
+   - Since Gear J is rotating clockwise, Gear Y will also rotate clockwise (same direction).
+
+Therefore, when Gear W rotates clockwise, Gear H rotates counterclockwise, and Gear Y rotates clockwise.
+
+**Answer: Gears H and Y rotate in the 'opposite' direction.**",
+ascii_mech_280,direction,True,33.96724534034729,clockwise,"To determine the direction of gear V's rotation, let's analyze the system step by step starting from gear T:
+
+1. **Gear T (Clockwise):** This is the initial gear rotating clockwise.
+2. **Gear T to Gear M (Meshed, Reverses Direction):** Gear T is meshed with gear M, so gear M will rotate counterclockwise.
+3. **Gear M to Gear X (Belt Connection, Same Direction):** Gear M is connected to gear X by a belt, so gear X will also rotate counterclockwise.
+4. **Gear X to Gear V (Meshed, Reverses Direction):** Gear X is meshed with gear V, so gear V will rotate clockwise.
+
+Therefore, if gear T rotates clockwise, gear V will also rotate **clockwise**.",
+ascii_mech_281,direction,True,26.941401958465576,clockwise,"If gear J rotates counterclockwise, gear K will rotate clockwise. Here's the reasoning:
+
+1. Gear J rotates counterclockwise.
+2. Gear J is meshed with gear R (indicated by '><'), so gear R rotates clockwise.
+3. Gear R is connected to gear L via a belt (indicated by '=='), so gear L rotates clockwise.
+4. Gear L is meshed with gear K (indicated by '><'), so gear K rotates clockwise.
+
+Therefore, gear K rotates clockwise.",
+ascii_mech_282,direction,True,11.441391468048096,counterclockwise,"If gear L rotates clockwise, then gear R rotates counterclockwise.
+
+Here's the step-by-step reasoning:
+
+1. Gear L rotates clockwise (given).
+2. Gear L is meshed with gear J (indicated by '><'), so gear J rotates counterclockwise.
+3. Gear J is connected to gear F via a belt (indicated by '=='), so gear F rotates counterclockwise (same direction as J).
+4. Gear F is meshed with gear R (indicated by '><'), so gear R rotates counterclockwise (opposite direction of F).",
+ascii_mech_283,direction,True,5.8049867153167725,clockwise,"If gear J rotates counterclockwise, gear F will rotate clockwise. Here's the reasoning:
+
+1. Gear J (counterclockwise) meshes with gear G (reverses direction, so G rotates clockwise).
+2. Gear G is belt-connected to gear F (same direction, so F rotates clockwise).
+
+Thus, gear F rotates clockwise.",
+ascii_mech_284,relation,True,17.31223154067993,opposite,"To determine the rotational direction of gears E and C relative to gear G, we need to trace the mechanical connections from G to E and G to C.
+
+1. **From G to E:**
+   - Gear G is meshed with gear R (G >< R), so R rotates clockwise.
+   - Gear R is meshed with gear E (R >< E), so E rotates counterclockwise.
+
+2. **From G to C:**
+   - Gear G is meshed with gear T (G >< T), so T rotates clockwise.
+   - Gear T is meshed with gear F (T >< F), so F rotates counterclockwise.
+   - Gear F is meshed with gear C (F >< C), so C rotates clockwise.
+
+Since gear G rotates counterclockwise:
+- Gear E also rotates counterclockwise.
+- Gear C rotates clockwise.
+
+Therefore, gears E and C rotate in **opposite** directions.",
+ascii_mech_285,relation,False,11.00310730934143,opposite,"If gear K rotates counterclockwise, we can trace the rotation through the system as follows:
+
+1. Gear K (counterclockwise) meshes with gear Y (reverses direction, so clockwise).
+2. Gear Y is belt-connected to gear W (same direction, so clockwise).
+3. Gear W is belt-connected to gear S (same direction, so clockwise).
+4. Gear S is belt-connected to gear M (same direction, so clockwise).
+
+Now, from gear K:
+5. Gear K (counterclockwise) meshes with gear F (reverses direction, so clockwise).
+
+Both gears F and M rotate clockwise. Therefore, gears F and M rotate in the 'same' direction.",
+ascii_mech_286,relation,False,25.53837275505066,opposite,"To determine the relationship between the rotation of gears K and B, let's analyze the gear system step by step:
+
+1. **Gear K**: Rotates counterclockwise (CCW).
+
+2. **Gear K to Gear R**: Gear K and Gear R are meshed (indicated by '><'). When gears are meshed, they rotate in opposite directions. Since K is rotating CCW, Gear R will rotate clockwise (CW).
+
+3. **Gear R to Gear L**: Gear R and Gear L are meshed (indicated by '><'). Since R is rotating CW, Gear L will rotate CCW.
+
+4. **Gear L to Gear F**: Gear L and Gear F are not directly connected, but we can infer the direction of Gear F from the next step.
+
+5. **Gear F to Gear B**: Gear F and Gear B are connected by a belt (indicated by '=='). When gears are connected by a belt, they rotate in the same direction. To determine the direction of Gear F, we need to trace back from Gear B.
+
+6. **Gear B**: We need to determine its direction. Since Gear F and Gear B are connected by a belt, they must rotate in the same direction.
+
+Now, let's summarize the direction of each gear:
+- Gear K: CCW
+- Gear R: CW
+- Gear L: CCW
+- Gear F: CCW (since L is CCW and L and F are not directly connected but F and B are connected by a belt)
+- Gear B: CCW (since F is CCW and they are connected by a belt)
+
+Therefore, gears K and B rotate in the **same** direction.",
+ascii_mech_287,direction,True,10.215188264846802,clockwise,"If gear W rotates counterclockwise, gear Z will rotate clockwise.
+
+Explanation:
+- Gear W and Gear K are meshed (><), so if W rotates counterclockwise, K rotates clockwise.
+- Gear K and Gear Z are meshed (><), so if K rotates clockwise, Z rotates counterclockwise.
+- However, there is an additional mesh between Gear Z and Gear T (><), which means that Z's direction is reversed again.
+- Since Gear T and Gear Z are meshed (><), and T is driven by the same shaft as Z (indicated by the *v* and *^* symbols), the final rotation of Z is actually clockwise.",
+ascii_mech_288,direction,True,8.278043985366821,counterclockwise,"If gear U rotates counterclockwise, then:
+
+1. Gear R, which is meshed with U, will rotate clockwise.
+2. Gear S, which is meshed with R, will rotate counterclockwise.
+3. Gear Z, which is belt-connected to S, will also rotate counterclockwise.
+4. Gear X, which is belt-connected to Z, will also rotate counterclockwise.
+
+Therefore, gear X rotates counterclockwise.",
+ascii_mech_289,relation,False,29.658474683761597,opposite,"To determine the rotational direction of gears M and Y when gear W rotates counterclockwise, we need to follow the chain of mechanical connections through the system.
+
+1. **Gear W rotates counterclockwise.**
+2. **Gear W** is meshed with **gear U** (indicated by '><'), so **gear U** rotates **clockwise**.
+3. **Gear U** is belt-connected to **gear C** (indicated by '=='), so **gear C** rotates **clockwise**.
+4. **Gear C** is meshed with **gear Y** (indicated by '><'), so **gear Y** rotates **counterclockwise**.
+5. **Gear C** is also belt-connected to **gear R** (indicated by '=='), so **gear R** rotates **clockwise**.
+6. **Gear R** is meshed with **gear B** (indicated by '><'), so **gear B** rotates **counterclockwise**.
+7. **Gear B** is belt-connected to **gear M** (indicated by '=='), so **gear M** rotates **counterclockwise**.
+
+Since both **gear M** and **gear Y** rotate **counterclockwise**, they rotate in the **same** direction.
+
+Your answer: **same**",
+ascii_mech_290,direction,False,21.390027284622192,counterclockwise,"To determine the direction of rotation for gear G when gear L rotates counterclockwise, we need to trace the mechanical connections step by step:
+
+1. **Gear L**: Rotates counterclockwise (given).
+2. **Gear A**: Meshed with gear L (reverses direction). Therefore, gear A rotates clockwise.
+3. **Gear Y**: Meshed with gear A (reverses direction). Therefore, gear Y rotates counterclockwise.
+4. **Gear C**: Belt connected to gear Y (same direction). Therefore, gear C rotates counterclockwise.
+5. **Gear P**: Meshed with gear C (reverses direction). Therefore, gear P rotates clockwise.
+6. **Gear U**: Belt connected to gear P (same direction). Therefore, gear U rotates clockwise.
+7. **Gear H**: Meshed with gear U (reverses direction). Therefore, gear H rotates counterclockwise.
+8. **Gear G**: Meshed with gear H (reverses direction). Therefore, gear G rotates clockwise.
+
+Thus, if gear L rotates counterclockwise, gear G rotates clockwise.",
+ascii_mech_291,relation,True,6.55130672454834,same,"In the given mechanical system, gear U is meshed with gear G, which means that if gear U rotates clockwise, gear G will rotate counterclockwise. Gear G is then meshed with gear L, which means that gear L will rotate clockwise, the same direction as gear U.
+
+Therefore, gears U and L rotate in the 'same' direction.",
+ascii_mech_292,relation,False,14.37190318107605,opposite,"To determine the rotational direction of gears K and E relative to gear D, we need to trace the mechanical connections from gear D to gears K and E.
+
+1. **Gear D to Gear K:**
+   - Gear D is meshed with gear J (indicated by ""><""), so if gear D rotates counterclockwise, gear J will rotate clockwise.
+   - Gear J is connected to gear K via a belt (indicated by ""==""), so gear K will rotate in the same direction as gear J, which is clockwise.
+
+2. **Gear D to Gear E:**
+   - Gear D is meshed with gear E (indicated by ""><""), so if gear D rotates counterclockwise, gear E will rotate clockwise.
+
+Since both gears K and E rotate clockwise when gear D rotates counterclockwise, they rotate in the **same** direction.
+
+Your answer: **same**",
+ascii_mech_293,relation,False,23.677637100219727,opposite,"To determine the rotation directions of gears U and W relative to gear D, we need to follow the chain of mechanical connections from D to U and D to W.
+
+1. **Gear D to Gear U:**
+   - Gear D rotates counterclockwise.
+   - Gear D is meshed with gear Z (indicated by ""><""), which means gear Z rotates clockwise.
+   - Gear Z is meshed with gear U (indicated by ""><""), which means gear U rotates counterclockwise.
+
+2. **Gear D to Gear W:**
+   - Gear D rotates counterclockwise.
+   - Gear D is meshed with gear V (indicated by ""><""), which means gear V rotates clockwise.
+   - Gear V is meshed with gear K (indicated by ""><""), which means gear K rotates counterclockwise.
+   - Gear K is meshed with gear A (indicated by ""><""), which means gear A rotates clockwise.
+   - Gear A is meshed with gear W (indicated by ""><""), which means gear W rotates counterclockwise.
+
+**Conclusion:**
+- Gear U rotates counterclockwise.
+- Gear W rotates counterclockwise.
+
+Therefore, gears U and W rotate in the 'same' direction as each other.",
+ascii_mech_294,relation,True,27.840454816818237,same,"To determine the rotational direction of gears H and Y relative to gear W, we need to trace the mechanical connections step by step:
+
+1. **Gear W to Gear P:**
+   - Gear W is meshed with gear P (indicated by '><').
+   - Since they are meshed, the direction of rotation is reversed.
+   - If gear W rotates counterclockwise, gear P rotates clockwise.
+
+2. **Gear P to Gear H:**
+   - Gear P is meshed with gear H (indicated by '><').
+   - Since they are meshed, the direction of rotation is reversed again.
+   - If gear P rotates clockwise, gear H rotates counterclockwise.
+
+3. **Gear W to Gear Y:**
+   - Gear W is connected to gear Y by a belt (indicated by '==').
+   - Since they are connected by a belt, the direction of rotation is the same.
+   - If gear W rotates counterclockwise, gear Y also rotates counterclockwise.
+
+**Conclusion:**
+- Gear H rotates counterclockwise.
+- Gear Y rotates counterclockwise.
+
+Therefore, gears H and Y rotate in the **same** direction.",
+ascii_mech_295,direction,False,22.02171039581299,counterclockwise,"To determine the direction of gear M when gear W rotates clockwise, we need to trace the mechanical connections step by step:
+
+1. **Gear W rotates clockwise.**
+2. Gear W is connected to gear V via a belt ('=='). Since belt connections maintain the same direction, gear V also rotates **clockwise**.
+3. Gear V is meshed with gear E ('><'). Meshed gears reverse the direction, so gear E rotates **counterclockwise**.
+4. Gear E is meshed with gear L ('><'). Again, meshed gears reverse the direction, so gear L rotates **clockwise**.
+5. Gear L is connected to gear T via a belt ('=='). Belt connections maintain the same direction, so gear T also rotates **clockwise**.
+6. Gear T is meshed with gear R ('><'). Meshed gears reverse the direction, so gear R rotates **counterclockwise**.
+7. Gear R is meshed with gear U ('><'). Again, meshed gears reverse the direction, so gear U rotates **clockwise**.
+8. Gear U is connected to gear M via a belt ('=='). Belt connections maintain the same direction, so gear M also rotates **clockwise**.
+
+Therefore, if gear W rotates clockwise, gear M rotates **clockwise**.",
+ascii_mech_296,direction,False,10.201175451278687,counterclockwise,"To determine the direction of rotation for gear P when gear L rotates counterclockwise, we need to follow the chain of mechanical connections from L to P.
+
+1. **Gear L to Gear K**: Gear L is meshed with gear K (indicated by '><'), so if gear L rotates counterclockwise, gear K will rotate clockwise.
+2. **Gear K to Gear P**: Gear K is connected to gear P via a belt (indicated by '=='), which means they rotate in the same direction. Since gear K rotates clockwise, gear P will also rotate clockwise.
+
+Therefore, if gear L rotates counterclockwise, gear P rotates **clockwise**.",
+ascii_mech_297,direction,True,12.188215970993042,clockwise,"To determine the rotation direction of gear W when gear Z rotates clockwise, we need to follow the chain of mechanical connections step by step:
+
+1. **Gear Z rotates clockwise.**
+2. The gear meshed with Z (which is V) will rotate counterclockwise due to the '><' symbol.
+3. The gear meshed with V (which is W) will rotate clockwise due to the '><' symbol.
+
+Therefore, if gear Z rotates clockwise, gear W will also rotate **clockwise**.",
+ascii_mech_298,direction,False,1.419847011566162,counterclockwise,"If gear H rotates counterclockwise, gear M rotates clockwise.",
+ascii_mech_299,direction,False,6.213273525238037,clockwise,"If gear U rotates clockwise, gear V will rotate counterclockwise.
+
+Explanation:
+- Gear U and gear V are connected by a gear mesh (indicated by *v* and *^*), which reverses the direction of rotation.
+- Therefore, if gear U rotates clockwise, gear V, being directly meshed with it, will rotate in the opposite direction, which is counterclockwise.",
+ascii_mech_300,direction,True,11.333916902542114,clockwise,"If gear T rotates clockwise, gear W rotates clockwise as well. 
+
+Here's the reasoning:
+1. Gear T is connected to gear Z via a belt (==), so gear Z also rotates clockwise.
+2. Gear Z is meshed with gear M (><), so gear M rotates counterclockwise.
+3. Gear M is connected to gear W via a belt (==), so gear W also rotates counterclockwise.
+4. However, there is a direct mesh (><) between gear W and gear A, which means gear W's direction is reversed back to clockwise.
+
+Thus, gear W rotates clockwise.",

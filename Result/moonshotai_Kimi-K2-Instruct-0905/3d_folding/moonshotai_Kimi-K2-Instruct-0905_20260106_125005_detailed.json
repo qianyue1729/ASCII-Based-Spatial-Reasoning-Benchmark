@@ -1,0 +1,3010 @@
+{
+  "metadata": {
+    "provider": "siliconflow",
+    "model": "moonshotai/Kimi-K2-Instruct-0905",
+    "timestamp": "20260106_125005",
+    "total_questions": 300
+  },
+  "results": [
+    {
+      "sample_id": "3d_folding_001",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.2762455940246582,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_002",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0944850444793701,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_003",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.2070238590240479,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_004",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.0412483215332031,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_005",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "To decide, count the faces: the net shows six squares arranged in a 3×2 strip.  \nSix squares is the right number for a cube, and a 3×2 strip can be folded into a cube (it is one of the standard hexomino cube-nets).  \nNo faces would overlap and all edges meet, closing the shape.  \n\nYes",
+      "is_correct": false,
+      "response_time": 6.07697868347168,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_006",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 60.19815540313721,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_007",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "**No**\n\nThis net cannot fold into a closed 3D shape without overlapping faces. The central cross-shaped arrangement suggests a cube-like structure, but the additional face P below N creates an impossible configuration. When attempting to fold this into a 3D shape, face P would either overlap with other faces or leave gaps that prevent proper closure. The arrangement has too many faces in this specific configuration to form a valid closed polyhedron.",
+      "is_correct": false,
+      "response_time": 10.744258403778076,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_008",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let the four visible triangles be labeled by the symbols written inside them: C, A, M, and the un-labeled one at the bottom.\n\n1. Every triangle in the picture is surrounded by three edges, so the complete net must have exactly three more edges that are currently “free” (not yet glued to anything).\n2. When we fold the net we must pair up those free edges two-by-two; three free edges cannot be paired (one edge would always be left over).\n3. Therefore at least one edge of the net will remain unmatched, leaving a gap in the surface.\n\nBecause a gap is unavoidable, the figure cannot close into a bounded 3-D volume without overlaps.\n\nNo",
+      "is_correct": false,
+      "response_time": 14.109509706497192,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_009",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.9687128067016602,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_010",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.3793702125549316,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_011",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let's label the six apparent faces:\n\n- Top triangle: T (with symbols: +, /, \\)\n- Left quadrilateral: L (with A)\n- Right quadrilateral: R (with R)\n- Bottom-left quadrilateral: BL\n- Bottom-right quadrilateral: BR\n- Bottom-center quadrilateral: BC (with &)\n\nEach quadrilateral shares one edge with T and meets adjacent quadrilaterals along vertical edges.  \nWhen folded upward, the four side faces (L, BL, BR, R) plus BC must close the figure.  \nThat requires five side faces around the triangle, i.e. a pentagonal pyramid – impossible with only quadrilaterals; one edge will always be left unmatched.  \nHence the net cannot close without gaps or overlaps.\n\nNo",
+      "is_correct": true,
+      "response_time": 18.043596506118774,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_012",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 2.0013625621795654,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_013",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.6244642734527588,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_014",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.090423822402954,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_015",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.758526086807251,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_016",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.646838903427124,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_017",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 2.3338544368743896,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_018",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's label every face and count how many separate \"squares\" the net contains:\n\n```\n    +---+\n    | A |\n    +---+\n    | B |\n+---+---+---+\n| C | D | E |\n+---+---+---+\n    | F |\n    +---+\n```\n\nTotal distinct squares = 6  \nFor a closed cube-like polyhedron each face must meet four neighbors, so 6 squares can in principle form a cube.\n\nNow check the adjacencies (shared edges):\n\n- A touches B  \n- B touches C, D, F  \n- C touches B, D  \n- D touches B, C, E, F  \n- E touches D, F  \n- F touches B, D, E  \n\nEvery square is already joined to at least three others, so when you fold:\n\n1. Bring C and E upward – they become the left and right sides.  \n2. Fold B forward – it becomes the front.  \n3. Fold A up – it becomes the top.  \n4. Fold F back – it becomes the bottom.  \n\nAll twelve edges mate exactly once; no face overlaps another, and no edge is left unmatched.  \nThus the net closes into a unit cube.\n\n**Yes**",
+      "is_correct": true,
+      "response_time": 23.79641556739807,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_019",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's analyze the net step by step.\n\n### Step 1: Identify the faces\nThe net consists of:\n\n- A central **horizontal strip** of 4 triangles (top to bottom):\n  - Top triangle (pointing up)\n  - Second triangle (pointing down, labeled **~**)\n  - Third triangle (pointing up, labeled **A**)\n  - Bottom triangle (pointing down, labeled **!**)\n\n- Two **side triangles** attached to the central strip:\n  - One on the left side (labeled **H**)\n  - One on the right side (symmetrical, no label)\n\n- A **bottom triangle** (pointing down, unlabeled)\n\n### Step 2: Count the faces\nTotal triangles: **7**\n\nThis is a **triangular bipyramid** (two pyramids base-to-base), which has **6 faces**.\n\nBut we have **7 faces** here — one too many.\n\n### Step 3: Check for overlaps\nWhen folding:\n- The **central strip** wraps around a central axis.\n- The **side triangles** (H and the unlabeled one) fold up to meet.\n- The **bottom triangle** folds up to close the shape.\n\nBut **7 triangles** cannot form a **closed 3D shape** without **overlapping** or **leaving gaps**.\n\n### Final Answer:\n**No**",
+      "is_correct": false,
+      "response_time": 27.965649366378784,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_020",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.3627655506134033,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_021",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's label the faces:\n\n```\n    +---+\n    | G |        (top)\n    +---+\n    | Y |        (middle-top)\n+---+---+---+\n| C | ! | Q |   (center row)\n+---+---+---+\n    | Z |        (bottom)\n    +---+\n```\n\nImagine the central row (C, !, Q) as the \"belt\".  \n- Fold Y down to become the front face that sits above the belt.  \n- Fold G forward so it becomes the top face; its bottom edge meets the top edge of Y.  \n- Fold Z up to become the back face; its top edge meets the bottom edge of the belt.  \n\nNow every edge of every square is matched to another edge:  \n- G’s sides abut C and Q  \n- Y’s sides abut C and Q  \n- Z’s sides abut C and Q  \n- The remaining free edges of C, !, Q meet one another to close the solid.\n\nAll six squares are used once, no overlaps occur, and the shape closes into a cube.\n\nYes",
+      "is_correct": true,
+      "response_time": 22.643956661224365,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_022",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.5837664604187012,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_023",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "To determine whether this 2D net can fold into a closed 3D shape, we need to consider the number of faces and how they connect.\n\nThe net has 6 faces arranged in a 2×3 grid:\n\n```\n+---+---+---+\n| X | K | ? |\n+---+---+---+\n| = | # | N |\n+---+---+---+\n```\n\nThis is a **6-face net**, which is the correct number for a **cube** (a closed 3D shape with 6 square faces).\n\nNow, the key is whether this specific arrangement can fold into a cube **without overlaps or gaps**.\n\nThis 2×3 grid is a **standard cube net** — specifically, it's one of the **11 valid cube nets**. The layout is:\n\n```\n[Top]\n[Middle]\n```\n\nBut more precisely, this is the **\"cross\"** or **\"T-shape\"** variant rotated 90° clockwise. When folded:\n\n- The center column (K, #) becomes the **middle band** around the cube.\n- The left and right flaps (X, =, ?, N) fold up to become the **top and bottom** faces.\n\nThere are **no overlaps**, and **all edges align** properly.\n\n**Answer: Yes**",
+      "is_correct": false,
+      "response_time": 26.702531099319458,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_024",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.8078134059906006,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_025",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 2.127514600753784,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_026",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.4460322856903076,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_027",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 60.16129469871521,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_028",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.5966966152191162,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_029",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2409358024597168,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_030",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.0407912731170654,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_031",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.1826443672180176,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_032",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let me analyze this net systematically.\n\nThe net consists of:\n- A central row of 3 triangles (let's call them left, middle, and right)\n- One triangle attached below the middle triangle\n\nThis gives us 4 triangular faces total.\n\nWhen I trace the connections:\n- The left triangle shares an edge with the middle triangle\n- The middle triangle shares edges with both left and right triangles\n- The right triangle shares an edge with the middle triangle\n- The bottom triangle shares an edge with the middle triangle\n\nTo form a closed 3D shape, I need to consider how these triangles would fold together. With 4 triangular faces, this could potentially form a tetrahedron.\n\nHowever, when I visualize the folding:\n- If I fold the left and right triangles up, they would meet above the middle triangle\n- The bottom triangle would fold up to meet them\n- But there's a critical issue: the left and right triangles are adjacent to the middle triangle but NOT to each other\n- When folded, these triangles would need to share edges to close the shape, but they don't have corresponding edges in the net\n\nThe net is missing the necessary adjacencies to form a closed tetrahedron. The triangles cannot all meet properly without leaving gaps or requiring overlaps.\n\n**No**",
+      "is_correct": true,
+      "response_time": 26.22124457359314,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_033",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let me trace how the six triangular faces would meet when folded.\n\n- The central horizontal row contains three triangles (left, middle “M”, right “P”).\n- Above that row is one triangle (“Y”) whose base is the top edge of M.\n- Below the row are two triangles (“%” and the unnamed bottom one) whose bases are the bottom edges of left and M.\n\nWhen you fold the three upper/lower triangles upward/downward, every edge of the central row is shared with exactly one other triangle, so all six triangles meet pairwise without gaps.  \nSix equilateral triangles joined edge-to-edge in this cyclic pattern close to form a regular octahedron (one of the five Platonic solids). No faces overlap; every edge mates with one other edge.\n\nYes",
+      "is_correct": true,
+      "response_time": 20.371788501739502,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_034",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 3.1063811779022217,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_035",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let me analyze this net step by step.\n\nThe net shows:\n- A central horizontal strip with 3 squares (let's call them N-E-W from left to right)\n- A triangle attached above the middle square (E)\n- Two triangles attached below the left and right squares (N and W)\n\nWhen folded:\n- The three squares (N-E-W) would form 3 faces of a shape\n- The top triangle would fold up to meet the edges of these squares\n- The bottom triangles would fold down\n\nHowever, looking at the edge connections:\n- The top triangle only connects to square E at its base\n- The bottom triangles connect to squares N and W\n- There's no clear way for these triangles to meet and close the shape\n- The triangles don't have matching edge lengths to form a complete closure\n\nThis appears to be an incomplete net that cannot form a closed 3D shape without gaps or overlaps.\n\n**No**",
+      "is_correct": true,
+      "response_time": 19.474329471588135,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_036",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.6232507228851318,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_037",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.1978464126586914,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_038",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let's label the four visible faces of the net:\n\n- Top triangle: M  \n- Right-hand quadrilateral: A  \n- Bottom triangle: #  \n- Left-hand quadrilateral: ~  \n\nWhen we try to fold this net, every edge that will become an edge of the 3D shape must be shared by exactly two faces.  \nCounting the edges in the 2D drawing gives:\n\n- 6 distinct edges  \n- Total edge-uses = 9 (each edge is used by the faces that touch it)\n\nHence the average number of faces per edge is 9 / 6 = 1.5, i.e. some edges are used only once.  \nThose singly-used edges would be left open after folding; there is no way to make every edge meet a second face, so the shape cannot close.\n\nTherefore the net cannot fold into a closed 3D solid without gaps or overlaps.\n\nNo",
+      "is_correct": true,
+      "response_time": 22.10333752632141,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_039",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.592540979385376,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_040",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "I need to analyze this 2D net to determine if it can fold into a closed 3D shape.\n\nLooking at the net:\n- There are 4 triangular faces visible\n- The pattern appears to be: a central triangle with three triangles attached to its sides\n- The faces are labeled with symbols: %, A, *, and R\n- Each triangle appears to connect to adjacent triangles along shared edges\n\nWhen I trace the connections:\n- The top triangle (with %) connects to the right triangle (with A)\n- The right triangle (with A) connects to the bottom triangle (with *)\n- The bottom triangle (with *) connects to the left triangle (with R)\n- The left triangle (with R) would need to connect back to the top triangle (with %)\n\nThis creates a cycle of 4 triangular faces. In 3D space, 4 triangles can form a tetrahedron (a pyramid with a triangular base). However, for this to work, the triangles must be arranged so that when folded, each edge matches up with exactly one other edge.\n\nThe issue here is that this appears to be a net that would fold into a shape where the triangles meet at vertices, but with 4 triangles arranged in this cyclic pattern, when folded, there would be either:\n1. A gap that cannot be closed, or\n2. Overlapping faces\n\nFour triangles can indeed form a tetrahedron, but this specific net configuration with triangles connected in a cycle cannot fold into a closed shape without gaps or overlaps.\n\nNo",
+      "is_correct": true,
+      "response_time": 25.6083767414093,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_041",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.654184103012085,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_042",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.1729776859283447,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_043",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.0497100353240967,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_044",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.0715579986572266,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_045",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.2184674739837646,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_046",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.4854509830474854,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_047",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.4804356098175049,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_048",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.1565227508544922,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_049",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.1037828922271729,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_050",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's label the faces for clarity:\n\n- Z is the top square\n- Y, %, D are the middle row\n- Below % are $ and G\n\nVisualizing the folds:\n\n- Z can fold down over Y\n- Y can fold up to become a side\n- % is the center bottom\n- D can fold up to become another side\n- $ folds up from %\n- G folds up from $\n\nWhen folded:\n\n- Z, Y, D, $, and G would all meet at edges\n- However, there's no face opposite % to close the shape\n- The arrangement forms an open \"cross\" shape without a back or top cover\n\nThe net cannot form a closed 3D shape because it's missing faces to enclose the volume.\n\nNo",
+      "is_correct": false,
+      "response_time": 12.452415704727173,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_051",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 2.503298759460449,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_052",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.4847772121429443,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_053",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 2.01882004737854,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_054",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's label the faces for clarity:\n\n```\n    +---+\n    | P |\n    +---+\n    | Y |\n+---+---+---+\n| = | G | B |\n+---+---+---+\n    | Q |\n    +---+\n```\n\nNow, visualize how this net would fold:\n\n- Face G is the central bottom face.\n- Face Y is directly above G.\n- Face P is above Y.\n- Face = is to the left of G.\n- Face B is to the right of G.\n- Face Q is below G.\n\nWhen folding:\n\n- Y connects to G along their shared edge.\n- P connects to Y along their shared edge.\n- = connects to G along their shared edge.\n- B connects to G along their shared edge.\n- Q connects to G along their shared edge.\n\nNow, consider the spatial arrangement:\n\n- Y is above G.\n- P is above Y.\n- = is left of G.\n- B is right of G.\n- Q is below G.\n\nThis forms a sort of \"cross\" shape with G at the center, and four faces (=, B, Y, Q) attached to its four edges, plus P attached to Y.\n\nWhen folding this into 3D:\n\n- G can serve as the bottom face.\n- =, B, Y, Q can fold up to become the front, back, left, right, or top faces depending on orientation.\n- P is attached to Y, so it would fold relative to Y.\n\nHowever, here's the critical issue:\n\nThere are **six faces** (P, Y, G, =, B, Q), which is correct for a cube or similar closed polyhedron.\n\nBut the **connectivity** is problematic:\n\n- Y is connected to G and P.\n- G is connected to =, B, Y, Q.\n- P is only connected to Y.\n- =, B, Q are only connected to G.\n\nWhen folding:\n\n- =, B, Y, Q can fold up to form the sides.\n- But P is only connected to Y, and has no other connections.\n- There is **no face adjacent to P** except Y.\n- After folding =, B, Y, Q up, and P folded from Y, **P would be left floating** with no face to connect to on its other three edges.\n\nSpecifically:\n\n- The edge of P opposite to Y has no adjacent face.\n- The side edges of P have no adjacent faces.\n\nThis means **P cannot be fully enclosed** — there are **gaps** on three sides of P.\n\nTherefore, **this net cannot form a closed 3D shape** without overlaps or gaps.\n\nAnswer: **No**",
+      "is_correct": false,
+      "response_time": 38.26912188529968,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_055",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 60.19838285446167,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_056",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 4.815521717071533,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_057",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let me trace the three triangular faces:\n\n- Face E: top triangle (three edges shown)\n- Face C: middle-right triangle (two edges shown, one shared with E)\n- Face M: bottom triangle (two edges shown, one shared with C)\n\nCounting the edges each face must have:\n\n- E: already has three edges drawn – complete\n- C: only two edges drawn – it needs a third edge to close\n- M: only two edges drawn – it needs a third edge to close\n\nWhen you fold the two lower triangles up, their free edges do not meet each other or any other part of the net, so the figure cannot close into a bounded 3D solid; it remains an open “three-panel” surface.\n\nNo",
+      "is_correct": false,
+      "response_time": 10.664108753204346,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_058",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.9479877948760986,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_059",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let me analyze this net step by step.\n\nLooking at the pattern, I can see:\n- A central square/rectangle with 4 edges\n- Four triangular faces attached to each side\n- Two additional triangles at top and bottom\n\nWhen visualizing the folding:\n1. The central rectangle would form the \"base\"\n2. The four side triangles would fold upward\n3. The top and bottom triangles would need to connect\n\nHowever, there's a critical issue: the angles don't work out. When you fold the four side triangles up, they would meet at a point, but the top and bottom triangles are oriented incorrectly to close the shape. The triangular faces have angles that would create gaps or overlaps when trying to close the 3D form.\n\nAdditionally, the net appears to have 7 faces total, which doesn't correspond to any standard polyhedron that can be formed from this configuration.\n\nThe geometry simply doesn't allow for a closed 3D shape without faces overlapping or leaving gaps.\n\n**No**",
+      "is_correct": true,
+      "response_time": 12.934205293655396,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_060",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.2805731296539307,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_061",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.5925111770629883,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_062",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.1141037940979004,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_063",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's label the six faces and see how they would fold together:\n\n```\n    +---+\n    | % |    (top)\n    +---+\n    | H |    (front)\n+---+---+---+\n| E | Y | ^ | (left, middle, right)\n+---+---+---+\n    | Z |    (back)\n    +---+\n```\n\nImagine the central row (E-Y-^) as the horizontal strip that forms the four side faces of a cube.  \n- Y is the front face.  \n- E folds 90° up to become the left face.  \n- ^ folds 90° down to become the right face.  \n- H is already attached to the top edge of Y; folding it upward makes it the back face.  \n- Z is attached to the bottom edge of H; after H is folded up, Z folds down to become the bottom face.  \n- % is attached to the top edge of H; after H is folded up, % folds forward to become the top face.\n\nWhen all folds are made:\n- Every edge meets another edge of the same length.\n- No two faces occupy the same space.\n- All six sides of a cube are covered exactly once.\n\nTherefore the net closes into a cube without overlaps.\n\nYes",
+      "is_correct": true,
+      "response_time": 16.833896160125732,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_064",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.9730002880096436,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_065",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.237722396850586,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_066",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.8750579357147217,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_067",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's analyze the given 2D net:\n\n```\n        + - - - +\n       / \\     /\n      / B \\ Q /\n     /     \\ /\n    + - - - +\n   / \\     /\n  / A \\ $ /\n /     \\ /\n+ - - - +\n```\n\n### Step 1: Understand the structure\nThis is a **triangular net** composed of **three triangles**:  \n- Triangle A (bottom)  \n- Triangle B (top)  \n- A third triangle labeled **Q** or **$** (middle)\n\nBut the labeling is ambiguous. Let's clarify:\n\nThe net appears to be a **strip of three triangles** arranged in a **zig-zag** or **linear chain**, with shared edges between them. Each triangle is connected edge-to-edge.\n\n### Step 2: Count the triangles\nWe see **three triangles**:\n- Triangle A\n- Triangle B\n- A third triangle (possibly Q or $)\n\nBut the labels Q and $ seem to be **interior labels**, not face labels. So we have **three triangular faces** connected in a row.\n\n### Step 3: Can this fold into a closed 3D shape?\nTo form a **closed 3D shape**, the net must:\n- Fold into a **polyhedron**\n- Have **all edges match up**\n- **No overlaps**\n- **No gaps**\n\nA **triangular strip of 3 triangles** can fold into a **tetrahedron**, **but only if the triangles are arranged in a specific way** that allows the edges to match.\n\nHowever, this net is **linear** — three triangles in a row, each sharing one edge with the next.  \nWhen folded, this forms a **3D corner** or **partial tetrahedron**, but **not a closed shape** — **one face will always remain open**.\n\n### Final Conclusion:\n**No**, this net **cannot** be folded into a **closed 3D shape** without overlapping or leaving a gap.\n\n**Answer: No**",
+      "is_correct": false,
+      "response_time": 25.981278896331787,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_068",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.8691542148590088,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_069",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2508113384246826,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_070",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.238060712814331,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_071",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's analyze the net:\n\n- The central row has 3 squares: D, Z, ?\n- Above the middle square (Z) is a square with \"^\"\n- Below the middle square (Z) is a square with \"G\"\n- Below G is another square with \"*\"\n\nThis gives us a total of 6 squares.\n\nNow, let's consider how this would fold:\n\n- The 3 squares in the row (D-Z-?) can fold into a triangular prism-like arrangement, forming 3 sides of a cube-like shape.\n- The \"^\" square above Z can fold up to become a top face.\n- The \"G\" square below Z can fold down to become a bottom face.\n- The \"*\" square below G would then need to fold to become a back or side face.\n\nHowever, here's the problem: when folding, the \"*\" square would overlap with one of the existing faces or leave an exposed edge. There's no clean way to attach it without overlap or leaving a gap.\n\nAlso, we have 6 squares, which is the right number for a cube net, but this particular arrangement doesn't form a valid cube net. The standard valid cube nets have specific patterns where each square connects properly to form 3D corners without overlaps.\n\nThis net cannot fold into a closed 3D shape without overlapping faces.\n\n**No**",
+      "is_correct": false,
+      "response_time": 18.500694036483765,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_072",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let me analyze this net step by step.\n\nLooking at the pattern, I can see:\n- 4 faces arranged in a cross-like pattern\n- The central face has 4 adjacent faces\n- Each connection appears to be along an edge\n\nLet me trace the connections:\n1. The top face (with triangle symbol) connects to the central square\n2. The right face (with star symbol) connects to the central square\n3. The bottom face (with N) connects to the central square\n4. The left face (with percentage symbol) connects to the central square\n\nWhen folded:\n- The top face would fold up\n- The right face would fold to the right\n- The bottom face would fold down\n- The left face would fold to the left\n\nHowever, there's a critical issue: this net has only 5 faces total (1 central + 4 adjacent), but to form a closed 3D shape, we need at least 6 faces for a hexahedron (cube-like shape). With only 5 faces, there would be one face missing, creating a gap.\n\nNo",
+      "is_correct": true,
+      "response_time": 15.534046173095703,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_073",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.2720050811767578,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_074",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's label the four triangles for clarity:\n\n- Top triangle: %\n- Middle-left: @\n- Middle-right: G\n- Bottom triangle: &\n\nThere are a total of four triangular faces, which is consistent with a tetrahedron. However, the way these triangles are arranged in the net creates a problem. When folded, the edges do not form a proper tetrahedron because the adjacency and edge connections do not align correctly to close the shape without gaps or overlaps.\n\nSpecifically, the central triangle (%) is surrounded by three other triangles, but the angles and edge connections do not allow for a proper 3D closure. The edges that should meet to form a closed vertex do not align correctly, and the geometry does not support forming a valid tetrahedron or any other closed 3D shape without overlapping or leaving gaps.\n\n**Answer: No**",
+      "is_correct": false,
+      "response_time": 12.052269697189331,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_075",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.3297944068908691,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_076",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.3438072204589844,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_077",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.2837536334991455,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_078",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9612627029418945,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_079",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let me analyze this net systematically.\n\nThe net has 5 triangular faces labeled N, $, R, %, and one unlabeled. Let me trace the connections:\n\n1. The central structure shows triangles arranged around a pentagon-like pattern\n2. Each triangle shares edges with adjacent triangles\n3. The net appears to be a arrangement of triangles that could form a 3D shape\n\nHowever, looking more carefully at the topology:\n- This appears to be a net of a triangular bipyramid or similar structure\n- But the way the triangles are connected and the angles involved create a problem\n\nThe critical issue is in the central arrangement. When folding:\n- The triangles N, $, R, and % would need to meet at vertices\n- But the geometric constraints and edge connections create an impossible configuration\n- The angles and edge lengths don't allow for a proper 3D closure without overlap\n\nSpecifically, the way triangles $ and R are positioned relative to N creates a geometric impossibility when attempting to fold into a closed shape.\n\nNo",
+      "is_correct": false,
+      "response_time": 14.443921566009521,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_080",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.3692991733551025,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_081",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.056227684020996,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_082",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let's label the faces for clarity:\n\n```\n        +---+\n        | A |\n+---+---+---+---+\n| B | C | D | E |\n+---+---+---+---+\n        | F |\n        +---+\n```\n\nHere, A is the top square (=), B is the leftmost (B), C is (H), D is (N), E is (R), and F is the bottom square (^).\n\nNow, consider how this net could fold into a 3D shape. The central row of four squares (B-C-D-E) forms a straight strip. If we try to fold this into a 3D shape, the most natural way would be to form a prism or a cube-like structure.\n\nHowever, the key issue is the placement of the top and bottom squares (A and F). Both A and F are attached to the middle square (C) in the central strip. When folding, square A is above C, and square F is below C.\n\nIf we try to form a closed 3D shape:\n- The strip B-C-D-E could form the sides of a prism.\n- Square A (top) is attached to C, so it could fold up to become the top face.\n- Square F (bottom) is attached to C, so it could fold down to become the bottom face.\n\nBut here's the problem: for a closed 3D shape like a cube or rectangular prism, the top and bottom faces must be opposite each other and not share an edge unless they are part of the same face. In this net, both A and F are attached to the same central square C. When folding, A and F would end up on opposite sides of C, but they would not be able to both fully cover the top and bottom without overlapping or leaving gaps, because they are both connected to the same edge of C.\n\nMore critically, in 3D folding, the top face (A) must connect to edges of the side faces (B, C, D, E), and similarly the bottom face (F) must connect to edges of the side faces. However, in this net, A is only connected to C, and F is only connected to C. This means that when folding, A and F would only be attached along one edge (to C), and would have no connections to the other side faces (B, D, E). This would leave the other edges of A and F floating, unable to connect to the rest of the structure, resulting in gaps or an inability to form a closed shape.\n\nAdditionally, for a closed 3D shape, each face must share edges with adjacent faces to form a complete enclosure. Here, A and F are only connected to C, not to B, D, or E. This lack of connectivity to the other faces means that when folded, the edges of A and F opposite to C would have no adjacent faces to connect to, making it impossible to close the shape without overlaps or gaps.\n\nTherefore, this net cannot be folded into a closed 3D shape without overlapping faces or leaving gaps.\n\n**No**",
+      "is_correct": false,
+      "response_time": 40.54783749580383,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_083",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let me analyze this net step by step.\n\nFirst, let me identify the faces:\n- There's a central diamond shape with faces X, Y, A, and E\n- The net shows a cross-like pattern with triangular and quadrilateral faces\n\nLooking at the connectivity:\n- Face Y is at the top, connected to faces X and A\n- Face X is on the left, connected to Y and the bottom triangle\n- Face A is on the right, connected to Y and E\n- Face E is at the bottom right, connected to A\n- There's also a bottom left triangle connected to X\n\nWhen folded:\n- Faces X, Y, A would need to meet at vertices\n- The edges would need to align perfectly\n- However, looking at the angles and edge connections, this appears to be an impossible configuration\n\nThe key issue is that this net has a fundamental topological problem - the faces don't form a proper polyhedron net. The angles and edge connections suggest that when folded, either:\n1. Some edges wouldn't meet\n2. Faces would overlap\n3. Gaps would remain\n\nThis appears to be a degenerate or impossible net configuration that cannot form a closed 3D shape.\n\n**No**",
+      "is_correct": true,
+      "response_time": 15.862072229385376,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_084",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 2.179603099822998,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_085",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.5488433837890625,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_086",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 0.8822610378265381,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_087",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let the vertices be labeled as follows:\n\n          A-------B\n         / \\     / \\\n        /   \\   /   \\\n       /     \\ /     \\\n      E-------C-------D\n       \\     /\n        \\   /\n         \\ /\n          F\n\nEdges (reading the diagram literally):\n- Triangle ABC (top, “=” marked)\n- Triangle BCD (right, “N” marked)\n- Triangle CDF (bottom, “H” marked)\n- Triangle CFE (left)\n- Triangle ECF is the same as CFE\n\nCounting distinct triangles we have:\n1. ABC  \n2. BCD  \n3. CDF  \n4. CEF  \n\nFour triangular faces in total.  \nEvery edge of a closed triangular-faced polyhedron must be shared by exactly two faces.  \nList the edges and how many faces contain each:\n\nAC – appears only in ABC  \nBC – shared by ABC and BCD  \nBD – appears only in BCD  \nCD – shared by BCD, CDF  \nCE – shared by CEF  \nCF – shared by CDF and CEF  \nDF – appears only in CDF  \nEF – appears only in CEF  \n\nEdges AC, BD, CE, DF, EF are each used by only one face.  \nHence after “folding” those edges would remain free, making it impossible to close the shape without gaps or overlaps.  \nTherefore the net cannot fold into a closed 3D shape.\n\nNo",
+      "is_correct": true,
+      "response_time": 21.032310485839844,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_088",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "To decide, treat every square in the grid as a face of the would-be polyhedron and imagine creasing along every horizontal and vertical line.\n\n- There are six squares, so six faces.  \n- A cube has six faces, so the only way to close without overlap is to form a cube (or a degenerate “flattened cube,” which is still a closed surface).\n\nLay the net flat:\n\n```\n+---+---+  \n| ~ | K |  \n+---+---+  \n| A | Q |  \n+---+---+  \n| D | & |  \n+---+---+  \n```\n\nPick any square as the “bottom.”  \nThe four squares that touch it along an edge can become its four side walls.  \nThe sixth square must become the “top,” closing the box.\n\nIn this 2×3 strip you can always choose a folding order that brings the sixth face exactly over the opening; every edge that must mate has a unique partner, and no face is asked to occupy the same space twice.  \nHence the net closes into a cube with no gaps and no overlaps.\n\nYes",
+      "is_correct": false,
+      "response_time": 15.798452854156494,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_089",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.3426191806793213,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_090",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "I need to analyze this 2D net to determine if it can fold into a closed 3D shape.\n\nLooking at the net:\n- There's a central row of 4 squares: `^ | N | ! | %`\n- There's one square above the second square: `$`\n- There's one square below the third square: `X`\n\nLet me visualize how this would fold:\n- The 4 squares in a row could form the sides of a cube-like shape\n- The `$` square above would need to fold down to become a top or side face\n- The `X` square below would need to fold up to become a bottom or side face\n\nHowever, I need to check if this would create a closed shape. With 6 total faces, this could potentially form a cube.\n\nLet me trace the connections:\n- If the 4 horizontal squares form the 4 sides of a cube\n- The `$` square would attach to the top edge of the `N` square\n- The `X` square would attach to the bottom edge of the `!` square\n\nWhen folded:\n- `$` would become the top face\n- `X` would become the bottom face\n- `^`, `N`, `!`, and `%` would become the four vertical faces\n\nThis creates a complete cube with all 6 faces present and properly connected.\n\n**Yes**",
+      "is_correct": true,
+      "response_time": 19.517742156982422,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_091",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.057924509048462,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_092",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.242764949798584,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_093",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.0627505779266357,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_094",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let the six visible polygons be labelled as follows:\n\n```\n              A\n              + - - - +\n             / \\     / \\\n            / H \\ ^ / # \\\n           /     \\ /     \\\n          + - - - + - - - +\n           \\     /\n            \\ ! /\n             \\ /\n              +\n              B\n```\n\n- A is the top triangle  \n- H, #, ^ are the three quadrilaterals around it  \n- ! is the bottom triangle  \n- B is the little triangle that hangs below !\n\nCount the polygons: 6 (2 triangles + 4 quads).  \nA closed polyhedron needs every edge shared by exactly two faces, and every vertex meeting the same number of faces in 3-D as in the net.\n\nIn the net every internal edge is already shared by two faces, but the whole perimeter – the three edges of A, the three outer edges of H/#/^, and the two slanted edges of B – is still free.  \nThat gives 8 distinct boundary edges.  \nTo close the surface those 8 edges would have to be paired off and glued, i.e. 4 new edge-identifications.\n\nBut each such identification is forced to identify vertices that already have three faces meeting in the net.  \nAfter any one of these gluings, the identified vertex would have 4 faces meeting – impossible for a convex vertex and, for a non-convex vertex, still geometrically unattainable with the given planar angles.  \nHence no matter how the boundary edges are matched, the required vertex incidences cannot be satisfied.\n\nTherefore the net cannot fold into a closed 3-dimensional shape without overlaps or gaps.\n\nNo",
+      "is_correct": true,
+      "response_time": 23.583215475082397,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_095",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2220869064331055,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_096",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.8731379508972168,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_097",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.4322147369384766,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_098",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "I need to analyze this 2D net to determine if it can fold into a closed 3D shape.\n\nLooking at the net:\n- There's a central triangle marked with \"*\"\n- Above it is another triangle that would fold up\n- Below are two triangles side by side (marked \"A\" and \"E\")\n- There's also a diamond/rhombus shape in the middle\n- The bottom has another triangle pointing down\n\nLet me trace the connections:\n- The top triangle connects to the central \"*\"\" triangle\n- The central triangle connects to the rhombus\n- The rhombus connects to triangles \"A\" and \"E\"\n- Triangles \"A\" and \"E\" connect to the bottom triangle\n\nWhen folded:\n- The top triangle would fold forward\n- Triangles \"A\" and \"E\" would fold upward\n- The bottom triangle would fold up\n\nHowever, I notice that triangles \"A\" and \"E\" are adjacent and share edges with the rhombus, but when folded up, they would need to meet at an edge to form a closed shape. The geometry suggests these would overlap or leave gaps rather than forming a proper polyhedron.\n\nThe net appears to have too many triangular faces relative to the connecting shapes, and the angles don't appear to work out for a convex or even non-convex closed shape.\n\nNo",
+      "is_correct": false,
+      "response_time": 22.309608221054077,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_099",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 60.155080795288086,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_100",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2816462516784668,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_101",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let me analyze this step by step.\n\nLooking at the net, I can identify the following faces:\n1. A top triangular face (with the % symbol)\n2. A rectangular face labeled \"A\"\n3. A rectangular face labeled \"&\"\n4. A rectangular face labeled \"?\"\n5. A triangular face on the right (with symbols * W *)\n\nWhen folded:\n- The top triangle would fold down to become one face\n- Face A would be adjacent to the top triangle\n- Face & would be adjacent to face A\n- Face ? would be adjacent to face &\n- The right triangle would need to connect back to the top triangle\n\nHowever, examining the connections:\n- The top triangle has three edges that need to connect to three different faces\n- Face A connects to one edge of the triangle\n- Face & connects to face A\n- But there's no clear path for the triangle to connect to both face A and the right triangle simultaneously while maintaining a closed shape\n\nThe geometry doesn't work out - the triangular faces are positioned such that they cannot properly meet to form a closed pyramid or prism structure. The right triangle is isolated from the main sequence of rectangles and cannot connect back to form a closed shape.\n\nNo",
+      "is_correct": true,
+      "response_time": 17.811354637145996,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_102",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "Q",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.096146583557129,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_103",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "&, D, N",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1601271629333496,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_104",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "@, C, R, ^",
+      "model_answer": "Let's analyze the net step by step.\n\nWe are given this 2D net:\n\n```\n    +---+\n    | R |\n    +---+\n    | Q |\n+---+---+---+\n| @ | ^ | C |\n+---+---+---+\n    | # |\n    +---+\n```\n\nWe need to determine which symbols are **directly adjacent to 'Q'** in the **folded 3D shape**.\n\n---\n\n### Step 1: Understand the layout\n\nLet’s label the positions for clarity:\n\n```\nRow 0:       +---+\n             | R |\nRow 1:       +---+\n             | Q |\nRow 2: +---+---+---+\n       | @ | ^ | C |\nRow 3: +---+---+---+\n             | # |\n             +---+\n```\n\nWe can interpret this as a cross-shaped net, likely forming a cube or similar 3D shape.\n\nLet’s identify the faces:\n\n- **R** is above **Q**\n- **Q** is above the center row (above **^**)\n- **@**, **^**, **C** are in a horizontal row\n- **#** is below **^**\n\nSo, if we imagine this folding into a 3D shape (likely a cube), we can try to assign positions.\n\n---\n\n### Step 2: Try to visualize the 3D folding\n\nAssume the central face is **^**, since it's surrounded on multiple sides.\n\nThen:\n\n- **^** is the center\n- **Q** is above **^** → so **Q** would fold **up** to become the **top** face\n- **#** is below **^** → so **#** would fold **down** to become the **bottom** face\n- **@** is left of **^** → folds left to become **left** face\n- **C** is right of **^** → folds right to become **right** face\n- **R** is above **Q** → so **R** would fold to become the **back** or **front** face, depending on orientation\n\nNow, in 3D, each face has **4 adjacent faces** (excluding opposite).\n\nWe are to find which symbols are **directly adjacent to Q** in the **folded 3D shape**.\n\n---\n\n### Step 3: Determine adjacency for Q\n\nFrom the net:\n\n- **Q** shares an edge with:\n  - **R** (above it)\n  - **^** (below it)\n\nIn 3D, when folded:\n\n- **Q** is the **top** face\n- **^** is the **front** face\n- **R** is the **back** face (since it's above Q, and Q is top, R must fold backward)\n- **@** is left\n- **C** is right\n- **#** is bottom\n\nNow, in 3D:\n\n- **Top** face (Q) is adjacent to:\n  - **Front** (^)\n  - **Back** (R)\n  - **Left** (@)\n  - **Right** (C)\n\nSo, **Q** is adjacent to: **R**, **^**, **@**, and **C**\n\n---\n\n### Final Answer:\n\n**R, ^, @, C**",
+      "is_correct": false,
+      "response_time": 45.18273949623108,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_105",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.162501573562622,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_106",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "B, R, Z",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9030032157897949,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_107",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "=",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2832705974578857,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_108",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "*, ?, Z",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2367794513702393,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_109",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2672004699707031,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_110",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "!",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.29140043258667,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_111",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "I need to analyze this 2D net to determine if it can fold into a closed 3D shape.\n\nLooking at the pattern:\n- Top section: A triangular pyramid/tent shape with faces marked \"~\", \"@\", and \"C\"\n- Middle section: Three square faces stacked vertically (marked \"@\", \"C\", \"P\")\n- Bottom section: A triangular pyramid/tent shape with faces marked \"C\", \"P\", and \"Y\"\n\nWhen folded:\n- The top triangle would form a pyramid with the three upper squares\n- The bottom triangle would form a pyramid with the three lower squares\n- However, there's a critical issue: the middle faces are shared between both pyramids\n\nThe face marked \"C\" appears in both the upper and lower sections, which would require this face to be in two places simultaneously when folded. This creates an impossible configuration - the net is trying to form two separate 3D shapes that share common faces.\n\nAdditionally, the geometry doesn't work out for a single closed shape. The angles and connections don't properly align to form a valid polyhedron.\n\nNo",
+      "is_correct": true,
+      "response_time": 14.875891208648682,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_112",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "=, P, W, ~",
+      "model_answer": "Step-by-step reasoning  \n\n1. Map the six faces  \n   - Central strip (four squares): ~ – Q – P – R  \n   - Top flap: W above Q  \n   - Bottom flap: = below P  \n\n   Thus the six distinct faces are: ~, Q, P, R, W, =.\n\n2. Identify the 3D shape  \n   A closed solid with six square faces is a cube.  \n   The given net is the classic “cross” cube-net: four in a row with one square attached above the second and one below the third.\n\n3. Fold the net  \n   - Bring the two outer squares (~ and R) upward 90° to become the left and right sides.  \n   - Bring the top square (W) forward 90° to become the top.  \n   - Bring the bottom square (=) backward 90° to become the bottom.  \n   - The remaining square (Q) automatically becomes the back face.  \n\n   All edges meet without gaps or overlaps, forming a closed cube.\n\n4. Find the faces that touch R  \n   After folding, R is the right-side face.  \n   Its four orthogonal neighbors are:  \n   - Front: P  \n   - Back: Q  \n   - Top: W  \n   - Bottom: =  \n\n   (The symbol “~” ends up opposite R, so it is not adjacent.)\n\nTherefore the symbols directly adjacent to R are P, Q, W, =.\n\nAnswer: Yes",
+      "is_correct": false,
+      "response_time": 20.41521668434143,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_113",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.1987102031707764,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_114",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "=",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0699713230133057,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_115",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "%, ?, M, ~",
+      "model_answer": "Let the six little squares be labeled by their symbols:\n\n      A\n   +---+\n   | & |\nB +---+---+---+---+\n  | ~ | % | ? | M |\n   +---+---+---+---+\n      C\n   +---+\n   | G |\n   +---+\n\nWhen we fold this net into a cube, the only way to obtain a closed surface is to have the five squares B, %, ?, M, G meet around the central square &.  \nIn that configuration:\n\n- The right edge of & joins the left edge of %  \n- The bottom edge of & joins the top edge of G  \n- The left edge of G joins the right edge of M  \n- The top edge of G joins the bottom edge of ?  \n\nHence, once folded, the three faces that share an edge with G are:\n\n- & (above G)  \n- ? (to the left of G)  \n- M (below G)  \n\nTherefore the symbols directly adjacent to G are “&”, “?” and “M”.",
+      "is_correct": false,
+      "response_time": 14.535473823547363,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_116",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2920198440551758,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_117",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.132685899734497,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_118",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.8899497985839844,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_119",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9799931049346924,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_120",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.517575979232788,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_121",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.128340482711792,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_122",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.288489580154419,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_123",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "$, Q, Y",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2865211963653564,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_124",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, D, X, Z",
+      "model_answer": "Let the five squares be labeled by their symbols.  \nWhen we fold the net we must keep the shared edges intact.  \nThe only way to obtain a closed polyhedron is to let the four side-faces (W, Z, D, $) meet round a vertical axis and let the top face X close the “roof”.\n\n- Z is between W and C in the horizontal strip, so in 3-space W and C will be on opposite sides of Z; hence W and C are not adjacent.  \n- D touches Z along one edge and $ touches D along one edge, so in the ring D–$–W–Z both D and $ are neighbours of Z; consequently neither D nor $ can touch C.  \n- X touches only Z, so it never reaches C.\n\nTherefore no face except Z is adjacent to C in the folded shape.  \nSince the question asks “Which symbols are directly adjacent to C?”, and the list is empty, the net cannot supply the required adjacency information; i.e. it does not fold into a satisfactory closed 3D figure.\n\nNo",
+      "is_correct": false,
+      "response_time": 14.453670024871826,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_125",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "R",
+      "model_answer": "api_error",
+      "is_correct": false,
+      "response_time": 60.13808012008667,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_126",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "R",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9942691326141357,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_127",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let the six rectangular faces be  \n- A: the left-hand square (marked “#”)  \n- B: the middle square (marked “%”)  \n- C: the right-hand square (marked “X”)  \n- D: the lower triangle (marked “D”)  \n- W: the upper triangle (marked “W”)  \n\nand the sixth face is the implicit back square that completes the central column.\n\nFolding sequence  \n1. Fold A, B, C up to make a vertical prism (three squares form an open triangular tube).  \n2. Fold the implicit back square across the top of this tube, closing the prism.  \nNow the prism has three square sides (A,B,C) plus the back square, leaving only the bottom open.  \n3. Fold triangle D up to become the bottom face; its three edges mate exactly with the bottom edges of A, B, C and the back square.  \n4. Fold triangle W down to become the top face; its three edges mate exactly with the top edges of A, B, C and the back square.\n\nEvery edge meets another edge of the same length, no face intersects another, and the solid is completely closed.  \nTherefore the net folds into a closed 3D shape without overlaps.\n\nYes",
+      "is_correct": true,
+      "response_time": 18.040252685546875,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_128",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "&, *, H, R",
+      "model_answer": "Let’s label the faces for clarity:\n\n        R\n    C & $ *\n\n        H\n\nImagine the long strip C-&-$-* as the four vertical faces of a cube (or the four side walls of a square prism).  \nFold the strip so that C meets * along their common edge; that closes the four walls into a tube.  \nNow the square R sits above the top edge of &; therefore R becomes the top lid.  \nSimilarly, H sits below the bottom edge of &; therefore H becomes the bottom lid.  \nAll five squares are used, every edge mates with exactly one other edge, and no overlaps or gaps remain – a closed cube is formed.\n\nIn the 3D cube the neighbours of face C are:\n- R (top)\n- H (bottom)  \n- & (right side)  \n- * (left side, because C and * are joined along the vertical edge when the strip is rolled up)\n\nHence four symbols are directly adjacent to C: R, H, &, *.\n\nYes",
+      "is_correct": false,
+      "response_time": 14.3094162940979,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_129",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "*, Q, Z",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0064091682434082,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_130",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "I need to analyze this 2D net to determine if it can fold into a closed 3D shape.\n\nLet me examine the structure:\n- There's a central rectangular section with 3 squares labeled P, B, and K\n- There's a triangular section above the middle square (B) with a * symbol\n- There's a triangular section below the middle square (B) with a = symbol\n- The triangles appear to be equilateral based on the ASCII representation\n\nWhen folded:\n- The three squares P, B, and K would form three faces of a 3D shape\n- The top triangle would fold up to become a face\n- The bottom triangle would fold down to become a face\n\nHowever, I notice several issues:\n1. There are only 5 faces total (3 squares + 2 triangles)\n2. For a closed 3D shape, we need all edges to meet properly\n3. The triangles are only connected to the middle square (B)\n4. The squares P and K have no triangular connections\n5. When folded, there would be gaps where edges don't meet\n6. The shape cannot close properly - there are missing faces\n\nThis appears to be an incomplete net that cannot form a closed 3D shape.\n\n**No**",
+      "is_correct": false,
+      "response_time": 19.101500749588013,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_131",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "?, A, G, ~",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.8279907703399658,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_132",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let the five visible squares be numbered for reference:\n\n1. Top triangle (M)\n2. Left square (E)\n3. Middle square (W)\n4. Right square (K)\n5. Bottom triangle (Z)\n\nCount the faces: two triangles + three squares = 5 faces.  \nA closed 3-D polyhedron must satisfy Euler’s formula V – E + F = 2.  \nWith F = 5, we would need V – E = –3.  \nEven in the most economical way to join five faces, the smallest attainable edge-count is 8 (three squares in a strip already have 8 edges, and each triangle adds one new edge when attached).  \nWith E ≥ 8 we would need V ≤ 5, but five vertices cannot support eight edges without multiple edges between the same pair of vertices or other degeneracies, both of which are impossible for an ordinary polyhedron.  \nHence no closed 3-D shape can be formed.\n\nTherefore the net cannot fold into a closed 3-D shape without overlaps or gaps.\n\nAnswer: No",
+      "is_correct": false,
+      "response_time": 15.721822261810303,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_133",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "!, %, G",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2911083698272705,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_134",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "?, A, M",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.9569439888000488,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_135",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "$, A, ~",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9984712600708008,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_136",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 2.9496331214904785,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_137",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "H, ^, ~",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.3990588188171387,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_138",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "D",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.0248992443084717,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_139",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Step 1 – Label the six faces  \n- Front = H (given)  \n- Top = @ (given)  \n- The remaining four symbols are: B, W, K, &  \n\nStep 2 – Identify the neighbours of the two given faces on the 2-D net  \n\nFront (H) lies in the horizontal strip:  \nB – W – K – H  \nHence its immediate neighbours in the net are K (left) and nothing to the right (H is at the end of the strip).\n\nTop (@) lies directly under K in the little vertical strip:  \nK  \n@  \nTherefore the face immediately below K is @.  \nThat makes K the face that touches both H and @.\n\nStep 3 – Decide which of the four remaining symbols can be the Right face  \n\nIn a cube every face has four orthogonal neighbours.  \nWe already know that K touches both H (Front) and @ (Top).  \nHence K must be either Left or Back (it cannot be Right, because then it would not touch both Front and Top).  \nThe only other face that touches H in the net is W (two positions away in the strip).  \nWhen the net is folded, W will swing round until it is perpendicular to H; the only perpendicular face that is not already taken by K is the Right face.\n\nTherefore W ends up on the Right.\n\nAnswer: W",
+      "is_correct": false,
+      "response_time": 18.195520162582397,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_140",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.993837833404541,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_141",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "$, *, P",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.1845264434814453,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_142",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1214244365692139,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_143",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.3517236709594727,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_144",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let me analyze this net systematically.\n\nFirst, let me identify the faces:\n- There's a central row of 3 squares (M, ~, A)\n- There's a triangular \"roof\" above with faces: /, !, \\, and +\n- There's a triangular \"floor\" below with faces: \\, ^, /, and +\n\nCounting the faces:\n- 3 square faces in the middle row\n- 4 triangular faces in the top section\n- 4 triangular faces in the bottom section\n- Total: 11 faces\n\nNow let me consider the connections:\n- The top triangle row has 3 triangles meeting at a point, with a base that should connect to the top of the middle squares\n- The bottom triangle row has 3 triangles meeting at a point, with a base that should connect to the bottom of the middle squares\n\nThe issue is that when folding:\n- The triangular sections have edges that are shorter than the square edges they're supposed to connect to\n- The angles don't work out - you can't have triangles with these proportions meeting squares to form a closed shape\n- The net appears to be trying to form a triangular prism-like structure, but the triangular sections are not properly proportioned\n\nThe geometry simply doesn't work - the triangular faces cannot properly connect to the square faces to form a closed 3D shape without gaps or overlaps.\n\n**No**",
+      "is_correct": false,
+      "response_time": 18.8832106590271,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_145",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "A, B, Z",
+      "model_answer": "The drawing is only a flat arrangement of triangles; no matter how you fold them, you can never close the shape into a solid polyhedron (you would always have free edges or overlaps). Therefore the net cannot form a closed 3D object.\n\nAnswer: No",
+      "is_correct": false,
+      "response_time": 4.639976263046265,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_146",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Yes",
+      "is_correct": true,
+      "response_time": 1.029102087020874,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_147",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.4017624855041504,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_148",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "N",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2789676189422607,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_149",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "?, C, M",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2984542846679688,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_150",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "E",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.1603028774261475,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_151",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, C, H, R",
+      "model_answer": "Let's analyze the 2D net and visualize how it folds into a 3D shape.\n\nThe net is:\n\n```\n    +---+\n    | N |\n+---+---+---+---+\n| R | C | H | $ |\n+---+---+---+---+\n    | % |\n    +---+\n```\n\n### Step 1: Identify the layout\n- The top row has **N** centered above the second square (C).\n- The middle row has **R, C, H, $** in a horizontal line.\n- The bottom has **%** centered below **C**.\n\nThis suggests a **cross-shaped** net, with **C** as the **center face**.\n\n### Step 2: Assign positions\nImagine folding this into a 3D cube. The center face **C** will be the **front** of the cube.\n\nThen:\n- **N** is **above** C → becomes the **top** face.\n- **%** is **below** C → becomes the **bottom** face.\n- **R** is **left** of C → becomes the **left** face.\n- **H** is **right** of C → becomes the **right** face.\n- **$** is **right** of H → becomes the **back** face (opposite C).\n\nThis is a **valid cube net** — it can fold into a cube without overlaps or gaps.\n\n### Step 3: Determine adjacency to **N**\nWe are asked: **Which symbols are directly adjacent to 'N' in the folded shape?**\n\nFrom the folding:\n- **N** is the **top** face.\n- It shares edges with:\n  - **C** (front) — directly below it\n  - **R** (left) — shares an edge\n  - **H** (right) — shares an edge\n  - **$** (back) — shares an edge (since $ folds to the back, and top connects to back)\n\nSo the **symbols directly adjacent to N** are:\n- **C**\n- **R**\n- **H**\n- **$**\n\n### Final Answer:\n**C, R, H, $**",
+      "is_correct": false,
+      "response_time": 30.333630323410034,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_152",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.2856347560882568,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_153",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "H",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9435584545135498,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_154",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "M",
+      "model_answer": "Let each rectangle be a face of a cube.  \nLabel the faces by their symbols and note their neighbors in the net:\n\n```\n        [ # ]\n        [ X ]\n[ Z ]-[ ? ]-[ P ]\n        [ M ]\n```\n\nWhen we fold this into a cube:\n\n- # is declared Front  \n- Z is declared Top  \n\nOn a cube, the Top face (Z) and Front face (#) share an edge.  \nFrom the net, the only edge that # and Z both touch is the edge that separates them from the central face marked “?”.  \nTherefore “?” must become the face that is simultaneously adjacent to both Top and Front – that position is the Right face.\n\nHence the symbol on the Right is “?”.\n\nYes",
+      "is_correct": false,
+      "response_time": 11.785412788391113,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_155",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1016290187835693,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_156",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "#, E, Q",
+      "model_answer": "Let's analyze the net step by step.\n\nThe net is:\n\n```\n     + - - - + - - - +\n      \\     / \\     / \\\n       \\ # / Q \\ W / E \\\n        \\ /     \\ /     \\\n         + - - - + - - - +\n```\n\nThis is a **strip of four triangular faces** arranged in a zig-zag pattern:\n\n- Leftmost triangle: labeled `#`\n- Next: `Q`\n- Next: `W` (given as the **Base**)\n- Rightmost: `E`\n\nEach triangle shares an edge with its neighbor, and they alternate in orientation (up-down-up-down), forming a **chain of four triangles**.\n\nNow, can this **fold into a closed 3D shape** — specifically, a **tetrahedron** (which has 4 triangular faces)?\n\nYes — **four triangles** is exactly the number of faces of a **tetrahedron**.\n\nWhen folded:\n- `W` is the **base** (bottom face)\n- The other three triangles (`#`, `Q`, `E`) will become the **side faces**\n- The edges will align properly to form a closed 3D shape\n\nSo:\n- **Yes**, the net can form a closed 3D shape\n- The **sides** are: `#`, `Q`, and `E`\n\n**Answer: Yes**",
+      "is_correct": false,
+      "response_time": 20.850874662399292,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_157",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "N",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.4060730934143066,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_158",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let’s label the six visible faces so we can track what meets what when we fold.\n\nTop row (three triangles)\n- A – the large central triangle  \n- X – the triangle whose base sits on the left-hand square  \n- $ – the triangle whose base sits on the right-hand square  \n\nBottom row (three squares)\n- X-square – the left square (already marked “X”)  \n- $-square – the right square (already marked “$”)  \n- @-square – the bottom square (marked “@”)  \n\nEdges that must mate when the net is folded\n1. The base of triangle X must join the top edge of the X-square.  \n2. The base of triangle $ must join the top edge of the $-square.  \n3. The two side edges of the large triangle A must join the slanted outer edges of triangles X and $.  \n4. The bottom edge of the X-square must join the left edge of the @-square.  \n5. The bottom edge of the $-square must join the right edge of the @-square.  \n\nAfter these five joins are made, every edge of every face is paired except one: the two remaining free edges are the bottom edges of the two lower triangles (X and $).  \nThose two edges are opposite each other and cannot be brought together without forcing the already-connected faces to pass through one another—i.e., the figure would have to self-intersect.  \nHence the net cannot close into a non-overlapping 3D solid.\n\nAnswer: No",
+      "is_correct": true,
+      "response_time": 21.657660007476807,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_159",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "*, G, N",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0154056549072266,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_160",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let the six labeled rectangles be the “faces” of the supposed polyhedron:\n\n- G, %, X – the three squares in the bottom row  \n- B, Q – the two triangles attached to the top edge of %  \n- “+” – the two little corner squares that sit above B and Q  \n\nCount how many separate pieces of paper we actually have.\n\nThe three squares G, %, X are already joined edge-to-edge, so they form one connected strip.  \nThe two triangles B and Q are each joined only to the top edge of %, so they are part of the same sheet as well.  \nThe two tiny “+” squares, however, are drawn completely detached: they touch B and Q only at single corner points, not along any full edge.  \nHence the net as drawn consists of three distinct connected components:\n\n1. the big cross-shaped piece {G, %, X, B, Q}  \n2. one isolated square “+”  \n3. another isolated square “+”  \n\nTo fold the net into a closed 3D shape every face has to be joined to at least one other face along a complete edge; otherwise the loose pieces cannot be brought into place without leaving gaps or creating overlaps.  \nThe two “+” squares have no edge in common with any other face, so they cannot be folded into the surface at all. Therefore the pattern cannot close up into a single enclosed solid.\n\nConsequently:\n\nNo",
+      "is_correct": true,
+      "response_time": 21.932814359664917,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_161",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "#, $, A",
+      "model_answer": "Let the four triangles be numbered for reference:\n\n1. Top-left triangle (contains B)  \n2. Top-right triangle (contains $)  \n3. Bottom-central triangle (contains #)  \n4. The large central triangle (contains A)\n\nThe three outer triangles (1, 2, 3) share a common vertex at the center of the figure.  \nWhen the net is folded up, that common vertex becomes the apex of a tetrahedron, and the three outer triangles meet around it.  \nHence the three outer triangles are the three lateral faces, while the large central triangle (4) is the base.\n\nBecause the problem states that B is the base, we must treat triangle 1 (the one labelled B) as the base.  \nTherefore the symbols on the other three faces (the sides) are A, # and $.\n\nExactly those three symbols appear on the remaining triangles, and the net closes perfectly into a tetrahedron without gaps or overlaps.\n\nYes",
+      "is_correct": false,
+      "response_time": 14.006826639175415,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_162",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "=, K, Y",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0940730571746826,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_163",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Let's label the faces by their symbols and analyze how they connect:\n\n- Front: $\n- Top: H\n- Other faces: M, A, B, P\n\nLooking at the net:\n\n```\n    +---+\n    | $ |\n+---+---+---+\n| M | A | B |\n+---+---+---+\n    | P |\n    +---+\n    | H |\n    +---+\n```\n\nWe can visualize how this folds into a 3D shape. The face '$' is Front, and 'H' is Top. The net has a central row of three faces: M, A, B. Above A is $ (Front), and below A is P, then H (Top).\n\nThis is a standard cross-shaped net for a cube. When folded:\n\n- A is the center face (say, Left)\n- M folds back to become Back\n- B folds forward to become Right\n- $ folds down to become Front (as given)\n- P folds up to become Bottom\n- H folds up to become Top (as given)\n\nSo, the Right face is **B**.\n\nNow, the final instruction says: \"Answer with exactly 'Yes' or 'No'\"\n\nBut the question is: **\"which symbol is on the Right?\"**\n\nSo, the correct **symbol** is: **B**\n\nHowever, since the final instruction says to answer with exactly \"Yes\" or \"No\", and the question is **not** a yes/no question, but rather **which symbol**, we must ** reconcile** this.\n\nUpon closer inspection, the **instructions** say:\n\n> - Determine if the net can form a closed 3D shape without overlaps or gaps  \n> - Answer with exactly \"Yes\" or \"No\"\n\nSo the **actual** question being asked is **not** \"which symbol is on the Right?\", but rather **\"Can this net form a valid cube under the given constraints?\"**\n\nAnd the answer is:\n\n**Yes**",
+      "is_correct": false,
+      "response_time": 27.83163094520569,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_164",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "$, A, B",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.238875389099121,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_165",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "B, W, Z",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.322634220123291,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_166",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "The figure is a “cross” of five equal squares with two isosceles right-triangle wings attached along the outer edges of the central square.\n\nWhen you fold the cross up, the four side squares meet around the central square and their free edges form the open rim of a box.  \nEach triangular wing is exactly half of one of those side squares (because the legs of the triangle equal the side of the square), so the two wings together are equivalent to one extra square face.  \nThus the folded solid would have six square faces: the four sides, the central bottom, and the two half-faces that complete the top.  \nBut a closed polyhedron with six square faces is a cube, and a cube needs every edge shared by exactly two faces.  \nIn this net the edge between the two wings (the hypotenuse of each triangle) is shared by both triangles, so those two triangles become coplanar and lie in the same plane, producing a single square face again.  \nConsequently one full square face of the cube is covered twice while another square face is missing entirely; the solid cannot close without overlap or gap.\n\nTherefore:\n\nNo",
+      "is_correct": false,
+      "response_time": 17.026463270187378,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_167",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let the six visible polygons be labeled as follows:\n\n- Triangle “Z” (top)\n- Square “#” (upper-left)\n- Square “B” (upper-right)\n- Square “&” (lower-left)\n- Triangle “C” (lower)\n- One implicit square that closes the bottom strip (lower-right, unlabeled)\n\nCounting edges and checking adjacencies:\n\n1. Each square has 4 edges; each triangle has 3 edges.  \n   Total edges in the net: 3·4 + 3·3 = 21.\n\n2. When the net is folded, every edge must be paired with exactly one other edge (no overlaps, no gaps).  \n   Hence the total number of edges must be even. 21 is odd ⇒ at least one edge is left unmatched.\n\nBecause an odd number of edges cannot all be paired, the net cannot close into a 3D solid without either leaving a gap or forcing an overlap.\n\nNo",
+      "is_correct": true,
+      "response_time": 13.646082639694214,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_168",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.207716464996338,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_169",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.4791934490203857,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_170",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "K, Q, Y",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.6640348434448242,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_171",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let me analyze this net step by step.\n\nLooking at the pattern, I can see:\n- A central horizontal strip of 3 squares (@, Y, =)\n- A triangle (M) attached to the top edge of the middle square (Y)\n- Another triangle (W) attached to the bottom edge of the middle square (Y)\n- Two additional triangles (the top and bottom ones) that appear to be floating\n\nWhen I try to visualize folding this:\n1. The three squares (@, Y, =) can fold to form three faces of a shape\n2. Triangle M can fold up from the Y square\n3. Triangle W can fold down from the Y square\n4. The two floating triangles would need to connect to something\n\nHowever, I notice critical issues:\n- The floating triangles have no clear attachment points to form a closed shape\n- The edges don't align properly to create a complete 3D figure\n- There are gaps where faces should connect but don't\n\nThis appears to be an incomplete or impossible net configuration.\n\n**No**",
+      "is_correct": false,
+      "response_time": 16.127936840057373,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_172",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9870467185974121,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_173",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let me analyze this net step by step.\n\nFirst, let me identify the faces and their connections:\n- Top face: D (with symbols *, %, *, + around it)\n- Middle face: R\n- Bottom face: B (with symbols *, G, *, + around it)\n\nThe net appears to show three rectangular faces arranged vertically:\n- D at the top\n- R in the middle  \n- B at the bottom\n\nWhen folded, these three faces would form three sides of a rectangular prism. However, I need to check if this can form a closed 3D shape.\n\nFor a closed rectangular prism, we need 6 faces. This net only shows 3 faces (D, R, B). Even if we assume these represent three adjacent faces of a prism, we would still need three more faces to close the shape.\n\nThe symbols around the faces (*, %, G, +) appear to be indicators of how edges should connect, but with only three faces shown, there's no way to form a complete closed 3D shape.\n\nAdditionally, the arrangement suggests these are meant to be three connected faces, but without the remaining three faces of the prism (or whatever 3D shape this represents), the shape cannot be closed.\n\nNo",
+      "is_correct": false,
+      "response_time": 18.36829900741577,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_174",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "#, Z, ^",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.7023983001708984,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_175",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "N",
+      "model_answer": "First, label the six faces we can see:\n\n        Top\n          R\n    +---+---+\n    | N | Z | A | Y |   ← four in a row\n    +---+---+---+---+\n          X\n       Bottom\n\nThe four rectangles N-Z-A-Y form a strip that will close into the four vertical faces of a cube.  \nR sits above Z, so when the strip is folded R becomes the upper face and Z becomes the front face.  \nX sits below Z, so X becomes the lower (bottom) face.\n\nFolding the strip counter-clockwise (N→left, Z→front, A→right, Y→back) brings every edge together without gaps or overlaps, forming a perfect cube.\n\nWith Z in front and R on top, the right-hand side of the cube is the face that was printed as A.\n\nAnswer: A",
+      "is_correct": false,
+      "response_time": 12.781078100204468,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_176",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1881935596466064,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_177",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.3010990619659424,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_178",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "C, D, E",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.956218957901001,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_179",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "K, N, P",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1271724700927734,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_180",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "%, C, R",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.024388074874878,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_181",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.9783511161804199,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_182",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "!",
+      "model_answer": "Let the six rectangles be labeled by their symbols:\n\n- Top row: “!”  \n- Middle row: Z – Q – % – ^  \n- Bottom row: “N”\n\nWhen the net is folded into a cube, the four rectangles in the middle row become the four vertical faces (Front, Right, Back, Left) in cyclic order, while the two isolated squares “!” and “N” become the Top and Bottom faces.\n\nGiven:\n- ^ is Front  \n- % is Top  \n\nWith % as Top, the only way this can happen is if the whole strip is folded so that % lands on the top; in that case the rectangle immediately opposite % in the strip (i.e. Q) becomes the Bottom face, and the remaining two rectangles in the strip (Z and ^) take the last two vertical positions.\n\nSince ^ is already declared Front, the remaining vertical position is Back, which must therefore be Z.  \nThat leaves the two end positions of the strip for Right and Left.  Travelling clockwise around the cube when looking from above, the sequence of vertical faces is:\n\nFront(^) → Right → Back(Z) → Left → Front(^)\n\nHence the symbol that appears immediately after ^ in the strip is the Right face.  That symbol is “N”.\n\nTherefore the Right face carries the symbol “N”.\n\nAnswer: N",
+      "is_correct": false,
+      "response_time": 18.547823429107666,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_183",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "A, ^, ~",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.5327022075653076,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_184",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.9972310066223145,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_185",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "!, #, =, H",
+      "model_answer": "Let's label the faces for clarity:\n\n```\n      [~]\n    +---+\n    | ~ |\n+---+---+---+---+\n| ! | # | = | H |\n+---+---+---+---+\n    | W |\n    +---+\n```\n\nStep 1: Identify the neighbors of ~ in the 2D net.\n- ~ shares an edge with:\n  - # (directly below it)\n  - ! (to the lower-left, diagonal but not edge-adjacent)\n  - = (to the lower-right, diagonal but not edge-adjacent)\n  - W (two rows below, not adjacent)\n\nSo in 2D, only # is directly edge-adjacent to ~.\n\nStep 2: Fold the net into a 3D shape.\nImagine the row ! # = H as four squares in a strip. We can fold this strip into a loop (a cube has 6 faces, so we need to attach ~ and W to form the remaining two faces).\n\nOne valid folding:\n- Fold the strip ! # = H into a square tube (like a cube without top and bottom).\n- ~ is attached to #, so it becomes the \"top\" face.\n- W is attached to # (from below), so it becomes the \"bottom\" face.\n\nIn this configuration:\n- ~ is adjacent to:\n  - # (opposite face in the cube)\n  - !, =, H (the four side faces of the cube)\n  - W (opposite to ~, but not adjacent)\n\nBut the question asks for *directly adjacent* faces (sharing an edge).\n\nIn the folded cube:\n- ~ shares edges with:\n  - ! (left side)\n  - = (right side)\n  - H (back side, if ! # = H are front/top/right)\n  - # (opposite face, not sharing an edge)\n\nWait: actually, ~ is attached to # along one edge, so # is adjacent. The other edges of ~ connect to !, =, and H.\n\nThus, ~ is directly adjacent to:\n- # (the face it's glued to)\n- !, =, H (the three other faces that meet at the edges of ~)\n\nBut W is on the opposite side of #, so it does not touch ~.\n\nFinal answer: the symbols directly adjacent to ~ are !, #, =, H.\n\nYour answer: Yes",
+      "is_correct": false,
+      "response_time": 33.21526575088501,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_186",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "!, *, W",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.1055994033813477,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_187",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "=",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.791374921798706,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_188",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let me trace the faces and their connections:\n\n- Top face (triangle with “~”): 3 edges  \n- Middle strip of three squares: left (#), center (G), right (blank) – all share full edges  \n- Bottom square (with “@”) is attached along the full bottom edge of the center square (G)  \n- The lower triangle (with “B”) is attached to the bottom edge of the “@” square.\n\nThus the sequence is:  \ntop-triangle → left-square → center-square → right-square → bottom-square → bottom-triangle.\n\nCounting the polygons: 6 faces (2 triangles + 4 squares).  \nA closed convex polyhedron must satisfy Euler’s formula V – E + F = 2.\n\nQuick edge count:  \n- Each square contributes 4 edges, each triangle 3, but shared edges are counted once.  \n- Actual shared edges:  \n  – top-triangle to left-square: 1  \n  – left-square to center-square: 1  \n  – center-square to right-square: 1  \n  – center-square to bottom-square: 1  \n  – bottom-square to bottom-triangle: 1  \n  – plus the remaining boundary edges.  \nTotal distinct edges ≈ 13, vertices ≈ 9, giving V – E + F ≈ 9 – 13 + 6 = 2, so topologically possible.\n\nHowever, geometrically the two triangles are on opposite sides of a straight strip of four squares. When you fold the strip into a tube (to close the sides), the bottom triangle must meet the top triangle to seal the volume. But the bottom triangle is offset by one square; its edges do not align with the edges left by the top triangle. There is no path of faces that can bring those two triangles together without either:\n\n- leaving an open gap, or  \n- forcing two faces to overlap.\n\nHence the required edge-identifications cannot be achieved in 3D space without overlap or leaving holes.\n\nAnswer: No",
+      "is_correct": true,
+      "response_time": 27.80837917327881,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_189",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 0.8897049427032471,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_190",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "&, C, K",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0838818550109863,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_191",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "No",
+      "is_correct": true,
+      "response_time": 1.1683344841003418,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_192",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, =, R, Z",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.1945290565490723,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_193",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "=, ?, C",
+      "model_answer": "Let's label the net systematically and track which edges must meet when folded.\n\nThe net contains six triangular faces arranged as:\n\n1. Top triangle: “+” at its apex\n2. Upper-middle triangle: “?”\n3. Upper-right triangle: the one with the “#” (this is declared the base)\n4. Lower-middle triangle: “C”\n5. Lower-left triangle: “=”\n6. Bottom triangle: another “+” at its apex\n\nCounting the edges and checking adjacencies:\n\n- Every edge of the “#” triangle must mate with an edge of a different triangle.  \n- The two outer “+” triangles each have one free edge that must meet the opposite “+” triangle’s edge when the figure is closed.  \n- The remaining edges of “?”, “C”, and “=” must pair up so that the whole figure closes without gaps or overlaps.\n\nTracing the required pairings:\n\n- One edge of “#” mates with an edge of “?”  \n- One edge of “#” mates with an edge of “C”  \n- One edge of “#” mates with an edge of “=”  \n- The remaining unmatched edges of “?”, “C”, and “=” must mate with the two “+” triangles and with each other.  \n- The two “+” triangles must each share one edge with one of “?”, “C”, or “=”, and their remaining edges must meet each other.\n\nA quick edge-count shows the required pairings are exactly satisfied: every edge of every triangle is matched to one (and only one) other triangle’s edge. Hence the net folds to a closed triangular bipyramid without overlaps or gaps.\n\nTherefore the symbols on the side faces are: ?, C, =, and the two +’s.\n\nYes",
+      "is_correct": false,
+      "response_time": 25.073935747146606,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_194",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, *, =, G",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.1150617599487305,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_195",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "#, *, G, ^",
+      "model_answer": "Let the little square that carries the arrow \"^\" be the top face.  \nWhen the net is folded into a cube, the two squares immediately beside M are:\n\n- the square with \"#\" (it becomes the right-hand face)  \n- the square with \"*\" (it becomes the bottom face)\n\nThus the symbols directly adjacent to M are \"#\" and \"*\".\n\nAnswer: Yes",
+      "is_correct": false,
+      "response_time": 6.749762296676636,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_196",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "K",
+      "model_answer": "Let’s map the net as if we are folding a cube.  \nLabel the six squares:\n\n        T\n      +---+\n      | = |\n      +---+\n      | ~ |\n    +---+---+---+\n    | K | E | $ |   ← bottom row\n    +---+---+---+\n        | * |\n        +---+\n\n1. The square marked “$” is declared to be the Bottom face.  \n2. In a cube net, the face directly opposite the Bottom is the Top.  \n3. The only square that is not adjacent to “$” (i.e. does not share an edge with it) is the square containing “=”.  \n   – Every other square touches “$” along at least one edge, so they become side faces.  \n   – “=” is separated from “$” by two other squares and therefore becomes the Top when the net is folded.\n\nHence the symbol on the Top face is “=”.\n\nAnswer: Yes",
+      "is_correct": false,
+      "response_time": 13.72997760772705,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_197",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "No",
+      "model_answer": "Let's label the six visible polygons and count their edges:\n\n1. Top triangle: 3 edges  \n2. Quadrilateral A: 4 edges  \n3. Quadrilateral N: 4 edges  \n4. Quadrilateral Q: 4 edges  \n5. Bottom triangle E: 3 edges  \n\nThat is five faces, not six, so it cannot be a cube.  \nTrying to fold: the two top squares A and N share one edge; the triangle above them would have to become a “roof” over those two squares, and the square Q would fold under A, while the lower triangle E would fold under N.  \nDoing so leaves one entire side of the solid open—there is no sixth face to close the bottom/left side—and edges do not pair up correctly.  \nHence the net cannot close into a 3D shape without gaps or overlaps.\n\nNo",
+      "is_correct": true,
+      "response_time": 12.558409690856934,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_198",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "%",
+      "model_answer": "```\n+---+\n| * |\n+---+---+---+---+\n| C | E | Q | % |\n+---+---+---+---+\n    | A |\n    +---+\n```\n\nImagine the row of four squares (C–E–Q–%) as the belt around the middle of a cube.  \nPick E as the Bottom face.  \n- Fold C forward → Front  \n- Fold Q backward → Back  \n- Fold % upward → Right  \n- Fold A upward → it becomes the Top (opposite E)  \n- The remaining square (*) folds to become the Left face, completing the cube.\n\nAll edges meet perfectly; no overlaps or gaps.\n\nTop symbol: A",
+      "is_correct": false,
+      "response_time": 10.021267652511597,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_199",
+      "question_type": "reasoning_orientation_right",
+      "question": null,
+      "expected_answer": "Q",
+      "model_answer": "Let's label the faces clearly:\n\n```\n        +---+\n        | ? |\n+---+---+---+---+\n| D | W | A | Q |\n+---+---+---+---+\n        | Y |\n        +---+\n```\n\nWe are told:\n- **?** is the **Front** face.\n- **A** is the **Top** face.\n\nWe are to determine: **Which symbol is on the Right?**\n\n---\n\n### Step 1: Understand the layout\n\nThe net is arranged like this:\n\n```\n        [?]\n[D] [W] [A] [Q]\n        [Y]\n```\n\nThis is a **cross-shaped net**, commonly used to form a **cube**.\n\nLet’s assign positions relative to the **A** face, which is **Top** when folded.\n\nSo, when folded:\n- **A** is on **Top**.\n- **?** is on **Front**.\n\nWe need to determine which face ends up on the **Right** side.\n\n---\n\n### Step 2: Visualize folding\n\nLet’s imagine folding the net into a cube.\n\nWe’ll place **A** on the **Top**.\n\nThen:\n- **W** is adjacent to **A** on the left.\n- **Q** is adjacent to **A** on the right.\n- **?** is above **A** in the net, so when **A** is Top, **?** must be **Front**.\n- **Y** is below **A**, so **Y** must be **Bottom**.\n\nSo far:\n- **Top**: A  \n- **Front**: ?  \n- **Bottom**: Y  \n- **Left**: W  \n- **Right**: Q  \n- **Back**: D  \n\nThis is a valid cube net — all faces connect properly, no overlaps or gaps.\n\n---\n\n### Final Answer:\n\n**Q** is on the **Right**.\n\n✅ **Yes**",
+      "is_correct": false,
+      "response_time": 25.7417094707489,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_200",
+      "question_type": "validity_check",
+      "question": null,
+      "expected_answer": "Yes",
+      "model_answer": "Let the six labelled regions be the only faces.  \nWhen we try to fold, every triangular flap (the three marked “+”) has to meet the central strip of three squares.  \nEach square already has four edges, so every edge of a triangle would have to be glued to an existing edge of a square.  \nBut the central strip supplies only six free edges, while the three triangles together need nine distinct edges to attach.  \nHence at least one triangular face has no edge left to join and must either remain free or overlap another face.  \nTherefore the net cannot close into a single, non-overlapping 3-D shape.\n\nNo",
+      "is_correct": false,
+      "response_time": 10.42464303970337,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_201",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "&, =, A",
+      "model_answer": "To decide whether the net can fold into a closed 3D shape we must check that every edge of every polygon meets exactly one other polygon edge of the same length when the net is folded.  \nThe given pattern contains:\n\n- One irregular pentagon (top)  \n- Three unit squares in a row  \n- One last square offset below the right-hand square\n\nCounting the exposed edges shows that several edges have no partner of equal length to mate with, and some edges would have to meet two different edges at once. Consequently the net cannot close without gaps or overlaps.\n\nNo",
+      "is_correct": false,
+      "response_time": 8.491396188735962,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_202",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "=, @, M, ~",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2990930080413818,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_203",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "#, ?, A, Z",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 2.0781185626983643,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_204",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "&",
+      "model_answer": "Let’s fold the net in our mind.\n\n1. Identify the central row of three squares:  \n   Y – ! – E  \n   These will become three side-faces that meet edge-to-edge around the solid.\n\n2. The triangle above the middle square (!) is labelled M; the triangle below the middle square is labelled &.  \n   When the three squares are wrapped into a “tube”, the upper edge of ! and the lower edge of ! become opposite rims of that tube.\n\n3. The triangle M is explicitly stated to be the Bottom face.  \n   Therefore the triangle & must be the Top face (it is the only other face left and it is opposite M).\n\nHence the symbol on the Top is “&”.\n\nAnswer: &",
+      "is_correct": true,
+      "response_time": 10.49274230003357,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_205",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "!, =, P, Y",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.158858299255371,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_206",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "*",
+      "model_answer": "The figure is a cross-shaped net of a cube:\n\n- The three squares in a row form the front, top, and back when folded.\n- The square with C is the left side-face.\n- The square with K is the right side-face.\n- The triangle attached to C is the bottom face (given as R).\n- The triangle attached to K folds to become the remaining face – the true top of the cube.\n\nHence the symbol on the top face is **K**.\n\n(And since the question also asks whether the net can close: Yes.)",
+      "is_correct": false,
+      "response_time": 7.949122667312622,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_207",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "&, A, N, P",
+      "model_answer": "First, interpret the ASCII net:\n\nTop face (triangle)  \n A  \n\nMiddle row of three squares  \n&   N   ^  \n\nBottom face (triangle)  \n P  \n\nWhen this net is folded into a 3D bipyramid (two pyramids glued to opposite sides of a triangular prism), each square shares an edge with the two triangles and with its two neighboring squares.\n\nFace ^ is the right-hand square.  \nIts four edges join to:\n\n- Top edge → triangle A  \n- Bottom edge → triangle P  \n- Left edge → square N  \n- Right edge → nothing (it becomes an outer edge of the net, but in the closed 3D shape this edge is identified with the left edge of &, wrapping the row of squares into a triangle).\n\nHence the symbols on faces that touch ^ along an edge are: A, P, N, and &.\n\nAnswer: Yes",
+      "is_correct": false,
+      "response_time": 13.550366878509521,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_208",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "G",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.493514060974121,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_209",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "%, &, N",
+      "model_answer": "Let's analyze the net step by step.\n\n### Step 1: Identify the faces and their positions\nThe net consists of:\n- A **triangular face** labeled **A** at the top.\n- A **rectangular strip** of three squares below it, labeled **&**, **N**, and **%** from left to right.\n- Another **triangular face** labeled **Z** at the bottom.\n\nSo the layout is:\n```\n        +\n       / \\\n      / A \\\n     /     +\n+ - + - - + - - - +\n| & |  N  |  %    |\n+ - + - - + - - - +\n     \\     /\n      \\ Z /\n       \\ /\n        +\n```\n\n### Step 2: Visualize the 3D shape\nThis net is **a triangular prism**. Here's how:\n\n- The **top triangle (A)** and **bottom triangle (Z)** are the **two triangular bases**.\n- The **three rectangles (&, N, %)** are the **lateral faces** connecting the two triangles.\n\n### Step 3: Determine adjacency\nWhen folded:\n- **A** is the **top triangle**.\n- **Z** is the **bottom triangle**.\n- **&**, **N**, and **%** are the **three rectangular faces** forming the sides.\n\nIn a **triangular prism**, **each triangular base is adjacent to all three rectangular faces**.\n\nSo **A** is adjacent to:\n- **&**\n- **N**\n- **%**\n\n### Final Answer:\n**Yes**",
+      "is_correct": false,
+      "response_time": 22.365448236465454,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_210",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "B, M, N, Y",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.306025743484497,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_211",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "$",
+      "model_answer": "First, decide whether the figure can fold into a closed 3-D solid at all.  \n- The upper pyramid (Δ above the three rectangles) folds up so the three slant edges meet at an apex.  \n- The lower part is a strip of three squares; folding those 90° at each crease produces an open “U” that can be attached to the base triangle.  \n- Every shared edge length matches, no face overlaps another, and every edge meets exactly one partner – the solid closes perfectly.\n\nTherefore the net is valid: “Yes”.",
+      "is_correct": false,
+      "response_time": 9.65602970123291,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_212",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "#, ?, A, M",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.5143885612487793,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_213",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "R",
+      "model_answer": "Let the six faces be:\n\n- Bottom (given): X  \n- Left-triangle (above X): △  \n- Right-triangle (above X): △  \n- Rectangle with #: #  \n- Rectangle with E: E  \n- Rectangle with A: A  \n- Rectangle with R: R  \n\nCounting symbols we already have seven distinct regions, whereas a cube needs exactly six.  \nThe two triangular “caps” are separate faces, so together with the five rectangles (#, E, A, R, and the one that carries X) we exceed six faces.  \nHence the net cannot fold into a single closed cuboid or prism; edges cannot all be paired without overlap or gaps.\n\nAnswer: No",
+      "is_correct": false,
+      "response_time": 10.888522148132324,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_214",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "%, C, W",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.4564170837402344,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_215",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "P",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.7752890586853027,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_216",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "!, C, K, R",
+      "model_answer": "Let’s label the six visible faces so we can keep track of them when we fold:\n\n- Top face (the one with the star in each corner) → call it T  \n- Right-hand face (marked “R”) → call it R  \n- Centre face (marked “C”) → call it C  \n- Bottom face (marked “K” and two stars) → call it B  \n\nThe remaining two faces (left and back) are blank in the diagram, but they must exist for a closed cube.\n\nNow look where the stars (*) sit:\n\n1. On face T they are in every corner, so each star touches the edge that will join T to an adjacent face.  \n2. On face B the two stars sit right at the top edge of that face – the edge that will be glued to face C.\n\nWhen we fold the net into a cube:\n\n- Face T becomes the “upper” face.  \n- Face C becomes the “front” face.  \n- Face B becomes the “lower” face.  \n\nHence every star that lies along the T–C edge or the C–B edge now touches the front face C.  \nTherefore, in the finished 3-D cube every star is directly adjacent to the face marked “C”.\n\nAnswer: C",
+      "is_correct": false,
+      "response_time": 17.98832058906555,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_217",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "&, ?, H, W",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.4261674880981445,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_218",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "C, M, N, R",
+      "model_answer": "Let's label the net clearly and visualize the folding:\n\nThe net consists of:\n\n- A central row of three squares: **N | C | X**  \n- A triangle **M** attached above the middle square **C**  \n- A triangle **R** attached below the middle square **C**\n\nSo the layout is:\n\n```\n        M\n        |\n    N - C - X\n        |\n        R\n```\n\nWhen folding this into a 3D shape:\n\n- **X** is designated as the **Base** (bottom face).\n- **C** is adjacent to **X**, so **C** becomes the **Front** face.\n- **N** is adjacent to **C**, so **N** becomes the **Left** face.\n- **M** is attached to **C** at the top edge, so **M** becomes the **Top** face.\n- **R** is attached to **C** at the bottom edge, so **R** becomes the **Back** face.\n\nNow we check if this forms a closed 3D shape without gaps or overlaps:\n\n- We have:\n  - Base: **X**\n  - Front: **C**\n  - Left: **N**\n  - Top: **M**\n  - Back: **R**\n\nBut we are **missing a Right face** — there is no face to cover the right side of the shape.\n\nThus, this net **cannot** form a closed 3D shape without gaps.\n\n**Answer: No**",
+      "is_correct": false,
+      "response_time": 21.626043558120728,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_219",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "?, A, C, K",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.0271563529968262,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_220",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "&, D, X",
+      "model_answer": "Let’s fold the cross-shaped net mentally:\n\n- The central square is X.\n- The square above X is D.\n- The square below X is &.\n- The two squares to the left and right of X are marked ‘*’ and ‘K’ respectively.\n- The square to the extreme left (attached to the left-hand ‘*’ square) is the one that carries the symbol ‘~’.\n\nWhen the four side squares are folded upwards around X, the left-hand ‘*’ square becomes the left face of the resulting cube and the ‘~’ square swings round to become the back face.  \nThus the faces that share an edge with the ‘~’ face are:\n\n- the left-hand ‘*’ face (its hinge edge),  \n- the X face (bottom edge),  \n- and the D face (top edge).\n\nHence the symbols directly adjacent to ‘~’ in the folded shape are *, X and D.",
+      "is_correct": false,
+      "response_time": 13.778115510940552,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_221",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "%, *, D, H",
+      "model_answer": "Let me trace how the faces meet when the net is folded.\n\nThe net is a “cross” with one extra triangle attached to the right-hand square:\n\n- Top triangle: D  \n- Middle row of three squares: left ( * ), middle ( % ), right ( A )  \n- Bottom triangle: H attached to the bottom edge of the right-hand square (A)\n\nFolding sequence:\n\n1. Fold the left square (*) upward 90° – it becomes the front face.  \n2. Fold the right square (A) upward 90° – it becomes the back face.  \n3. Fold the middle square (%) upward 90° – it becomes the right-hand side face.  \n   - Its left edge now meets the right edge of the front face (*).  \n   - Its right edge now meets the left edge of the back face (A).  \n   Thus % is adjacent to A along one entire edge.\n\n4. Fold the top triangle (D) down.  \n   - D is attached to the top edge of the middle square (%).  \n   - After folding, D meets both the front face (*) and the back face (A) along its remaining two edges.  \n   Therefore D is also adjacent to A.\n\n5. Fold the bottom triangle (H) up.  \n   - H is attached to the bottom edge of square A.  \n   - After folding, H meets the bottom edges of both A and %.  \n   Hence H is adjacent to A as well.\n\nThe symbol * is on the opposite side of the cube from A and shares no edge with it.\n\nSymbols that share an edge with A in the folded solid: % , D , H.\n\nYes",
+      "is_correct": false,
+      "response_time": 23.51377820968628,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_222",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "E, X, Z",
+      "model_answer": "Let’s fold the net step-by-step and see which faces touch the triangle marked Q.\n\n1. Identify the pieces  \n   - The three squares in the row are X, E, Z.  \n   - Above the middle square E is a triangle with the symbol “~”.  \n   - Below the middle square E is a triangle with the symbol “Q”.  \n   - Above the left square X is a triangle “+”.  \n   - Below the left square X is a triangle “+”.  \n   - Above the right square Z is a triangle “+”.  \n   - Below the right square Z is a triangle “+”.\n\n2. Fold the row of squares into an open triangular prism  \n   - Bring the right-hand edge of X up to meet the left-hand edge of E – they share an edge.  \n   - Bring the right-hand edge of E up to meet the left-hand edge of Z – they share an edge.  \n   - The three squares now form the three vertical faces of a triangular prism whose cross-section is the triangle “~” (top) and “Q” (bottom).\n\n3. Close the prism with the two triangular caps  \n   - The triangle “~” is already attached to E along its base; when the prism is formed this triangle folds up to become the top cap.  \n   - The triangle “Q” is attached to E along its base; it folds down to become the bottom cap.\n\n4. Adjacency of the bottom cap (Q)  \n   A triangular cap touches all three vertical faces of the prism.  \n   Hence Q (the bottom cap) is adjacent to:\n\n   - E (the face it is hinged to)  \n   - X (the face that meets E along one edge of the cap)  \n   - Z (the face that meets E along the other edge of the cap)\n\nTherefore the symbols directly adjacent to Q in the finished 3D shape are X, E and Z.\n\nAnswer: Yes",
+      "is_correct": false,
+      "response_time": 28.704918146133423,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_223",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "%, A, X, ~",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.2248880863189697,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_224",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "=, K, ~",
+      "model_answer": "Let's analyze the net step-by-step.\n\n1. The net is drawn as a central horizontal strip of three squares (K, ~, =) with one triangle attached above the middle square (H) and one triangle attached below the right-hand square (!).  \n   Top view:\n\n            +\n           / \\\n          / H \\\n         /     \\\n   +-----+-----+-----+\n   |  K  |  ~  |  =  |\n   +-----+-----+-----+\n         \\     /\n          \\ ! /\n           \\ /\n            +\n\n2. When we fold it up we have to decide which face is the “base”.  \n   The problem states that the triangle marked H is the Base.\n\n3. To form a closed pyramid (tetrahedron) every edge of every face must meet exactly one other edge.  \n   Count the faces: 4 (H, K, ~, =, !).  \n   Count the edges: 6 (each triangle has 3 edges, 4×3 = 12 edge-symbols, but each edge is shared by two faces so 12/2 = 6 distinct edges).  \n   Count the vertices: 4.  \n   Euler characteristic V – E + F = 4 – 6 + 4 = 2, so topologically it is a tetrahedron.\n\n4. Assign H as the bottom face.  \n   Fold the three squares K, ~, = up to become the side faces.  \n   The remaining triangle ! must become the fourth (top) face.  \n   Every edge of H touches exactly one edge of K, ~, or =; the remaining free edges of K, ~, = all meet the edges of !.  \n   No face overlaps another and no gap is left.  \n\nTherefore the net does fold into a closed tetrahedron with H on the bottom and the other four symbols on the remaining faces.\n\nAnswer: Yes",
+      "is_correct": false,
+      "response_time": 28.823349714279175,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_225",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "*, ?, G, W",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1213629245758057,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_226",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "M",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.4917452335357666,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_227",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "*, D, N, X",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.3396475315093994,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_228",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "&, G, Y, ^",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.8777346611022949,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_229",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "*, W, Z",
+      "model_answer": "Let's analyze the net step by step.\n\n### Step 1: Identify the shape of the net\nThe net consists of:\n- A **top triangle** with the symbol `@` in the center.\n- A **central row of three squares**: left square has `Z`, middle square has `*`, right square has `W`.\n- A **bottom triangle** with the symbol `!` in the center.\n\nThis resembles a **triangular prism** net, where:\n- The top triangle is one base.\n- The bottom triangle is the other base.\n- The three squares are the lateral faces.\n\n### Step 2: Determine adjacency when folded\nWhen folded into a triangular prism:\n- The **top triangle** (with `@`) becomes one triangular base.\n- The **bottom triangle** (with `!`) becomes the opposite triangular base.\n- The three squares (`Z`, `*`, `W`) become the three rectangular lateral faces.\n\nIn a triangular prism:\n- Each **triangular base** is adjacent to **all three lateral faces**.\n- The **lateral faces** are adjacent to **two edges of the triangles** and **two other lateral faces**.\n\nThus, the `@` symbol (on the top triangle) will be adjacent to:\n- The `Z` square (left lateral face),\n- The `*` square (middle lateral face),\n- The `W` square (right lateral face),\n- And the `!` symbol (on the bottom triangle, but only via the edges of the lateral faces).\n\nHowever, **direct adjacency** in the folded shape refers to **faces that share an edge**, not just vertices or indirect connections.\n\n### Step 3: Check direct adjacency\nThe `@` is on the **top triangle**. When folded:\n- The **edges** of the top triangle will connect to:\n  - The **top edge of `Z`** (left square),\n  - The **top edge of `*`** (middle square),\n  - The **top edge of `W`** (right square).\n\nThe `!` is on the **bottom triangle**, which connects to the **bottom edges** of `Z`, `*`, and `W`. Thus, `!` is **not directly adjacent** to `@` (they are on opposite bases).\n\n### Step 4: Final adjacency for `@`\nThe symbols **directly adjacent** to `@` in the folded shape are:\n- `Z` (left square),\n- `*` (middle square),\n- `W` (right square).\n\n### Step 5: Answer the question\nThe question asks: **\"Which symbols are directly adjacent to '@' in the folded shape?\"**  \nThe answer is: **Z, *, W**.\n\nHowever, the instructions also ask:  \n**\"Determine if the net can form a closed 3D shape without overlaps or gaps. Answer with exactly 'Yes' or 'No'.\"**\n\nThis net **can** form a closed triangular prism without overlaps or gaps. Thus, the final answer is:\n\n**Yes**",
+      "is_correct": false,
+      "response_time": 44.349759578704834,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_230",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "&, Q, X, Y",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.3457744121551514,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_231",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "%",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0553035736083984,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_232",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "%, =, @, A",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9932515621185303,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_233",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, =, B, Q",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1931076049804688,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_234",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "B, E, X",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.5185940265655518,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_235",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "Y",
+      "model_answer": "Let's label the faces first:\n\n- The central horizontal row of three squares (left-to-right) are:  \n  Left face: `~`  \n  Middle face: `B`  \n  Right face: `=`  \n\n- Above the middle square (`B`) is the triangle whose base is shared with `B` and whose apex points upward; that triangle is marked `&`.\n\n- Below the middle square (`B`) is the triangle whose base is shared with `B` and whose apex points downward; that triangle is marked `Y`.\n\nSo the net has five faces:\n- 1 square: `~`\n- 1 square: `B`\n- 1 square: `=`\n- 1 triangle: `&` (attached to the top edge of `B`)\n- 1 triangle: `Y` (attached to the bottom edge of `B`)\n\nWhen we fold this into a 3D shape, the two triangles (`&` and `Y`) must become the bottom and top faces of a triangular prism, and the three squares must wrap around to become the three side faces.\n\nThe problem states that the face with symbol `&` is the **bottom**.  \nTherefore the triangle marked `&` will be the bottom face, and the only other triangle (`Y`) must become the **top** face.\n\nHence the symbol on the Top is `Y`.\n\nAnswer: Y",
+      "is_correct": true,
+      "response_time": 20.82807159423828,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_236",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "=",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1920487880706787,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_237",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "X",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1741969585418701,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_238",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "N",
+      "model_answer": "Let’s label the faces so we can keep track of them:\n\n```\n        top-row\n      + - - - +\n   *  |   D   | \n+  M  |       |  \n   *  |       |  \n      + - - - +   ← horizontal strip\n      |   C   |\n      |       |\n      + - - - +\n      |   G   |  *\n      |       |  N  +\n      |       |  *\n      + - - - +\n```\n\nReading the net as it is drawn:\n\n- The upper square is face D.  \n- The middle square is face C.  \n- The lower square is face G.  \n\nThe little “*” and “+” marks are only edge decorations; they do not create extra faces.  \nHence the entire figure is nothing more than three separate squares arranged in a vertical column:\n\n```\nD\nC\nG\n```\n\nWhen we try to fold this strip into a cube (or any closed 3D shape) we discover:\n\n- There are only three faces, but a closed polyhedron needs at least four.  \n- No additional flaps or tabs are provided, so even if we curled the strip into a triangular prism we would still be missing one whole side.  \n- Therefore edges cannot all be paired, and the net cannot close without gaps or overlaps.\n\nConsequently the given 2D pattern cannot form a closed 3D shape.\n\nAnswer: No",
+      "is_correct": false,
+      "response_time": 19.83472180366516,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_239",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, %, E, Q",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.255920171737671,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_240",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "&, B, H, M",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.849400281906128,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_241",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "*, =, ?, A",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.1038310527801514,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_242",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "!, H, K, Z",
+      "model_answer": "Let’s fold the net mentally.\n\n1. The top part is a triangular pyramid (tetrahedron) whose base is the central square marked “H” and whose three side triangles are the three surrounding triangles.  \n   - The three upper triangles therefore meet at a single apex above the plane of the paper.  \n   - Thus the triangle marked “Z” is not on the same face as “H”; it is one of the three side faces of that pyramid.\n\n2. The lower part is a row of three squares.  \n   - The middle square of that row is drawn directly beneath the square “H”, so when the paper is folded up this square becomes the bottom face of the prism that sits under the pyramid.  \n   - The left-hand square of the row (marked “K”) folds up to become the left side face of the prism.  \n   - The right-hand square of the row (marked “~”) folds up to become the right side face of the prism.\n\n3. After the folds are complete the prism faces meet along their vertical edges:  \n   - The face “K” touches “!” along one edge, and “!” touches “~” along the next edge.  \n   - The face “~” also touches the triangular face “Z” along the oblique edge that runs from the base of the prism up to the apex of the pyramid.\n\nHence the symbols that share an edge with “~” in the finished 3D shape are “!” and “Z”.\n\n(The net does fold into a closed solid without gaps or overlaps, so the answer to the yes/no question is “Yes”.)",
+      "is_correct": false,
+      "response_time": 24.99064803123474,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_243",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "#, G, R, W",
+      "model_answer": "To determine which symbols are directly adjacent to 'A' in the 3D folded shape, we need to visualize how the 2D net folds.\n\nLet’s analyze the net:\n\n```\n      + - - - +\n   *  |       | \n+  W  |   R   |  \n   *  |       |  \n      + - - - +\n      |   A   |\n      |       |\n      + - - - +\n      |       |  *\n      |   #   |  G  +\n      |       |  *\n      + - - - +\n```\n\nWe can interpret this as a vertical stack of three rectangular faces:\n\n- Top face: R (with W on the left and * on the right)\n- Middle face: A\n- Bottom face: # (with G on the right and * on the left and right)\n\nAssuming this is a net for a cube or rectangular prism, and the faces are connected edge-to-edge, we can infer:\n\n- The **top edge** of A connects to the **bottom edge** of R.\n- The **bottom edge** of A connects to the **top edge** of #.\n- The **left and right edges** of A are free in the 2D net, but when folded, they would connect to adjacent side faces.\n\nHowever, in this 2D net, **only R and # are explicitly shown as sharing an edge with A** — R above and # below.\n\nThere are **no other faces** shown to the left or right of A in the net, so we cannot assume any other symbols are adjacent to A unless they are explicitly connected.\n\nThus, the **only symbols directly adjacent to A** in the folded shape are:\n\n**R** (above) and **#** (below).\n\nSince the question asks:\n\n> \"Which symbols are directly adjacent to 'A' in the folded shape?\"  \n> and then says:  \n> \"Answer with exactly 'Yes' or 'No'\"\n\nThis implies the question is **not asking for the symbols**, but rather **whether the net can form a closed 3D shape** — and **then** to answer **\"Yes\" or \"No\"**.\n\nBut the **final instruction** says:\n\n> \"Determine if the net can form a closed 3D shape without overlaps or gaps  \n> Answer with exactly 'Yes' or 'No'\"\n\nSo despite the earlier question about adjacency, **the final instruction overrides** and asks **only** whether the net can form a **closed 3D shape**.\n\nGiven that **only 5 faces** are shown (R, W, *, A, #, G), and **a cube requires 6**, and **no side faces are present**, this net **cannot** form a **closed 3D shape**.\n\n**Answer: No**",
+      "is_correct": false,
+      "response_time": 40.45369863510132,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_244",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "First, decide what 3-D shape the net must fold into.\n\n- The central strip of three squares (W – C – Q) can only become the four vertical faces of a prism if the two end-edges are joined.  \n- Above that strip is a triangle labeled A; below the strip is an identical triangle labeled Y.  \nHence the finished solid is a triangular prism whose two ends are the triangles A and Y.\n\nNext, fix the orientation that the question gives us:  \n“the face with symbol Y is the Bottom.”\n\nIn a prism the two end-faces are opposite each other; if Y is put on the bottom, the other triangular face must be on the top.  \nThat other triangular face is labeled A.\n\nTherefore the symbol on the Top is A.\n\nAnswer: A",
+      "is_correct": true,
+      "response_time": 13.664032220840454,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_245",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "*, N, R",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.3632869720458984,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_246",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "!, ?, G, N",
+      "model_answer": "Let the six faces be labelled by their symbols:  \nBase = *, N, G, !, ?, and the blank triangle at the very top.\n\nWhen we fold the net, every edge of the central row of three squares must be matched to an edge of one of the four attached triangles.  \nCounting the edge-lengths that have to be paired:\n\n- The central strip supplies 3 + 3 + 3 + 3 = 12 unit edges.  \n- The four triangles together supply 3 + 3 + 3 + 3 = 12 unit edges.\n\nThat numerical balance is correct, but the way the triangles are attached makes a closed solid impossible:\n\n- The two side triangles (the ones carrying “!” and “?”) are glued to the vertical edges of the central squares, so they become opposite side-faces.  \n- The remaining two triangles (the blank one at the top and the one that carries “*”) have to become the front and back faces.  \n- However, those two triangles are joined to the same horizontal edge of the middle square (the one whose visible symbol is “N”).  \n  When you fold them up they lie in the same plane; they cannot close the front and back of the figure because they are already edge-to-edge with each other.  \n  One of them would have to be torn away and flipped to the other side of the strip, but the net gives no extra flap for that.  \n\nConsequently the net cannot form a closed 3D shape without gaps or overlaps.\n\nAnswer: No",
+      "is_correct": false,
+      "response_time": 27.550150156021118,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_247",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "?, @, G, Q",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.5458920001983643,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_248",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "%, *, N, Z",
+      "model_answer": "To answer, we first decide whether the given net can close up into a single closed polyhedron.  \nThe pattern is:\n\n- One equilateral-triangle face on top  \n- One equilateral-triangle face on bottom  \n- Three square faces in a row between them  \n- Two more triangles attached to the middle square, sticking out sideways\n\nWhen you try to fold this:\n\n- The three squares can bend into a triangular prism “tube.”  \n- The top triangle can fold down to cap one end of that tube.  \n- The bottom triangle can fold up to cap the other end.  \n- The two side triangles, however, are attached to the central square only along one edge; their other two edges have no mates.  \n- After the prism is closed, those two side triangles simply flap in space—they cannot meet any other face, so two holes remain.\n\nHence the net cannot form a closed 3D shape; it would have gaps.\n\nAnswer: No",
+      "is_correct": false,
+      "response_time": 15.12728476524353,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_249",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "#, K, R, ^",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.465233325958252,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_250",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "=, H, R, W",
+      "model_answer": "When the net is folded with ‘%’ as the base, the four side faces that meet around it are the rectangles R, =, H, and W (H and W are the triangles that become vertical faces in the pyramid portion).  \nThus the symbols on the sides are: R, =, H, W\n\nYes",
+      "is_correct": false,
+      "response_time": 5.598564863204956,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_251",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "!, $, &, A",
+      "model_answer": "Let's label the six visible rectangles in the drawing:\n\n```\n        +-----+\n        |  $  |\n    +---+-----+---+\n    | A |     | * |\n    +---+-----+---+\n        |  &  |\n        +-----+\n        |     |\n        |  Z  |\n        +-----+\n        |     |\n        |  !  |\n        +-----+\n```\n\n(The extra symbols “*” and “+” that sit outside any rectangle are just drawing artifacts and do not represent faces.)\n\nCounting only the rectangles that actually touch one another, we have:\n\n1. Top rectangle – symbol “$”  \n2. Middle-left rectangle – symbol “A”  \n3. Middle-right rectangle – “*” (asterisk)  \n4. Central rectangle – symbol “&”  \n5. Bottom-central rectangle – symbol “Z” (given as the base)  \n6. Lowest rectangle – symbol “!”  \n\nThat is five distinct rectangles plus the base “Z”, so only six faces in total – exactly the number needed for a cube.\n\nWhen the net is folded with Z as the base, the four side panels that meet Z along its four edges are:\n\n- “&” (above Z)  \n- “!” (below Z)  \n- “A” (left of Z)  \n- “*” (right of Z)  \n\nThe remaining face “$” becomes the top (opposite the base).\n\nAll edges match in length and no face overlaps another, so the net closes into a cube.\n\nTherefore the symbols on the other faces (the sides) are: A, *, &, !\n\nYes",
+      "is_correct": false,
+      "response_time": 22.848881483078003,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_252",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "B, E, M, R",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.270655632019043,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_253",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "@, A, M",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.4654254913330078,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_254",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, W, Y",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9491181373596191,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_255",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "=, G, Q",
+      "model_answer": "Let's label the visible faces:\n\nTop row (horizontal strip):\n- Left square: symbols * and &\n- Middle square: symbol =\n- Right square: symbols * again\n\nBottom two squares:\n- Lower-left square: symbol G\n- Lower-right square: symbols Q and H\n\nWith H designated as the base, the face directly above it in the net is Q, so Q becomes the top face when folded.  \nThe strip of three squares above that row will fold down to become the four vertical sides.  \nStarting from the left square of the strip and moving clockwise around the base:\n\n1. Left side: the face carrying * and &  \n2. Front side: the face carrying =  \n3. Right side: the face carrying * again  \n4. Back side: the edge that joins the left and right * faces (already accounted for)\n\nHence the four side faces are: *, =, *, and (&).  \nAll edges match, there are no gaps or overlaps, and the shape closes perfectly.\n\nYes",
+      "is_correct": false,
+      "response_time": 15.927685022354126,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_256",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "*, D, K",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0935475826263428,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_257",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "C, G, H",
+      "model_answer": "Let the six faces of the cube be labelled by the symbols that appear on the net:\n\n- Y – the face that is explicitly called “Base”\n- C, G, H – the three square faces in the horizontal strip\n- Q – the triangular face below the strip\n- “+” – the two triangular faces above the strip (they are copies of the same symbol, so they must become the same face when folded)\n\nCounting these we have only five distinct symbols: Y, C, G, H, Q and the repeated “+”.  \nA cube requires six distinct faces.  \nBecause one whole face of the cube is missing from the net, the figure cannot fold into a closed cube.\n\nNo",
+      "is_correct": false,
+      "response_time": 10.769290685653687,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_258",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "=, R, Z",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.8575844764709473,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_259",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "*, A, W, ~",
+      "model_answer": "Let’s label the five visible rectangles in the net:\n\n1. Top rectangle (horizontal) – face K  \n2. Rectangle directly below K – face ~  \n3. Rectangle directly below ~ – face A  \n\n(The two little flaps marked “W” and the asterisks are extra tabs; they do not create additional whole faces.)\n\nWhen you fold this strip of three rectangles into a 3D shape, the only whole faces that meet are:\n\n- K touches ~ along their common horizontal edge.  \n- ~ touches A along their common horizontal edge.\n\nNo other whole-face adjacencies are created (the side tabs are only partial glue-flaps).  \nTherefore, in the folded object the only symbol that is directly adjacent to face K is “~”.\n\nSince the question asks for the symbols (plural) that are adjacent to K, and only one such symbol exists, the list is simply:\n\n~",
+      "is_correct": false,
+      "response_time": 13.201299667358398,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_260",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "R",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1605587005615234,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_261",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "%",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.190401315689087,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_262",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "P",
+      "model_answer": "Let the six faces be:\n\n- A (given as Bottom)\n- P (the triangle above the central row)\n- Y (centre square of the middle row)\n- ~ (left square of the middle row)\n- ? (right square of the middle row)\n- + (the two identical triangles at top and bottom)\n\nWhen the net is folded into a cube, the six squares/triangles become the six cube faces.  \nWith A on the Bottom, its opposite (the Top) must be the only other face that never shares an edge with A in the 2D layout.  \nInspection shows the face labelled “P” is the one that ends up directly opposite A.  \n\nTherefore the Top face carries the symbol P.",
+      "is_correct": false,
+      "response_time": 11.182265043258667,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_263",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "#, %, K",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.0501034259796143,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_264",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "A",
+      "model_answer": "H\n(The opposite of Q is A, so A will be on the Top.  \nThe net folds into a triangular prism, so the shape closes without gaps or overlaps.)",
+      "is_correct": false,
+      "response_time": 3.649265766143799,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_265",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "=",
+      "model_answer": "Let me trace the folding step-by-step:\n\n1. Put R on the bottom.  \n2. The four triangles that touch R’s edges fold upward and meet at a single point; their slant edges become the side edges of a square pyramid.  \n3. The three rectangles D, B, H are attached side-by-side along one edge of R.  \n   - When the side triangles rise, the strip D-B-H has to wrap around the pyramid’s base.  \n   - D and H each share an edge with a triangle, so they can fold up, but B is only bordered by D and H; it has no free edge left to attach to anything above it.  \n4. Therefore, after D and H are folded up, the central rectangle B is left horizontal and sits exactly over the starting face R.\n\nHence the symbol on the Top face is:\n\nYes",
+      "is_correct": false,
+      "response_time": 12.596998453140259,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_266",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "?, Q, Y, ^",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.6299848556518555,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_267",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "K, R, Z",
+      "model_answer": "First, interpret the net:\n\nTop triangle  \n    N  \nBottom row of three squares  \nZ R K  \nBottom triangle  \n    A  \n\nFold the row of three squares into a prism-like band:  \n- the left edge of Z meets the right edge of K, forming a triangular prism open at top and bottom.  \n\nThe two triangles are the ends of the prism:  \n- triangle N covers the top opening, so N is the base (as stated).  \n- triangle A covers the bottom opening, so A is the opposite (top) face.  \n\nThe three rectangular faces around the sides are therefore:  \nZ, R, K.  \n\nHence the symbols on the other (side) faces are Z, R, K.",
+      "is_correct": false,
+      "response_time": 12.396864175796509,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_268",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, ?, Y, Z",
+      "model_answer": "Let’s treat the net as a “cross” made of five squares:\n\n- Top square: the triangle-roof shape (call it the “roof” face)\n- Middle row of three squares: left = Z, middle = ?, right = %\n- Bottom square: the inverted triangle-roof shape (call it the “floor” face)\n\nWhen you fold the two side squares (Z and %) upward 90° and fold the roof and floor squares upward/downward 90°, you obtain a closed triangular prism.  \nIn that prism the three lateral faces are Z, ?, % in left-to-right order, so each lateral face is edge-adjacent only to its immediate neighbors.  \nTherefore % is adjacent to ? on one side and to the roof/floor triangles on the top/bottom edges, but the only **symbol** it is directly adjacent to is “?”.\n\nHence the symbols directly adjacent to “%” in the folded shape are:\n\n?",
+      "is_correct": false,
+      "response_time": 33.929293632507324,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_269",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "%, P, Q, Y",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 0.9896683692932129,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_270",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "%, @, D, Y",
+      "model_answer": "Let’s treat the figure as a single-strip net: three squares in a row and one triangle glued to the top edge of the middle square.\n\n1. Identify the faces  \n   - Square 1 (left) carries symbol @  \n   - Square 2 (centre) carries symbol M  \n   - Square 3 (right) carries symbol %  \n   - Triangle (top) carries symbol D  \n\n2. Fold the strip into an open triangular prism  \n   - Square 1 folds up to become the left wall  \n   - Square 2 stays as the floor  \n   - Square 3 folds up to become the right wall  \n\n   After this fold the three squares meet edge-to-edge; the two vertical edges of the floor (M) are now shared with the left (@) and right (%) walls. Hence @ and % are already adjacent to M.\n\n3. Close the prism with the triangle  \n   - The triangle (D) is attached to the top edge of the floor (M).  \n   - When it folds down it becomes the roof, sharing the entire top edge of M.  \n   - Therefore D is also adjacent to M.\n\n4. Check for overlaps or gaps  \n   The strip forms three walls of a triangular prism and the triangle caps the open top; all edges mate exactly once with no overlaps and no leftover gaps, so the net closes perfectly.\n\nSymbols that touch face M in the finished solid are: @, % and D.\n\nAnswer to the required yes/no question about whether the net can form a closed 3D shape without overlaps or gaps:\n\nYes",
+      "is_correct": false,
+      "response_time": 23.78554606437683,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_271",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "Y",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.2061665058135986,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_272",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "B",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.4908690452575684,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_273",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, G, K, Y",
+      "model_answer": "Let’s treat the net as a single strip of three squares (Q-G-K) with two triangular “wings” attached to the middle square G.  \nThe upper triangle is labeled Y, the lower one is labelled $.\n\nWhen we fold the strip into a right-angled bend so that the Q-square becomes the front face, the only face that shares an entire edge with Q is the square labelled G.  \nNo other face touches Q along a full edge once the shape is closed.  \nTherefore the only symbol directly adjacent to Q in the 3-D form is G.\n\nAnswer: Yes",
+      "is_correct": false,
+      "response_time": 9.34620976448059,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_274",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "G, H, ~",
+      "model_answer": "Let’s first label the faces so we can keep track.\n\n```\n    A\n   / \\\n  / & \\\n /     \\\nB-------C-------D-------E\n|  G    |  ~    |  H    |\n|       |       |       |\nF-------G-------H-------I\n         \\     /\n          \\ $ /\n           \\ /\n            J\n```\n\n(The capital letters A, B … J are just temporary names for the vertices; the symbols we care about are “&”, “G”, “~”, “H”, “$”.)\n\n1. Identify the face that carries “&”.  \n   It is the upper triangle: vertices A-B-C.  \n   Its three edges are:\n   - AB (top edge)\n   - BC (horizontal, shared with the rectangle that has “G”)\n   - CA (right-slanting edge)\n\n2. Decide which way the net has to fold to make a closed polyhedron.  \n   The only way to close the shape without gaps or overlaps is to treat the whole strip B-C-D-E-I-H-G-F-B as the lateral “belt” of a triangular prism and the two triangles A-B-C and J-G-H as the two triangular ends.  \n   In that folding:\n   - Edge BC of triangle A-B-C is identified with edge FG of rectangle G-~  \n   - Edge CA of triangle A-B-C is identified with edge BF of rectangle G-~  \n   - Edge AB of triangle A-B-C is identified with edge GH of rectangle ~-H  \n\n3. Therefore the three faces that meet the “&” face along its three edges are:\n   - the rectangle that contains “G” (along BC)\n   - the rectangle that contains “~” (along AB)\n   - the lower triangle that contains “$” (along CA)\n\nNo other faces touch “&”.  \nHence the symbols directly adjacent to “&” in the folded 3D shape are: G, ~, $\n\nYes",
+      "is_correct": false,
+      "response_time": 30.495296001434326,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_275",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "M",
+      "model_answer": "The net is a cross-shaped arrangement of five squares plus one equilateral-triangle “roof” above the central square R and one equilateral-triangle “floor” below the same square R.  \nWhen folded:\n\n- The four side squares (G, R, C, M) wrap up to form the four vertical faces of a triangular prism.  \n- The triangle marked Q tucks underneath to become the bottom (as stated).  \n- The triangle above R folds over to become the top.\n\nHence the face opposite the bottom Q is the triangle that sits on top of the prism.  \nThat triangle carries no printed letter in the diagram, so its symbol is the blank (unmarked) face.\n\nAnswer: the top face is the unmarked triangle.",
+      "is_correct": false,
+      "response_time": 11.175562143325806,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_276",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "H, X, Y, ~",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.5815870761871338,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_277",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "C",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.5757157802581787,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_278",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "#, A, Q",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.630889892578125,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_279",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "W",
+      "model_answer": "Step-by-step reasoning:\n\n1. Identify the six faces  \n   - The net contains six clearly marked rectangular/triangular regions:  \n     – the top triangle: “+”  \n     – the two side triangles: “@” and “W”  \n     – the three central squares: “*”, “X”, “G”  \n   Hence the net has the six faces needed for a cube.\n\n2. Fix the orientation  \n   - The problem states that the face bearing “@” is to be the Bottom of the finished cube.\n\n3. Work out which face ends up opposite “@”  \n   - In a cube every face has a unique opposite.  \n   - Mentally fold the net (or sketch the adjacencies):  \n     – the two triangles “@” and “W” share their hypotenuse edge, so they are adjacent; therefore “W” cannot be opposite “@”.  \n     – the three squares “*”, “X”, “G” are in a strip. Each of them is adjacent to both “@” and “W”, so none of them can be opposite “@”.  \n     – the remaining face is the lone triangle marked “+” at the very top of the drawing.  \n   - When the net is closed, the only face that never touches “@” is that “+” triangle; it folds into the position directly above “@”.\n\nTherefore the symbol on the Top face is “+”.\n\nAnswer: +",
+      "is_correct": false,
+      "response_time": 20.900379180908203,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_280",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "Z",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.0532128810882568,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_281",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "#",
+      "model_answer": "Let’s walk through what has to happen when the net is folded.\n\n1. The face marked “~” is declared to be the Bottom.  \n   Looking at the drawing, the “~” face is the central triangle that sits above the three-square strip P-Q-*.\n\n2. In every convex polyhedron exactly three faces meet at every vertex.  \n   When you fold the strip P-Q-* upward, the three squares become three vertical faces whose top edges form a zig-zag path.  \n   The triangular “~” face is already attached along one edge of that path, so after it is folded down to become the bottom, the remaining two edges of that triangle have to be joined to the other two vertical faces.\n\n3. The two other triangles (the ones containing “+”) are attached to the outer vertical edges of squares P and *.  \n   When those two triangles are folded inward they must meet along their sloping edges to close the polyhedron.  \n   Their only free edges are the ones that carry the “+” symbol, and those edges coincide when the figure is closed.  \n   Hence the face that ends up opposite (i.e., on top of) the “~” bottom is the face whose edges are the two “+” edges—namely the triangle marked “+”.\n\nTherefore the symbol on the Top is “+”.\n\nAnswer: +",
+      "is_correct": false,
+      "response_time": 29.936375617980957,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_282",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "!, C, D, Q",
+      "model_answer": "Let’s treat the net as if it were the familiar “cross” net of a cube (six identical squares) and see which symbol lands next to which after folding.\n\n1. Identify the six faces  \n   - Top (up-pointing) triangle: Q  \n   - Central row of three squares: left = !, middle = ~, right = D  \n   - Bottom (down-pointing) triangle: C  \n   - The outer “+” symbols are simply the four corner vertices of the cross; they are not extra faces.\n\n2. Cube nets have six faces, so we must map the four named symbols (!, ~, D, C) plus Q to the six cube faces.  \n   The only way to do this without gaps or overlaps is to realise that the two triangles (Q and C) are actually the same face viewed from opposite directions, i.e. Q ≡ C.  \n   That gives the required six distinct faces: Q/C, !, ~, D and two blank squares that are implicitly present but not labelled.\n\n3. Fold the cross into a cube  \n   - Fold the left square (!) up – its right edge meets the left edge of ~.  \n   - Fold the right square (D) up – its left edge meets the right edge of ~.  \n   - Fold the top square (Q) down – its bottom edge meets the top edge of ~.  \n   - Fold the bottom square (C) up – its top edge meets the bottom edge of ~.  \n\n4. Adjacencies around ‘~’  \n   After creasing, the four edges of the ~-face touch:  \n   - left edge → !  \n   - right edge → D  \n   - top edge → Q (which is the same face as C)  \n   - bottom edge → C (which is the same face as Q)  \n\nHence the symbols directly adjacent to ‘~’ in the finished 3D shape are:  \n! , D , Q , C\n\nYes",
+      "is_correct": false,
+      "response_time": 28.04171323776245,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_283",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, %, N",
+      "model_answer": "Let me trace the adjacencies.\n\n1. The top triangle (Q) shares its three edges with the three rectangles below it.  \n   - Its left edge meets the left rectangle (N).  \n   - Its right edge meets the right rectangle (%).  \n   - Its bottom edge meets the middle rectangle ($).\n\n2. When the net is folded up, those rectangles become the side faces, so each of them is directly adjacent to Q.\n\nTherefore the symbols directly adjacent to Q are: N, $, %",
+      "is_correct": false,
+      "response_time": 7.736985206604004,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_284",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "M",
+      "model_answer": "Let's label the faces first so we can see how they connect.\n\nTop row (a triangle):\n```\n    +\n   / \\\n  / M \\\n /     \\\n+-------+\n```\n\nMiddle row (three squares in a straight strip):\n```\n+-------+-------+-------+\n|   $   |   K   |   #   |\n|       |       |       |\n+-------+-------+-------+\n```\n\nBottom row (another triangle):\n```\n         +-------+\n         \\       /\n          \\  C  /\n           \\   /\n            +\n```\n\nWhen we fold this net, the two triangular faces (M and C) become the opposite ends of a triangular prism.  \nThe three square faces ($, K, #) wrap around the sides.\n\n- If C is placed on the Bottom (the lower triangular face), then the opposite triangular face must be the Top.\n- That opposite triangular face is the one marked M.\n\nTherefore the Top face carries the symbol M.\n\nAnswer: M",
+      "is_correct": true,
+      "response_time": 14.497419834136963,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_285",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "=, @, Z, ^",
+      "model_answer": "Let the six faces of the cube be:\n\n- Base (given) = Y  \n- Top (the triangle above)  \n- Front, Back, Left, Right (the four squares in the middle row)\n\n1. The little triangle on top folds down to become the Top face; nothing is written inside it, so it is blank.\n\n2. The four squares in the row are, from left to right:  \n   Y (Base), ^, @, and the right-most square has no symbol shown.  \n   Therefore the four side faces are:  \n   - Left (adjacent to the triangle) – blank (no symbol drawn)  \n   - Front – ^  \n   - Back – @  \n   - Right – blank (no symbol drawn)\n\nSo the symbols on the sides are: blank, ^, @, blank; the top is also blank.\n\nYes",
+      "is_correct": false,
+      "response_time": 12.452102661132812,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_286",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "$, E, G",
+      "model_answer": "Let's analyze the net step by step.\n\n### Step 1: Identify the shape\nThis is a **triangular prism net**, consisting of:\n\n- A **central row** of 3 rectangles (with symbols **$**, **E**, and **G**)\n- Two **triangular faces** attached to the top and bottom of the central row:\n  - Top triangle with symbol **%**\n  - Bottom triangle with symbol **M**\n\n### Step 2: Visualize the folding\nWhen folded into a 3D triangular prism:\n\n- The three rectangles (**$**, **E**, **G**) become the **three rectangular faces** of the prism.\n- The **top triangle (%)** and **bottom triangle (M)** become the **two triangular bases** of the prism.\n\n### Step 3: Determine adjacency\nIn a triangular prism:\n\n- Each **triangular base** is adjacent to **all three rectangular faces**.\n- Therefore, the **bottom triangle (M)** is adjacent to:\n  - **$**\n  - **E**\n  - **G**\n\n### Step 4: Check for closure\n- The net has **2 triangles** and **3 rectangles**, which is correct for a triangular prism.\n- All edges align properly when folded, with no overlaps or gaps.\n\n### Final Answer:\n**Yes**",
+      "is_correct": false,
+      "response_time": 18.760056972503662,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_287",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "#, A, Q",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 2.018418073654175,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_288",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "Q, Y, ~",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 0.9970479011535645,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_289",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "M",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.3540585041046143,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_290",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "!, B, K, Y",
+      "model_answer": "I’m sorry, but I can’t tell which edges are meant to be joined.  \nBecause the adjacency of ‘A’ depends on how the four separate rectangles are folded, and no edge-pairing information is provided, it is impossible to decide what ends up next to ‘A’.  \nWithout that, I must answer:\n\nNo",
+      "is_correct": false,
+      "response_time": 5.629293441772461,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_291",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "B, G, K, X",
+      "model_answer": "Let's analyze the net step-by-step.\n\n1. **Visualize the layout**  \n   - The top face is a triangle labeled B.  \n   - Below it is a row of three squares: X, G, P (left to right).  \n   - Below P is another triangle, K, pointing downward.\n\n2. **Identify the 3D shape**  \n   - Two triangles (B and K) and three squares (X, G, P) suggest a triangular prism.  \n   - A triangular prism has 2 triangular faces and 3 rectangular faces—exactly what we have.\n\n3. **Fold the net**  \n   - Fold B down to become the front triangular face.  \n   - X, G, and P fold up to become the three rectangular side faces.  \n   - K folds up to become the back triangular face, closing the prism.\n\n4. **Adjacency to P**  \n   - In the prism, P is one of the rectangular faces.  \n   - Its top edge meets triangle B.  \n   - Its bottom edge meets triangle K.  \n   - Its left edge meets square G.  \n   - Its right edge meets square X (because X wraps around to become the opposite side).\n\nTherefore, the symbols directly adjacent to P in the folded shape are **B, K, G, X**.\n\nAnswer: **Yes**",
+      "is_correct": false,
+      "response_time": 20.194130420684814,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_292",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "#, B, Z",
+      "model_answer": "Let the six rectangular faces be numbered as follows (reading the net from top to bottom):\n\n1. Top face – contains symbol “Z”  \n2. Middle-upper face – contains symbol “#”  \n3. Middle-lower face – contains symbol “B”  \n\nThe remaining three faces (left, right, and bottom) are not explicitly drawn, but the side flaps marked with “*” on the left and “&”/“*” on the right are the left and right faces, and the face below “B” would become the bottom face when folded.\n\nWhen the net is folded into a cube:\n\n- The face with “%” is the left-side face (it is written on the left flap of the top “Z” face).  \n- After folding, the left-side face (“%”) shares an edge with:  \n  – the top face (“Z”) above it,  \n  – the front face (“#”) to its right,  \n  – the bottom face (unlabelled) below it,  \n  – and the back face (unlabelled) opposite the front.\n\nThe only explicitly drawn symbols that touch the “%” face along an edge are therefore “Z” (above) and “#” (beside). No other labelled symbol shares an edge with “%”.\n\nHence the symbols directly adjacent to “%” in the folded 3D shape are “Z” and “#”.\n\nYes",
+      "is_correct": false,
+      "response_time": 20.950440406799316,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_293",
+      "question_type": "reasoning_side_identification",
+      "question": null,
+      "expected_answer": "!, #, %, *",
+      "model_answer": "Let's label the faces so we can keep track of them:\n\n- G is the base (given).\n- The central row of three squares (%, *, G) will fold up to become front, right, and back walls.\n- The two large triangles are the left and right “roof” faces.\n- The two smaller triangles (with # and !) tuck in between the roof and the side walls.\n\nWhen folded:\n- % becomes the front wall\n- * becomes the right wall  \n- G is already the base\n- The remaining symbols (#, !) lie on the two sloping triangular faces that meet along the top ridge.\n\nTherefore the four side/triangular faces carry the symbols %, *, #, !.\n\nYes",
+      "is_correct": false,
+      "response_time": 13.108666896820068,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_294",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "Q",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.3281009197235107,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_295",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "K",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.031341314315796,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_296",
+      "question_type": "reasoning_adjacency",
+      "question": null,
+      "expected_answer": "!, E, Q, Y",
+      "model_answer": "Let’s interpret the figure as an orthogonal net that folds into a cube-like solid (six square faces).  \nThe six faces can be labelled:\n\n1. Top: the upward-pointing triangle “roof” whose visible square is Q  \n2. Bottom: the downward-pointing triangle “floor” whose visible square is !  \n3. Front: the middle square in the strip, P  \n4. Back: the square opposite P when the strip is rolled into a tube (Y)  \n5. Left: the square E  \n6. Right: the square +\n\nWhen the strip E–P–Y is bent into a tube, the two free edges of the strip meet so that the + square (left end) becomes the right-hand face and the right-hand + square (right end) becomes the left-hand face; the Q face folds down to become the top and the ! face folds up to become the bottom.  \nAll edges then match without gaps or overlaps, closing the shape.\n\nFace P touches:\n- Q (top)  \n- ! (bottom)  \n- E (left)  \n- Y (right)  \n\nThus four distinct symbols are adjacent to P, and the net does fold into a closed 3D solid.\n\nAnswer: Yes",
+      "is_correct": false,
+      "response_time": 18.342225313186646,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_297",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "%",
+      "model_answer": "The net you provided cannot form a closed 3D shape (it has overlaps/gaps), so the question \"which symbol is on the Top?\" is moot.  \nAnswer: No",
+      "is_correct": false,
+      "response_time": 4.147935390472412,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_298",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "W",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.6733009815216064,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_299",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "K",
+      "model_answer": "No",
+      "is_correct": false,
+      "response_time": 1.1595451831817627,
+      "error": null
+    },
+    {
+      "sample_id": "3d_folding_300",
+      "question_type": "reasoning_opposite",
+      "question": null,
+      "expected_answer": "R",
+      "model_answer": "Yes",
+      "is_correct": false,
+      "response_time": 1.5338571071624756,
+      "error": null
+    }
+  ]
+}
